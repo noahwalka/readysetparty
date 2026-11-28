@@ -4020,9 +4020,318 @@
       "replace": [
         {
           "id": "forbidden-letter-from-overrated-or-underrated-4",
-          "text": "What could an octopus do with a spare afternoon?",
-          "extra": "L",
-          "sourceId": "editor-word-37-a"
+          "text": "Explain what you could add to a garden gate to make it shut quietly.",
+          "extra": "L"
+        },
+        {
+          "id": "forbidden-letter-1",
+          "text": "Design a trail marker that would be easy to notice near a fork in the path.",
+          "extra": "S"
+        },
+        {
+          "id": "forbidden-letter-2",
+          "text": "Explain how to keep a little puppet theater's curtain from sagging.",
+          "extra": "B"
+        },
+        {
+          "id": "forbidden-letter-3",
+          "text": "Suggest a way to make a shadow puppet dragon easy to recognize.",
+          "extra": "M"
+        },
+        {
+          "id": "forbidden-letter-4",
+          "text": "Describe how a tadpole changes as it grows into a frog.",
+          "extra": "L"
+        },
+        {
+          "id": "forbidden-letter-5",
+          "text": "Show how a black-and-white comic could change from calm to alarming in one frame.",
+          "extra": "P"
+        },
+        {
+          "id": "forbidden-letter-6",
+          "text": "Describe the noise of wind moving through a reed bed.",
+          "extra": "T"
+        },
+        {
+          "id": "forbidden-letter-7",
+          "text": "Build an imaginary snack around a soft peach and something crunchy.",
+          "extra": "D"
+        },
+        {
+          "id": "forbidden-letter-8",
+          "text": "Explain how to brace a picture frame on a narrow shelf so it won't tip.",
+          "extra": "F"
+        },
+        {
+          "id": "forbidden-letter-9",
+          "text": "Explain what might make a marble wobble as it rolls across a table.",
+          "extra": "C"
+        },
+        {
+          "id": "forbidden-letter-10",
+          "text": "Describe the smell at the edge of a garden after rain.",
+          "extra": "R"
+        },
+        {
+          "id": "forbidden-letter-11",
+          "text": "Describe a spot where a moth could hide from a porch light.",
+          "extra": "G"
+        },
+        {
+          "id": "forbidden-letter-12",
+          "text": "Describe how the rim of a clay bowl might feel under one finger.",
+          "extra": "W"
+        },
+        {
+          "id": "forbidden-letter-13",
+          "text": "Describe a cave entrance that would feel welcoming in a fairy tale.",
+          "extra": "H"
+        },
+        {
+          "id": "forbidden-letter-14",
+          "text": "Describe a ribbon bow whose two loops are very different sizes.",
+          "extra": "N"
+        },
+        {
+          "id": "forbidden-letter-15",
+          "text": "Explain what you could put under a short table leg to stop a wobble.",
+          "extra": "U"
+        },
+        {
+          "id": "forbidden-letter-16",
+          "text": "Explain what you would draw next to a huge tree to make its size clear.",
+          "extra": "K"
+        },
+        {
+          "id": "forbidden-letter-17",
+          "text": "Describe how it would feel to walk on a floor made of giant soft tiles.",
+          "extra": "V"
+        },
+        {
+          "id": "forbidden-letter-18",
+          "text": "Describe one clue in a photograph that would show a snail had moved.",
+          "extra": "Y"
+        },
+        {
+          "id": "forbidden-letter-19",
+          "text": "Explain how you might catch breadcrumbs when slicing a loaf.",
+          "extra": "J"
+        },
+        {
+          "id": "forbidden-letter-20",
+          "text": "Describe one unusual way to display a small seashell at home.",
+          "extra": "Z"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-6",
+          "text": "Describe what would make a little note found inside a library book worth remembering.",
+          "extra": "P"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-10",
+          "text": "Design a mug handle that would be easy to spot in a crowded cupboard.",
+          "extra": "M"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-12",
+          "text": "Describe what a riverbank might look like just after a rowboat has left it.",
+          "extra": "S"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-14",
+          "text": "Explain one reason a shoe could still look good with mismatched laces.",
+          "extra": "P"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-17",
+          "text": "Describe how you could carry a roll of ribbon so it won't unwind.",
+          "extra": "T"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-g-choice-2",
+          "text": "Explain how you might tell a fake rock from a real one at a shop.",
+          "extra": "P"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-g-choice-3",
+          "text": "Suggest a way to put equal amounts of popcorn into three cups.",
+          "extra": "D"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-g-choice-4",
+          "text": "Describe one thing you would move to make room for a favorite bowl on a low shelf.",
+          "extra": "F"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-g-choice-6",
+          "text": "Explain how an old curtain could still be useful after it tears.",
+          "extra": "M"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-g-choice-8",
+          "text": "Describe one detail that would make a lunchbox easy to clean.",
+          "extra": "S"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-g-choice-9",
+          "text": "Explain how to protect a thin postcard in a bag packed full of shoes.",
+          "extra": "B"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-g-choice-12",
+          "text": "Invent a friendly title for the person who notices when a newcomer needs a place to sit.",
+          "extra": "F"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-g-choice-14",
+          "text": "Choose a greeting two neighbors can give each other from different sides of a quiet library.",
+          "extra": "M"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-g-choice-15",
+          "text": "Choose a familiar playground game that would work while seated, then explain how a turn would go.",
+          "extra": "L"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-g-choice-17",
+          "text": "Suggest one prize two make-believe quiz teams could share when they tie.",
+          "extra": "B"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-g-choice-20",
+          "text": "Give three guests a fair way to decide who gets the middle seat in a group photo.",
+          "extra": "F"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-g-choice-24",
+          "text": "Give an opening line for a pretend club that notices little things people do to help.",
+          "extra": "S"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-g-choice-27",
+          "text": "Explain how a guest who speaks a different language could thank someone for saving them a spot in line.",
+          "extra": "D"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-g-choice-28",
+          "text": "Suggest a way to remember who loaned which puzzle to a community game night.",
+          "extra": "F"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-g-choice-32",
+          "text": "Give a pretend game-room host one quiet signal that tells everyone the snack break is over.",
+          "extra": "S"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-g-choice-34",
+          "text": "If a new board game has only shared wins, name one goal everyone at the table could work on together.",
+          "extra": "P"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-g-choice-37",
+          "text": "Choose one useful item for a make-believe neighborhood's lending shelf and say what someone could do with it.",
+          "extra": "T"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-g-choice-38",
+          "text": "Invent a visual reminder that points to the key holder in an imaginary shared clubhouse.",
+          "extra": "M"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-g-choice-41",
+          "text": "Choose one sound to announce the start of an imaginary meteor show and explain why it fits.",
+          "extra": "B"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-g-choice-44",
+          "text": "Suggest a visual detail that would distinguish a model of the moon from a plain gray ball.",
+          "extra": "F"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-g-choice-45",
+          "text": "Give an imaginary weather illustrator a way to show that a sunny morning turned rainy without drawing a raindrop.",
+          "extra": "T"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-g-choice-46",
+          "text": "Tell a fictional space crew one thing that would keep their jigsaw pieces together when the room loses gravity.",
+          "extra": "M"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-g-choice-49",
+          "text": "Pick one place where a friend can see their shadow get longer and explain what makes it happen.",
+          "extra": "B"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-g-choice-50",
+          "text": "Invent a shape an imaginary thermometer could display to mean that the room is cold.",
+          "extra": "P"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-g-choice-53",
+          "text": "Pick one instrument for a fictional classroom weather station and say what it would measure.",
+          "extra": "T"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-g-choice-56",
+          "text": "Explain how someone could remember the order of three short notes after hearing them once.",
+          "extra": "S"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-g-choice-59",
+          "text": "Invent a way for two fictional explorers to find one another in a maze with no written signs.",
+          "extra": "D"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-g-choice-61",
+          "text": "Give the owner of an imaginary robot one sign that it has quietly finished a chore.",
+          "extra": "T"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-g-choice-62",
+          "text": "Invent a no-score game two pretend guests could play with just a folded napkin.",
+          "extra": "M"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-g-choice-65",
+          "text": "Tell the leader of a pretend choir how to help a late singer join without pausing the song.",
+          "extra": "B"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-g-choice-67",
+          "text": "Suggest a name-free way for people at a fictional family reunion to tell their coats apart.",
+          "extra": "D"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-g-choice-68",
+          "text": "Give a kind line for a person who accidentally introduces the same imaginary guest twice.",
+          "extra": "F"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-g-choice-70",
+          "text": "Suggest one keepsake visitors to a pretend museum of everyday sounds could take home to remember the place.",
+          "extra": "M"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-g-choice-73",
+          "text": "Describe a folded paper fan to a friend who cannot see it using one clue about its folds or what it does.",
+          "extra": "B"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-g-choice-75",
+          "text": "Describe one effect that helps you tell a window reflection from the object you can see through the glass.",
+          "extra": "D"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-g-choice-77",
+          "text": "Invent a fair way for a story circle to decide who reads the last line.",
+          "extra": "T"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-g-choice-80",
+          "text": "Explain how adding a ‘try it another way’ token could help players finish a cooperative puzzle.",
+          "extra": "S"
         }
       ]
     },
@@ -4088,9 +4397,223 @@
       "replace": [
         {
           "id": "forbidden-letter-from-overrated-or-underrated-pg-choice-15",
-          "text": "Thank a crowd for clapping before you have even started.",
-          "extra": "T",
-          "sourceId": "editor-word-40-a"
+          "text": "Talk your way out of giving an imaginary award judge a soup ladle to use as a microphone.",
+          "extra": "T"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-choice-1",
+          "text": "Explain why you gave a pretend train crowd the departure whistle before the conductor was ready.",
+          "extra": "T"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-choice-4",
+          "text": "Deny being the prankster who hid a little fake leaf under every cupcake at an imaginary bakery.",
+          "extra": "S"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-choice-6",
+          "text": "Give an excuse after four pairs of sunglasses disappear and a pretend snowman suddenly has extra eyes.",
+          "extra": "P"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-choice-9",
+          "text": "Explain why you stuck a giant cardboard smile to a pretend orchestra conductor's back instead of to the piano.",
+          "extra": "T"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-choice-11",
+          "text": "Make a sales pitch for a cushion that squeaks whenever someone sits in a pretend quiet-reading room.",
+          "extra": "L"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-choice-13",
+          "text": "Give a fictional apology for pressing the winner's ribbon into the icing at a cake show.",
+          "extra": "B"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-choice-16",
+          "text": "Defend leaving the toilet paper caught on your pretend parade float instead of removing it.",
+          "extra": "F"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-choice-22",
+          "text": "Give a mock warning for a shop door that bellows whenever an imaginary guest buys a single jelly bean.",
+          "extra": "P"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-choice-23",
+          "text": "Explain why a pretend cook secretly put the outline of a shoe on every pancake.",
+          "extra": "D"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-choice-25",
+          "text": "Be a fictional referee and defend awarding a point to the snail who rode across the finish line in a runner's shoe.",
+          "extra": "T"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-choice-26",
+          "text": "Apologize to an imaginary concert crowd after an enormous soap bubble drifts out of the singer's microphone.",
+          "extra": "M"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-choice-27",
+          "text": "Explain why a pretend costume show's wristbands were tied to audience members' shoelaces instead.",
+          "extra": "L"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-choice-28",
+          "text": "Defend putting a squashed jelly sandwich in a pretend library return slot as a pop-up book.",
+          "extra": "S"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-choice-32",
+          "text": "Describe a harmless prop a prankster could put in a pretend trumpeter's case to puzzle the whole band.",
+          "extra": "F"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-choice-39",
+          "text": "Give an excuse for covering an imaginary group's shared whiteboard with one giant pancake drawing.",
+          "extra": "D"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-choice-42",
+          "text": "Tell an imaginary circus ringmaster why you would rather not be introduced as ‘The Human Kazoo’ again.",
+          "extra": "M"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-choice-43",
+          "text": "Make up a reason an imaginary dinner host's place cards all say ‘Last One In Washes Up’.",
+          "extra": "L"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-choice-46",
+          "text": "Explain why an imaginary florist hid one miniature traffic cone in the middle of every arrangement.",
+          "extra": "P"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-choice-48",
+          "text": "Explain why you printed a grumpy face on every scorecard before a pretend bowling match.",
+          "extra": "F"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-choice-55",
+          "text": "Explain how an imaginary gym accidentally announced a wet-floor cone as its guest of honor.",
+          "extra": "D"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-choice-58",
+          "text": "Explain why a pretend waiter brought the whole table a single drinking straw as long as the table itself.",
+          "extra": "M"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-choice-60",
+          "text": "Defend charging extra for pretend soup because it arrived with one unexpected bubble shaped like a boot.",
+          "extra": "S"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-choice-65",
+          "text": "Explain why you tied a huge gift bow around the middle of the net just before an imaginary tennis final.",
+          "extra": "T"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-choice-69",
+          "text": "Write an accusation against a pretend quiz contestant whose giant paper hat is covering the answer key.",
+          "extra": "B"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-choice-72",
+          "text": "Make an excuse for announcing ‘soup’ rather than a singer's name just before they go on at an imaginary concert.",
+          "extra": "F"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-choice-73",
+          "text": "Give a pretend coach's explanation for delivering the team's pep talk to a balloon shaped like the mascot.",
+          "extra": "T"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-choice-77",
+          "text": "Make up a reason a chicken at an imaginary show is wearing a different entrant's badge.",
+          "extra": "B"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-choice-78",
+          "text": "Tell a pretend prankster how to sneak past their friends after their slippers start making loud squeaks.",
+          "extra": "P"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-choice-81",
+          "text": "Give a funny apology for opening a loud snack wrapper in a pretend gallery so suddenly that its model birds seem to stare at you.",
+          "extra": "T"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-choice-89",
+          "text": "Give an excuse for a pretend marching drummer getting a pancake stuck to the front of their drum just as the parade starts.",
+          "extra": "T"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-choice-91",
+          "text": "Make up a reason a prankster replaced every judge's gavel with a squeaky toy hammer at an imaginary quiet-hours fair.",
+          "extra": "L"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-choice-98",
+          "text": "Explain putting a clean sponge where the imaginary picnic's cake slice should be for the group photo.",
+          "extra": "M"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-choice-84",
+          "text": "Give an excuse after you hang an imaginary class's doodle of a napkin upside down and introduce it as a puppy portrait.",
+          "extra": "S"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-choice-94",
+          "text": "Complain to a pretend sports snack stand whose only ice cream flavor is an inside joke about the losing team.",
+          "extra": "P"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-choice-2",
+          "text": "At a pretend auction, give an excuse for tugging the winner’s auction paddle upward every time they tried to wave at a friend.",
+          "extra": "M"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-choice-10",
+          "text": "An actor spends a whole fictional silent play trying to peel a sticky souvenir badge off their sleeve. Give the prankster who stuck it there a defense.",
+          "extra": "M"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-choice-18",
+          "text": "At a fictional chess contest, defend swapping the two judges’ score sheets for sticky stars and declaring that each star proves a victory.",
+          "extra": "M"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-choice-35",
+          "text": "At a pretend theater, your friend begins a dignified bow and a fleet of tiny paper boats slides out of their program. Defend hiding the boats there.",
+          "extra": "L"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-choice-59",
+          "text": "At a pretend garden fair, give an excuse for pinning a ‘Tree Inspector’ sash on the guest with one potted plant and sending them to judge a single blade of grass.",
+          "extra": "L"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-choice-83",
+          "text": "Explain why your paper fan says ‘Official Referee’ in a pretend storytelling club, and why you waved it at people who interrupted the story.",
+          "extra": "L"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-choice-53",
+          "text": "At a pretend chocolate tasting, explain why the scent jars all smell like freshly sharpened pencils right as a judge leans in for the first sniff.",
+          "extra": "B"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-choice-36",
+          "text": "At a make-believe game night, explain why you swapped the scorekeeper’s chair for a tiny stool before the victory speech and left the microphone at its old height.",
+          "extra": "S"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-choice-31",
+          "text": "A prankster in an imaginary shop turns every changing-room mirror toward the shoe rack so guests can only see boots. Give their excuse when someone comes out trying on a hat.",
+          "extra": "D"
         }
       ]
     },
@@ -4155,9 +4678,228 @@
       "replace": [
         {
           "id": "forbidden-letter-from-overrated-or-underrated-pg-13-choice-15",
-          "text": "You sent a heart to the wrong group chat. Talk your way out of it.",
-          "extra": "H",
-          "sourceId": "editor-word-42-a"
+          "text": "An adult flirt asks if their date likes a little teasing, then accidentally holds out a comb. Give them a line that keeps the playful meaning clear.",
+          "extra": "H"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-13-choice-1",
+          "text": "In an adult dating comedy, an adult thanks their date for ‘opening my zipper’ before noticing it sounds like more than fixing a bag. Give the speaker a playful correction.",
+          "extra": "T"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-13-choice-2",
+          "text": "A grown-up offers their date a ‘private screening’ and gets led straight to a folding screen. Say one playful line to clear up the flirty suggestion.",
+          "extra": "M"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-13-choice-4",
+          "text": "Give a line for an adult date who hears ‘you're a keeper’ just as their date gives them the key to a luggage locker.",
+          "extra": "S"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-13-choice-6",
+          "text": "A grown-up at a flower stall makes their date blush by asking ‘where would you like me to put it?’ while holding one long-stemmed rose. Give a reply that plays along but still works for the flower.",
+          "extra": "P"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-13-choice-8",
+          "text": "An adult leans in toward their date for a first kiss and suggests taking things offline. The other reaches to unplug the smart lamp. Give their flirt a recovery line.",
+          "extra": "F"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-13-choice-12",
+          "text": "Give an adult rom-com character one line to ask their date for a goodbye kiss without making the farewell awkward.",
+          "extra": "S"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-13-choice-14",
+          "text": "A grown-up boasts they can ‘go all night’ on a date, then holds up an unfinished crossword. Give them a line that owns the double meaning.",
+          "extra": "P"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-13-choice-17",
+          "text": "In an adult romance comedy, the moving walk at an aquarium carries a person away just as they are about to ask their date for a kiss. Give them a follow-up.",
+          "extra": "T"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-13-choice-19",
+          "text": "Two grown-ups finish skating. One asks the other to ‘warm up the important bits’ and holds out the fingers of a torn glove. Give their date a playful answer.",
+          "extra": "L"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-13-choice-21",
+          "text": "During an adult date, a grown-up starts ‘I'd like to see you in nothing but…’ before pointing at a very silly hat in a shop window. Give their face-saving next line.",
+          "extra": "B"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-13-choice-24",
+          "text": "An adult date asks if their grown-up guest wants to ‘see me in the dark’ and brings out a little planetarium projector. Give an answer that catches the double meaning.",
+          "extra": "F"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-13-choice-25",
+          "text": "An adult at a dessert tasting tells their date to ‘save room for me’ while accidentally sliding their own plate away. Give them a smooth next line.",
+          "extra": "T"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-13-choice-27",
+          "text": "An adult mishears their date's whispered ‘I want your number’ as a request to score a kiss out of ten. Give them one playful sentence to recover.",
+          "extra": "L"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-13-choice-33",
+          "text": "A grown-up tells a flirty date to ‘take it off’ and then points to the price sticker they left on their hat. Give them a line about the mix-up.",
+          "extra": "T"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-13-choice-37",
+          "text": "An adult trying to send their date a flirty outfit photo accidentally sends a close-up of the sticky tape holding their outfit hem. Give them a reply that owns the mix-up.",
+          "extra": "B"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-13-choice-40",
+          "text": "A grown-up tells their date they're ‘my type’ while holding an old typewriter that prints stars over the note. Give a line that makes the accidental star rating flirty.",
+          "extra": "F"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-13-choice-43",
+          "text": "Two adult dates nearly kiss when a waiter squeezes a tiny service bell into the space between them. Give one adult a line that keeps the opportunity open.",
+          "extra": "L"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-13-choice-45",
+          "text": "At a dance lesson for adults, one date says ‘Do that again’ as the instructor gives a new step and the other date tries out a flirty line. Ask which they meant.",
+          "extra": "B"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-13-choice-46",
+          "text": "At the end of a flirty cooking date, a grown-up invites the other to ‘stay and lick the spoon’ but their spoon is clean. Give an innocent way to keep flirting.",
+          "extra": "P"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-13-choice-50",
+          "text": "On a flirty studio tour, an adult says they've ‘practiced this part’ and accidentally shows a sketchbook of identical puckered lips. Give a line to keep their confidence.",
+          "extra": "M"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-13-choice-52",
+          "text": "Two grown-ups on a date admit they would like to kiss and then both reach for the same sports towel to hide their blush. Give them a line that lets them stop hiding.",
+          "extra": "S"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-13-choice-57",
+          "text": "Two grown-ups in a rom-com lean in for a kiss, then the closing announcement sends each to a different exit. Give one of them a better ending.",
+          "extra": "T"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-13-choice-60",
+          "text": "An adult meant to say ‘come closer’ to their flirty date in a voice note, but the whole recording is one long squeak. Give them a way to follow up.",
+          "extra": "S"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-13-choice-64",
+          "text": "Two adults find one toothbrush in an overenthusiastic hotel's date-night gift basket. Give one character a way to answer the hint about spending the night.",
+          "extra": "F"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-13-choice-65",
+          "text": "At an adult slow dance, two dates lean in for a kiss but an instructor asks them to hold hands while they're still holding cake. Give one of them an otherwise smooth line.",
+          "extra": "T"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-13-choice-68",
+          "text": "A grown-up on a date tries out their most seductive stare in old trial glasses that enlarge only one of their eyes. Give the date a kind but teasing line.",
+          "extra": "S"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-13-choice-70",
+          "text": "In an adult dating comedy, a driver hears ‘give us a moment’ just as the adult couple is about to kiss and immediately starts driving. Give one date's response.",
+          "extra": "P"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-13-choice-74",
+          "text": "A grown-up tells a flirty date they'll ‘show them what happens under the covers’ and lifts the quilt to reveal a handmade toy theater. Give a playful response.",
+          "extra": "M"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-13-choice-78",
+          "text": "An adult date asks a grown-up to ‘get comfortable’ and the other takes out a tool belt instead of moving closer. Give them a line that leaves both options open.",
+          "extra": "P"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-13-choice-79",
+          "text": "At an adult trivia date, a grown-up answers ‘your lips’ before hearing the actual question. Give them a recovery line.",
+          "extra": "D"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-13-choice-82",
+          "text": "A grown-up tries to flirt by complimenting their date's mouth and blurts out that it was ‘made for radio’. Give them a better line.",
+          "extra": "M"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-13-choice-84",
+          "text": "A grown-up on a date compliments their date's ‘bedroom voice’ while the other adult was only whispering a reminder to shut the cupboard. Give a playful response.",
+          "extra": "S"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-13-choice-86",
+          "text": "A waiter puts a towel between two flirty adult dates to catch the flakes from their glitter gloves. Give one character a line asking whether they'd prefer to kiss.",
+          "extra": "P"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-13-choice-92",
+          "text": "At an adult bowling date, a hint about a ‘second strike tonight’ sounds like another invitation to kiss. Give the bowler a line clearing up what they meant.",
+          "extra": "S"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-13-choice-96",
+          "text": "An adult's lipstick print transfers from a napkin to their own palm just as their grown-up date asks for a first kiss. Give the surprised one a teasing line about the coincidence.",
+          "extra": "F"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-13-choice-97",
+          "text": "An adult date says they came over ‘for the view’ but turns their chair away from the picture window to look at their blushing host. Give the host a quick line.",
+          "extra": "T"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-13-choice-100",
+          "text": "After a flirty singing lesson for adults, one grown-up mistakes ‘keep your mouth open a little’ for advice about their first kiss. Give either adult a playful reply.",
+          "extra": "S"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-13-choice-89",
+          "text": "At a fictional adult party a grown-up asks whether their date would want to let them ‘steal a kiss’ while the coat check loses their coat. Give a comeback keeping affection optional.",
+          "extra": "T"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-13-choice-76",
+          "text": "An adult rehearses how to ask their date for a kiss in the mirror, then the door opens and their date hears the practice. Give a short recovery line.",
+          "extra": "S"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-13-choice-29",
+          "text": "An adult asks their date if they want to ‘do it with the lights down’ and turns out to mean a little hand-shadow show. Give a line for their amused date.",
+          "extra": "B"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-13-choice-31",
+          "text": "An adult calls a grown-up date to say ‘I'd have you for dessert,’ then accidentally plays the ice cream truck song from their phone. Give them a recovery line.",
+          "extra": "D"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-13-choice-88",
+          "text": "An adult at a costume party tells their date they can ‘get their hands on me’ just as they discover their giant cardboard robot suit has no arm holes. Give a line that clarifies the intended flirt.",
+          "extra": "F"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-13-choice-35",
+          "text": "An adult at a small art show asks their grown-up date to ‘lean closer’ while standing in front of an optical illusion. Give a line that clarifies whether they meant the picture or a kiss.",
+          "extra": "L"
+        },
+        {
+          "id": "forbidden-letter-from-overrated-or-underrated-pg-13-choice-61",
+          "text": "A grown-up about to serenade their date says ‘I'll make you weak in the knees’ then drops their violin bow into the flowerpot. Give an affectionate recovery.",
+          "extra": "B"
         }
       ]
     }
@@ -7343,28 +8085,123 @@
       "replace": [
         {
           "id": "one-word-clues-from-20q-pg-13",
-          "text": "Double dip",
-          "sourceId": "actedit-6-2-13-a"
+          "text": "A shoe full of cereal"
         },
         {
           "id": "one-word-clues-from-20q-pg-47",
-          "text": "Chatterbox",
-          "sourceId": "actedit-6-2-47-a"
+          "text": "Unserved pancakes topped with toothpaste"
         },
         {
           "id": "one-word-clues-from-20q-pg-52",
-          "text": "Heckler",
-          "sourceId": "actedit-6-2-52-a"
+          "text": "A scarf wound around a ceiling fan"
         },
         {
           "id": "one-word-clues-from-20q-pg-56",
-          "text": "Eavesdropper",
-          "sourceId": "actedit-6-2-56-a"
+          "text": "A gift tag stuck to a trash bag"
         },
         {
           "id": "one-word-clues-from-20q-pg-6",
-          "text": "Party pooper",
-          "sourceId": "actedit-6-2-6-a"
+          "text": "A spring snake that jumps out of a peanut tin"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-1",
+          "text": "A rubber cockroach"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-2",
+          "text": "A pie in the face"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-3",
+          "text": "A hand stuck in a pickle jar"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-11",
+          "text": "A fake doorknob glued to the wall beside a real door"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-18",
+          "text": "A fly in the soup"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-24",
+          "text": "Chewing gum stuck to a shoe sole"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-27",
+          "text": "Candy-shaped soap"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-28",
+          "text": "An envelope full of glitter"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-29",
+          "text": "Soap suds overflowing a washing machine"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-30",
+          "text": "Crumbs pouring out of a coat collar"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-39",
+          "text": "A marshmallow stuck in a beard"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-42",
+          "text": "A ketchup stain on a suit lapel"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-44",
+          "text": "A rubber doorstop on a cheese board"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-57",
+          "text": "A magician's coin caught in a cuff"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-58",
+          "text": "A radio blaring in a library"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-71",
+          "text": "A pigeon swiping a French fry"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-77",
+          "text": "A bicycle horn where a doorbell should be"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-92",
+          "text": "A sneeze that sends a napkin flying"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-100",
+          "text": "A pen spring falling in a drink"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-43",
+          "text": "A toothbrush dropped into oatmeal"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-53",
+          "text": "A few grapes spilled into an open piano"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-67",
+          "text": "A cracker taking the place of a missing keyboard key"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-69",
+          "text": "Potato chips under a magnifying glass to make them look bigger"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-84",
+          "text": "Confetti between the pages of a library book"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-34",
+          "text": "A dirty shoe print on a wedding aisle runner"
         }
       ]
     },
@@ -7436,28 +8273,155 @@
       "replace": [
         {
           "id": "one-word-clues-from-20q-pg-13-14",
-          "text": "Wingman",
-          "sourceId": "actedit-6-3-14-a"
+          "text": "An adult date's pet name on the restaurant reservation"
         },
         {
           "id": "one-word-clues-from-20q-pg-13-24",
-          "text": "Swoon",
-          "sourceId": "actedit-6-3-24-a"
+          "text": "A flirty note delivered to the coat check instead of an adult date"
         },
         {
           "id": "one-word-clues-from-20q-pg-13-25",
-          "text": "Heartbreak",
-          "sourceId": "actedit-6-3-25-a"
+          "text": "A coupon for an optional cuddle offered by an adult date"
         },
         {
           "id": "one-word-clues-from-20q-pg-13-32",
-          "text": "Wallflower",
-          "sourceId": "actedit-6-3-32-b"
+          "text": "An adult's cufflink caught on their date's jacket during a kiss"
         },
         {
           "id": "one-word-clues-from-20q-pg-13-9",
-          "text": "Heartthrob",
-          "sourceId": "actedit-6-3-9-a"
+          "text": "A grown-up date's menu with flirty compliments instead of specials"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-13-4",
+          "text": "An adult's hickey mistaken for a paint smudge"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-13-5",
+          "text": "A grown-up's offer of help mistaken for a flirty request to hold hands"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-13-7",
+          "text": "A grown-up blowing a kiss from behind a folding fan"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-13-8",
+          "text": "An adult's flirty room-number whisper mistaken for a raffle entry"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-13-10",
+          "text": "A speed-dating badge with a grown-up's relationship status instead of their name"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-13-11",
+          "text": "A grown-up date signing a receipt with a lipstick kiss"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-13-27",
+          "text": "An adult's flirty dessert invitation answered with the bill"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-13-28",
+          "text": "A lap blanket offer misheard as a lap dance on an adult date"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-13-29",
+          "text": "A grown-up's flirtatious bedtime invitation answered with a picture book"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-13-30",
+          "text": "A yawn during an adult date's flirty compliment"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-13-33",
+          "text": "A casual dress code mistaken for an adult date's suggestion to wear fewer clothes"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-13-46",
+          "text": "An adult hiding a kiss doodle under a movie ticket during a date"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-13-50",
+          "text": "A grown-up's earring hooked on a glass during a kiss"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-13-51",
+          "text": "Two adults on a date trying to hold hands through their enormous mascot sleeves"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-13-68",
+          "text": "A perfume sample folded into a flirty note for an adult date"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-13-69",
+          "text": "A judge's scorecard for adult flirtation"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-13-77",
+          "text": "A hotel check-in card asking grown-up dates to initial a voluntary cuddle clause"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-13-78",
+          "text": "An adult date's room key slipped into a flirty note"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-13-79",
+          "text": "A grown-up date's cheat sheet for asking for a kiss"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-13-81",
+          "text": "A sand timer used for an agreed grown-up kiss in a silly movie"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-13-82",
+          "text": "An adult actor's rehearsal kiss on a mannequin"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-13-85",
+          "text": "A furniture-store bed tag mistaken for an adult's dating profile"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-13-89",
+          "text": "Parsley in a grown-up's teeth just before a kiss"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-13-95",
+          "text": "A fake mustache transferred during a grown-up kiss"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-13-99",
+          "text": "A split heart cookie offered as a grown-up flirting prop"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-13-83",
+          "text": "A phone reminder to ask an adult date for a kiss"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-13-6",
+          "text": "A grown-up movie robot's kiss making a loud clank"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-13-36",
+          "text": "A grown-up's flirty hand signal to come closer mistaken for a request for a chair"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-13-19",
+          "text": "A grown-up's flirty wink mistaken for the photo booth's shutter signal"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-13-20",
+          "text": "A packet of dried dates with a flirty adult invitation on its wrapper"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-13-3",
+          "text": "Bedroom eyes over a bingo card"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-13-42",
+          "text": "Lacy garter snagged on a grown-up date’s umbrella"
+        },
+        {
+          "id": "one-word-clues-from-20q-pg-13-31",
+          "text": "Flirty grown-up’s invitation to share a garden bed"
         }
       ]
     }

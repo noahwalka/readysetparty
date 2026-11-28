@@ -12,7 +12,7 @@ npx tsx scripts/deck-overhaul-progress.ts
 npm run validate
 ```
 
-Continue with the pending slots in One-Word Clues and Forbidden Letter. Use the exact slot IDs in the authoritative ledger. Read each game’s skill guide and related source and destination games. Save separate writer, quality and audience packets in the ignored editorial workspace. Run the batch checker, record the integrated versions, then update the count summary. [Content-writing skill](../.agents/skills/party-game-content/SKILL.md)
+Continue with One-Word Clues G and R, Forbidden Letter R, and Name Five PG. Use the exact slot IDs in the authoritative ledger. Read each game’s skill guide and related source and destination games. Save separate writer, quality and audience packets in the ignored editorial workspace. Run the batch checker, record the integrated versions, then update the count summary. [Content-writing skill](../.agents/skills/party-game-content/SKILL.md)
 
 A playable mapping is one card in one game and audience. A source ID is the explicit `sourceId` or the card's stable ID when it has no explicit shared source. The baseline has 13,247 distinct active source IDs and 16,071 normalized complete card structures. The catalog snapshots count the same shared source separately in each game where it is played.
 
@@ -37,11 +37,16 @@ A playable mapping is one card in one game and audience. A source ID is the expl
 | No “Um” Allowed R | 35 | 35 | 3 | 32 |
 | Don’t Say Yes or No and Draw and Guess PG and R | 196 | 196 | 13 | 75 |
 | Draw and Guess G and PG-13 | 127 | 127 | 11 | 44 |
-| **Total** | **1,394** | **1,392** | **164** | **462** |
+| One-Word Clues PG | 30 | 30 | 8 | 16 |
+| Forbidden Letter PG | 44 | 44 | 12 | 17 |
+| Forbidden Letter PG-13 | 45 | 45 | 3 | 7 |
+| One-Word Clues PG-13 | 38 | 38 | 2 | 13 |
+| Forbidden Letter G | 63 | 63 | 22 | 2 |
+| **Total** | **1,614** | **1,612** | **211** | **517** |
 
-The branch has 43 completely replaced decks. All 20 authored original banks are complete. Count to 20 remains procedural. All four tiers of Think Alike, No “Um” Allowed, Don’t Say Yes or No, and Draw and Guess are complete. Majority Wins PG, Bad Answers Only PG, and Hot Seat PG are also complete. All four Excuse Me decks are complete.
+The branch has 48 completely replaced decks. All 20 authored original banks are complete. Count to 20 remains procedural. All four tiers of Think Alike, No “Um” Allowed, Don’t Say Yes or No, and Draw and Guess are complete. Majority Wins PG, Bad Answers Only PG, and Hot Seat PG are also complete. All four Excuse Me decks are complete. One-Word Clues PG and PG-13 and Forbidden Letter G through PG-13 are complete.
 
-No playable slots were added or removed. The 1,392 replacements use their original slot IDs and introduce new premises. The total remains 17,709 entries, including 16,317 original slots still to rewrite. There are 6,824 unfilled slots against the existing editorial targets. The complete bank now contains 13,701 distinct active source IDs and 16,403 normalized structures. Source counts increase where newly written destination cards replace a shared source premise.
+No playable slots were added or removed. The 1,612 replacements use their original slot IDs and introduce new premises. The total remains 17,709 entries, including 16,097 original slots still to rewrite. There are 6,824 unfilled slots against the existing editorial targets. The complete bank now contains 13,873 distinct active source IDs and 16,455 normalized structures. Source counts increase where newly written destination cards replace a shared source premise.
 
 ## Editorial decisions
 
@@ -61,11 +66,12 @@ The existing feature branch tracks the remote branch of the same name. The cloud
 
 ## Verification
 
-- The repository's batch checker passed for the calibration and each of the nine production batches.
-- The catalog validator and inventory generation reported zero issues for the current batch. Reconciliation and the slot-ledger verifier found exactly 1,392 approved changes in the assembled runtime catalog. Game and tier counts, all partitions, and every slot ID reconcile to the baseline.
+- The repository's batch checker passed for the calibration and each of the 14 production batches.
+- The catalog validator and inventory generation reported zero issues for the current batch. Reconciliation and the slot-ledger verifier found exactly 1,612 approved changes in the assembled runtime catalog. Game and tier counts, all partitions, and every slot ID reconcile to the baseline.
 - The production Webpack build, route type generation, TypeScript check, lint and all 46 unit tests passed. The public-asset audit scanned 531 browser assets and prerendered responses for fingerprints from all 4,304 After Dark cards.
 - A direct HTTP check against the production build compared all 257 anonymous deck responses to their runtime sources, including all 17,709 cards. It checked game and tier metadata, supported card fields, IDs, within-game duplicate signatures, cache headers and four invalid requests.
 - All 184 Playwright tests passed in Chromium against the production server. Coverage included anonymous rating selection and delivery, direct entry to all 80 games, advancing and replaying sessions, and responsive layouts.
 - A separate Chromium exercise drew every card in all four Excuse Me tiers and all four Gibberish Interpreter tiers, then verified reshuffle. It checked all 433 draws against the projection at that checkpoint, including the unchanged destination decks where the shared source previously supplied content.
 - In the latest production build, a separate Chromium exercise exhausted and reshuffled all seven new Think Alike, No “Um” Allowed, and Majority Wins decks. It matched all 268 draws to the active card text and checked both options on every Majority Wins ballot.
 - At the 1,392-slot checkpoint, the catalog, lint, type check, build, public-asset audit, 46 unit tests and 184 Playwright tests all passed. All 257 anonymous API responses matched the assembled catalog. A separate Chromium check matched 323 draws to the active prompts and verified exhaustion and reshuffle across all eight Don’t Say Yes or No and Draw and Guess decks.
+- At the 1,612-slot checkpoint, catalog and inventory, lint, type checking, the production build, the public-asset audit, all 46 unit tests and 45 targeted Chromium tests passed. All 257 anonymous API responses matched the assembled catalog. A separate Chromium check matched 220 draws to the active prompts, including their original banned letters, and verified exhaustion and reshuffle across both updated One-Word Clues decks and three updated Forbidden Letter decks.
