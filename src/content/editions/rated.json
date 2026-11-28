@@ -8004,8 +8004,411 @@
       "replace": [
         {
           "id": "one-word-clues-from-20q-g-2",
-          "text": "Tadpole",
-          "sourceId": "actedit-6-1-46-a"
+          "text": "Ring binder"
+        },
+        {
+          "id": "one-word-clues-1",
+          "text": "Salad spinner"
+        },
+        {
+          "id": "one-word-clues-2",
+          "text": "Pencil sharpener"
+        },
+        {
+          "id": "one-word-clues-3",
+          "text": "Bag clip"
+        },
+        {
+          "id": "one-word-clues-4",
+          "text": "Ice cube tray"
+        },
+        {
+          "id": "one-word-clues-5",
+          "text": "Drain plug"
+        },
+        {
+          "id": "one-word-clues-6",
+          "text": "Cat carrier"
+        },
+        {
+          "id": "one-word-clues-7",
+          "text": "Cutting board"
+        },
+        {
+          "id": "one-word-clues-8",
+          "text": "Dustpan"
+        },
+        {
+          "id": "one-word-clues-9",
+          "text": "Bird cage"
+        },
+        {
+          "id": "one-word-clues-10",
+          "text": "Battery charger"
+        },
+        {
+          "id": "one-word-clues-11",
+          "text": "Fire hydrant"
+        },
+        {
+          "id": "one-word-clues-12",
+          "text": "Porch swing"
+        },
+        {
+          "id": "one-word-clues-13",
+          "text": "Baseball glove"
+        },
+        {
+          "id": "one-word-clues-14",
+          "text": "Shuttlecock"
+        },
+        {
+          "id": "one-word-clues-15",
+          "text": "Pool noodle"
+        },
+        {
+          "id": "one-word-clues-16",
+          "text": "Balance beam"
+        },
+        {
+          "id": "one-word-clues-17",
+          "text": "Relay baton"
+        },
+        {
+          "id": "one-word-clues-18",
+          "text": "Dartboard"
+        },
+        {
+          "id": "one-word-clues-19",
+          "text": "Water slide"
+        },
+        {
+          "id": "one-word-clues-20",
+          "text": "Ski lift"
+        },
+        {
+          "id": "one-word-clues-from-target-2",
+          "text": "Coat hanger"
+        },
+        {
+          "id": "one-word-clues-from-target-3",
+          "text": "Corkscrew"
+        },
+        {
+          "id": "one-word-clues-from-target-4",
+          "text": "Can opener"
+        },
+        {
+          "id": "one-word-clues-from-target-5",
+          "text": "Kitchen timer"
+        },
+        {
+          "id": "one-word-clues-from-target-6",
+          "text": "Tea strainer"
+        },
+        {
+          "id": "one-word-clues-from-target-7",
+          "text": "Muffin tin"
+        },
+        {
+          "id": "one-word-clues-from-target-8",
+          "text": "Potato masher"
+        },
+        {
+          "id": "one-word-clues-from-target-9",
+          "text": "Rolling pin"
+        },
+        {
+          "id": "one-word-clues-from-target-10",
+          "text": "Compost bin"
+        },
+        {
+          "id": "one-word-clues-from-target-11",
+          "text": "Garden trellis"
+        },
+        {
+          "id": "one-word-clues-from-target-12",
+          "text": "Puffin"
+        },
+        {
+          "id": "one-word-clues-from-target-13",
+          "text": "Woodpecker"
+        },
+        {
+          "id": "one-word-clues-from-target-14",
+          "text": "Stingray"
+        },
+        {
+          "id": "one-word-clues-from-target-15",
+          "text": "Revolving door"
+        },
+        {
+          "id": "one-word-clues-from-target-16",
+          "text": "Tollbooth"
+        },
+        {
+          "id": "one-word-clues-from-target-17",
+          "text": "Parking meter"
+        },
+        {
+          "id": "one-word-clues-from-target-18",
+          "text": "Newsstand"
+        },
+        {
+          "id": "one-word-clues-from-target-19",
+          "text": "Music stand"
+        },
+        {
+          "id": "one-word-clues-from-target-20",
+          "text": "Harmonica"
+        },
+        {
+          "id": "one-word-clues-from-target-21",
+          "text": "Piano bench"
+        },
+        {
+          "id": "one-word-clues-from-target-22",
+          "text": "Sandpaper"
+        },
+        {
+          "id": "one-word-clues-from-target-23",
+          "text": "Glue stick"
+        },
+        {
+          "id": "one-word-clues-from-target-24",
+          "text": "Thumbtack"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-1",
+          "text": "Clipboard"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-3",
+          "text": "Suggestion box"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-4",
+          "text": "Safety pin"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-5",
+          "text": "Hedge maze"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-6",
+          "text": "Cat flap"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-7",
+          "text": "Dragonfly"
+        },
+        {
+          "id": "one-word-clues-from-target-1",
+          "text": "Tire gauge"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-10",
+          "text": "A ring of mushrooms"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-11",
+          "text": "A tree growing through a fence"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-12",
+          "text": "An oak leaf skeleton"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-13",
+          "text": "A frosted spiderweb"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-14",
+          "text": "A sea arch"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-16",
+          "text": "A helicopter seed"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-17",
+          "text": "A river sandbar"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-18",
+          "text": "Moss on a roof"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-20",
+          "text": "A floating feather"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-21",
+          "text": "An inflated pufferfish"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-22",
+          "text": "A kangaroo joey"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-23",
+          "text": "An emerging butterfly"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-26",
+          "text": "A snake shedding skin"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-27",
+          "text": "A chipmunk's stuffed cheeks"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-28",
+          "text": "A turtle hatchling"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-29",
+          "text": "Migrating geese"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-32",
+          "text": "An octopus changing color"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-33",
+          "text": "An owl turning its head"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-34",
+          "text": "A tire swing"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-35",
+          "text": "A station clock"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-36",
+          "text": "A two-story bus"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-38",
+          "text": "A covered bridge"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-41",
+          "text": "A luggage carousel"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-42",
+          "text": "A train dining car"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-43",
+          "text": "A rowboat on a roof rack"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-44",
+          "text": "A tunnel exit"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-46",
+          "text": "A tuning fork"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-47",
+          "text": "A music box dancer"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-48",
+          "text": "A brass fanfare"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-49",
+          "text": "Sheet music"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-50",
+          "text": "A spotlight following a dancer"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-51",
+          "text": "A stage trapdoor"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-52",
+          "text": "A choir's final chord"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-54",
+          "text": "A row of paint swatches"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-55",
+          "text": "A woven paper placemat"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-56",
+          "text": "A glassblower's bubble"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-57",
+          "text": "A mosaic fish"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-58",
+          "text": "A butter curl"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-59",
+          "text": "A caramel apple on a stick"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-60",
+          "text": "A halved boiled egg"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-61",
+          "text": "A spiral potato skewer"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-66",
+          "text": "A candy cane heart"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-67",
+          "text": "A lemon peel twist"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-68",
+          "text": "A fruit kebab"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-69",
+          "text": "A waffle ice cream cone"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-70",
+          "text": "A snow cone"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-71",
+          "text": "A cocoa mustache"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-73",
+          "text": "Star-shaped toast"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-74",
+          "text": "An orange pomander"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-76",
+          "text": "A bento lunch"
+        },
+        {
+          "id": "one-word-clues-from-20q-g-45",
+          "text": "A dinosaur fossil footprint"
         }
       ]
     },
