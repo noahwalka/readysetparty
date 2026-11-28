@@ -365,15 +365,13 @@
       "replace": [
         {
           "id": "bad-answers-only-g-47",
-          "text": "Where should a weather forecaster stand to check whether it's raining?",
-          "parts": [],
-          "sourceId": "cv-7-a-087-2-v2"
+          "text": "A letter starts ‘Dear Taylor’ and ends ‘Love, Sam.’ Which name tells you who sent it?",
+          "parts": []
         },
         {
           "id": "bad-answers-only-g-5",
-          "text": "What are the little flags on a golf course for?",
-          "parts": [],
-          "sourceId": "cv-7-a-045-1-v2"
+          "text": "A heron stands very still at the edge of a pond and suddenly dips its bill into the shallows. What is it looking for?",
+          "parts": []
         },
         {
           "id": "bad-answers-only-g-3",
@@ -398,6 +396,416 @@
         {
           "id": "bad-answers-only-g-20",
           "text": "Why does a photographer put a big X on the floor and tell you to stand there?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-1",
+          "text": "A lunch box comes with one latch painted gold and the rest very plainly plastic. What do the latches do?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-2",
+          "text": "Someone labels a bag of potting compost ‘Deluxe dirt.’ What are the tiny white plant labels meant to identify?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-3",
+          "text": "At a dog show, the little platform is exactly the right height for a medium-sized shoe. Who normally stands on it?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-4",
+          "text": "A cookbook has a picture of a tiny oven glove next to the complete page number. What is the index supposed to help you find?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-5",
+          "text": "A stapler borrowed for a paper sculpture spends a whole morning on top of the only roof. What does a stapler normally fasten?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-6",
+          "text": "At a fair, a single ticket has a row of little holes placed exactly halfway up. What are those holes there to make easier?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-7",
+          "text": "A tailor fills a big glass jar with old thimbles and labels it ‘Retired hats.’ What does a thimble protect when used for sewing?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-8",
+          "text": "A bike rack has a seat-like top that looks designed for a very particular pigeon. What is the rack made to secure?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-9",
+          "text": "Outside a music booth, a large picture of an ear hangs beside a stack of little foam plugs. What are earplugs used to reduce?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-10",
+          "text": "Someone sketched a smiling face on the loosest floorboard of a stage. What job does the carpenter have here?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-11",
+          "text": "A gardener props up one particularly lazy sunflower with a slender bamboo pole. What is the pole helping the plant do?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-12",
+          "text": "A playground seesaw has one big bolt going right through the middle. What movement does that middle bolt let the board make?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-13",
+          "text": "An old-fashioned bakery puts each weighing bowl in a different painted color. What does the scale tell the baker about the flour?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-14",
+          "text": "One side of a shiny camping blanket reflects the beams from the front porch. Why is reflective material used on an emergency blanket?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-15",
+          "text": "A toy-shop window has a person-sized jar of tiny balls that look like colorful planets. What is a marble normally made to do in a simple marble game?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-16",
+          "text": "Someone draws a tiny running track on the outside of a washing machine. What is the spin cycle meant to remove from the clothes?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-17",
+          "text": "A clockmaker gives a tiny smiling face to a spring that keeps getting smaller when held down. What does an ordinary spring do after you release it?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-18",
+          "text": "Someone sets a huge cardboard crown over the lid of a mail drop. What normally goes through the opening?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-20",
+          "text": "Three paintbrushes at a model railway have been assigned permanent names. Why does a model builder use a very thin brush?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-22",
+          "text": "A toy architect sketches as many teeth as possible along the edge of a paper saw. What do saw teeth actually do to wood?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-24",
+          "text": "A hand-painted target outside a puppet theater has an arrow pointing at the center circle. What does the center of an archery target usually offer?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-26",
+          "text": "In a museum, a paper ship is held in the air by two thin strings. What is the simplest reason the display needs those strings?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-27",
+          "text": "A painter puts a neat band of blue tape where two walls meet. What is masking tape normally used for during painting?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-28",
+          "text": "A garden center protects every new seedling with a tiny circle of paper and a very solemn number. What is the drain hole in the bottom of a flowerpot for?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-29",
+          "text": "A farmers' market vendor shows off a tall crate of eggs that says ‘Handle with patience.’ What makes the separate pockets in an egg carton helpful?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-21",
+          "text": "A kite shop adds a little drawing of a dog with an impressive tail to the instruction card. Why might someone attach a tail to a kite?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-23",
+          "text": "A bus in a cartoon wears a long skinny pinwheel like a thought bubble. What does a windsock at a small airfield normally show?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-25",
+          "text": "One domino in a toy-shop window is standing very patiently in front of a long row like a teacher. What happens to the rest of a row when the first upright domino tips into the next one?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-30",
+          "text": "Everyone in a square looks up when a drop lands on a very tidy chalk drawing. What are people opening over their heads?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-32",
+          "text": "A cold glass bowl of grapes comes straight out of the refrigerator. Where do the little drops that form on the outside of the bowl come from?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-33",
+          "text": "A children's choir finishes its song and bows. What sound does the audience usually make right after the bow?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-35",
+          "text": "A squirrel carries an acorn to a bare patch and covers it with leaves. What will the squirrel most likely do with the acorn later?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-36",
+          "text": "A stick in the park casts a long shadow early in the morning. What usually happens to that shadow as the sun gets higher?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-37",
+          "text": "Someone sends a card that says “You're invited” above a time and address. What do they want the person reading it to do?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-38",
+          "text": "A houseplant's soil looks pale and dusty. After watering, what change do you usually see where the water reaches?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-39",
+          "text": "An orchard tree is covered in blossoms but has no apples yet. What can grow where the blossoms are after pollination?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-40",
+          "text": "The library's checkout screen lists a due date next to a book's title. What does that date tell the person borrowing the book?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-g-2",
+          "text": "A rain shower ends. The lawn is wet, but the big puddle is on the sunken part of the path. Why did water collect there?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-g-6",
+          "text": "A runner pins a big number to their shirt before lining up at the start of a race. Why does the runner wear that number?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-g-7",
+          "text": "Someone walks up to a mirror and waves. Why does the person in the mirror wave at the same time?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-g-8",
+          "text": "A wall calendar has Tuesday in one square and Thursday two squares later. Which day belongs between them?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-g-14",
+          "text": "A basket of oranges tips over while two fictional shoppers are passing. What is a helpful ordinary thing for the nearest shopper to do?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-g-15",
+          "text": "A coat is left on a bench after a school concert ends. Where could the staff most usefully put it for the owner to find?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-g-16",
+          "text": "A fictional customer pays with more cash than the total. What should the cashier hand back along with the receipt?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-g-17",
+          "text": "Someone drops a pebble in a still pond. What circular pattern typically spreads out from where it lands?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-g-18",
+          "text": "A stall's sign says ‘Buy one loaf, get one free.’ How many loaves does someone get if they pay for one?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-g-21",
+          "text": "A person in a museum reads a card that says “Wet paint” on the stool beside them. Why is someone likely to avoid sitting there?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-g-22",
+          "text": "A museum guide unrolls a room map and points to an arrow labeled “You are here.” What is the arrow meant to show?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-g-23",
+          "text": "A cloud slides between the sun and a playground. What happens to the sunlight on the playground for a little while?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-g-24",
+          "text": "Someone looks at the daily forecast and sees a picture of a cloud with three falling drops. What kind of weather is that symbol predicting?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-g-13",
+          "text": "Two people ask for the last slice of pie at a pretend picnic and the host wants each to get some. What can the host do to the slice?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-31",
+          "text": "An astronaut in a picture book lets go of an orange inside a spacecraft in orbit. What is the orange likely to do instead of falling to the floor?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-34",
+          "text": "During a movie a phone makes a sudden loud chime. Why do cinemas often ask people to silence their phones?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-g-4",
+          "text": "A person draws a stop sign as a shape with eight straight sides. What is that shape called?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-g-9",
+          "text": "Someone accidentally puts a sandwich in an envelope but writes a friend's address on the front. What is the postal worker meant to use the address for?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-g-25",
+          "text": "There are wet footprints across a pool deck. Which end of each print points in the direction the person was walking?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-g-26",
+          "text": "A guest is carrying a pile of cushions when the host says ‘Make yourself at home.’ What are they inviting the guest to do?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-g-29",
+          "text": "A jar of honey is tipped sideways. What does the honey do more slowly than water would?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-g-32",
+          "text": "A museum picture has a little label that says ‘Reproduction.’ What does that tell a visitor about the picture on the wall?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-g-33",
+          "text": "A computer says a file is ‘100% downloaded.’ What should have finished?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-g-34",
+          "text": "A dog comes out of a pond, shakes once, and leaves water dots halfway up a dry wall. Where did the dots come from?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-g-35",
+          "text": "A stage script has ‘(whispers)’ before one character's speech. What should the actor change about how they say the line?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-g-36",
+          "text": "At a match, one team’s score changes from 2 to 3 while the other team stays at 2. Which team probably scored?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-g-37",
+          "text": "A little maple seed has a flat, papery piece sticking out. The whole seed spins when it falls from a tree. Which part catches the air like a propeller?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-g-38",
+          "text": "An elevator opens at its stop with people standing both inside and outside. Who usually goes through the doorway first?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-g-40",
+          "text": "A bakery sign reads ‘FRESHBREADTODAY’ without any gaps. What would adding spaces help a reader see?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-g-42",
+          "text": "A drop of red food coloring falls into a clear glass of water. After a stir, where does the red color go?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-g-43",
+          "text": "One diner’s plate is empty while everyone else is still eating. They set their fork down on the plate. What have they probably just finished?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-g-44",
+          "text": "A theater lists ‘Doors open at one’ and ‘Curtain up at two.’ When should the audience expect the play to begin?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-g-46",
+          "text": "A window is wide open and the curtain keeps fluttering into the room. Which way is the air moving through that window?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-g-48",
+          "text": "A hummingbird stops in front of a flower and reaches in with its beak. What is it probably trying to find inside?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-g-49",
+          "text": "A crossword clue says ‘four letters.’ What is the person solving it supposed to write in the four boxes?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-g-51",
+          "text": "Three identical shelves each have a name above them. Why might a shared kitchen put a different name on each shelf?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-g-52",
+          "text": "From indoors, someone sees lightning and hears the thunder a moment later. Which traveled to them faster?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-g-53",
+          "text": "A customer shows a server an empty cup and asks for a refill. What are they asking the server to do?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-g-54",
+          "text": "Just before their stop, two passengers on a streetcar ring the small bell next to their seats. What are they asking the driver for?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-g-57",
+          "text": "In a blue-and-white checkerboard, a blue square has neighbors on all four sides. What color are the four squares sharing its edges?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-g-58",
+          "text": "After a snowstorm, one side of a pitched roof is suddenly clear and a long, fresh mound of snow lies directly below it. Where did the snow in the mound most likely come from?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-g-60",
+          "text": "The minute hand of an ordinary working clock starts at twelve and makes exactly one full trip back to twelve. How much time has passed?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-g-39",
+          "text": "One radio is playing in the kitchen, and a second tuned to the same station is playing in the garage. What would you expect both to be playing?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-g-41",
+          "text": "A pen writes darker at the start of a word and stops leaving marks by the end. What has it probably run out of?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-g-56",
+          "text": "Someone takes wrinkled trousers out of a suitcase and irons one leg. How will that leg look different from the other?",
           "parts": []
         }
       ]
@@ -15701,6 +16109,214 @@
           "text": "Have a magic button that changes any coat's color but makes each pocket half as deep",
           "parts": [
             "Have magic pockets that hold anything you can carry, as long as every coat you own is the same color"
+          ],
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-1",
+          "text": "Bring the first game to a gathering but join in after the rules are settled",
+          "parts": [
+            "Arrive early to help everyone get started but let someone else choose the first game"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-2",
+          "text": "Read a long book in one uninterrupted afternoon but choose it from a surprise stack",
+          "parts": [
+            "Know exactly which long book you'll read but get it in several short breaks"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-3",
+          "text": "Choose the first song on every shared trip but leave the rest of the playlist to someone else",
+          "parts": [
+            "Have someone else start every trip but keep one skip for a song you really dislike"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-7",
+          "text": "Use the limited space in a narrow entry for a clear bench, with coats on a low shelf",
+          "parts": [
+            "Use that entry space for standing coat hooks, giving up the spot where visitors could sit"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-9",
+          "text": "Use a crowded photo board to keep ten pictures from the weekend visible",
+          "parts": [
+            "Pick one picture from the weekend to print big enough to notice across the room"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-10",
+          "text": "Spend a free half hour teaching a friend the trick you already know",
+          "parts": [
+            "Use the half hour to learn a second trick together and leave both of you as beginners"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-11",
+          "text": "Set out everyone's chair in a conversation circle, giving up the best view of the room",
+          "parts": [
+            "Place all the chairs toward a great view, knowing some people will turn to talk"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-12",
+          "text": "Keep all your old recipe notes on one crowded page where you can spot every change",
+          "parts": [
+            "Start with a clean reliable copy, with the notes boxed away until you want to look back"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-13",
+          "text": "Bring the longest picnic blanket and make room for every guest but leave it at the same spot",
+          "parts": [
+            "Bring a smaller blanket that leaves some guests on the grass but is easy to move into the shade"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-16",
+          "text": "Pack one jacket thick enough for every stop but carry it over your arm whenever it gets warm",
+          "parts": [
+            "Pack two light layers that use extra bag space but let you change one layer at a time"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-17",
+          "text": "Find out what the day's special at a cafe will be and schedule a visit just for it",
+          "parts": [
+            "Drop in whenever you like and let the available special surprise you"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-18",
+          "text": "Take the fastest route between two errands and finish with a little extra time indoors",
+          "parts": [
+            "Take a longer walk between the same errands and fit in a good view on the way"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-19",
+          "text": "Keep a shared pencil jar full of pencils everyone can grab, even when half are blunt",
+          "parts": [
+            "Offer one sharp communal pencil that everyone has to hand back before the next person uses it"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-23",
+          "text": "Pause a pleasant sunny minute whenever you like, provided everyone waits exactly that minute with you",
+          "parts": [
+            "Let pleasant minutes pass normally but have one spare minute to revisit later by yourself"
+          ],
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-24",
+          "text": "Ask one squirrel in the park to guide you to something the park is proud of",
+          "parts": [
+            "Ask one tree the history of the spot you're already standing on"
+          ],
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-25",
+          "text": "Get a paper bird that delivers a first draft straight to a friend",
+          "parts": [
+            "Get a paper bird that reads the draft back to you but cannot deliver it"
+          ],
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-27",
+          "text": "Borrow a notebook for a day that can reproduce any little sound you hear",
+          "parts": [
+            "Borrow a notebook for a day that can reproduce the color of anything you see"
+          ],
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-28",
+          "text": "Choose a door that sends you to a new walking route but brings you back to the same spot",
+          "parts": [
+            "Choose a door that skips directly to a favorite destination but takes you home by your ordinary route"
+          ],
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-29",
+          "text": "Play and hear the next chapter of a story wherever your little wooden whistle is pointed",
+          "parts": [
+            "Play and hear an extra scene from the last chapter, whichever way the whistle points"
+          ],
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-30",
+          "text": "Let a cupboard tell you which ingredient would finish today's dish, with no advice about the amount",
+          "parts": [
+            "Let a cupboard measure each amount exactly, while you choose all the ingredients yourself"
+          ],
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-31",
+          "text": "Keep a small dragon that can toast rolls but expects to watch the oven with you",
+          "parts": [
+            "Keep a small dragon that cools a kitchen instantly but expects a quiet afternoon every day"
+          ],
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-6",
+          "text": "Choose one plant just for its flowers and replace it when it stops blooming",
+          "parts": [
+            "Keep a leafy plant that stays green for ages but may never flower"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-8",
+          "text": "Serve dessert in bowls so people can add what they like, even if it needs cleanup",
+          "parts": [
+            "Hand out paper-wrapped dessert that travels easily but leaves nothing to customize"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-4",
+          "text": "Use a handmade mug with one comfortable place to hold it, but a smaller capacity",
+          "parts": [
+            "Use a bigger mug that fits the whole serving, but its handle is plain and less comfortable"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-20",
+          "text": "Finish a crossword together but let a friend write all the answers",
+          "parts": [
+            "Do your own crossword on a separate page but compare only the ones you missed"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-32",
+          "text": "Borrow a talkative garden gate that remembers everyone who came through but opens only for you",
+          "parts": [
+            "Borrow a quiet garden gate that always opens for every intended guest but forgets each visit"
           ],
           "group": "Imaginary"
         }
