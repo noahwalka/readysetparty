@@ -273,6 +273,7 @@ export function auditContent() {
           ([key]) =>
             ![
               "id",
+              "sourceId",
               "reviewed",
               "source",
               "explanation",

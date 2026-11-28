@@ -1,8 +1,9 @@
+import { applyUnratedEditions } from "@/content/editions/unrated";
 import type { Entry } from "@/lib/types";
 import { banks as source, type Clue } from "./banks";
 
 export type ActingCard = Entry & Omit<Clue, "prompt">;
-export const banks: Record<string, ActingCard[]> = Object.fromEntries(
+const originalBanks: Record<string, ActingCard[]> = Object.fromEntries(
   Object.entries(source).map(([slug, entries]) => [
     slug,
     entries.map(({ prompt, ...fields }, i) => ({
@@ -12,3 +13,5 @@ export const banks: Record<string, ActingCard[]> = Object.fromEntries(
     })),
   ]),
 );
+
+export const banks = applyUnratedEditions(originalBanks);

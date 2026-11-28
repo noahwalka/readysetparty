@@ -1,3 +1,5 @@
+import { applyEdition } from "@/content/editions/apply";
+import { publicEditions } from "@/content/editions/public";
 import type { Entry } from "@/lib/types";
 import type { PublicRating } from "@/lib/ratings";
 import { publicDecks as social } from "./social";
@@ -40,4 +42,16 @@ for (const [slug, rule] of Object.entries(variantRules)) {
     PG: adaptTier(slug, "PG", bank.PG, originals),
     "PG-13": adaptTier(slug, "PG-13", bank["PG-13"], originals),
   };
+}
+
+// A shared premise can play differently in its destination game. Apply decisions
+// after adaptation so each game and audience receives its own edited turn.
+for (const [slug, tiers] of Object.entries(publicEditions)) {
+  const bank = Object.values(publicPacks).find((pack) => pack[slug])?.[slug];
+  if (!bank) throw Error("Unknown editorial game: " + slug);
+  for (const [tier, edition] of Object.entries(tiers)) {
+    if (tier !== "G" && tier !== "PG" && tier !== "PG-13")
+      throw Error("Unexpected tier in the public editorial catalog.");
+    bank[tier] = applyEdition(bank[tier], edition);
+  }
 }

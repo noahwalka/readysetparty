@@ -1,0 +1,943 @@
+{
+  "alphabet-race": {
+    "replace": [
+      {
+        "id": "alphabet-race-10",
+        "text": "Things that can leave an impression in wet clay",
+        "sourceId": "editor-word-116-a"
+      },
+      {
+        "id": "alphabet-race-12",
+        "text": "Things a stagehand might carry onstage between scenes",
+        "sourceId": "editor-word-118-a"
+      },
+      {
+        "id": "alphabet-race-15",
+        "text": "Things that could make a mark on a clean white shirt",
+        "sourceId": "editor-word-120-a"
+      },
+      {
+        "id": "alphabet-race-5",
+        "text": "Things you could sell by the scoop at an ordinary or imaginary shop",
+        "sourceId": "editor-word-112-a"
+      },
+      {
+        "id": "alphabet-race-7",
+        "text": "Things a giant could step on in a toy town",
+        "sourceId": "editor-word-19-a"
+      },
+      {
+        "id": "alphabet-race-8",
+        "text": "Things an artist could use if every paintbrush disappeared",
+        "sourceId": "editor-word-114-a"
+      }
+    ]
+  },
+  "back-to-back-drawing": {
+    "replace": [
+      {
+        "id": "back-to-back-drawing-2",
+        "text": "Two rings share one dot where their edges meet.",
+        "design": [
+          [
+            "ring",
+            34,
+            50,
+            16
+          ],
+          [
+            "ring",
+            66,
+            50,
+            16
+          ],
+          [
+            "dot",
+            50,
+            50,
+            4
+          ]
+        ],
+        "sourceId": "actedit-15-0-2-a"
+      },
+      {
+        "id": "back-to-back-drawing-9",
+        "text": "A large ring contains a small diamond against its left edge.",
+        "design": [
+          [
+            "ring",
+            50,
+            50,
+            28
+          ],
+          [
+            "diamond",
+            30,
+            50,
+            8
+          ]
+        ],
+        "sourceId": "actedit-15-0-9-a"
+      }
+    ]
+  },
+  "closest-guess-wins": {
+    "replace": [
+      {
+        "id": "estimate-16",
+        "text": "How many cubes in a solid 4-by-4-by-4 block touch the outside, including cubes at the corners?",
+        "value": 56,
+        "unit": "cubes",
+        "explanation": "There are 64 cubes in all. The inner 2-by-2-by-2 block contains 8 hidden cubes, leaving 56.",
+        "verification": "calculation",
+        "sourceId": "quiz-candidate-400af8ebec87"
+      },
+      {
+        "id": "estimate-17",
+        "text": "A 12-slice pizza is cut through its center into equal wedges. How wide is each slice's tip in degrees?",
+        "value": 30,
+        "unit": "degrees",
+        "explanation": "A full turn is 360 degrees. Divide by 12 equally sized angles.",
+        "verification": "calculation",
+        "sourceId": "quiz-candidate-0df149f0daff"
+      },
+      {
+        "id": "estimate-3",
+        "text": "How many meters long is the International Space Station from end to end, to the nearest whole meter?",
+        "value": 109,
+        "unit": "meters",
+        "explanation": "NASA gives an end-to-end length of 109 m. That is nearly the full length of an American football field with end zones.",
+        "verification": "source",
+        "source": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/",
+        "reviewed": "2026-11-28",
+        "sourceId": "quiz-candidate-cdf0661252e6"
+      },
+      {
+        "id": "estimate-4",
+        "text": "A camera takes one photo every five minutes, starting at noon and ending at 1 p.m. sharp. How many photos are on it?",
+        "value": 13,
+        "unit": "photos",
+        "explanation": "There are twelve five-minute gaps and a photo at each end of the sequence.",
+        "verification": "calculation",
+        "sourceId": "quiz-candidate-13e88c6f5738"
+      },
+      {
+        "id": "estimate-9",
+        "text": "You label every locker from 1 through 50. How many times do you write the digit 4?",
+        "value": 15,
+        "unit": "digits",
+        "explanation": "Five labels end in 4. Ten labels from 40 through 49 start with 4. Both appearances on 44 count.",
+        "verification": "calculation",
+        "sourceId": "quiz-candidate-61628fa733fb"
+      }
+    ]
+  },
+  "emoji-puzzles": {
+    "replace": [
+      {
+        "id": "emoji-1",
+        "text": "🎁🐴🦷",
+        "category": "Saying",
+        "answer": "Don't look a gift horse in the mouth",
+        "explanation": "The present makes it a gift horse; the tooth points to inspecting its mouth. Accept the usual variations of the saying.",
+        "sourceId": "quiz-candidate-ed614aeb82d5"
+      },
+      {
+        "id": "emoji-10",
+        "text": "🌽🧈🧂",
+        "category": "Food",
+        "answer": "Buttered corn on the cob",
+        "explanation": "The corn, butter and salt describe the snack. Accept salted, buttered corn.",
+        "sourceId": "quiz-candidate-268bb882b156"
+      },
+      {
+        "id": "emoji-14",
+        "text": "🪵🪚🪑",
+        "category": "Making something",
+        "answer": "Building a wooden chair",
+        "explanation": "The wood is the material, the saw shapes it and the chair is the finished piece. Accept woodworking when the chair is mentioned.",
+        "sourceId": "quiz-candidate-ea8cb77e4447"
+      },
+      {
+        "id": "emoji-16",
+        "text": "📄✂️❄️",
+        "category": "Craft",
+        "answer": "Cutting a paper snowflake",
+        "explanation": "Paper and scissors make the snowflake shape. Accept a paper snowflake decoration.",
+        "sourceId": "quiz-candidate-3804b19c2c9e"
+      },
+      {
+        "id": "emoji-20",
+        "text": "🕯️🎂💨",
+        "category": "Birthday tradition",
+        "answer": "Blowing out the birthday candles",
+        "explanation": "The candle is on a cake; the last image supplies the breath. Accept making a birthday wish and blowing.",
+        "sourceId": "quiz-candidate-5b2b2d5b3e0b"
+      },
+      {
+        "id": "emoji-6",
+        "text": "🧠🚂",
+        "category": "Phrase",
+        "answer": "Train of thought",
+        "explanation": "A thought belongs to the mind and the train gives it a track. “A train of ideas” works too.",
+        "sourceId": "quiz-candidate-1b5c1bb51962"
+      }
+    ]
+  },
+  "guess-the-secret-rule": {
+    "add": [
+      {
+        "id": "editor-pv-63-unrated-new-private-word-change-r1",
+        "text": "Offer two different words of equal length. Swapping two letters next to each other in the first must produce the second.",
+        "accepted": "form / from, salt / slat",
+        "rejected": "form / farm, salt / last"
+      },
+      {
+        "id": "editor-pv-63-unrated-new-private-word-pattern-r1",
+        "text": "Offer a three-word phrase. Its three initials must run forward in consecutive alphabetical order. Stop at Z; do not loop back to A.",
+        "accepted": "big cats dance, happy iguanas jump",
+        "rejected": "big cats nap, happy giant iguanas"
+      }
+    ],
+    "replace": [
+      {
+        "id": "pattern-14",
+        "text": "The first and last letters are two different vowels. Count A E I O U as vowels.",
+        "accepted": "echo, idea",
+        "rejected": "area, elm",
+        "sourceId": "editor-pv-63-unrated-14-r1"
+      },
+      {
+        "id": "pattern-8",
+        "text": "Offer a two-word phrase. The last letter of the first word must be the first letter of the next word.",
+        "accepted": "green notebook, red drum",
+        "rejected": "green pencil, red hat",
+        "sourceId": "editor-pv-63-unrated-8-r2"
+      }
+    ],
+    "remove": [
+      "pattern-15"
+    ]
+  },
+  "higher-or-lower": {
+    "replace": [
+      {
+        "id": "compare-14",
+        "text": "Candles needed for birthdays 1 through 9, one cake per year",
+        "left": "Candles on seven cakes with six candles each",
+        "a": 42.0,
+        "b": 45.0,
+        "unit": "candles",
+        "explanation": "Seven times six gives 42; adding 1 through 9 gives 45.",
+        "verification": "calculation",
+        "sourceId": "quiz-candidate-59d801c8d5f0"
+      },
+      {
+        "id": "compare-16",
+        "text": "Grams in two U.S. dimes",
+        "left": "Grams in a U.S. nickel",
+        "a": 5.0,
+        "b": 4.536,
+        "unit": "grams",
+        "explanation": "One nickel weighs 5.00 g. The listed mass of a dime is 2.268 g, so two weigh 4.536 g.",
+        "verification": "source",
+        "source": "https://www.usmint.gov/learn/coins-and-medals/circulating-coins/coin-specifications",
+        "reviewed": "2026-11-28",
+        "sourceId": "quiz-candidate-e901e168d7b2"
+      },
+      {
+        "id": "compare-20",
+        "text": "Area of a 7-by-9-inch photo",
+        "left": "Area of a 6-by-10-inch photo",
+        "a": 60.0,
+        "b": 63.0,
+        "unit": "square inches",
+        "explanation": "Six times ten is 60; seven times nine is 63. Both photos have the same perimeter.",
+        "verification": "calculation",
+        "sourceId": "quiz-candidate-178ca4aa170f"
+      },
+      {
+        "id": "compare-3",
+        "text": "Squares on an ordinary chessboard",
+        "left": "Folds in a paper strip doubled six times, counted as individual creases when unfolded",
+        "a": 63.0,
+        "b": 64.0,
+        "unit": "items",
+        "explanation": "Successive halvings would divide the strip into 64 panels with 63 boundaries. A chessboard has 8 × 8 squares.",
+        "verification": "calculation",
+        "sourceId": "quiz-candidate-0780d7f3d9f3"
+      },
+      {
+        "id": "compare-7",
+        "text": "Number of possible two-person teams picked from four people",
+        "left": "Number of possible winners in a four-person race",
+        "a": 4.0,
+        "b": 6.0,
+        "unit": "possibilities",
+        "explanation": "There are four possible winners. For teams, four choices times three partners divided by two gives six.",
+        "verification": "calculation",
+        "sourceId": "quiz-candidate-f33210af6137"
+      }
+    ]
+  },
+  "hum-the-tune": {
+    "add": [
+      {
+        "id": "actedit-8-0-ntune-a-b",
+        "text": "The Pink Panther Theme"
+      },
+      {
+        "id": "actedit-8-0-ntune-b-b",
+        "text": "The Can-Can (Galop infernal)"
+      }
+    ]
+  },
+  "last-letter-chain": {
+    "replace": [
+      {
+        "id": "last-letter-chain-15",
+        "text": "Fork",
+        "extra": "Things at a picnic",
+        "sourceId": "editor-word-22-a"
+      },
+      {
+        "id": "last-letter-chain-20",
+        "text": "Glider",
+        "extra": "Things that move through the air",
+        "sourceId": "editor-word-124-a"
+      },
+      {
+        "id": "last-letter-chain-4",
+        "text": "Clapboard",
+        "extra": "Things a film crew uses",
+        "sourceId": "editor-word-169-a"
+      }
+    ]
+  },
+  "letter-categories": {
+    "replace": [
+      {
+        "id": "letter-categories-15",
+        "text": "J",
+        "extra": "Ways you can move your body",
+        "sourceId": "editor-word-159-a"
+      },
+      {
+        "id": "letter-categories-17",
+        "text": "N",
+        "extra": "Things you might hear while listening to the radio",
+        "sourceId": "editor-word-163-a"
+      },
+      {
+        "id": "letter-categories-19",
+        "text": "V",
+        "extra": "Things a traveler might pack",
+        "sourceId": "editor-word-166-a"
+      }
+    ]
+  },
+  "memory-chain": {
+    "replace": [
+      {
+        "id": "memory-chain-14",
+        "text": "Invent rules for a town run by cats.",
+        "sourceId": "quiz-candidate-7943f27a3613"
+      },
+      {
+        "id": "memory-chain-17",
+        "text": "Name things a lighthouse keeper might see through binoculars.",
+        "sourceId": "quiz-candidate-6fa1d587b306"
+      },
+      {
+        "id": "memory-chain-8",
+        "text": "Name sounds a sleeping giant hopes won't wake it.",
+        "sourceId": "quiz-candidate-46cc8807f54c"
+      }
+    ]
+  },
+  "memory-flash": {
+    "replace": [
+      {
+        "id": "flash-27",
+        "text": "Flute",
+        "sourceId": "quiz-candidate-0a1063ab99a8"
+      },
+      {
+        "id": "flash-32",
+        "text": "Zebra",
+        "sourceId": "quiz-candidate-d4067f940ff3"
+      },
+      {
+        "id": "flash-33",
+        "text": "Pretzel",
+        "sourceId": "quiz-candidate-369de5af22b9"
+      },
+      {
+        "id": "flash-44",
+        "text": "Igloo",
+        "sourceId": "quiz-candidate-b5eac2bd432e"
+      },
+      {
+        "id": "flash-45",
+        "text": "Waffle",
+        "sourceId": "quiz-candidate-a4e945842419"
+      },
+      {
+        "id": "flash-57",
+        "text": "Crown",
+        "sourceId": "quiz-candidate-2481e6e3664a"
+      }
+    ]
+  },
+  "opposite-attack": {
+    "replace": [
+      {
+        "id": "opposite-attack-20",
+        "text": "Whisper",
+        "extra": "Shout, yell",
+        "sourceId": "editor-word-129-a"
+      }
+    ]
+  },
+  "party-trivia": {
+    "replace": [
+      {
+        "id": "trivia-19",
+        "text": "Which has more ridges around its edge: a standard U.S. dime or a standard U.S. quarter?",
+        "answer": "The quarter, by one ridge",
+        "explanation": "The U.S. Mint lists 119 reeds on the quarter and 118 on the dime.",
+        "source": "https://www.usmint.gov/learn/coins-and-medals/circulating-coins/coin-specifications",
+        "reviewed": "2026-11-28",
+        "sourceId": "quiz-candidate-3c23f5bd01c5"
+      },
+      {
+        "id": "trivia-3",
+        "text": "A chess pawn makes it all the way to the opposite end. Can it turn into a second queen while the first queen is still playing?",
+        "answer": "Yes",
+        "explanation": "Under FIDE law 3.7.3.3, the piece chosen for promotion does not have to have been captured.",
+        "source": "https://handbook.fide.com/chapter/E012023",
+        "reviewed": "2026-11-28",
+        "sourceId": "quiz-candidate-79e618571028"
+      },
+      {
+        "id": "trivia-4",
+        "text": "An astronaut on the International Space Station sees a sunrise. About how long until the next one: 90 minutes or 24 hours?",
+        "answer": "About 90 minutes",
+        "explanation": "The station circles Earth about once every 90 minutes, passing through roughly sixteen sunrises in an Earth day.",
+        "source": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/",
+        "reviewed": "2026-11-28",
+        "sourceId": "quiz-candidate-33f8e0c25711"
+      },
+      {
+        "id": "trivia-5",
+        "text": "Which chess piece starts each game on a square matching its own color: the king or the queen?",
+        "answer": "The queen",
+        "explanation": "The starting diagram in FIDE law 2.3 places White's queen on light d1 and Black's on dark d8.",
+        "source": "https://handbook.fide.com/chapter/E012023",
+        "reviewed": "2026-11-28",
+        "sourceId": "quiz-candidate-6bc4ab05f877"
+      }
+    ]
+  },
+  "rhyme-round": {
+    "replace": [
+      {
+        "id": "rhyme-round-15",
+        "text": "Squeak",
+        "sourceId": "editor-word-23-a"
+      },
+      {
+        "id": "rhyme-round-16",
+        "text": "Peel",
+        "sourceId": "editor-word-133-a"
+      },
+      {
+        "id": "rhyme-round-18",
+        "text": "Snack",
+        "sourceId": "editor-word-135-a"
+      }
+    ]
+  },
+  "riddle-race": {
+    "replace": [
+      {
+        "id": "riddle-11",
+        "text": "A child climbs on my back when the music starts. I gallop up and down, but the painted horse beside me never falls behind. What am I?",
+        "answer": "A carousel horse",
+        "explanation": "A carousel carries its horses around together. A riding horse on a rocking toy would not circle with neighboring horses. Accept a merry-go-round horse.",
+        "sourceId": "quiz-candidate-8ad1d37a46c2"
+      },
+      {
+        "id": "riddle-15",
+        "text": "My arms pin a wet shirt to a line. Squeeze my tail and the shirt goes free. What am I?",
+        "answer": "A spring clothespin",
+        "explanation": "Pressing one end opens the jaws that grip laundry on the line. A clothes peg is the same answer.",
+        "sourceId": "quiz-candidate-48e7cca0123f"
+      },
+      {
+        "id": "riddle-19",
+        "text": "I start with both feet planted side by side. Spread them apart, keep one still, and the other draws a perfect circle. What am I?",
+        "answer": "A drawing compass",
+        "explanation": "Its pointed leg anchors the center while its pencil leg sweeps out the circle. The distance between them sets the radius.",
+        "sourceId": "quiz-candidate-9af3a9849a70"
+      },
+      {
+        "id": "riddle-2",
+        "text": "Dark at home, bright at work. Tilt my little box and a row of wooden heads slides toward your thumb. What's in the box?",
+        "answer": "Matches",
+        "explanation": "A matchbox rattles with wooden matches whose coated heads light when struck.",
+        "sourceId": "quiz-candidate-6115fb2638e9"
+      },
+      {
+        "id": "riddle-4",
+        "text": "I leave a gray trail and get shorter by losing my head to a blade. A friend at my other end can undo the trip. What am I?",
+        "answer": "A pencil with an eraser",
+        "explanation": "The point is sharpened, the graphite leaves a mark and the eraser removes it.",
+        "sourceId": "quiz-candidate-c442a238fa8f"
+      },
+      {
+        "id": "riddle-9",
+        "text": "I stick my tongue through a hole in a long strip to keep your trousers from going anywhere. What am I?",
+        "answer": "A belt buckle",
+        "explanation": "A buckle's tongue goes through a hole in a belt to hold it in place.",
+        "sourceId": "quiz-candidate-55292ea224d0"
+      }
+    ]
+  },
+  "sound-effects-only": {
+    "replace": [
+      {
+        "id": "sound-effects-only-17",
+        "text": "A woodpecker tapping a tree, then pausing to listen",
+        "sourceId": "actedit-7-0-17-a"
+      },
+      {
+        "id": "sound-effects-only-20",
+        "text": "A table-tennis rally that speeds up before the ball rolls away",
+        "sourceId": "actedit-7-0-20-a"
+      },
+      {
+        "id": "sound-effects-only-3",
+        "text": "A coin spinning on a counter until it settles",
+        "sourceId": "actedit-7-0-3-a"
+      },
+      {
+        "id": "sound-effects-only-9",
+        "text": "A spring doorstop twanging after a shoe brushes past",
+        "sourceId": "actedit-7-0-9-b"
+      }
+    ]
+  },
+  "tongue-twister-showdown": {
+    "replace": [
+      {
+        "id": "tongue-twister-showdown-14",
+        "text": "Those thin tin lids tilt, then tumble.",
+        "parts": [],
+        "group": "Tricky",
+        "sourceId": "editor-word-141-a"
+      },
+      {
+        "id": "tongue-twister-showdown-18",
+        "text": "One small snail slips straight through a snug sleeve.",
+        "parts": [],
+        "group": "Tricky",
+        "sourceId": "editor-word-110-a"
+      },
+      {
+        "id": "tongue-twister-showdown-4",
+        "text": "Ruth rolls one ripe lime left.",
+        "parts": [],
+        "group": "Warm-up",
+        "sourceId": "editor-word-137-a"
+      },
+      {
+        "id": "tongue-twister-showdown-9",
+        "text": "A loose leash loops round Lou.",
+        "parts": [],
+        "group": "Warm-up",
+        "sourceId": "editor-word-139-a"
+      }
+    ]
+  },
+  "true-or-false": {
+    "replace": [
+      {
+        "id": "tf-1",
+        "text": "A regulation chessboard starts with a light square at each player's right-hand corner.",
+        "answer": "True",
+        "explanation": "FIDE law 2.1 specifies a white square at the near right corner for both players.",
+        "source": "https://handbook.fide.com/chapter/E012023",
+        "reviewed": "2026-11-28",
+        "sourceId": "quiz-candidate-7a2a40a8ec99"
+      },
+      {
+        "id": "tf-13",
+        "text": "A shark's skeleton can leave a fossil even though it is made of cartilage.",
+        "answer": "True",
+        "explanation": "NOAA Fisheries explains that calcium salts can strengthen shark cartilage and help it fossilize.",
+        "source": "https://www.fisheries.noaa.gov/feature-story/12-shark-facts-may-surprise-you",
+        "reviewed": "2026-11-28",
+        "sourceId": "quiz-candidate-d73841f83cdf"
+      },
+      {
+        "id": "tf-16",
+        "text": "A U.S. dime has a completely smooth outside edge.",
+        "answer": "False",
+        "explanation": "The U.S. Mint specifies 118 reeds, or ridges, on a dime's edge. A nickel has a plain edge.",
+        "source": "https://www.usmint.gov/learn/coins-and-medals/circulating-coins/coin-specifications",
+        "reviewed": "2026-11-28",
+        "sourceId": "quiz-candidate-a6239676056f"
+      },
+      {
+        "id": "tf-17",
+        "text": "Fresh water reaches its maximum density exactly when it freezes.",
+        "answer": "False",
+        "explanation": "NOAA gives fresh water's maximum density at about 39.2 °F (4 °C), above freezing.",
+        "source": "https://oceanservice.noaa.gov/facts/oceanfreeze.html",
+        "reviewed": "2026-11-28",
+        "sourceId": "quiz-candidate-1ad3ee142a27"
+      },
+      {
+        "id": "tf-20",
+        "text": "Shark skin feels like sandpaper because it is covered in tiny toothlike structures.",
+        "answer": "True",
+        "explanation": "NOAA Fisheries describes the overlapping structures as placoid scales, also called dermal denticles.",
+        "source": "https://www.fisheries.noaa.gov/feature-story/12-shark-facts-may-surprise-you",
+        "reviewed": "2026-11-28",
+        "sourceId": "quiz-candidate-060e1e39fafe"
+      },
+      {
+        "id": "tf-4",
+        "text": "Sea ice contains roughly as much salt as the seawater it froze from.",
+        "answer": "False",
+        "explanation": "NOAA explains that most of the salt stays in the surrounding water as the ice forms.",
+        "source": "https://oceanservice.noaa.gov/facts/oceanfreeze.html",
+        "reviewed": "2026-11-28",
+        "sourceId": "quiz-candidate-aeb3fa8e0f58"
+      },
+      {
+        "id": "tf-9",
+        "text": "A jellyfish can swim without a heart.",
+        "answer": "True",
+        "explanation": "NOAA describes jellyfish as living without a heart, blood or brain. A moving animal need not have a heartbeat.",
+        "source": "https://oceanservice.noaa.gov/facts/jellyfish.html",
+        "reviewed": "2026-11-28",
+        "sourceId": "quiz-candidate-194f9752bb0e"
+      }
+    ]
+  },
+  "whats-missing": {
+    "replace": [
+      {
+        "id": "missing-1",
+        "text": "Harp",
+        "sourceId": "memory-review-2"
+      },
+      {
+        "id": "missing-10",
+        "text": "Swan",
+        "sourceId": "memory-review-26"
+      },
+      {
+        "id": "missing-11",
+        "text": "Suitcase",
+        "sourceId": "memory-review-29"
+      },
+      {
+        "id": "missing-12",
+        "text": "Goat",
+        "sourceId": "memory-review-32"
+      },
+      {
+        "id": "missing-13",
+        "text": "Tuba",
+        "sourceId": "memory-review-34"
+      },
+      {
+        "id": "missing-14",
+        "text": "Rocket",
+        "sourceId": "quiz-candidate-0a927937fdb3"
+      },
+      {
+        "id": "missing-15",
+        "text": "Bucket",
+        "sourceId": "memory-review-38"
+      },
+      {
+        "id": "missing-16",
+        "text": "Wagon",
+        "sourceId": "memory-review-40"
+      },
+      {
+        "id": "missing-17",
+        "text": "Swing",
+        "sourceId": "quiz-candidate-bd30f98f0c49"
+      },
+      {
+        "id": "missing-18",
+        "text": "Seal",
+        "sourceId": "memory-review-44"
+      },
+      {
+        "id": "missing-19",
+        "text": "Boot",
+        "sourceId": "quiz-candidate-e1e97442ff99"
+      },
+      {
+        "id": "missing-2",
+        "text": "Badger",
+        "sourceId": "memory-review-6"
+      },
+      {
+        "id": "missing-20",
+        "text": "Tractor",
+        "sourceId": "memory-review-46"
+      },
+      {
+        "id": "missing-21",
+        "text": "Castle",
+        "sourceId": "memory-review-49"
+      },
+      {
+        "id": "missing-22",
+        "text": "Sled",
+        "sourceId": "memory-review-54"
+      },
+      {
+        "id": "missing-23",
+        "text": "Mushroom",
+        "sourceId": "memory-review-55"
+      },
+      {
+        "id": "missing-24",
+        "text": "Crow",
+        "sourceId": "memory-review-59"
+      },
+      {
+        "id": "missing-25",
+        "text": "Bathtub",
+        "sourceId": "memory-review-62"
+      },
+      {
+        "id": "missing-26",
+        "text": "Beehive",
+        "sourceId": "memory-review-64"
+      },
+      {
+        "id": "missing-27",
+        "text": "Cave",
+        "sourceId": "quiz-candidate-e6c3c25a0d02"
+      },
+      {
+        "id": "missing-28",
+        "text": "Squid",
+        "sourceId": "memory-review-67"
+      },
+      {
+        "id": "missing-29",
+        "text": "Worm",
+        "sourceId": "memory-review-71"
+      },
+      {
+        "id": "missing-3",
+        "text": "Antler",
+        "sourceId": "quiz-candidate-b1cc41550e18"
+      },
+      {
+        "id": "missing-30",
+        "text": "Domino",
+        "sourceId": "memory-review-73"
+      },
+      {
+        "id": "missing-31",
+        "text": "Peacock",
+        "sourceId": "memory-review-78"
+      },
+      {
+        "id": "missing-32",
+        "text": "Tent",
+        "sourceId": "quiz-candidate-533e5a9ad162"
+      },
+      {
+        "id": "missing-33",
+        "text": "Walrus",
+        "sourceId": "quiz-candidate-a5f33e2f4da4"
+      },
+      {
+        "id": "missing-34",
+        "text": "Broom",
+        "sourceId": "memory-review-79"
+      },
+      {
+        "id": "missing-35",
+        "text": "Mask",
+        "sourceId": "memory-review-83"
+      },
+      {
+        "id": "missing-36",
+        "text": "Iceberg",
+        "sourceId": "memory-review-146"
+      },
+      {
+        "id": "missing-37",
+        "text": "Stove",
+        "sourceId": "memory-review-88"
+      },
+      {
+        "id": "missing-38",
+        "text": "Eel",
+        "sourceId": "memory-review-93"
+      },
+      {
+        "id": "missing-39",
+        "text": "Dart",
+        "sourceId": "memory-review-96"
+      },
+      {
+        "id": "missing-4",
+        "text": "Lobster",
+        "sourceId": "memory-review-7"
+      },
+      {
+        "id": "missing-40",
+        "text": "Stork",
+        "sourceId": "memory-review-99"
+      },
+      {
+        "id": "missing-41",
+        "text": "Chimney",
+        "sourceId": "memory-review-101"
+      },
+      {
+        "id": "missing-42",
+        "text": "Tadpole",
+        "sourceId": "memory-review-104"
+      },
+      {
+        "id": "missing-43",
+        "text": "Flag",
+        "sourceId": "quiz-candidate-1fcf720acd4a"
+      },
+      {
+        "id": "missing-44",
+        "text": "Wheel",
+        "sourceId": "quiz-candidate-e877d69aba3a"
+      },
+      {
+        "id": "missing-45",
+        "text": "Reef",
+        "sourceId": "quiz-candidate-4fa80819e483"
+      },
+      {
+        "id": "missing-46",
+        "text": "Nest",
+        "sourceId": "memory-review-107"
+      },
+      {
+        "id": "missing-47",
+        "text": "Rose",
+        "sourceId": "memory-review-109"
+      },
+      {
+        "id": "missing-48",
+        "text": "Cobweb",
+        "sourceId": "memory-review-113"
+      },
+      {
+        "id": "missing-49",
+        "text": "Snowman",
+        "sourceId": "memory-review-115"
+      },
+      {
+        "id": "missing-5",
+        "text": "Anvil",
+        "sourceId": "memory-review-10"
+      },
+      {
+        "id": "missing-50",
+        "text": "Camel",
+        "sourceId": "memory-review-118"
+      },
+      {
+        "id": "missing-51",
+        "text": "Scarecrow",
+        "sourceId": "memory-review-121"
+      },
+      {
+        "id": "missing-52",
+        "text": "Pan",
+        "sourceId": "memory-review-126"
+      },
+      {
+        "id": "missing-53",
+        "text": "Carrot",
+        "sourceId": "memory-review-127"
+      },
+      {
+        "id": "missing-54",
+        "text": "Sponge",
+        "sourceId": "memory-review-131"
+      },
+      {
+        "id": "missing-55",
+        "text": "Cactus",
+        "sourceId": "memory-review-135"
+      },
+      {
+        "id": "missing-56",
+        "text": "Mop",
+        "sourceId": "memory-review-138"
+      },
+      {
+        "id": "missing-57",
+        "text": "Whale",
+        "sourceId": "quiz-candidate-9263042da4dd"
+      },
+      {
+        "id": "missing-58",
+        "text": "Volcano",
+        "sourceId": "quiz-candidate-7623f801bad5"
+      },
+      {
+        "id": "missing-59",
+        "text": "Log",
+        "sourceId": "memory-review-139"
+      },
+      {
+        "id": "missing-6",
+        "text": "Banana",
+        "sourceId": "memory-review-13"
+      },
+      {
+        "id": "missing-60",
+        "text": "Brick",
+        "sourceId": "memory-review-144"
+      },
+      {
+        "id": "missing-7",
+        "text": "Windmill",
+        "sourceId": "memory-review-17"
+      },
+      {
+        "id": "missing-8",
+        "text": "Spider",
+        "sourceId": "memory-review-21"
+      },
+      {
+        "id": "missing-9",
+        "text": "Pumpkin",
+        "sourceId": "memory-review-22"
+      }
+    ]
+  },
+  "word-association": {
+    "replace": [
+      {
+        "id": "word-association-19",
+        "text": "Bubble",
+        "sourceId": "editor-word-26-a"
+      }
+    ]
+  }
+}

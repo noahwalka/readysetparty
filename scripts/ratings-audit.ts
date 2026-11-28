@@ -9,6 +9,8 @@ import {
   type SealedDeck,
 } from "../src/server/decks/crypt";
 import { publicPacks as curatedPacks } from "../src/content/ratings/catalog";
+import { publicEditions } from "../src/content/editions/public";
+
 const publicPacks: Record<
   string,
   Record<string, Record<PublicRating, Entry[]>>
@@ -79,7 +81,29 @@ const fingerprints = (card: Entry) =>
       ),
     ),
   );
+function targetName(value: unknown) {
+  return String(normalize(value)).replace(/^(?:a|an|the) /, "");
+}
+
 export function withinGameKey(slug: string, card: Entry) {
+  // A leading article cannot distinguish two hidden targets in spoken play.
+  if (
+    [
+      "20-questions",
+      "one-word-clues",
+      "forehead-guess",
+      "guess-the-word",
+      "word-imposter",
+    ].includes(slug)
+  )
+    return JSON.stringify(targetName(card.text));
+  if (slug === "odd-word-out")
+    return JSON.stringify([card.text, card.alternate].map(targetName).sort());
+  if (slug === "forbidden-clues" && Array.isArray(card.forbidden))
+    return JSON.stringify([
+      targetName(card.text),
+      card.forbidden.map(normalize).sort(),
+    ]);
   const symmetric = [
     "would-you-rather",
     "this-or-that",
@@ -228,7 +252,7 @@ export function auditRatings() {
     )
       issues.push(g.slug + ": unexpected rating in public bank");
     const seen = new Set<string>(),
-      kept = new Map<string, number>();
+      liveById = new Map<string, Entry>();
     for (const r of ratings) {
       let cards: Entry[] | null;
       if (r === "R") {
@@ -271,8 +295,7 @@ export function auditRatings() {
         issues.push(...validateTier(g.slug, r, cards, ids, seen));
         for (const c of cards) {
           addProvenance(c, r);
-          const s = original(c);
-          kept.set(s, (kept.get(s) ?? 0) + 1);
+          liveById.set(c.id, c);
         }
       }
       if (g.slug === "truth-or-dare") {
@@ -292,12 +315,28 @@ export function auditRatings() {
         }
     }
     if (key) {
-      for (const card of legacyDeck)
-        if (kept.get(original(card)) !== 1)
+      const editions = Object.values(publicEditions[g.slug] ?? {});
+      const replacements = new Map(
+        editions.flatMap((edition) =>
+          (edition.replace ?? []).map((card) => [card.id, card] as const),
+        ),
+      );
+      const retired = new Set(
+        editions.flatMap((edition) => edition.remove ?? []),
+      );
+      for (const card of legacyDeck) {
+        const live = liveById.get(card.id);
+        if (retired.has(card.id)) {
+          if (live) issues.push(g.slug + ": retired entry is still served");
+        } else if (
+          !live ||
+          original(live) !== original(replacements.get(card.id) ?? card)
+        ) {
           issues.push(
-            g.slug +
-              ": original entry was changed, missing or included more than once",
+            g.slug + ": legacy entry does not match its editorial disposition",
           );
+        }
+      }
     }
   }
   return {

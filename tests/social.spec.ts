@@ -1,4 +1,5 @@
 import { expect, test, type Page } from "@playwright/test";
+import { publicPacks } from "../src/content/ratings/catalog";
 const button = (p: Page, name: string) =>
   p.getByRole("button", { name, exact: true });
 async function play(page: Page, slug: string) {
@@ -201,15 +202,20 @@ test("a spicy truth or dare round draws both choices from the selected deck", as
   expect(response.status()).toBe(200);
   expect(new URL(response.url()).searchParams.get("rating")).toBe("PG-13");
   const { cards } = (await response.json()) as {
-    cards: { text: string; group: string; rating: string }[];
+    cards: { id: string; text: string; group: string; rating: string; gameId: string }[];
   };
+  const published = publicPacks.social["truth-or-dare"]["PG-13"];
+  expect(cards).toHaveLength(published.length);
+  expect(cards.every(card => card.gameId === "truth-or-dare" && card.rating === "PG-13")).toBe(true);
   for (const group of ["Truth", "Dare"]) {
-    const expected = new Set(
-      cards
-        .filter((c) => c.group === group && c.rating === "PG-13")
-        .map((c) => c.text),
+    const expectedGroup = published.filter(card => card.group === group);
+    const deliveredGroup = cards.filter(card => card.group === group);
+    expect(deliveredGroup).toHaveLength(expectedGroup.length);
+    expect(new Map(deliveredGroup.map(card => [card.id, card.text]))).toEqual(
+      new Map(expectedGroup.map(card => [card.id, card.text])),
     );
-    expect(expected.size).toBe(100);
+    const expected = new Set(expectedGroup.map(card => card.text));
+    expect(expected.size).toBeGreaterThanOrEqual(20);
     await button(page, group).click();
     const first = await page.locator(".social-play h2.prompt").innerText();
     expect(expected.has(first)).toBe(true);

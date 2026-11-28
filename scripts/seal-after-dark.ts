@@ -10,6 +10,8 @@ import {
 import { variantRules, adaptTier } from "../src/content/ratings/variants";
 import { games } from "../src/lib/registry";
 import type { Entry } from "../src/lib/types";
+import { applyEdition, type Edition } from "../src/content/editions/apply";
+
 async function run() {
   const packs = [
     "social",
@@ -42,6 +44,62 @@ async function run() {
   for (const [slug, rule] of Object.entries(variantRules)) {
     if (!source[rule.source]) throw Error("Missing source for " + slug);
     source[slug] = adaptTier(slug, "R", source[rule.source], []);
+  }
+  const editionsPath = resolve("private-decks/editions.json");
+  const archivePath = resolve("src/server/decks/after-dark.json");
+  if (process.argv.includes("--restore-editions")) {
+    // An owner with the deployed key and base source packs can recover the
+    // editable differences from Git without an extra service or a second key.
+    const encoded =
+      process.env.AFTER_DARK_CONTENT_KEY ||
+      (await readFile(resolve(".party-secrets/after-dark.key"), "utf8"));
+    const key = decodeKey(encoded);
+    const archive: { decks: Record<string, SealedDeck> } = JSON.parse(
+      await readFile(archivePath, "utf8"),
+    );
+    const recovered: Record<string, Edition> = {};
+    for (const game of games.filter((game) =>
+      game.availableRatings.includes("R"),
+    )) {
+      const slug = game.slug;
+      const base = source[slug];
+      const live = decryptDeck(slug, archive.decks[slug], key);
+      const previous = new Map(base.map((c) => [c.id, c]));
+      const liveIds = new Set(live.map((c) => c.id));
+      const replace = live.filter(
+        (c) =>
+          previous.has(c.id) &&
+          JSON.stringify(previous.get(c.id)) !== JSON.stringify(c),
+      );
+      const add = live.filter((c) => !previous.has(c.id));
+      const remove = base.filter((c) => !liveIds.has(c.id)).map((c) => c.id);
+      if (!replace.length && !add.length && !remove.length) continue;
+      const edition: Edition = {};
+      if (replace.length) edition.replace = replace;
+      if (remove.length) edition.remove = remove;
+      if (add.length) edition.add = add;
+      if (JSON.stringify(applyEdition(base, edition)) !== JSON.stringify(live))
+        throw Error(
+          "The restored base pack order does not match the archived edition.",
+        );
+      recovered[slug] = edition;
+    }
+    await writeFile(editionsPath, JSON.stringify(recovered, null, 2) + "\n", {
+      mode: 0o600,
+      flag: "wx",
+    });
+    console.log(
+      "Recovered the private editing file. The encrypted archive is unchanged.",
+    );
+    return;
+  }
+  // Protected editorial changes are owner-only authoring inputs, like the source packs.
+  const editions: Record<string, Edition> = JSON.parse(
+    await readFile(editionsPath, "utf8"),
+  );
+  for (const [slug, edition] of Object.entries(editions)) {
+    if (!source[slug]) throw Error("Unknown protected editorial game.");
+    source[slug] = applyEdition(source[slug], edition);
   }
   const needed = games.filter((g) => g.availableRatings.includes("R"));
   const ids = new Set<string>();
@@ -89,7 +147,7 @@ async function run() {
     if (JSON.stringify(decryptDeck(slug, decks[slug], key)) !== raw)
       throw Error("Failed round trip for " + slug);
   }
-  const out = resolve("src/server/decks/after-dark.json");
+  const out = archivePath;
   await writeFile(out + ".tmp", JSON.stringify({ version: 1, decks }) + "\n");
   await rename(out + ".tmp", out);
   console.log(

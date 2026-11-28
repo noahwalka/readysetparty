@@ -1,3 +1,4 @@
+import { applyUnratedEditions } from "@/content/editions/unrated";
 // Each row is one complete round. Options on structured cards travel with their prompt.
 import type { Entry } from "@/lib/types";
 
@@ -15,7 +16,7 @@ const cards = (slug: string, rows: string): PeopleCard[] =>
       return options.length ? { id, text, options } : { id, text };
     });
 
-export const banks: Record<string, PeopleCard[]> = {
+const originalBanks: Record<string, PeopleCard[]> = {
   "most-likely-to": cards(
     "most-likely-to",
     `
@@ -287,3 +288,5 @@ Would you save a strange-looking stone as a keepsake?
 `,
   ),
 };
+
+export const banks = applyUnratedEditions(originalBanks);

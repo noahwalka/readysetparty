@@ -44,7 +44,8 @@ test("every bluffing bank is complete and mapped, without duplicate prompts or I
       }
     }
   }
-  assert.equal(ids.size, 144);
+  // The first edition contained 144 slots. Later editions can add complete rounds.
+  assert.ok(ids.size >= 144);
 });
 
 test("every player can be the unique outsider, with one related word or no word", () => {

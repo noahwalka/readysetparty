@@ -1,6 +1,10 @@
 # Build progress
 
-## Ratings and accounts release
+## Editorial review branch
+
+The current editorial report gives the before-and-after counts for every game and tier, including cuts. The ratings and accounts figures below record the previous release. [Content review](content-overhaul.md) · [Live inventory](ratings-inventory.md)
+
+## Ratings and accounts release baseline
 
 All 80 game routes retain their original mechanics. Fifty-nine games offer the four ratings, and the other 21 keep their original public play. All 1,808 original entries are present. All 236 rated game/tier combinations meet the target, including 100 truths and 100 dares per rating. [Game-by-game decisions and counts](ratings-inventory.md) · [Implementation plan](ratings-plan.md) · [Current requirements](product-spec.md#revision-content-ratings-and-optional-accounts)
 

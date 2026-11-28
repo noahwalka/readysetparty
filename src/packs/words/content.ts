@@ -1,3 +1,4 @@
+import { applyUnratedEditions } from "@/content/editions/unrated";
 import type { Entry } from "@/lib/types";
 
 // A line is one complete playable card. A vertical bar separates paired fields.
@@ -310,7 +311,7 @@ export interface WordCard extends Entry {
   extra?: string;
 }
 
-export const banks: Record<string, WordCard[]> = Object.fromEntries(
+const originalBanks: Record<string, WordCard[]> = Object.fromEntries(
   Object.entries(lists).map(([slug, list]) => [
     slug,
     list.split("\n").map((line, index) => {
@@ -323,3 +324,5 @@ export const banks: Record<string, WordCard[]> = Object.fromEntries(
     }),
   ]),
 );
+
+export const banks = applyUnratedEditions(originalBanks);

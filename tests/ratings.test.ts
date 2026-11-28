@@ -1,6 +1,10 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { auditRatings, validateTier } from "../scripts/ratings-audit";
+import {
+  auditRatings,
+  validateTier,
+  withinGameKey,
+} from "../scripts/ratings-audit";
 import { inventoryMarkdown } from "../scripts/ratings-inventory";
 import { isRating, ratings } from "../src/lib/ratings";
 
@@ -126,4 +130,24 @@ test("sealed decks authenticate their game, contents and content key before retu
     decryptDeck(slug, { ...sealed, data: data.toString("base64") }, key),
   );
   assert.throws(() => decodeKey("invalid"));
+});
+
+test("spoken target variants and a reversed secret pair cannot repeat across tiers", () => {
+  for (const slug of ["one-word-clues", "20-questions", "forehead-guess"])
+    assert.equal(
+      withinGameKey(slug, { id: "first", text: "A lantern" }),
+      withinGameKey(slug, { id: "next", text: "lantern" }),
+    );
+  assert.equal(
+    withinGameKey("odd-word-out", {
+      id: "left",
+      text: "A saucer",
+      alternate: "Plate",
+    }),
+    withinGameKey("odd-word-out", {
+      id: "right",
+      text: "The plate",
+      alternate: "Saucer",
+    }),
+  );
 });

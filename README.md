@@ -74,11 +74,13 @@ To target just one pack, append the spec file, for example `npm run test:e2e -- 
 
 ### Content and verification
 
-All **1,808 original mapped entries** are retained. The new catalog classifies original entries once and adds distinct cards for each audience. Some compatible games share an underlying dilemma, category or secret target. Mapped card counts and unique source counts are reported separately. Truth or Dare has separate truth and dare collections. Count to 20 uses its original counter.
+The live catalog applies revisions to individual games and ratings after shared topics are adapted to their game mechanics. The editorial report records which cards kept their original wording, changed in place, were retired or were added. Truth or Dare maintains separate truth and dare collections. Count to 20 uses its original counter. [Editorial report](docs/content-overhaul.md)
+
+Public changes live in `src/content/editions/rated.json` and `unrated.json`. Each replacement supplies all playable fields and the card’s stable ID. New cards have new IDs. The private editorial backup contains the equivalent After Dark changes used to seal the server archive. [Protected content handling](docs/protected-content.md)
 
 Run `npm run validate -- --json` for machine-readable counts or `npm run validate -- --write-inventory` to regenerate the per-game table. Providing the matching content key enables full protected-deck inspection. The public inventory records the exact counts and each classification decision. [Complete inventory](docs/ratings-inventory.md)
 
-Factual trivia uses Natural Earth's city dataset and OpenStax *Astronomy 2e*. Entries in `src/packs/quiz/facts.ts` and `numbers.ts` record the source URL and review date (November 27, 2026) or a reproducible calculation. Numeric prompts supply units and rounding precision where needed. Revealed factual answers include a source link for resolving a table dispute. [Natural Earth source data](https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_110m_populated_places_simple.geojson) · [OpenStax Astronomy sources](https://github.com/openstax/osbooks-astronomy)
+Factual cards include a checked source and review date or a reproducible calculation with units. Sources in the current edition include Natural Earth, OpenStax, NASA, NOAA, the U.S. Mint and FIDE. Players can open the source from the answer reveal. [Editorial report and counts](docs/content-overhaul.md)
 
 For prompt writing, expansion, rating changes or reviews, use the [party-game-content editorial skill](.agents/skills/party-game-content/SKILL.md). It includes research, individual standards for all 80 games, and a scored example batch you can check with `npm run content:review -- .agents/skills/party-game-content/references/pilot.json`.
 
