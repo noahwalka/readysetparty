@@ -8175,6 +8175,250 @@
             "See the puppets' faces through binoculars"
           ],
           "sourceId": "pd-4-g-1-v1"
+        },
+        {
+          "id": "minority-wins-1",
+          "text": "Choose the only feature you'll add to a shared outdoor bench.",
+          "options": [
+            "An umbrella shade you can swivel",
+            "A slatted back that briefly warms in the sun"
+          ]
+        },
+        {
+          "id": "minority-wins-2",
+          "text": "One picture wins the cover of a pretend guide to untidy desks.",
+          "options": [
+            "A pencil balanced on an eraser",
+            "A perfectly round stain from a tea mug"
+          ]
+        },
+        {
+          "id": "minority-wins-3",
+          "text": "Choose which sound plays once when a tiny model train comes back to the starting point.",
+          "options": [
+            "Two tapping spoons",
+            "One low wooden click"
+          ]
+        },
+        {
+          "id": "minority-wins-6",
+          "text": "The two ends of a friend's room need a little help. Spend your single afternoon improvement on one.",
+          "options": [
+            "Light that reaches their book shelf",
+            "A short coat rail beside the door"
+          ]
+        },
+        {
+          "id": "minority-wins-7",
+          "text": "Assign a public library's one extra coat of paint.",
+          "options": [
+            "Make book return directions bigger",
+            "Paint the inside window frame sky blue"
+          ]
+        },
+        {
+          "id": "minority-wins-9",
+          "text": "Pick a very small stamp for the back of a used book being passed along.",
+          "options": [
+            "A picture of a door that is slightly open",
+            "A tiny table with a book lying flat"
+          ]
+        },
+        {
+          "id": "minority-wins-11",
+          "text": "A paint-by-number set has space for one more named shade.",
+          "options": [
+            "The underside of a green leaf",
+            "The back of a violin in weak light"
+          ]
+        },
+        {
+          "id": "minority-wins-12",
+          "text": "Use the one wide table at a fictional Saturday fair.",
+          "options": [
+            "Finish one enormous puzzle together",
+            "Swap small puzzles people already solved"
+          ]
+        },
+        {
+          "id": "minority-wins-13",
+          "text": "Choose one souvenir from a building you once walked past in an imaginary story.",
+          "options": [
+            "A print of its smallest window",
+            "A wooden shape from its front gate"
+          ]
+        },
+        {
+          "id": "minority-wins-15",
+          "text": "Decide where a notebook about a newly explored town starts.",
+          "options": [
+            "A map of all the public squares",
+            "A two-line account of one nice surprise"
+          ]
+        },
+        {
+          "id": "minority-wins-18",
+          "text": "Spend your one imaginary painting lesson on an everyday scene.",
+          "options": [
+            "Work out how to show the edge of glass",
+            "Work out how to make an orange look ripe"
+          ]
+        },
+        {
+          "id": "minority-wins-19",
+          "text": "A borrowed model harbor has room to add one little detail.",
+          "options": [
+            "An accurate tide mark along the wall",
+            "Two bright painted chairs near the landing"
+          ]
+        },
+        {
+          "id": "minority-wins-20",
+          "text": "Pick a title for the puppet theater's small display of ordinary furniture.",
+          "options": [
+            "Everyone Needs a Chair",
+            "One Step Up from the Floor"
+          ]
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-1",
+          "sourceId": "would-you-rather-1",
+          "text": "Preserve one sound from an old piano that is going to be moved.",
+          "options": [
+            "A single clean middle note",
+            "The little thump of the soft pedal"
+          ]
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-2",
+          "sourceId": "would-you-rather-2",
+          "text": "Choose how to mark one spare house key in an imaginary shared kitchen.",
+          "options": [
+            "A knotted piece of striped yarn",
+            "A smooth square of painted wood"
+          ]
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-3",
+          "sourceId": "would-you-rather-3",
+          "text": "Choose the river path that you would write in a friendly weather note.",
+          "options": [
+            "The walk under the old stone arches",
+            "A loop with three benches in open sunlight"
+          ]
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-6",
+          "sourceId": "would-you-rather-6",
+          "text": "Use one day of free printing on a fictional tabletop game's rules.",
+          "options": [
+            "Draw the setup at real size",
+            "Print examples of two clever old turns"
+          ]
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-7",
+          "sourceId": "would-you-rather-7",
+          "text": "A comic artist needs one extra place for characters to wait between frames.",
+          "options": [
+            "A bright café booth with an empty counter",
+            "The back step near a busy little park"
+          ]
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-8",
+          "sourceId": "would-you-rather-8",
+          "text": "Choose the option that would make a toy room easier for neighbors to borrow.",
+          "options": [
+            "One tray that slides out with five favorite blocks",
+            "A tiny low latch visitors can work themselves"
+          ]
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-9",
+          "sourceId": "would-you-rather-9",
+          "text": "Choose the idea that would make a group photo more fun to look at later.",
+          "options": [
+            "Everyone holds out the thing they brought",
+            "Everyone picks a place matching the color they wore"
+          ]
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-10",
+          "sourceId": "would-you-rather-10",
+          "text": "Set one new rule for a made-up town that lends out old magazines.",
+          "options": [
+            "Save the previous reader's page until the next visit",
+            "File one magazine face-out with its best picture visible"
+          ]
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-11",
+          "sourceId": "would-you-rather-11",
+          "text": "Choose what an invented quiet little square should sound like in a cartoon.",
+          "options": [
+            "A distant roller skate on a smooth path",
+            "A lazy wooden shutter that closes once"
+          ]
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-12",
+          "sourceId": "would-you-rather-12",
+          "text": "Give a made-up baby dragon one clean skill to learn before a festival.",
+          "options": [
+            "Carry a ribbon without untying its bow",
+            "Draw a single circle around a pile of stones"
+          ]
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-13",
+          "sourceId": "would-you-rather-13",
+          "text": "Pick the first sentence on a pretend calendar where Monday is optional.",
+          "options": [
+            "Find a reason to bring one more chair",
+            "Make one interesting mark beside every good hour"
+          ]
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-16",
+          "sourceId": "would-you-rather-16",
+          "text": "A park pavilion can fit one item visitors could use every day.",
+          "options": [
+            "A clean board for recipe swaps",
+            "A shared umbrella hook with three umbrellas"
+          ]
+        },
+        {
+          "id": "minority-wins-5",
+          "text": "Choose a badge for a helpful teammate who joined a very small model-making contest late.",
+          "options": [
+            "Knows Where the Spare Glue Is",
+            "Makes the Last Pieces Line Up"
+          ]
+        },
+        {
+          "id": "minority-wins-8",
+          "text": "Choose one way to quiet the single buzzer in a child's invented clubhouse.",
+          "options": [
+            "Replace it with a very quiet door chime",
+            "Post cards so people can slip a note inside instead"
+          ]
+        },
+        {
+          "id": "minority-wins-17",
+          "text": "Pick one thing to paint along the entrance to an imaginary museum after making the wall exactly even.",
+          "options": [
+            "A perfectly straight row of matching pockets",
+            "Slightly different footprints leading inside"
+          ]
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-4",
+          "text": "Choose the one clip to save from an invented orchestra rehearsal when the recorder is nearly full.",
+          "options": [
+            "The conductor explaining the whole tune in one plain sentence",
+            "The band accidentally finding its best chord on the wrong page"
+          ]
         }
       ]
     },
@@ -9016,7 +9260,7 @@
       "replace": [
         {
           "id": "most-likely-to-pg-13-edition-48",
-          "text": "Who would ask a crush to help judge the world's smallest film festival: one movie, two seats?",
+          "text": "In an adult rom-com, who could read “would you get under the covers with me?” as a serious invitation to help deliver blankets to every room in the old hotel?",
           "sourceId": "pd-1-pg-13-3-v1"
         },
         {
@@ -9158,6 +9402,138 @@
         {
           "id": "most-likely-to-pg-13-edition-27",
           "text": "Who could play the adult escape-room attendant who announces “There are two ways out and one person I'd ask on a date” and then has to point to the safety exit with a perfectly straight face?"
+        },
+        {
+          "id": "most-likely-to-pg-13-edition-49",
+          "text": "Cast the adult radio actor who leaves a pause after “take it off, slowly” for the other character to reveal they're only opening one especially stubborn jar."
+        },
+        {
+          "id": "most-likely-to-pg-13-edition-52",
+          "text": "Who could make “ready for a night you'll never forget?” sound wildly flirty at an adult board-game meetup, then hand their date a forty-page rule booklet?"
+        },
+        {
+          "id": "most-likely-to-pg-13-edition-53",
+          "text": "A grown-up date asks an optician in a farce if they can see each other “without anything on.” Who could offer a useful glasses case and leave room for the real flirt?"
+        },
+        {
+          "id": "most-likely-to-pg-13-edition-55",
+          "text": "For an adult dating show parody, who could point at a tiny sofa when told “I want you all to myself” and write “one visitor at a time” on it as if it were a waiting-room policy?"
+        },
+        {
+          "id": "most-likely-to-pg-13-edition-59",
+          "text": "Who could play the adult who writes “my place or yours?” on a miniature map and then signs and dates the spot they already picked for coffee?"
+        },
+        {
+          "id": "most-likely-to-pg-13-edition-63",
+          "text": "Who could play the fictional adult who records a voice line saying “I wish you were here in my bed” and gets it played on the loudspeaker for a mattress showroom closing announcement?"
+        },
+        {
+          "id": "most-likely-to-pg-13-edition-65",
+          "text": "Who could play an adult magician's helper who keeps passing over the hat when another adult says “I could do things with you all night” and then asks whether there are actually enough rabbits?"
+        },
+        {
+          "id": "most-likely-to-pg-13-edition-66",
+          "text": "Cast the adult documentary editor who rearranges a title reading “How to get in bed with me” to describe a choreographed fight over a partner's half of the duvet."
+        },
+        {
+          "id": "most-likely-to-pg-13-edition-73",
+          "text": "Who could play the adult restaurant owner in a comedy who reads “someplace we can do it on the table” from a call slip and books the couple the only booth wide enough for their jigsaw puzzle?"
+        },
+        {
+          "id": "most-likely-to-pg-13-edition-76",
+          "text": "Who could play the adult astronomer in a romantic farce who explains “your body is exquisite up close” to a model planet while pretending their date couldn't hear it?"
+        },
+        {
+          "id": "most-likely-to-pg-13-edition-83",
+          "text": "Who could play the grown-up movie producer who reads “I hardly slept last night” to imply a bedroom triumph while the prop crewmember puts a clearly enormous broken alarm clock in their hands?"
+        },
+        {
+          "id": "most-likely-to-pg-13-edition-84",
+          "text": "In a grown-up town meeting farce, who could play the clerk who looks down at a speaker's ballot reading “I'd like to go home with you” and decides it needs a second box for “coffee first”?"
+        },
+        {
+          "id": "most-likely-to-pg-13-edition-86",
+          "text": "Who could play the adult puppeteer who hears the line “I'd like to take you upstairs after the show” and has four puppets form a ridiculous little elevator queue?"
+        },
+        {
+          "id": "most-likely-to-pg-13-edition-91",
+          "text": "Who could play an adult organist who hears “more bedroom voice, please” and plays exactly one much lower key as if the request were a musical direction?"
+        },
+        {
+          "id": "most-likely-to-pg-13-edition-92",
+          "text": "In an adult rom-com, who could let “I want to get close enough to read the label on your shirt” become a very slow flirt while pretending they actually need to check the washing instructions?"
+        },
+        {
+          "id": "most-likely-to-pg-13-edition-93",
+          "text": "Who could play the adult storyteller who writes “they spent the night together” in a fake legend and listens patiently while a coauthor asks them to specify whether it was a campsite?"
+        },
+        {
+          "id": "most-likely-to-pg-13-edition-94",
+          "text": "In a comedy about two adults, who could make “don't go home yet” sound like a real overture while quietly presenting their date with an open container of leftovers to justify their nerves?"
+        },
+        {
+          "id": "most-likely-to-pg-13-edition-96",
+          "text": "In an adult hotel farce, who could send “kiss me where no one's looking” to the lost-property office and keep a straight face when they issue a notice about a misplaced cheek?"
+        },
+        {
+          "id": "most-likely-to-pg-13-edition-99",
+          "text": "Who could play the adult farce's deliberately stern editor who takes “You've got a lovely figure” as praise of a crooked chart and asks to see the rest of the report?"
+        },
+        {
+          "id": "most-likely-to-pg-13-edition-62",
+          "text": "Cast the grown-up at the dance who says “I could stay this close all night,” then brings two glasses of water to the bench when their date says they need to sit down."
+        },
+        {
+          "id": "most-likely-to-pg-13-edition-82",
+          "text": "In an adult band comedy, who could hear a bandmate ask “I was hoping you’d ask me to stay over”, call a five-minute break, and be the first person out of the room?"
+        },
+        {
+          "id": "most-likely-to-pg-13-edition-71",
+          "text": "In a grown-up station café comedy, who could say “I’d like to be the reason you miss your train,” notice their date checking the clock, and walk them straight to the right platform?"
+        },
+        {
+          "id": "most-likely-to-pg-13-edition-88",
+          "text": "Cast the adult cook who declares “I was planning to be dessert,” sees their date eyeing the last slice of pie, and cuts it in half before asking if they want coffee too."
+        },
+        {
+          "id": "most-likely-to-pg-13-edition-69",
+          "text": "In a grown-up karaoke comedy, who could tell their ex “I might fall for you again by the second chorus,” offer them the duet mic, and wait for them to pick the song or put it back?"
+        },
+        {
+          "id": "most-likely-to-pg-13-edition-64",
+          "text": "In a grown-up craft fair comedy, who could say “This was supposed to be your excuse to come home with me,” watch the roof slide off the birdhouse they made, and ask if they can offer coffee instead?"
+        },
+        {
+          "id": "most-likely-to-pg-13-edition-80",
+          "text": "Cast the adult scene partner who hears the director say “Try it like you want them to stay the night,” notices the other actor backing up, and offers to rehearse the same line from opposite ends of the stage."
+        },
+        {
+          "id": "most-likely-to-pg-13-edition-95",
+          "text": "On an adult mini-golf date, who could say “You're standing close enough to make me miss,” actually miss a six-inch putt, and laugh first while handing their date the next turn?"
+        },
+        {
+          "id": "most-likely-to-pg-13-edition-50",
+          "text": "At the end of a grown-up first date, who could answer “Want to stay the night?” with “I'd love a second date before my first breakfast here,” then offer two days they're free?"
+        },
+        {
+          "id": "most-likely-to-pg-13-edition-100",
+          "text": "In a grown-up double-date comedy, who could stop the friends chanting “get a room” by asking them to settle the appetizer order, then finish their compliment to their date at a normal volume?"
+        },
+        {
+          "id": "most-likely-to-pg-13-edition-75",
+          "text": "At an adult pottery date, who could tell their date “I like what you can do with your hands,” watch their own bowl collapse, and volunteer to show the instructor their shapeless lump first?"
+        },
+        {
+          "id": "most-likely-to-pg-13-edition-77",
+          "text": "At an outdoor concert with a grown-up date, who could follow “I wanted to get you hot and bothered” by admitting the sun is beating them, then point out a shady spot where either of them can still hear the band?"
+        },
+        {
+          "id": "most-likely-to-pg-13-edition-60",
+          "text": "In a grown-up outdoor movie romance, who could start “We could leave early and make it a late night at my place,” hear their date say “The best scene's next,” and silently offer the popcorn instead?"
+        },
+        {
+          "id": "most-likely-to-pg-13-edition-56",
+          "text": "In a comedy about two adult couples, who could answer a party host's “What happened after you two went upstairs?” with “We discovered who leaves the hall light on,” then ask for a question everybody could answer?"
         }
       ]
     }
@@ -15215,17 +15591,15 @@
         },
         {
           "id": "truth-or-dare-g-dare-39",
-          "text": "Walk two fingers across your palm as if one patch of ground is unexpectedly sticky.",
+          "text": "Say an invented job interview's first harmless question, then give a very practical answer from a fictional door hinge that can't talk about anything except opening and closing.",
           "parts": [],
-          "group": "Dare",
-          "sourceId": "cv-3-a-079-2-v2"
+          "group": "Dare"
         },
         {
           "id": "truth-or-dare-g-dare-73",
-          "text": "Make a sound for a marble rolling across a table, falling off, and landing somewhere soft.",
+          "text": "Pretend to carefully count two items with one hand. Stop when an imaginary glove on that hand asks to count the last item for you, then let it finish with one word. You can use a description.",
           "parts": [],
-          "group": "Dare",
-          "sourceId": "cv-3-a-113-1-v2"
+          "group": "Dare"
         },
         {
           "id": "truth-or-dare-g-truth-59",
@@ -15488,7 +15862,7 @@
         },
         {
           "id": "truth-or-dare-g-truth-8",
-          "text": "Name the smallest part of a good costume that could make you recognize its character from a distance.",
+          "text": "What is the smallest costume detail that lets you recognize a character from across the room?",
           "parts": [],
           "group": "Truth"
         },
@@ -15536,7 +15910,7 @@
         },
         {
           "id": "truth-or-dare-g-truth-17",
-          "text": "Name a food you like more because the best part is somewhere you only reach at the end.",
+          "text": "What food do you like more because you only reach the best part with the final bite?",
           "parts": [],
           "group": "Truth"
         },
@@ -15671,6 +16045,336 @@
           "text": "Say “The cup stayed upright.” Then insert one word into the line that makes the success sound very unlikely, and say the line again.",
           "parts": [],
           "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-g-truth-22",
+          "text": "What's a sound you enjoy more when you can hear it from another room?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-g-truth-24",
+          "text": "What everyday thing would you be glad to lend out even if it came back with a sticker you didn't put there?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-g-truth-25",
+          "text": "What's one shape you enjoy finding in a place where it doesn't belong?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-g-truth-26",
+          "text": "Which simple object would you want as a lucky mascot for a team that's never played together?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-g-truth-28",
+          "text": "Which thing have you learned to fold the way you want it, even though someone once showed you a different way?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-g-truth-30",
+          "text": "What ordinary object would you happily show someone twice because it looks different when you turn it around?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-g-truth-33",
+          "text": "What do you think makes a waiting room feel welcoming before anyone says a word?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-g-truth-34",
+          "text": "Which nonliving thing would you nominate as the friendliest member of a pretend neighborhood committee?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-g-truth-37",
+          "text": "What harmless thing would you happily put in a tin marked “Open only if the afternoon feels too ordinary”?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-g-truth-40",
+          "text": "What quiet sound would make a more appealing doorbell at an imaginary house?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-g-truth-41",
+          "text": "Which snack container is fun to open even when you already know exactly what is inside?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-g-truth-44",
+          "text": "What tiny item from an unfamiliar shop would you ask to hear one story about?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-g-truth-48",
+          "text": "When nobody has a long story to tell, what gentle five-minute game would you like to play before everyone goes home?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-g-truth-50",
+          "text": "What inconspicuous detail could make a newly painted door feel like it has lived on the same street for a long time?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-g-truth-35",
+          "text": "Which one ordinary sound do you wish came in a slightly slower version?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-g-truth-43",
+          "text": "What part of ordinary handwriting might make you recognize a stranger's anonymous friendly note a second time?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-g-dare-27",
+          "text": "Say the last part of “The seagull saw the cheese” as though the cheese is a question, then give it one quiet answer.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-g-dare-31",
+          "text": "With one finger or words, show an imaginary ladder leaning to one side, then make the hidden tiny wall it was leaning on come into view.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-g-dare-33",
+          "text": "Say a tiny motion for one imaginary feather, then repeat the same motion as if it happened halfway underwater.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-g-dare-34",
+          "text": "Say the word “raindrop,” then make up a smaller version of the word that keeps its exact first sound and sounds like a very small raindrop.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-g-dare-38",
+          "text": "Read “The rug took a leap” once. Then replace “leap” with the oddest little sound you can say quietly.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-g-dare-40",
+          "text": "Say “That is a very round pebble,” then use two of the same words to make a short title for an imaginary picture of it.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-g-dare-41",
+          "text": "Describe which way a little invisible leaf would turn if it were tied to a string hanging straight down, then give one made-up reason it keeps turning back.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-g-dare-43",
+          "text": "Say “The tiny bell won't ring.” Then change the ending so the bell has already rung and somebody can tell how often.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-g-dare-44",
+          "text": "Use words or one small gesture to show a pretend kite landing safely, then give its missing tail one distinct way to arrive a second later.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-g-dare-46",
+          "text": "Say two made-up short words that mean “almost” and “completely.” Use just one of them to finish “The imaginary sock is clean.”",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-g-dare-54",
+          "text": "Say one quick sentence whose last two words sound like they could be the sound effects for two frogs who took turns jumping into a pond.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-g-dare-55",
+          "text": "Add one word before and one word after “a small spoon” so it sounds like the middle of a very tiny adventure. Say only those five words.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-g-dare-48",
+          "text": "Show or describe a pretend dustpan tilting forward, then let the one bit of imaginary confetti it carried land on a completely different surface than the rest.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-g-dare-49",
+          "text": "Say “The kettle whistles,” then change the sentence so the kettle is very patiently waiting for somebody else to whistle.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-g-truth-46",
+          "text": "What makes a free afternoon feel like it has really started for you?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-g-truth-31",
+          "text": "Which part of a game do you still like doing when you aren't taking a turn?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-g-truth-32",
+          "text": "What do you usually do when you and someone else start talking at the same time?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-g-truth-42",
+          "text": "How do you decide you're ready to try something you've only watched someone else do?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-g-dare-36",
+          "text": "Say a two-line goodbye between a ball of wool and a single sock, with the most hopeful word in the last line.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-g-dare-32",
+          "text": "Tell the short first and last lines of an imaginary lost-and-found story from the point of view of the same object once when lost and once when found.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-g-dare-45",
+          "text": "Speak the first tiny request an imaginary talking bus ticket would make. Then switch your point of view to a wallet and say one thing the wallet will do to help.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-g-dare-35",
+          "text": "Give the first two lines of an imaginary tiny guide in which a visitor has mistaken a reflection for the place they came to see. Let the second line reveal the error in a gentle way.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-g-dare-47",
+          "text": "Name one silly thing that could make an invisible table wobble. Then say the exact first funny sound you would hear as it settled again, or describe that sound.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-g-dare-56",
+          "text": "Give a pretend orchestra a tiny start signal. Then cue just the violins to play softer. You can describe both signals.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-g-dare-57",
+          "text": "Say “I found our place” while opening an imaginary book. Notice it’s upside down, then give one short line about the funny picture. You can simply say both beats.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-g-dare-62",
+          "text": "Show how you'd check that one imaginary towel is scratchy and another is soft, then choose which one to put under a sleeping toy animal. You can describe both checks.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-g-dare-65",
+          "text": "Try reading an imaginary clock with no hands. Give it one invisible pointer and show or say where you decide it should point. You can describe the whole turn.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-g-dare-69",
+          "text": "Look through an imaginary magnifying glass at a tiny painting. Lower it when you realize the ornate frame is the whole picture. You can describe the two discoveries.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-g-dare-70",
+          "text": "Start stirring an imaginary cup of tea. Spot the raindrop already doing the work, then give it a tiny thank-you. You can describe your stir and thanks.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-g-dare-74",
+          "text": "Pretend to hand one invisible coin to a very patient teller. Find out the coins are buttons and show how you accept the button back politely. You can describe both beats.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-g-dare-76",
+          "text": "Use two hands or words to show an imaginary bridge testing a very small hop. Then show how it rests just long enough to let a pretend beetle cross.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-g-dare-78",
+          "text": "Tap two fingers quietly in the air or say the beat. Pause after the second tap as though a little creature on the other side of the wall answered once. Show or describe your reply.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-g-dare-79",
+          "text": "Pretend to dab one invisible mark from the side of a cloud, or describe the motion. Then show the cloud making one new face when it sees the clean spot.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-g-dare-80",
+          "text": "Pretend you’re showing a very quiet mouse a place to sit. When its imaginary tail seems cold, offer a little scarf with one hand or words. Make both invitations from where you are.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-g-dare-63",
+          "text": "Say goodbye to an imaginary knight. Pause when their armor gives one tiny bell sound, then say goodbye to the bell as well. You can describe the sound.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-g-dare-64",
+          "text": "Give an imaginary elevator bell a quiet sound, or describe one. Use the same sound for a boat horn and say what the boat does next.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-g-dare-68",
+          "text": "Set down two imaginary shoes side by side or describe doing it. Show how you make room between them for the tiny paper shoe a pretend visitor brought along.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-g-dare-77",
+          "text": "Use one hand or words to show a performer finishing a very small circle dance. Notice an imaginary extra beat arrives late, then give it a small ending of its own.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-g-dare-72",
+          "text": "Give an imaginary broom one small beat to finish its dance, then show it leaving its bristles at the door and borrowing a tiny chair. You can describe both moves.",
+          "parts": [],
+          "group": "Dare"
         }
       ],
       "remove": [
@@ -15735,17 +16439,15 @@
       "replace": [
         {
           "id": "truth-or-dare-pg-dare-1",
-          "text": "Mime trying on one shoe, admiring it extravagantly, and realizing it's the shop assistant's own shoe.",
+          "text": "An imaginary shopkeeper wrote “Back soup” instead of “Back soon.” Read the mistake like it was on purpose, then give the imaginary customers one short line to make it sound like lunch.",
           "parts": [],
-          "group": "Dare",
-          "sourceId": "cv-3-b-001-2-v2"
+          "group": "Dare"
         },
         {
           "id": "truth-or-dare-pg-dare-11",
-          "text": "Act out winning an imaginary race, celebrating, and seeing everyone run one more lap.",
+          "text": "Show or describe the moment you try to hand a pretend ticket to an usher and find you’ve brought an imaginary damp sock instead. Fold it once to make it look like a ticket.",
           "parts": [],
-          "group": "Dare",
-          "sourceId": "cv-3-b-011-2-v2"
+          "group": "Dare"
         },
         {
           "id": "truth-or-dare-pg-dare-45",
@@ -15777,17 +16479,16 @@
         },
         {
           "id": "truth-or-dare-pg-truth-11",
-          "text": "What would you be famous for if your neighbors could hear only the noises coming from your kitchen?",
+          "text": "Which playful rumor would you start about your own squeaky pair of shoes if they kept interrupting a song?",
           "parts": [],
           "group": "Truth",
           "sourceId": "cv-3-b-111-1-v2"
         },
         {
           "id": "truth-or-dare-pg-truth-14",
-          "text": "What tiny competition did you care about far more than the winner did?",
+          "text": "Which tiny performance goof could you recover from without stopping the show, saying good morning at night or introducing yourself in a voice you were only practicing?",
           "parts": [],
-          "group": "Truth",
-          "sourceId": "cv-3-b-114-2-v2"
+          "group": "Truth"
         },
         {
           "id": "truth-or-dare-pg-truth-38",
@@ -15843,6 +16544,186 @@
         {
           "id": "truth-or-dare-pg-dare-7",
           "text": "Use three ordinary words as an alibi after the snack table's cheese cubes have been replaced with yellow sticky notes.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-pg-truth-3",
+          "text": "What childish excuse might you give after getting caught eating the crunchy part of a snack you were supposed to share?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-pg-truth-7",
+          "text": "What would give away that you picked up your own cup by mistake in a game where guests are supposed to take a random clear cup?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-pg-truth-8",
+          "text": "Which harmless bit of bad table manners would you ask an imaginary pet to demonstrate in a cartoon?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-pg-truth-13",
+          "text": "What ridiculous promise would you make about cleaning up if you got a second chance to try a paper confetti prank?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-pg-truth-18",
+          "text": "What funny fake excuse would you use if your sock had left a trail of lint wherever you tried to walk quietly?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-pg-truth-21",
+          "text": "What would you do if you were supposed to lead the second verse but only knew the line that goes before it?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-pg-truth-24",
+          "text": "What odd disguise would you give the last sticky piece of cake so a very nosy cartoon cat would stop checking all the plates?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-pg-truth-20",
+          "text": "What's one small surprise that could make you forget what you were about to say in a perfectly polite introduction?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-pg-dare-8",
+          "text": "Say “nothing to see here,” then name one made-up household item that has just made the least convincing excuse for an audible burp.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-pg-dare-16",
+          "text": "Say one insult a shy cartoon dust bunny would deliver to an imaginary sock who tried to sweep it away. Aim the joke at the sock's made-up behavior.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-pg-dare-19",
+          "text": "Demonstrate a quiet pretend drumroll in two sounds, or name the sounds, for the moment a very smug fake detective finally finds their missing hat on their own head.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-pg-dare-21",
+          "text": "Say the one warning an imaginary usher should give the audience before a pretend actor wheels a very squeaky cart across the stage during an important whisper.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-pg-dare-28",
+          "text": "Give a one-sentence explanation from a pretend vacuum that would sound entertainingly guilty after swallowing one piece from the jigsaw box.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-pg-dare-22",
+          "text": "Say one friendly school-announcement line advising imaginary penguins how to deal with a teacher who sits on a toy whistle by mistake.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-pg-dare-25",
+          "text": "Use words only to describe the exact instant a pretend very confident painter mistakes their sandwich for a paintbrush.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-pg-dare-9",
+          "text": "Quietly repeat “I've got it,” twice, first like the imaginary janitor who found a sticky footprint and then like the fictional person who made it.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-pg-truth-4",
+          "text": "Which small mischief would make you laugh harder if a friend tried it on you, replacing a greeting with a kazoo note or convincing you their pet had left you a voicemail? Why?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-pg-truth-9",
+          "text": "What would be the funniest way for someone to catch you accidentally playing two people's parts in a make-believe talent show?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-pg-truth-10",
+          "text": "Which harmless thing could fall out of your bag in the middle of a quiet introduction and be impossible for you to explain without laughing?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-pg-truth-22",
+          "text": "What minor mess do you absolutely hate cleaning up, even when it's funny watching how long it takes to spread?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-pg-truth-23",
+          "text": "What sort of harmless noise would you find impossible to imitate quietly if your friends could see you trying to look serious?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-pg-truth-15",
+          "text": "If you spotted your own little trail of sticky confetti leading to the classroom before anyone else did, would your first instinct be to follow the trail, quietly pick it up, or do something else?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-pg-truth-17",
+          "text": "Which small sign that you're completely overdressed would you notice first at a relaxed party, your own shoes clicking much too loudly or being the only person who won't take their jacket off?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-pg-dare-12",
+          "text": "Freeze for a made-up group photo. Notice the pretend “Half Price” sticker on your forehead and try to cover it without changing your pose. You can describe both beats.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-pg-dare-10",
+          "text": "Your pretend character ate both ice-cream scoops they were supposed to save. Say “I saved you one” in their innocent voice, then say one thing that accidentally gives them away.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-pg-dare-14",
+          "text": "Show off by shaking one pretend speck of salt onto a guest’s imaginary lunch. The cap is off. Show or describe your tiny attempt to stop the pretend avalanche.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-pg-dare-15",
+          "text": "Make your best quiet-library face before a pretend sneeze. Show how you recover when it comes out as a duck's squeak. You can describe both beats instead.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-pg-dare-6",
+          "text": "Your pretend act promised a trained rabbit, but you brought a very soggy mop. Say “Watch this rabbit’s best trick,” then give one deadpan line that makes the mop sound like it’s done the trick.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-pg-dare-18",
+          "text": "Begin a tiny toast with a pretend cup stuck to its soggy coaster. Show or describe how the coaster comes up too, then set the pair down as if you meant it.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-pg-dare-20",
+          "text": "Start an imaginary apology with “I washed almost all the plates.” Then discover your pretend plate still has one enormous smear of gravy and add one short correction.",
           "parts": [],
           "group": "Dare"
         }
