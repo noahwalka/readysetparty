@@ -690,7 +690,7 @@
       "replace": [
         {
           "id": "categories-g-49",
-          "text": "Things someone might leave footprints in",
+          "text": "Things with a little wheel or crank that moves another part into position",
           "sourceId": "editor-word-9-a"
         },
         {
@@ -852,6 +852,158 @@
         {
           "id": "categories-g-3",
           "text": "Jobs a fictional town could assign to its tallest ladder without asking anybody to stand on it"
+        },
+        {
+          "id": "categories-g-10",
+          "text": "Shortened everyday words made by leaving off the end of a longer word"
+        },
+        {
+          "id": "categories-g-11",
+          "text": "Signs that waves reach a rocky shore even after the water has pulled back"
+        },
+        {
+          "id": "categories-g-13",
+          "text": "Quiet ways to help from the back row without interrupting a speaker"
+        },
+        {
+          "id": "categories-g-14",
+          "text": "Things bigger than a pocket that people commonly carry with a shoulder strap"
+        },
+        {
+          "id": "categories-g-16",
+          "text": "Things a seed with tiny hooks could snag on for a free ride"
+        },
+        {
+          "id": "categories-g-17",
+          "text": "Ways a neighborhood group can thank its helpers without giving out a trophy"
+        },
+        {
+          "id": "categories-g-19",
+          "text": "Names of people that can also be words for something found in nature"
+        },
+        {
+          "id": "categories-g-20",
+          "text": "Surfaces with a low rim that keeps loose items from sliding away"
+        },
+        {
+          "id": "categories-g-21",
+          "text": "Everyday contractions formed by joining two words"
+        },
+        {
+          "id": "categories-g-22",
+          "text": "Things that could start a circle of ripples on water that was still"
+        },
+        {
+          "id": "categories-g-24",
+          "text": "Common objects you can tell are closed by a single click"
+        },
+        {
+          "id": "categories-g-25",
+          "text": "Things a household might lay out the night before an early trip"
+        },
+        {
+          "id": "categories-g-27",
+          "text": "Ordinary words that can finish a street name in place of Road"
+        },
+        {
+          "id": "categories-g-28",
+          "text": "Places a water bird might sit to dry its wings after a swim"
+        },
+        {
+          "id": "categories-g-29",
+          "text": "Familiar furniture or storage that folds smaller without coming apart"
+        },
+        {
+          "id": "categories-g-32",
+          "text": "Little things somebody can thank a stranger for at a station"
+        },
+        {
+          "id": "categories-g-33",
+          "text": "Kitchen words that name both a utensil and a job you can do with it"
+        },
+        {
+          "id": "categories-g-34",
+          "text": "Things you can braid without using hair, yarn or string"
+        },
+        {
+          "id": "categories-g-35",
+          "text": "Produce that can keep ripening after you bring it into the house"
+        },
+        {
+          "id": "categories-g-36",
+          "text": "Small supplies a dispenser can release one at a time"
+        },
+        {
+          "id": "categories-g-37",
+          "text": "Ways a group can make a noisy discussion easier to follow"
+        },
+        {
+          "id": "categories-g-38",
+          "text": "Signs that an animal pulled something apart to reach the food inside"
+        },
+        {
+          "id": "categories-g-40",
+          "text": "Things people call a band even when there is no music"
+        },
+        {
+          "id": "categories-g-41",
+          "text": "Things a maker can test on scrap before touching the good material"
+        },
+        {
+          "id": "categories-g-42",
+          "text": "Non-food ways friends can make an unexpected extra seat feel ready"
+        },
+        {
+          "id": "categories-g-43",
+          "text": "Kinds of everyday containers with built-in dividers to separate their contents"
+        },
+        {
+          "id": "categories-g-46",
+          "text": "Places a tadpole can find shade without leaving the water"
+        },
+        {
+          "id": "categories-g-50",
+          "text": "Different ways a group could choose who gets a shared job first"
+        },
+        {
+          "id": "categories-g-51",
+          "text": "Things a household might turn off on purpose so a particular sound can be heard"
+        },
+        {
+          "id": "categories-g-52",
+          "text": "Things that can hold their place on steel because they have a magnet built in"
+        },
+        {
+          "id": "categories-g-54",
+          "text": "Places where a plant can grow up something that isn't another plant"
+        },
+        {
+          "id": "categories-g-56",
+          "text": "Things you can set out for a houseguest without guessing what they like"
+        },
+        {
+          "id": "categories-g-57",
+          "text": "Small objects that show which way round they fit by their shape alone"
+        },
+        {
+          "id": "categories-g-58",
+          "text": "Reasons a shop might leave a sample out that is already opened"
+        },
+        {
+          "id": "categories-g-59",
+          "text": "Things a wildlife watcher may hear before an animal comes into sight, apart from its voice"
+        },
+        {
+          "id": "categories-g-60",
+          "text": "Everyday equipment often stored with a cover over its sharp or fragile part"
+        },
+        {
+          "id": "categories-g-44",
+          "text": "Animal names that borrow the name of a different animal"
+        },
+        {
+          "id": "categories-g-47",
+          "text": "Words that can describe a flavor and something entirely unrelated to food"
         }
       ]
     },
@@ -1159,6 +1311,252 @@
         "categories-pg-13-94",
         "categories-pg-13-96",
         "categories-pg-13-98"
+      ],
+      "replace": [
+        {
+          "id": "categories-pg-13-1",
+          "text": "Musical directions that sound like flirting when whispered before a grown-up duet"
+        },
+        {
+          "id": "categories-pg-13-3",
+          "text": "Lining patterns that could spoil a grown-up actor's flirty “Want to see what's underneath?” jacket reveal"
+        },
+        {
+          "id": "categories-pg-13-5",
+          "text": "Fitness terms to leave out of an adult's voice note about an unusually long make-out date"
+        },
+        {
+          "id": "categories-pg-13-7",
+          "text": "Assembly instructions a proofreader should cut from a steamy adult romance blurb"
+        },
+        {
+          "id": "categories-pg-13-8",
+          "text": "Things an intercom might call an adults' make-out break instead of saying what it is"
+        },
+        {
+          "id": "categories-pg-13-11",
+          "text": "Sounds that could fool a flirty adult into thinking their date just unzipped something"
+        },
+        {
+          "id": "categories-pg-13-12",
+          "text": "Tasting terms a rom-com critic could use to make a grown-up kiss sound like a wine review"
+        },
+        {
+          "id": "categories-pg-13-15",
+          "text": "Warnings an adult costumer could pin to a dangerously low-cut jacket in a dating-show spoof"
+        },
+        {
+          "id": "categories-pg-13-20",
+          "text": "Lab words a fictional perfume ad could mumble after promising grown-ups a scent that makes a date want to undress them"
+        },
+        {
+          "id": "categories-pg-13-21",
+          "text": "Weather bulletins that would sound suspiciously flirty under a steamy grown-up rom-com kiss"
+        },
+        {
+          "id": "categories-pg-13-22",
+          "text": "Things a fictional film crew could use to mark matching pink lip prints after its adult kiss scene goes through eight messy takes"
+        },
+        {
+          "id": "categories-pg-13-26",
+          "text": "Things an adult rom-com could add to make a shamelessly sultry look over a book seem like a safety inspection"
+        },
+        {
+          "id": "categories-pg-13-27",
+          "text": "Pocket-sized objects that could spoil a grown-up actor's “I've got something for you under here” coat reveal"
+        },
+        {
+          "id": "categories-pg-13-28",
+          "text": "Ordinary rack labels a costume shop should keep off the lingerie section of a grown-up dating farce"
+        },
+        {
+          "id": "categories-pg-13-29",
+          "text": "Hot things an adult could be blowing on when their flirty date thinks they just blew a kiss"
+        },
+        {
+          "id": "categories-pg-13-31",
+          "text": "Makeup directions like “keep them parted” that sound suggestive when read to a flirty adult without mentioning lip color"
+        },
+        {
+          "id": "categories-pg-13-34",
+          "text": "Household settings an adult could actually mean after whispering “A little harder or faster, please” to a flirty date"
+        },
+        {
+          "id": "categories-pg-13-37",
+          "text": "Warning labels from a furniture catalog that sound flirty when a grown-up date reads them under the covers"
+        },
+        {
+          "id": "categories-pg-13-40",
+          "text": "Protective accessories a costumer could produce after a flirty adult asks “Did you bring protection?” at an outdoor masquerade"
+        },
+        {
+          "id": "categories-pg-13-41",
+          "text": "Pictures a karaoke machine could show after mistaking a flirty grown-up's “Come home with me” lyric for a real estate pitch"
+        },
+        {
+          "id": "categories-pg-13-43",
+          "text": "Ringing sounds that could answer a flirty grown-up's “Call me from bed tonight” before their date can reply"
+        },
+        {
+          "id": "categories-pg-13-44",
+          "text": "Adult rom-com chapter headings treating a long-delayed kiss like a customer support case"
+        },
+        {
+          "id": "categories-pg-13-45",
+          "text": "Help-wanted phrases that make “an especially hands-on evening” sound even bolder on a grown-up date invitation"
+        },
+        {
+          "id": "categories-pg-13-46",
+          "text": "Silhouette-worthy objects that could appear between two adult flirts in a “Just Kiss Already” romance poster"
+        },
+        {
+          "id": "categories-pg-13-19",
+          "text": "Things that could leave a lipstick-red mark after a flirty adult says “Sorry, it leaves a stain”"
+        },
+        {
+          "id": "categories-pg-13-24",
+          "text": "Warm-up poses a flirty grown-up could mean by “Want to see how flexible I am?”"
+        },
+        {
+          "id": "categories-pg-13-17",
+          "text": "Mock content warnings for a grown-up movie that draws out a steamy kiss until the final frame"
+        },
+        {
+          "id": "categories-pg-13-16",
+          "text": "Ordinary device icons a poster artist could give an adult character who keeps teasing “I switch on after dark”"
+        },
+        {
+          "id": "categories-pg-13-25",
+          "text": "Things a costume shop really could tie with satin ribbon when a flirty adult says “I like a pretty knot”"
+        },
+        {
+          "id": "categories-pg-13-33",
+          "text": "Familiar clock-announcement phrases that would make an adult couple's intentionally late “Come back to my place” scene sound like closing time"
+        },
+        {
+          "id": "categories-pg-13-42",
+          "text": "Mundane job credits a grown-up romance could put under “Responsible for all that breathing” in its intentionally flirty trailer"
+        },
+        {
+          "id": "categories-pg-13-49",
+          "text": "Places an adult host could suggest everyone sit when two guests joke that they booked the sofa for their consensual make-out session"
+        },
+        {
+          "id": "categories-pg-13-50",
+          "text": "Real projects for two grown-ups an adult could jokingly mean by “Want to see what we can get done together under this blanket?” when their flirty date raises an eyebrow at their overcrowded campsite"
+        },
+        {
+          "id": "categories-pg-13-54",
+          "text": "Pairs events where two mutually flirty adults could be embarrassed to realize they’re doing their practiced almost-kiss face instead of concentrating on the match"
+        },
+        {
+          "id": "categories-pg-13-56",
+          "text": "Ordinary things a flirty adult camper could have meant by “Come over after lights-out and I’ll show you what I do in bed” once their adult date throws the line right back at them"
+        },
+        {
+          "id": "categories-pg-13-57",
+          "text": "Jobs an adult third wheel could quietly volunteer for at games night after two grown-up friends both joke that they came for the make-out break"
+        },
+        {
+          "id": "categories-pg-13-58",
+          "text": "Kinds of harmless detour two fictional adults on a flirty walk could sheepishly admit were a better excuse to stay together until they worked up the nerve to ask for a kiss"
+        },
+        {
+          "id": "categories-pg-13-62",
+          "text": "Things a grown-up dance coach could claim they were checking after their flirty adult date notices they’re using the studio mirror to rehearse a very obvious “Can I kiss you?” face"
+        },
+        {
+          "id": "categories-pg-13-63",
+          "text": "Honest favors a grown-up could jokingly say an extra key is for after their willing adult overnight guest asks “Is that so I can come back and warm the bed again?”"
+        },
+        {
+          "id": "categories-pg-13-65",
+          "text": "Practical things a fictional grown-up could check before approving a very flirty date’s joking request to “test out the kissing corner” of their balcony"
+        },
+        {
+          "id": "categories-pg-13-67",
+          "text": "Good reasons two adults in a farce could take a consensual first kiss off the schedule when their fictional double date suddenly looks more like a team-building retreat"
+        },
+        {
+          "id": "categories-pg-13-69",
+          "text": "Ordinary ways two grown-ups in a comedy could stall before addressing their club meeting once they realize they’ve both been rehearsing how to say “Shall we see each other in less formal circumstances?”"
+        },
+        {
+          "id": "categories-pg-13-71",
+          "text": "Things two mutually flirty adults could do for an opinionated pet in a farce after it treats their carefully arranged make-out date like a very late scheduled appointment"
+        },
+        {
+          "id": "categories-pg-13-72",
+          "text": "Reasons an adult city-garden volunteer could jokingly give for moving to the benched alcove after their date whispers “That looks like a good place to get very close”"
+        },
+        {
+          "id": "categories-pg-13-75",
+          "text": "Ways a grown-up friend group could resume its board-game round after two adult guests laughingly admit that their “secret alliance” was a make-out plan"
+        },
+        {
+          "id": "categories-pg-13-77",
+          "text": "Different ordinary ways a grown-up could phrase “spend more time together” after the overconfident “Want me to keep you up all night?” makes their willing adult date laugh"
+        },
+        {
+          "id": "categories-pg-13-79",
+          "text": "Cooking steps a flustered grown-up could claim they meant by “I prefer to start with a little heat” when their date asks about their best flirting move"
+        },
+        {
+          "id": "categories-pg-13-81",
+          "text": "Kinds of things moving past the windows that two consenting adult dates could pause their make-out session to watch when the old scenic train finally gets moving"
+        },
+        {
+          "id": "categories-pg-13-83",
+          "text": "Practical abilities a grown-up could list instead when their flirt “Wait until you see what I can do with my mouth” gets the wrong kind of attention at dinner"
+        },
+        {
+          "id": "categories-pg-13-86",
+          "text": "Decisions two grown-ups might jokingly postpone when one says “I vote for a make-out break before we plan our next four dates”"
+        },
+        {
+          "id": "categories-pg-13-90",
+          "text": "Calendar event types an adult could choose as a disguise for a planned make-out date after realizing their coworker can see the title “Kiss time?” on the fictional shared schedule"
+        },
+        {
+          "id": "categories-pg-13-93",
+          "text": "Ceremonies two consenting adult dates could jokingly pretend happened after their first make-out session ends with a polite handshake in a farce"
+        },
+        {
+          "id": "categories-pg-13-95",
+          "text": "Ways a flustered adult host could claim they were pairing off guests for a party game once their very willing adult date says “I thought you and I had a different kind of pairing in mind”"
+        },
+        {
+          "id": "categories-pg-13-97",
+          "text": "Small creatures a grown-up couple could jokingly blame for ruining their very flirty attempt to practice a ‘bedroom look’ for each other in front of the storybook greenhouse"
+        },
+        {
+          "id": "categories-pg-13-59",
+          "text": "Mundane flight delays a grown-up could claim they were forecasting after telling their adult date “I’m picturing a very long layover for just the two of us”"
+        },
+        {
+          "id": "categories-pg-13-89",
+          "text": "Polite lines two grown-ups might accidentally say at once after making out and realizing their fictional dinner hosts have also wandered back in at that exact moment"
+        },
+        {
+          "id": "categories-pg-13-99",
+          "text": "Clues a grown-up third wheel could count as an official sign-off after two willing adult friends politely announce “We’re off for a little canoodling” and leave a fictional picnic"
+        },
+        {
+          "id": "categories-pg-13-64",
+          "text": "Stationery a flustered adult could claim they mean after their grown-up date smirks at “Want to see what I’ve been pressing between the sheets?” while they’re both testing a letterpress"
+        },
+        {
+          "id": "categories-pg-13-73",
+          "text": "Things an adult in a friendly games club could have been offering to stack after their grown-up date smirks at an unmistakably flirty “I was hoping you’d end up on top”"
+        },
+        {
+          "id": "categories-pg-13-76",
+          "text": "Things two fictional adults could deliberately practice in their doubles sport after distracting one another by whispering about kissing every time the coach calls “Time out”"
+        },
+        {
+          "id": "categories-pg-13-78",
+          "text": "Things a flustered adult in a farce could say happened in the missing five minutes after being told their lipstick is suspiciously smudged from a consensual make-out break"
+        }
       ]
     }
   },
@@ -14276,8 +14674,359 @@
       "replace": [
         {
           "id": "word-bomb-from-categories-g-54",
-          "text": "Things that can roll off a table",
-          "sourceId": "editor-word-54-a"
+          "text": "Things which would look complete in a drawing if someone ran a zigzag along exactly one long edge"
+        },
+        {
+          "id": "word-bomb-1",
+          "text": "Three-letter words that read the same forward and backward"
+        },
+        {
+          "id": "word-bomb-3",
+          "text": "Things that can go floppy or lose their shape after a sunny wait in a parked car"
+        },
+        {
+          "id": "word-bomb-4",
+          "text": "Flat round things toy figures could use as the top of a tiny café table"
+        },
+        {
+          "id": "word-bomb-5",
+          "text": "Short comic sound words for different ways a door might close"
+        },
+        {
+          "id": "word-bomb-6",
+          "text": "Things a storybook ant could shelter under in a brief shower"
+        },
+        {
+          "id": "word-bomb-8",
+          "text": "Things you could cross quietly if you wanted the bottom of your shoes to make almost no sound"
+        },
+        {
+          "id": "word-bomb-9",
+          "text": "Speck-sized things a cartoon photographer might frame to look as tall as a house"
+        },
+        {
+          "id": "word-bomb-10",
+          "text": "Household chores a paper-theater artist could show in silhouette by drawing one distinct tool"
+        },
+        {
+          "id": "word-bomb-15",
+          "text": "Animal names that have exactly one syllable when spoken aloud"
+        },
+        {
+          "id": "word-bomb-16",
+          "text": "Objects that might stand in for a lightning bolt in a cartoon with no yellow ink"
+        },
+        {
+          "id": "word-bomb-17",
+          "text": "Things an artist could draw to imply thousands of the same object without drawing them all"
+        },
+        {
+          "id": "word-bomb-18",
+          "text": "Clues that somebody has already eaten breakfast in an imaginary kitchen without leaving any dishes behind"
+        },
+        {
+          "id": "word-bomb-19",
+          "text": "Things that can cast a broken or striped shadow because light shines through their gaps"
+        },
+        {
+          "id": "word-bomb-from-categories-1",
+          "text": "Round things a make-believe cook could put on an empty bowl as a floppy pretend hat"
+        },
+        {
+          "id": "word-bomb-from-categories-3",
+          "text": "Clean outlines a missing everyday object might leave in dust on a high shelf"
+        },
+        {
+          "id": "word-bomb-from-categories-4",
+          "text": "Foods that would keep the shape of an upside-down cup long enough to look like a tiny tower"
+        },
+        {
+          "id": "word-bomb-from-categories-5",
+          "text": "Rough natural surfaces a pretend hiker could recognize in a rubbing made with a huge crayon"
+        },
+        {
+          "id": "word-bomb-from-categories-6",
+          "text": "Everyday singular words ending in Y whose plural changes the Y to I-E-S"
+        },
+        {
+          "id": "word-bomb-from-categories-9",
+          "text": "Small moving things a fictional street juggler could have trouble keeping track of even when there are only three"
+        },
+        {
+          "id": "word-bomb-from-categories-10",
+          "text": "Clothes or accessories that could suddenly look like wings when the wind catches them"
+        },
+        {
+          "id": "word-bomb-from-categories-11",
+          "text": "Things an imaginary listener might hear moving freely inside a closed box without seeing anything"
+        },
+        {
+          "id": "word-bomb-from-categories-12",
+          "text": "Things you could draw on the floor of a toy garage so it instantly looks like cars belong there"
+        },
+        {
+          "id": "word-bomb-from-categories-13",
+          "text": "Everyday words that start with the same letters as their own second half"
+        },
+        {
+          "id": "word-bomb-from-categories-14",
+          "text": "Small things a paper squirrel could sit on as a tiny camp stool if it only needs room for one"
+        },
+        {
+          "id": "word-bomb-from-categories-15",
+          "text": "Man-made things a toy train could circle without looking like it has left a city"
+        },
+        {
+          "id": "word-bomb-from-categories-16",
+          "text": "Things a cartoon character might recognize from their bent handle even if a doorway hides the rest"
+        },
+        {
+          "id": "word-bomb-from-categories-18",
+          "text": "Things that can scatter outward in a tiny burst without anyone dropping them"
+        },
+        {
+          "id": "word-bomb-from-categories-19",
+          "text": "Long foods that would look like tiny ramps if you propped one end up on a toy block"
+        },
+        {
+          "id": "word-bomb-from-categories-21",
+          "text": "Familiar things that normally hiss even though they are neither a cat nor a snake"
+        },
+        {
+          "id": "word-bomb-from-categories-23",
+          "text": "Things a bored toy astronomer could point their pretend telescope at indoors that look round, bright and far away"
+        },
+        {
+          "id": "word-bomb-from-categories-24",
+          "text": "Things a cartoon cook could cast as hands in a paper play because they already have fingers or forked tips"
+        },
+        {
+          "id": "word-bomb-from-categories-25",
+          "text": "Ordinary things a toy train could roll through and mistake for one more tunnel on a tiny model railway"
+        },
+        {
+          "id": "word-bomb-from-categories-26",
+          "text": "Small structures a toy explorer could use as a bridge over a crease in a folded paper map"
+        },
+        {
+          "id": "word-bomb-from-categories-27",
+          "text": "Things in a wall picture that would make it obvious the frame is hanging sideways instead of upright"
+        },
+        {
+          "id": "word-bomb-from-categories-29",
+          "text": "Things with enough shallow bumps to leave a dotted pattern in imaginary clean wet sand"
+        },
+        {
+          "id": "word-bomb-from-categories-30",
+          "text": "Things that have an audience side you could recognize from a plain drawing even if no people appear"
+        },
+        {
+          "id": "word-bomb-11",
+          "text": "Things a toy parade engineer could make flutter from the shoulder of its only tiny spectator"
+        },
+        {
+          "id": "word-bomb-2",
+          "text": "Familiar words where the last two letters are both the same consonant"
+        },
+        {
+          "id": "word-bomb-12",
+          "text": "Things with enough matching slots or hollows to show ‘many’ without writing a single number"
+        },
+        {
+          "id": "word-bomb-13",
+          "text": "Ordinary objects a storybook borrower could use as their miniature roof if their house is only as big as a shoebox"
+        },
+        {
+          "id": "word-bomb-14",
+          "text": "Foods a paper collage artist could cut in half with one straight line and still make both halves recognizably the same food"
+        },
+        {
+          "id": "word-bomb-20",
+          "text": "Things heard two or more times in a steady rhythm before anyone says a word"
+        },
+        {
+          "id": "word-bomb-from-categories-7",
+          "text": "Places a pretend mapmaker could mark with a single U shape and still give someone a useful clue"
+        },
+        {
+          "id": "word-bomb-7",
+          "text": "Things with a flap that could look like they're waving goodbye when drawn half-open"
+        },
+        {
+          "id": "word-bomb-from-categories-17",
+          "text": "Things a storybook artist could draw in a speech bubble instead of ‘brr’ to show a sudden chill"
+        },
+        {
+          "id": "word-bomb-from-categories-31",
+          "text": "Familiar words with O immediately followed by U"
+        },
+        {
+          "id": "word-bomb-from-categories-32",
+          "text": "Things a paper theater could use as a sign both front and back because they have two large flat faces"
+        },
+        {
+          "id": "word-bomb-from-categories-33",
+          "text": "Things an illustrator could show halfway through an arch to make it obvious the arch is much wider than an adult"
+        },
+        {
+          "id": "word-bomb-from-categories-35",
+          "text": "Everyday ways to make a recognizable rhythm using only water in a cartoon"
+        },
+        {
+          "id": "word-bomb-from-categories-36",
+          "text": "Things you could draw in cross-section to show several different layers while the outside still looks simple"
+        },
+        {
+          "id": "word-bomb-from-categories-37",
+          "text": "Things you could still recognize if an artist drew them only as a plain row of progressively taller rectangles"
+        },
+        {
+          "id": "word-bomb-from-categories-38",
+          "text": "Familiar things with a tiny pointed notch that an artist could draw as a mouth even if the rest stays still"
+        },
+        {
+          "id": "word-bomb-from-categories-39",
+          "text": "Things an illustrator could show on both sides of a wide river to make the far side look tiny without drawing a bridge"
+        },
+        {
+          "id": "word-bomb-from-categories-40",
+          "text": "Things with a polished patch where hands often squeeze or grip them"
+        },
+        {
+          "id": "word-bomb-from-categories-g-1",
+          "text": "Things that can stack by fitting their bottoms into the openings of the ones below"
+        },
+        {
+          "id": "word-bomb-from-categories-g-2",
+          "text": "Everyday words with an X somewhere before their last letter"
+        },
+        {
+          "id": "word-bomb-from-categories-g-3",
+          "text": "Street things a storybook illustrator could put at the edge of a scene to suggest a street without drawing the road itself"
+        },
+        {
+          "id": "word-bomb-from-categories-g-6",
+          "text": "Things you can see in a picture that give a person two noticeably different paths to the same place"
+        },
+        {
+          "id": "word-bomb-from-categories-g-11",
+          "text": "Recognizable things a storyteller could compare to the sound of a slow leak dripping into an empty metal bowl"
+        },
+        {
+          "id": "word-bomb-from-categories-g-13",
+          "text": "Objects a sleepy cartoon photographer could mistake for a cloud if only a white silhouette is visible"
+        },
+        {
+          "id": "word-bomb-from-categories-g-14",
+          "text": "Things with a small marker that visibly moves from ‘not ready’ to ‘ready’ when something fills, heats or finishes"
+        },
+        {
+          "id": "word-bomb-from-categories-g-16",
+          "text": "Things a picture could put beside a single front door to show that someone has just come home from far away"
+        },
+        {
+          "id": "word-bomb-from-categories-g-17",
+          "text": "Small flat things that could spin slowly as they fall instead of dropping straight down"
+        },
+        {
+          "id": "word-bomb-from-categories-g-19",
+          "text": "Outdoor-looking things a child in a story might use in an imaginary indoor garden that has no pots or plants"
+        },
+        {
+          "id": "word-bomb-from-categories-g-20",
+          "text": "Familiar words ending in T that contain just one A"
+        },
+        {
+          "id": "word-bomb-from-categories-g-24",
+          "text": "Things that can make a short ringing sound if you can drop an imaginary spoon into them"
+        },
+        {
+          "id": "word-bomb-from-categories-g-27",
+          "text": "Things a pretend deck chair could tell moved from one place to another by seeing their footprints"
+        },
+        {
+          "id": "word-bomb-from-categories-g-32",
+          "text": "Things that look markedly different on the front and the back when an artist draws them without color"
+        },
+        {
+          "id": "word-bomb-from-categories-g-36",
+          "text": "Things that have an obvious edge you could trace to make a line shaped like a soft alphabet letter C"
+        },
+        {
+          "id": "word-bomb-from-categories-g-37",
+          "text": "Familiar words that end in LESS and still make sense after you remove that ending"
+        },
+        {
+          "id": "word-bomb-from-categories-g-40",
+          "text": "Everyday things that can get visibly thicker when filled with air even if they do not become round"
+        },
+        {
+          "id": "word-bomb-from-categories-g-41",
+          "text": "Things you could still recognize after a little paper corner is folded over where you normally see the name"
+        },
+        {
+          "id": "word-bomb-from-categories-g-46",
+          "text": "Nonfood things a storyteller could draw with a neat semicircular piece missing to make it look as if an imaginary puppet nibbled them"
+        },
+        {
+          "id": "word-bomb-from-categories-g-47",
+          "text": "Things that could fit in a library return slot in a story and make the librarian smile even though none is a book"
+        },
+        {
+          "id": "word-bomb-from-categories-g-50",
+          "text": "Things an artist could show running out in a cartoon to make the audience think very little time is left"
+        },
+        {
+          "id": "word-bomb-from-categories-g-51",
+          "text": "Objects a storybook theater could set out so audience members can show agreement without clapping or making a sound"
+        },
+        {
+          "id": "word-bomb-from-categories-g-52",
+          "text": "Things around a fictional window that could suggest it has been left open all afternoon without drawing a single breeze line"
+        },
+        {
+          "id": "word-bomb-from-categories-g-56",
+          "text": "Places a storybook character might go where a clear echo makes their voice sound as if it came back"
+        },
+        {
+          "id": "word-bomb-from-categories-g-57",
+          "text": "Things a cartoon host could put a tablecloth on so guests think the strangest ordinary object has become their dinner table"
+        },
+        {
+          "id": "word-bomb-from-categories-g-60",
+          "text": "Things a cartoon baker could recognize as food from its overall outline even if the picture has no surface details"
+        },
+        {
+          "id": "word-bomb-from-categories-g-22",
+          "text": "Things a puppet's little audience might expect to see only above their heads in a drawing of a crowded room"
+        },
+        {
+          "id": "word-bomb-from-categories-g-25",
+          "text": "Everyday objects with a three-sided gap that would show up plainly against a bright window"
+        },
+        {
+          "id": "word-bomb-from-categories-g-29",
+          "text": "Things a narrator might describe as brushing the ground because they are pulled behind something else"
+        },
+        {
+          "id": "word-bomb-from-categories-g-34",
+          "text": "Things a tiny imaginary raft could be built from that would still float after a little water splashes over the top"
+        },
+        {
+          "id": "word-bomb-from-categories-g-42",
+          "text": "Pieces of furniture a fictional art student could use as background to show whether a character is at home, at work or in a waiting room"
+        },
+        {
+          "id": "word-bomb-from-categories-g-43",
+          "text": "Things usually useful precisely because they stay bent after you reshape them"
+        },
+        {
+          "id": "word-bomb-from-categories-g-58",
+          "text": "Things whose parts can be drawn in an alternating pattern that is usually clear without color"
+        },
+        {
+          "id": "word-bomb-from-categories-g-8",
+          "text": "Everyday words that start with a hard G sound and have no letter G later in the word"
         }
       ]
     },
