@@ -8312,6 +8312,122 @@
         {
           "id": "most-likely-to-15",
           "text": "Who would notice the family dog only obeys 'sit' when it's pronounced like a question?"
+        },
+        {
+          "id": "most-likely-to-3",
+          "text": "Who would carry the wobbly end of the birthday cake so the person who made it can open the door?"
+        },
+        {
+          "id": "most-likely-to-5",
+          "text": "Who would put the least popular jigsaw piece on a little cushion until somebody finally finds where it goes?"
+        },
+        {
+          "id": "most-likely-to-6",
+          "text": "Who would catch the rolling clementine with the toe of their shoe and bow as though they meant to do it?"
+        },
+        {
+          "id": "most-likely-to-17",
+          "text": "Who would give the first perfectly round pancake to the person who's been flipping everybody else's?"
+        },
+        {
+          "id": "most-likely-to-18",
+          "text": "Who would build a perfectly good cardboard ramp for a toy delivery truck and spend another hour making miniature traffic cones?"
+        },
+        {
+          "id": "most-likely-to-20",
+          "text": "Who would hang the oven mitt back up like a museum exhibit because its fabric survived baking day without a single stain?"
+        },
+        {
+          "id": "most-likely-to-22",
+          "text": "Who would lay their glove on a snowy park rail for a visitor who needs somewhere dry to put a camera?"
+        },
+        {
+          "id": "most-likely-to-23",
+          "text": "Who would take home an extra bakery box so everyone gets a proper piece of the lopsided leftover tart?"
+        },
+        {
+          "id": "most-likely-to-24",
+          "text": "Who would look up the name of the mountain people keep pointing at and find a good way to remember it by next Saturday?"
+        },
+        {
+          "id": "most-likely-to-25",
+          "text": "Who would give the dog one full round of applause after it finally catches a tossed biscuit on the third try?"
+        },
+        {
+          "id": "most-likely-to-27",
+          "text": "Who would make a label for the box of spare game pieces that reads “Most Are Probably Ready for Their Next Job”?"
+        },
+        {
+          "id": "most-likely-to-28",
+          "text": "Who would stand by the coat hook just long enough to catch the scarf somebody always leaves behind?"
+        },
+        {
+          "id": "most-likely-to-29",
+          "text": "Who would turn a spare pickle jar into a calendar of everybody's fresh ideas for the next rainy weekend?"
+        },
+        {
+          "id": "most-likely-to-31",
+          "text": "Who would guide a friend backing a bicycle out of a crowded rack by telling them which pedal has a clear path?"
+        },
+        {
+          "id": "most-likely-to-33",
+          "text": "Who would choose the kitchen window for the knitting basket so the cat and the knitter can keep watch on the same pigeon?"
+        },
+        {
+          "id": "most-likely-to-34",
+          "text": "Who would find the one magnet in the kitchen strong enough to protect the latest group photo from the door closing?"
+        },
+        {
+          "id": "most-likely-to-36",
+          "text": "Who would wrap a replacement coat button in tissue and hand it over as if the sweater had received a tiny inheritance?"
+        },
+        {
+          "id": "most-likely-to-39",
+          "text": "Who would pitch a folding stool exactly where a little cousin can finally reach the chess clock without stretching?"
+        },
+        {
+          "id": "most-likely-to-40",
+          "text": "Who would use the pause before a clubhouse movie to make paper tickets for the two people who came early?"
+        },
+        {
+          "id": "most-likely-to-g-edition-4",
+          "text": "Who would wash the chalkboard and leave exactly one star where a quieter partner scored the hardest point?"
+        },
+        {
+          "id": "most-likely-to-4",
+          "text": "Who would stop to hold the elevator for the neighbor's delivery of extremely tall flowers, then ask the bouquet how its trip went?"
+        },
+        {
+          "id": "most-likely-to-13",
+          "text": "Who would give an otherwise ordinary umbrella an official retirement when it finally gets replaced, including a tiny thank-you card for staying dry?"
+        },
+        {
+          "id": "most-likely-to-8",
+          "text": "Who would repurpose a spare shoelace as a finish line for the wind-up snail round at a kitchen table?"
+        },
+        {
+          "id": "most-likely-to-21",
+          "text": "Who would make an easy-to-read aquarium sign for the fish that's hard to distinguish from a leaf?"
+        },
+        {
+          "id": "most-likely-to-32",
+          "text": "Who would practice the tricky part of tossing a paper airplane before giving somebody else's design a fair chance?"
+        },
+        {
+          "id": "most-likely-to-35",
+          "text": "Who would carry the brightest fallen flower petal for one city block so they can show the friend who missed seeing it?"
+        },
+        {
+          "id": "most-likely-to-g-edition-3",
+          "text": "Who would repair a cardboard dragon just enough that its neck folds out of the way of the school auditorium's exit sign?"
+        },
+        {
+          "id": "most-likely-to-11",
+          "text": "Who would be first to reach for a second chalk color and draw a small front door onto the sidewalk mountain somebody else made?"
+        },
+        {
+          "id": "most-likely-to-g-edition-2",
+          "text": "Who would switch off their phone before a street musician finishes so they can hear the last chord fade out?"
         }
       ]
     },
@@ -17741,12 +17857,11 @@
       "replace": [
         {
           "id": "would-you-rather-pg-13-everyday-45",
-          "text": "Get the lead with a rival as your understudy",
+          "text": "Keep the line “You're the one I want to wake up next to” in a comedy's wedding rehearsal for adults, even though the actor says it straight to the wrong partner",
           "parts": [
-            "Be the understudy who has to teach the lead every line"
+            "Use the take where they address the right partner but get so flustered that all they say is “Good morning,” saving the sincerity and losing the confident line"
           ],
-          "group": "Everyday",
-          "sourceId": "cv-1-c-045-1-v2"
+          "group": "Everyday"
         },
         {
           "id": "would-you-rather-pg-13-imaginary-28",
@@ -18018,6 +18133,446 @@
           "text": "Have an enchanted sculpture at an adults' beach date call “want my towel or my number?” whenever it hands out the one reliably dry towel",
           "parts": [
             "Choose the silent sculptures that hand out just slightly damp towels in pairs, leaving you to work up to your own invitation"
+          ],
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-pg-13-everyday-5",
+          "text": "After a dinner date answers your “want something hot?” with “depends who's asking,” stick with the savory dish you meant and discover what they actually order",
+          "parts": [
+            "Spend the final order on an over-the-top dessert for two so you can say “me, obviously” and make their joke the last word"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-pg-13-everyday-10",
+          "text": "Reveal that your enthusiasm for slow songs at karaoke was one great big hint to an adult crush, giving them the chance to choose your only duet",
+          "parts": [
+            "Ask for a favorite song up front with the hint still disguised, keeping the right to suggest a duet you both already know"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-pg-13-everyday-17",
+          "text": "Admit to your crush that the first look at their new hairstyle made you lose your place in a very good story, even if you have to abandon the ending",
+          "parts": [
+            "Pick up the story cleanly and save that unusually honest flirt for sometime you aren't halfway through a crowd-pleaser"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-pg-13-everyday-2",
+          "text": "When a very flirtatious competitor at a board-game cafe calls a current tie “unresolved tension,” accept the rematch to see what they do with that line and skip the prize raffle",
+          "parts": [
+            "Go claim your spot in the raffle on time, leaving the other adult with a tied score and a chance to work out whether you got the joke"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-pg-13-everyday-21",
+          "text": "Win a quirky adult poetry slams' last speaking slot by performing the original shopping-list poem whose “firm and ripe” lines made the rehearsal crowd squirm with laughter",
+          "parts": [
+            "Use the final slot to read the earnest love poem that safely earned an early spot, trading away the weirdly suggestive joke for the chance to move the room"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-pg-13-everyday-23",
+          "text": "For an adult meet-cute scene, spend the single prop on the real climbing harness behind the hilariously flirty phrase “I can take you higher”",
+          "parts": [
+            "Spend the budget on little framed mountains, leaving the line hard to interpret until the audience hears the surprised adult answer"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-pg-13-everyday-3",
+          "text": "After your adult date says “I can't wait to get you out of those wet clothes,” take the enormous dry bathrobe they’re holding and agree to stay in for dessert",
+          "parts": [
+            "Stay in your drying jacket and take them to the ice cream shop before it closes, thanking them for the least subtle offer of a bathrobe you've ever heard"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-pg-13-everyday-32",
+          "text": "Go first at a comedy karaoke night for adults and use your one introduction to call the host “the person I'd make out with if they could hold a note”",
+          "parts": [
+            "Go last and use only your singing to make the case that they'd want a second date, without being able to dedicate the song aloud"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-pg-13-everyday-4",
+          "text": "In an adult rom-com, put the private “care to join me in the tub?” line at the end of the scene, before the lead discovers their date has an inflatable kiddie pool set up full of clean apples",
+          "parts": [
+            "Open on the pool and let the adult date explain the apple-bobbing first, making the tub invitation a wink the audience is already in on"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-pg-13-everyday-31",
+          "text": "Keep the printed “Are you seeing anybody, or is that a trick of the lighting?” as the opener in a comedy about two grown-up stage electricians, and sacrifice half their very good blackout gag",
+          "parts": [
+            "Keep the full blackout gag by cutting the overture and make the electricians wait another scene to show their interest"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-pg-13-everyday-20",
+          "text": "Use your last chance at an adult singles Q&A to answer “what are you into?” with your honest hobby plus “and I wouldn't mind getting into a date with you”",
+          "parts": [
+            "Use it to ask them about their hobby first, giving up the last obvious opening for flirting in this round"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-pg-13-everyday-24",
+          "text": "Use the only blank line in an adult farce to have a clumsy flirt say “wanna see my bedroom eyes?” just as they put on fogged glasses to read the menu",
+          "parts": [
+            "Use the line to reassure the other character about their nerves and let the fogged lenses be the scene's only gag"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-pg-13-everyday-14",
+          "text": "Let a bakery's poster with an adult date couple and the slogan “I'd give you the last bite in bed” win the neighborhood mock ad contest with one final panel vote",
+          "parts": [
+            "Vote for the flatter breakfast ad that quietly gives away far better pastries afterward, leaving the bedroom line off the winning poster"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-pg-13-everyday-6",
+          "text": "At a late adult cooking show rehearsal, use the camera's last live take on a cook answering “Are you free after dinner?” with “Only after I slip out of this apron”",
+          "parts": [
+            "Use it on the complicated dessert reveal, dropping the date invitation so the guests can see why the apron stays on"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-pg-13-everyday-15",
+          "text": "In a flat-pack furniture comedy for adults, give the pair one last instruction from the manual that says “two adults screw together” over a picture of two people assembling a shelf",
+          "parts": [
+            "Give them a clearer diagram that would let them finish the bookshelf before closing time, using the last page of the prop on the actual furniture"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-pg-13-everyday-7",
+          "text": "At an adult date's trivia night, claim the bonus for explaining that the “things that go bump in the night” round was about spooky noises, even if the host calls your answer the night's best accidental come-on",
+          "parts": [
+            "Hand the explanation to the friend who will deliver it soberly, giving them the bonus point and keeping the oddly suggestive reading an in-joke"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-pg-13-everyday-25",
+          "text": "In an adult rom-com, let the two leads' elevator stop on the wrong floor right after “whatever happens in this elevator stays in this elevator,” losing their perfectly timed kiss",
+          "parts": [
+            "Let it reach the right floor and keep the perfectly timed kiss, giving up a reveal where the reclusive janitor asks if they had been talking about his missing mop"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-pg-13-everyday-8",
+          "text": "Read the line “I like a little leg on a first date” as an abruptly flirty reaction to the roast chicken at an adult comedy audition, giving up your chance to show your real acting range",
+          "parts": [
+            "Use the audition on the practiced serious scene you polished all week, letting someone else play the flirt who gets caught addressing a chicken"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-pg-13-everyday-18",
+          "text": "During adult speed dating, pick the table with three minutes to reply to “give me one reason I shouldn't kiss you” advertised as make-believe dialogue, without time to exchange ordinary introductions",
+          "parts": [
+            "Pick the quieter table for longer introductions but give up the pair's chance to riff on the most outrageous fake date question"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-pg-13-everyday-26",
+          "text": "Keep the only available art class seat where your adult date can watch your rushed drawing of them holding a shipping label that says “handle with care if you fancy me”",
+          "parts": [
+            "Trade the seat for an unobstructed view of the model, making a better drawing while passing on the chance to tease the person beside you with the label"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-pg-13-everyday-28",
+          "text": "Be the actor who gets one big laugh in an adult swimwear farce by asking “want to see what's underneath?” and then revealing three identical souvenir shirts worn in layers",
+          "parts": [
+            "Be the actor who gets to surprise the fictional date with one extremely glamorous swimsuit cover-up, trading the cheeky line for the slow curtain reveal"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-pg-13-everyday-29",
+          "text": "At a flirt-themed photo exhibition for adults, keep the blurry portrait your date plans to name “You're the Reason I Forgot My Focus” as the one print you take home",
+          "parts": [
+            "Order the sharply focused one with the generic exhibit label, leaving the bold title that made you blush behind at the gallery"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-pg-13-everyday-19",
+          "text": "At an adult game convention, end your single demonstration turn by taking “can I interest you in a one-night stand?” as an invitation to try the designer's portable lamp stand",
+          "parts": [
+            "Walk away from the demo before handing over your raffle token and use the time to see whether the adult designer wants coffee, saving the lamp joke for another day"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-pg-13-everyday-11",
+          "text": "In an adult take on a live auction, enter the comedy bit where one person confesses “I only want you for your wood” and the auctioneer rolls out a truly lovely dresser",
+          "parts": [
+            "Pick the shorter act that opens on the antique and uses the moment for the auctioneer's sweet flirt with the bidder, without the embarrassing double take"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-pg-13-everyday-30",
+          "text": "At a fictional adults-only barbershop show, put a spare ticket into the raffle for a comedy shave where “I've got a soft spot for you” gets whispered to the cushion instead of the date",
+          "parts": [
+            "Use that ticket to see the saucier slow-song duet afterward, trading the one visible misunderstanding for a close seat by the singers"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-pg-13-everyday-33",
+          "text": "At an adult singles bowling night, take the last ball that lets you make your favorite spare and defend its ridiculous “Nice Balls” engraving to a date who has already spotted it",
+          "parts": [
+            "Use the unfamiliar rental for the final shot, leaving the engraved ball on display so your date can only guess which joke you paid to put on yours"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-pg-13-everyday-12",
+          "text": "At an adults-only first-date book swap, offer one extra book for “something we can read under the covers,” allowing the host to hear your line aloud before they hand you a flashlight",
+          "parts": [
+            "Use your extra book for the funniest actual paperback on the table and suggest a daylight read afterward, giving up the inside joke with the flashlight"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-pg-13-everyday-13",
+          "text": "When a fictional adult florist describes roses as “best enjoyed with someone in your bed,” let the gardeners reveal the flower bed in the one remaining close-up",
+          "parts": [
+            "Let the fictional couple hold the last close-up and answer with a very direct yes to a romantic date, giving up the florist’s perfectly innocent explanation"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-pg-13-everyday-36",
+          "text": "Say the name of the ‘Friends With Dinner Benefits’ special to get two courses at a discount on your first date",
+          "parts": [
+            "Order those two courses separately at full price so you don't have to ask for ‘Dinner Benefits’ in front of your date"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-pg-13-everyday-44",
+          "text": "Go to an open-mic night with your partner and tell the story of how they turned down your first date because they thought you were selling something, with their permission",
+          "parts": [
+            "Keep that story as your private joke and tell the safer story of your awful first apartment instead, giving up the bit you know gets the bigger laugh"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-pg-13-everyday-49",
+          "text": "Use your speed-date conversation card that reads ‘Let’s get physical’ and admit it's asking about gym routines, letting your match hear the double meaning first",
+          "parts": [
+            "Spend your one card swap on a prompt about a favorite hobby, giving up the only question that already makes both of you laugh"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-pg-13-imaginary-4",
+          "text": "Tell the enchanted cab to take you and your adult date “somewhere steamy,” trusting it to choose between a lantern-lit hot spring and the kitchen of a dumpling shop",
+          "parts": [
+            "Give the cab the address of the private soaking room you booked, skipping the surprise to get the quiet evening you planned"
+          ],
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-pg-13-imaginary-9",
+          "text": "At an enchanted photo booth, keep the close-up where the sparks between your adult date's fingers and yours are visible, with neither face in the photo",
+          "parts": [
+            "Keep the only shot showing both of your faces at that moment, with the sparks themselves completely out of frame"
+          ],
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-pg-13-everyday-34",
+          "text": "Play the last doubles rematch when your ex looks at you and asks, ‘Want to give it another go?’ playing it safe and taking the question as an offer of another game",
+          "parts": [
+            "Sit the rematch out to ask what your ex meant in private, giving up the last chance to play together that evening"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-pg-13-everyday-48",
+          "text": "Ask your date to take the last tour of the candy shop's ‘forbidden pleasures’ room with its very ordinary chocolate samples, and give up your reservation next door",
+          "parts": [
+            "Keep the dinner reservation and miss the goofy tasting that gave you both the wrong idea when you saw the adult tasting menu"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-pg-13-everyday-35",
+          "text": "After another adult at the bike co-op asks “Can I see you when neither of us is wearing a helmet?” leave the repair class early for coffee with them, with your bike only half fixed",
+          "parts": [
+            "Stay for the brake lesson and leave with a working bike, knowing their coffee break ends before the lesson does"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-pg-13-everyday-37",
+          "text": "Keep the awkward silence after one adult in a sitcom says “I was hoping we'd end up horizontal” and their date unfolds two deck chairs",
+          "parts": [
+            "Cut straight to the other adult explaining the chairs are for a nap after lunch, using the saved screen time to make both chairs collapse in perfect unison"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-pg-13-everyday-50",
+          "text": "Take your adult date's “Let's go make out while it's still light” as an invitation to leave the record fair early together, before the last dealer opens their bargain boxes",
+          "parts": [
+            "Stay to search for the album you've wanted for years, missing the date's only free half hour"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-pg-13-everyday-38",
+          "text": "Give the only display shelf in the transport museum to a letter an adult couple donated, opening “If you don’t kiss me when I get back, I’ll turn around and try that entrance again.”",
+          "parts": [
+            "Use the shelf for the working model of the ferry they met on, letting visitors run it themselves but leaving the letter in the archive"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-pg-13-everyday-39",
+          "text": "At a community radio fundraiser, nominate your adult partner for a song with “I'd still pull you into the coat closet if you asked,” and let the station choose the song",
+          "parts": [
+            "Put on the record you both danced to when you met through the anonymous request line, hearing the song you want but missing the on-air dedication"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-pg-13-everyday-40",
+          "text": "Use the only free embroidery machine at an adult singles sewing circle to stitch “Any time” onto the “Kiss me, I’m off duty” patch your crush gave you, and return it to them",
+          "parts": [
+            "Use the machine time to repair your favorite bag while the instructor is there, leaving the crush’s invitation unanswered tonight"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-pg-13-everyday-41",
+          "text": "In a play about two adults rehearsing a courtroom scene, use the take where “I'd like permission to approach” comes out as a sincere invitation to get close and the witness visibly blushes",
+          "parts": [
+            "Use the take where the lawyer never loses their composure and their objection lands exactly on the laugh, leaving the witness in their professional character"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-pg-13-everyday-46",
+          "text": "On an adult date at an open chess night, take “I'd like you to spend the night, but first I have to win this” seriously and offer to walk home with them after forfeiting the round",
+          "parts": [
+            "Finish the game you've nearly won and ask them about that line another day, knowing they're leaving the moment the clock runs out"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-pg-13-everyday-42",
+          "text": "In a fictional adult comedy, subtitle a barely audible “I want to make out with you” in giant letters so nobody can miss the shy character's first overture",
+          "parts": [
+            "Leave that sentence uncaptioned and use the final subtitle for the reply the other character mumbles into their scarf, trusting the audience to put the courtship together"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-pg-13-everyday-43",
+          "text": "For a romance paperback about two adults, pick the cover with “Go on, ask me to stay the night” across the whole jacket and give up the beautiful hand-drawn street map",
+          "parts": [
+            "Put the street map on the cover so the neighborhood becomes the main draw, with the overnight offer hidden on the tiny inside flap"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-pg-13-everyday-47",
+          "text": "While saying goodnight after a fictional adult wedding, put your one spare minute into asking “Can I kiss you while we're still dressed this well?” and let your ride head out without you",
+          "parts": [
+            "Catch your ride and wave from the window, keeping your dry trip home but losing the chance to ask before you go back to different towns"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-pg-13-imaginary-2",
+          "text": "In a grown-up romance, let the portrait's living subject step out for their “If I get off this wall, would you go out with me?” invitation, leaving the canvas blank forever",
+          "parts": [
+            "Let them invite the other adult to stay and talk until dawn from inside the portrait, keeping the exquisite painting and giving up a night out in town together"
+          ],
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-pg-13-imaginary-3",
+          "text": "At a summer fair for adults, when your giant date says “Do you want to kiss me, or can I put this ladder away?” take the shrinking charm they offer and spend the last round on the tandem bike course together",
+          "parts": [
+            "Leave the charm unused and make the final round of the tug-of-war with your giant date still at full strength, giving up your one chance to ride together"
+          ],
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-pg-13-imaginary-5",
+          "text": "In a fictional adult séance show, have the ghost interrupt with “They've been practicing how to ask you for a kiss,” so the living lead gets their romantic opening but loses the last clue to the mystery",
+          "parts": [
+            "Have the ghost reveal the last clue instead and let the adult lead decide whether to ask on their own after the curtain falls"
+          ],
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-pg-13-imaginary-6",
+          "text": "Give the adult rainmaker in your fantasy romance one storm to reply “How wet do you want me?” to their date's request for rain, even though the weather magic only makes a mist",
+          "parts": [
+            "Give the rainmaker a downpour that can fill an empty lake, which arrives so loudly neither adult can hear the other's answer to the request"
+          ],
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-pg-13-imaginary-7",
+          "text": "At an adult time-travel fair, send “I’d like to go home with you tonight” back to the moment your crush asked for your address, using up the one jump that could get you to the sold-out print stall before it opened",
+          "parts": [
+            "Use the jump to buy the limited print before it sells out, leaving your crush with the plain street address you originally gave them"
+          ],
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-pg-13-imaginary-8",
+          "text": "At a reunion for grown-up broom racers, take the pilot who says “I’ve had a crush on you since you sent my broom through the wrong hoop” for the one tandem race, even though neither of you has practiced the course",
+          "parts": [
+            "Take the pilot you’ve actually practiced with and go for the team record, giving up the only chance to fly beside the admirer before they leave town"
+          ],
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-pg-13-imaginary-11",
+          "text": "In a fairy story for adults, have the newspaper print the typesetter’s “I want a second date with you” as the advice column’s first line, where their crush will see it, but lose the useful answer below it",
+          "parts": [
+            "Let the advice column run in full and let the typesetter make the invitation privately after the paper goes to print, when their crush may already have left"
+          ],
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-pg-13-imaginary-12",
+          "text": "In a fairy tale about two adult goblins, have the skilled cook take “I want to be your midnight snack” as a compliment, serving the rival goblin their last prizewinning biscuit right away",
+          "parts": [
+            "Have them fetch the enchanted recipe book that makes twice as many biscuits but takes all night, leaving the adult rival to decide whether the invitation is worth waiting for"
+          ],
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-pg-13-imaginary-13",
+          "text": "Send “Ask me to stay for breakfast and I might say yes to staying the night” to your adult date by enchanted pigeon, using up the only invitation that would reserve you a dinner table",
+          "parts": [
+            "Use the invitation to secure the dinner table and say what you mean in person if the evening gets there, giving up the chance to send the message before you meet"
           ],
           "group": "Imaginary"
         }
