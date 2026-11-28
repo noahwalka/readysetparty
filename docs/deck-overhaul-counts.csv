@@ -1,6 +1,6 @@
 number,game,slug,tier,base_pack_entries_before,base_pack_entries_after,starting_playable,same_premise_rewrites,replacements,additions,removals,final_playable,original_slots_remaining,target,shortfall,source_ids_before,source_ids_after,starting_truth,final_truth,starting_dare,final_dare,starting_everyday,final_everyday,starting_imaginary,final_imaginary,starting_warmup,final_warmup,starting_tricky,final_tricky,all_group_counts_before,all_group_counts_after
 1,Would You Rather,would-you-rather,G,40,40,77,0,77,0,0,77,0,100,23,77,77,,,,,50,50,27,27,,,,,"{""Everyday"":50,""Imaginary"":27}","{""Everyday"":50,""Imaginary"":27}"
-1,Would You Rather,would-you-rather,PG,40,40,70,0,5,0,0,70,65,100,30,70,70,,,,,42,42,28,28,,,,,"{""Everyday"":42,""Imaginary"":28}","{""Everyday"":42,""Imaginary"":28}"
+1,Would You Rather,would-you-rather,PG,40,40,70,0,70,0,0,70,0,100,30,70,70,,,,,42,42,28,28,,,,,"{""Everyday"":42,""Imaginary"":28}","{""Everyday"":42,""Imaginary"":28}"
 1,Would You Rather,would-you-rather,PG-13,40,40,90,0,5,0,0,90,85,100,10,90,90,,,,,46,46,44,44,,,,,"{""Everyday"":46,""Imaginary"":44}","{""Everyday"":46,""Imaginary"":44}"
 1,Would You Rather,would-you-rather,R,40,40,90,0,5,0,0,90,85,100,10,90,90,,,,,49,49,41,41,,,,,"{""Everyday"":49,""Imaginary"":41}","{""Everyday"":49,""Imaginary"":41}"
 2,Never Have I Ever,never-have-i-ever,G,40,40,89,0,0,0,0,89,89,100,11,89,89,,,,,,,,,,,,,"{""unpartitioned"":89}","{""unpartitioned"":89}"
@@ -161,7 +161,7 @@ number,game,slug,tier,base_pack_entries_before,base_pack_entries_after,starting_
 46,Telephone Charades,telephone-charades,R,20,20,38,0,0,0,0,38,38,100,62,38,38,,,,,,,,,,,,,"{""unpartitioned"":38}","{""unpartitioned"":38}"
 47,Bad Answers Only,bad-answers-only,G,40,40,89,0,89,0,0,89,0,100,11,89,89,,,,,,,,,,,,,"{""unpartitioned"":89}","{""unpartitioned"":89}"
 47,Bad Answers Only,bad-answers-only,PG,40,40,26,0,26,0,0,26,0,100,74,26,26,,,,,,,,,,,,,"{""unpartitioned"":26}","{""unpartitioned"":26}"
-47,Bad Answers Only,bad-answers-only,PG-13,40,40,89,0,32,0,0,89,57,100,11,89,89,,,,,,,,,,,,,"{""unpartitioned"":89}","{""unpartitioned"":89}"
+47,Bad Answers Only,bad-answers-only,PG-13,40,40,89,0,89,0,0,89,0,100,11,89,89,,,,,,,,,,,,,"{""unpartitioned"":89}","{""unpartitioned"":89}"
 47,Bad Answers Only,bad-answers-only,R,40,40,89,0,5,0,0,89,84,100,11,89,89,,,,,,,,,,,,,"{""unpartitioned"":89}","{""unpartitioned"":89}"
 48,Finish the Sentence,finish-the-sentence,G,20,20,99,0,0,0,0,99,99,100,1,99,99,,,,,,,,,,,,,"{""unpartitioned"":99}","{""unpartitioned"":99}"
 48,Finish the Sentence,finish-the-sentence,PG,20,20,56,0,0,0,0,56,56,100,44,56,56,,,,,,,,,,,,,"{""unpartitioned"":56}","{""unpartitioned"":56}"

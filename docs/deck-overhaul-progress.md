@@ -12,7 +12,7 @@ npx tsx scripts/deck-overhaul-progress.ts
 npm run validate
 ```
 
-Continue with the remaining 57 Bad Answers Only PG-13 slots and both Would You Rather PG groups. Bad Answers Only R is also commissioned. Use live catalog projections when checking overlapping and previously shared prompt sources. Use the exact slot IDs in the authoritative ledger. Read each game’s skill guide and related source and destination games. Save separate writer, quality and audience packets in the ignored editorial workspace. Run the batch checker, record the integrated versions, then update the count summary. [Content-writing skill](../.agents/skills/party-game-content/SKILL.md)
+Next finish editorial reviews and top-ups for the 84 remaining Bad Answers Only R slots and the 85 remaining Would You Rather PG-13 slots, then commission the Would You Rather R slots. Use the live catalog projection for overlap and shared-source comparisons and take the exact remaining IDs from the slot ledger. Read each game’s skill guide and inspect its source and destination decks. Keep the separate writer, gameplay, and audience review packets in the private editorial workspace. Run the batch checker before integration and update the ledger and count table after validation. [Content-writing skill](../.agents/skills/party-game-content/SKILL.md)
 
 A playable mapping is one card in one game and audience. A source ID is the explicit `sourceId` or the card's stable ID when it has no explicit shared source. The baseline has 13,247 distinct active source IDs and 16,071 normalized complete card structures. The catalog snapshots count the same shared source separately in each game where it is played.
 
@@ -71,11 +71,14 @@ A playable mapping is one card in one game and audience. A source ID is the expl
 | Initial Bad Answers Only PG-13 review | 28 | 26 | 0 | 16 |
 | Two remaining slots in the first Bad Answers Only PG-13 commission | 2 | 2 | 2 | 1 |
 | Final 22 pending Would You Rather G slots | 22 | 22 | 13 | 3 |
-| **Total** | **2,798** | **2,794** | **386** | **1,088** |
+| Middle 28 Bad Answers Only PG-13 slots | 28 | 28 | 6 | 10 |
+| Final Bad Answers Only PG-13 and first 33 Would You Rather PG slots | 62 | 62 | 22 | 40 |
+| Final 32 Would You Rather PG slots | 32 | 32 | 1 | 60 |
+| **Total** | **2,920** | **2,916** | **415** | **1,198** |
 
-The branch has 65 completely replaced decks. All 20 authored original banks are complete. Count to 20 remains procedural. All four tiers of Think Alike, No “Um” Allowed, Don’t Say Yes or No, and Draw and Guess are complete. Majority Wins PG, Bad Answers Only PG, and Hot Seat PG are also complete. All four Excuse Me decks are complete. All four One-Word Clues and Forbidden Letter decks are complete. All four Name Five decks are complete. All four Categories decks are complete. All four Word Bomb decks and Would You Rather G are complete. Bad Answers Only is complete in G and PG, with 32 approved PG-13 replacements including four from earlier batches.
+The branch has 67 completely replaced decks. All 20 authored original banks are complete. Count to 20 remains procedural. All four tiers of Think Alike, No “Um” Allowed, Don’t Say Yes or No, and Draw and Guess are complete. Majority Wins PG, Bad Answers Only PG, and Hot Seat PG are also complete. All four Excuse Me decks are complete. All four One-Word Clues and Forbidden Letter decks are complete. All four Name Five decks are complete. All four Categories decks are complete. All four Word Bomb decks and Would You Rather G are complete. Bad Answers Only is complete in G, PG, and PG-13. Both Would You Rather G and PG are complete.
 
-No playable slots were added or removed. The 2,794 replacements use their original slot IDs and introduce new premises. The total remains 17,709 entries, including 14,915 original slots still to rewrite. There are 6,824 unfilled slots against the existing editorial targets. The complete bank now contains 14,243 distinct active source IDs and 16,768 normalized structures. Source counts increase where newly written destination cards replace a shared source premise.
+No playable slots were added or removed. The 2,916 replacements use their original slot IDs and introduce new premises. The total remains 17,709 entries, including 14,793 original slots still to rewrite. There are 6,824 unfilled slots against the existing editorial targets. The complete bank now contains 14,243 distinct active source IDs and 16,768 normalized structures. Source counts increase where newly written destination cards replace a shared source premise.
 
 ## Editorial decisions
 
@@ -95,8 +98,8 @@ The existing feature branch tracks the remote branch of the same name. The cloud
 
 ## Verification
 
-- The repository's batch checker passed for the calibration and each of the 35 production batches.
-- The catalog validator and inventory generation reported zero issues for the current batch. Reconciliation and the slot-ledger verifier found exactly 2,611 approved changes in the assembled runtime catalog. Game and tier counts, all partitions, and every slot ID reconcile to the baseline.
+- The repository's batch checker passed for the calibration and each of the 46 production batches.
+- The catalog validator and inventory generation reported zero issues for the current batch. Reconciliation and the slot-ledger verifier found exactly 2,916 approved changes in the assembled runtime catalog. Game and tier counts, all partitions, and every slot ID reconcile to the baseline.
 - The production Webpack build, route type generation, TypeScript check, lint and all 46 unit tests passed. The public-asset audit scanned 531 browser assets and prerendered responses for fingerprints from all 4,304 After Dark cards.
 - A direct HTTP check against the production build compared all 257 anonymous deck responses to their runtime sources, including all 17,709 cards. It checked game and tier metadata, supported card fields, IDs, within-game duplicate signatures, cache headers and four invalid requests.
 - All 184 Playwright tests passed in Chromium against the production server. Coverage included anonymous rating selection and delivery, direct entry to all 80 games, advancing and replaying sessions, and responsive layouts.
@@ -112,3 +115,4 @@ The existing feature branch tracks the remote branch of the same name. The cloud
 - At the 2,475-slot checkpoint, catalog and inventory, lint, type checking, production build, public-asset audit, 46 unit tests and 26 targeted Chromium tests passed. All 257 anonymous API decks matched the runtime catalog. A separate Chromium exercise drew and reshuffled all 50 Word Bomb PG-13 prompts and verified eight passes on one hidden deadline. The 50 stable IDs now display prompts independent of Categories PG-13.
 - At the 2,689-slot checkpoint, catalog and inventory, lint, type checking, production build, public-asset audit, all 46 unit tests and all 184 Playwright tests passed. All 257 anonymous deck responses matched the runtime catalog. In a separate production browser run, all 301 cards across the affected Categories R, Word Bomb R, Bad Answers Only G and Would You Rather G decks played once before explicit reshuffle. It checked both choices on every ballot and passed the phone eight times on one Word Bomb fuse.
 - At the 2,794-slot checkpoint, catalog and inventory, lint, type checking, production build, public-asset audit, 46 unit tests and 46 targeted Chromium tests passed. All 257 anonymous API decks matched the runtime catalog. A separate Chromium check matched all 228 draws across Word Bomb R, Bad Answers Only PG-13 and Would You Rather G, checked both choices on every ballot and verified explicit reshuffle. All 252 Word Bomb slots now serve original prompts, with no verbatim reuse from their corresponding Categories decks.
+- At the 2,916-slot checkpoint, catalog validation and inventory, lint, type checking, the production build, the public-asset audit, 46 unit tests and 38 targeted Chromium tests passed. All 257 anonymous API responses matched the runtime catalog. A separate browser exercise played the 89 Bad Answers Only PG-13 cards and all 70 Would You Rather PG cards once before explicit reshuffle. It awarded a judge's point and checked both choices on all 70 ballots.
