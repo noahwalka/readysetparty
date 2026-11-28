@@ -7,6 +7,7 @@ import {
   Users,
   MonitorSmartphone,
   ChevronRight,
+  MoonStar,
 } from "lucide-react";
 import { categories, categorySlug, featured, games } from "@/lib/registry";
 import GameCard from "@/components/game-card";
@@ -86,6 +87,31 @@ export default function Home() {
             </Link>
           ))}
         </div>
+      </section>
+      <section className="after-promo" aria-labelledby="after-promo-title">
+        <div className="after-promo-copy">
+          <span className="after-kicker">
+            <MoonStar size={15} />
+            OPTIONAL 18+ DECKS
+          </span>
+          <h2 id="after-promo-title">
+            After Dark<span>.</span>
+          </h2>
+          <p>
+            For grown-up game nights: candid questions, sharper jokes, and a
+            little more to talk about.
+          </p>
+          <Link href="/after-dark" className="secondary">
+            Explore After Dark <ArrowRight size={16} />
+          </Link>
+        </div>
+        <Image
+          src="/art/after-dark.webp"
+          width={780}
+          height={520}
+          sizes="(max-width:600px) 35vw, 400px"
+          alt=""
+        />
       </section>
       <Recent />
     </div>

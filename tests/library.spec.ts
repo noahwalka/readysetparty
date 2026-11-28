@@ -143,6 +143,9 @@ test("saved favorites and recent games survive refresh, and a confirmed reset cl
     .getByRole("button", { name: "Save Most Likely To to favorites" })
     .click();
   await page.getByRole("button", { name: "Start game" }).click();
+  await expect(
+    page.getByRole("region", { name: "Game in progress" }),
+  ).toBeVisible();
   await page.goto("/");
   await expect(
     page.getByRole("heading", { name: "Recently played" }),

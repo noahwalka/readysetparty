@@ -3,7 +3,8 @@
 import { useState } from "react";
 import type { Game } from "@/lib/types";
 import { PlayerSetup, useDeck } from "@/components/game-tools";
-import { banks } from "./content";
+import type { WordCard } from "./content";
+import { useRoundCards } from "@/components/round-content";
 import {
   CategoryRound,
   CountToTwenty,
@@ -20,7 +21,7 @@ import {
 } from "./WordChallenges";
 
 function DeckRound({ game, names }: { game: Game; names: string[] }) {
-  const deck = useDeck(banks[game.slug]);
+  const deck = useDeck(useRoundCards<WordCard>());
   const card = deck.card;
   if (!card)
     return (

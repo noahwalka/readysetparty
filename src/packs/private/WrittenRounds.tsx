@@ -7,8 +7,12 @@ import { mixAnswers, validAnswers } from "./mechanics";
 export function LieRound({
   teller,
   next,
+  cue,
+  skipCue,
 }: {
   teller: string;
+  cue: string;
+  skipCue?: () => void;
   next: () => void;
 }) {
   const [answers, setAnswers] = useState(["", "", ""]);
@@ -22,6 +26,10 @@ export function LieRound({
         disabled={!validAnswers(answers) || lie === null}
       >
         <h2>Write two truths and one lie</h2>
+        <p><strong>Optional writing cue:</strong> {cue}</p>
+        {skipCue
+          ? <button type="button" onClick={skipCue}>Try another cue</button>
+          : <p>Final cue in this deck. You can also use your own topic.</p>}
         <Fields
           labels={["Statement 1", "Statement 2", "Statement 3"]}
           answers={answers}

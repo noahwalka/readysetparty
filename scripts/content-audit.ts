@@ -9,7 +9,7 @@ import { banks as quiz } from "../src/packs/quiz/content";
 import { banks as social } from "../src/packs/social/content";
 import { banks as words } from "../src/packs/words/content";
 
-const packBanks: Record<string, Record<string, Entry[]>> = {
+export const packBanks: Record<string, Record<string, Entry[]>> = {
   acting,
   people,
   private: privateBanks,

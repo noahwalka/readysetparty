@@ -12,21 +12,32 @@ import {
 } from "lucide-react";
 import { categories, categorySlug, filterGames, games } from "@/lib/registry";
 import type { Category } from "@/lib/types";
-import { usePrefs, preferPlayers, resetPrefs } from "@/lib/local";
+import {
+  usePrefs,
+  preferPlayers,
+  resetPrefs,
+  usePreferenceError,
+  retryPreferences,
+} from "@/lib/local";
+import { useAccount } from "@/lib/account";
 import GameCard from "./game-card";
 import Surprise from "./surprise";
 export default function Library({
   initialCategory = "",
   onlySaved = false,
+  afterDark = false,
 }: {
   initialCategory?: Category | "";
   onlySaved?: boolean;
+  afterDark?: boolean;
 }) {
   const [query, setQuery] = useState(""),
     [cat, setCat] = useState<string>(initialCategory),
     [savedOnly, setSavedOnly] = useState(onlySaved),
     [confirmation, confirm] = useState(false);
   const prefs = usePrefs();
+  const { account } = useAccount();
+  const preferenceError = usePreferenceError();
   const router = useRouter();
   const hasFilters = Boolean(
     query ||
@@ -43,9 +54,12 @@ export default function Library({
       setCat(category);
     }
   }
-  const filtered = filterGames(games, query, cat, prefs.players).filter(
-    (g) => !savedOnly || prefs.favorites.includes(g.slug),
-  );
+  const filtered = filterGames(
+    afterDark ? games.filter((g) => g.availableRatings.includes("R")) : games,
+    query,
+    cat,
+    prefs.players,
+  ).filter((g) => !savedOnly || prefs.favorites.includes(g.slug));
   function clear() {
     setQuery("");
     setCat(initialCategory);
@@ -55,21 +69,35 @@ export default function Library({
   return (
     <div className="wrap library-page">
       <div className="crumb">
-        <Link href="/">Home</Link> / {onlySaved ? "Favorites" : "Game library"}
+        <Link href="/">Home</Link> /{" "}
+        {onlySaved ? "Favorites" : afterDark ? "After Dark" : "Game library"}
       </div>
       <div className="library-title">
         <div>
           <div className="overline">
-            <span /> {onlySaved ? "YOUR COLLECTION" : "80 IN-PERSON GAMES"}
+            <span />{" "}
+            {onlySaved
+              ? "YOUR COLLECTION"
+              : afterDark
+                ? "ADULT GAME DECKS · 18+"
+                : "80 IN-PERSON GAMES"}
           </div>
           <h1>
-            {onlySaved ? "Favorites" : initialCategory || "Game library"}
+            {onlySaved
+              ? "Favorites"
+              : afterDark
+                ? "After Dark"
+                : initialCategory || "Game library"}
             <span className="heading-dot">.</span>
           </h1>
           <p>
             {onlySaved
-              ? "Games you’ve saved on this device."
-              : "Find a game that fits your group."}
+              ? account
+                ? "Games saved to your account."
+                : "Games you’ve saved on this device."
+              : afterDark
+                ? "Pick a game and choose R for its After Dark deck. Free for email-confirmed accounts with an 18+ self-confirmation."
+                : "Find a game that fits your group."}
           </p>
         </div>
         <Surprise slugs={filtered.map((g) => g.slug)} />
@@ -161,11 +189,18 @@ export default function Library({
         </div>
       )}
       <div className="device-settings">
-        <h2>Device preferences</h2>
+        <h2>{account ? "Account preferences" : "Device preferences"}</h2>
         <p>
-          Favorites, recently played games, and your group size are saved on
-          this device.
+          {account
+            ? "Favorites, group size, and public rating are saved to your account. Recently played games stay in this session."
+            : "Favorites, recently played games, group size, and public rating are saved on this device."}
         </p>
+        {preferenceError && (
+          <div role="alert">
+            <p>{preferenceError}</p>
+            <button onClick={retryPreferences}>Retry sync</button>
+          </div>
+        )}
         {confirmation ? (
           <div className="actions">
             <button

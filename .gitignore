@@ -6,3 +6,7 @@ test-results/
 playwright-report/
 .env*
 !.env.example
+
+# Owner-only After Dark editorial material and encryption key
+private-decks/
+.party-secrets/

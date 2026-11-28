@@ -152,9 +152,13 @@ test("Forbidden Letter provides the forbidden character and accepts a manual sli
 }) => {
   await begin(page, "forbidden-letter");
   const topic = await page.locator(".prompt").innerText();
-  const card = banks["forbidden-letter"].find((c) => c.text === topic)!;
+  const response = await page.request.get("/api/decks/forbidden-letter?rating=G");
+  expect(response.ok()).toBe(true);
+  const { cards } = await response.json() as { cards: { text: string; extra: string; rating: string }[] };
+  const card = cards.find(c => c.text === topic && c.rating === "G");
+  expect(card).toBeDefined();
   await expect(
-    page.getByText("Forbidden letter · " + card.extra, { exact: true }),
+    page.getByText("Forbidden letter · " + card!.extra, { exact: true }),
   ).toBeVisible();
   await button(page, "Mark a slip").click();
   await expect(page.getByText("Slip marked.")).toBeVisible();

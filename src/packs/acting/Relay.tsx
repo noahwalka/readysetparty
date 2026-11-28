@@ -3,11 +3,12 @@
 import { useState } from "react";
 import { PlayerSetup, useConceal, useDeck } from "@/components/game-tools";
 import type { Game } from "@/lib/types";
-import { banks } from "./content";
+import type { ActingCard } from "./content";
+import { useRoundCards } from "@/components/round-content";
 import { Concealed, EndOfDeck } from "./Controls";
 
 export default function Relay({ game }: { game: Game }) {
-  const deck = useDeck(banks[game.slug]);
+  const deck = useDeck(useRoundCards<ActingCard>());
   const [names, setNames] = useState<string[]>([]);
   const [starter, setStarter] = useState(0);
   const [position, setPosition] = useState(0);
@@ -21,6 +22,11 @@ export default function Relay({ game }: { game: Game }) {
   );
   const nameAt = (offset: number) => names[(starter + offset) % names.length];
   const acted = game.slug === "telephone-charades";
+  function skipPrompt() {
+    setPhase("pass");
+    setPosition(0);
+    deck.next();
+  }
   function nextRound() {
     setPhase("pass");
     setPosition(0);
@@ -62,14 +68,7 @@ export default function Relay({ game }: { game: Game }) {
             <button className="primary" onClick={() => setPhase("chain")}>
               Hide and pass
             </button>
-            <button
-              onClick={() => {
-                setPhase("pass");
-                deck.next();
-              }}
-            >
-              Skip prompt
-            </button>
+            <button onClick={skipPrompt}>Skip prompt</button>
           </div>
         </>
       )}
@@ -107,6 +106,9 @@ export default function Relay({ game }: { game: Game }) {
             Reveal original
           </button>
         </>
+      )}
+      {(phase === "chain" || phase === "guess") && (
+        <button onClick={skipPrompt}>Skip prompt</button>
       )}
       {phase === "compare" && (
         <>

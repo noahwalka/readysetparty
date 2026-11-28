@@ -1,6 +1,39 @@
 # Build progress
 
-The checkout began with a two-line README. The shared-device workflow uses the Next.js App Router, TypeScript, Tailwind, local assets, and six independently loaded game packs. The exact brief lives in product-spec.md.
+## Ratings and accounts release
+
+All 80 game routes retain their original mechanics. Fifty-nine games offer the four ratings, and the other 21 keep their original public play. All 1,808 original entries are present. All 236 rated game/tier combinations meet the target, including 100 truths and 100 dares per rating. [Game-by-game decisions and counts](ratings-inventory.md) · [Implementation plan](ratings-plan.md) · [Current requirements](product-spec.md#revision-content-ratings-and-optional-accounts)
+
+| Playable cards | G | PG | PG-13 | R | Total |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Rated games | 6,333 | 6,005 | 6,000 | 6,000 | 24,338 |
+| Unrated games | | | | | 480 |
+| Full catalog | | | | | 24,818 |
+
+There are 16,140 distinct source IDs across the full catalog. A preference pair can also form a ballot, and a fictional predicament can supply a story twist and an improv scene. The inventory tracks those adaptations by source ID. Each game gets distinct audience decks. Cards retire as they are drawn or skipped until the group explicitly starts another run.
+
+The pre-game picker remembers the most recent public selection. Guests can return to public play directly from the After Dark lock. Signed-in players can store favorites, group size and a public rating across devices. The account flow supports email/password, optional Google, confirmation, recovery, sign-out and deletion. Verified email and an explicit 18+ declaration unlock the protected content. The server resolves identity and active session on every R request before opening the per-game encrypted record. Responses are private and non-cacheable. Sign-out revokes the current session and clears the active protected round across tabs. [Secure account and database setup](auth-setup.md) · [Archive deployment and private editorial backup](protected-content.md)
+
+### Verification for this release
+
+| Check | Result |
+| --- | --- |
+| Content validation | All 80 games checked, including decrypted R content, source preservation, duplicates, quotas, structured fields and Truth/Dare partitions. Zero issues. |
+| TypeScript, ESLint and Next production build | Passed. All 80 game pages, eight category pages and the After Dark directory built. |
+| Node tests | 40 passed, including the account migrations on PostgreSQL via PGlite, concurrent preference changes, encrypted archive integrity and card validation. |
+| Chromium gameplay and UI | 173 passed against the final production build. Covers direct entry, start and replay for all 80 games, public tier selection, nonrepeating draws, private handoffs, account screens, and layouts at 360, 390, 768 and 1280 pixels. |
+| Account and access integration | 26 passed against production Next.js with a loopback Supabase protocol fixture. Includes all 59 eligible R responses, guest/public and denied requests, sign-up, confirmation, age declaration, recovery, direct links, sign-out, deletion and overlapping preference saves from separate browsers. |
+| Production asset inspection | All 6,000 protected cards checked against 808 Git-visible source and production text files. No matching protected card IDs, prompt fingerprints or content key found. None of the 21 production file-trace manifests included the private editorial directory or the key. |
+| Clean checkout | Public build and play verified using only Git-visible files and dependencies. A guest received all three public tiers and HTTP 401 for R. Missing deck key failed closed. |
+| Accessibility sample | axe-core 4.11.1 found zero WCAG A/AA violations across nine views at 360px and 1280px. Views covered the home and After Dark directories, picker, lock dialog, sign-up, sign-in, both password forms and account settings. Account views used simulated provider responses. |
+
+The linked screens show the production game entry and guest unlock dialog. [Desktop picker](screenshots/rating-picker-desktop.png) · [Phone picker](screenshots/rating-picker-mobile.png) · [Desktop dialog](screenshots/after-dark-desktop.png) · [Phone dialog](screenshots/after-dark-mobile.png)
+
+Live SMTP delivery, Google consent, staging credentials, physical-device browsers and human screen-reader use remain unverified. The owner must configure a Supabase project, apply both migrations, and supply the matching server-side archive key to enable hosted After Dark play. No external services were provisioned.
+
+## Original 80-game release
+
+The first release began with a two-line README. The shared-device workflow uses the Next.js App Router, TypeScript, Tailwind, local assets, and six independently loaded game packs. The exact brief lives in product-spec.md.
 
 | Milestone | Status |
 | --- | --- |
@@ -12,7 +45,7 @@ The checkout began with a two-line README. The shared-device workflow uses the N
 
 Milestone A established the app, inspected the checkout, and verified the stack against official Next.js installation documentation. Milestone B brought the eight featured games and filtered library into the build. Milestones C and D added specialized play and content across six packs. Each pack has tests for its distinct behavior. The production build generated all 80 direct game pages and all eight category pages.
 
-## Inventory
+## Original release inventory
 
 Counts are complete playable entries in each game’s bank. The two memory games share the same vocabulary, so the total below counts mappings to games. Two Truths and a Lie and Count to 20 use player input and procedural logic.
 
@@ -101,7 +134,7 @@ Counts are complete playable entries in each game’s bank. The two memory games
 
 **Total: 1,808 mapped entries.** All eight featured games have 40 cards. Would You Rather splits into 20 everyday and 20 imaginary dilemmas. Truth or Dare splits into 20 truths and 20 dares. Tongue-Twister Showdown offers two difficulty groups of 10.
 
-## Verification
+## Original release verification
 
 Run commands from the project root. These results are from the local Linux cloud workspace, using Node 24.22.3 and its installed Chromium browser.
 
@@ -121,7 +154,7 @@ The initial integrated run found ambiguous test locators for error messages and 
 
 The supplied logo was prepared for display on the dark navigation bar. Game art and fonts are served locally. Screenshots: [homepage](screenshots/homepage.png), [library](screenshots/library.png), [timed game](screenshots/timed-game.png), [private handoff](screenshots/private-reveal.png).
 
-## Limits and release status
+## Original release limits and status
 
 - Browser automation and accessibility checks ran in Chromium. Physical phones, Safari, Firefox and human screen-reader use remain unverified.
 - These are local party sessions. Reloading or leaving a game discards its cards, roles, answers and scores. Favorites, recent game slugs and preferred group size persist when the device allows local storage.

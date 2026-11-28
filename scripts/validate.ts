@@ -1,32 +1,34 @@
+import { writeFileSync } from "node:fs";
 import { auditContent } from "./content-audit";
+import { auditRatings } from "./ratings-audit";
+import { inventoryMarkdown } from "./ratings-inventory";
 
 const report = auditContent();
+const tiers = auditRatings();
+const issues = [...report.issues, ...tiers.issues];
+if (process.argv.includes("--write-inventory") && !issues.length)
+  writeFileSync("docs/ratings-inventory.md", inventoryMarkdown(tiers));
 if (process.argv.includes("--json")) {
-  console.log(JSON.stringify(report, null, 2));
+  console.log(JSON.stringify({ ...report, issues, ratings: tiers }, null, 2));
 } else {
-  for (const row of report.inventory) {
-    const partitions = Object.entries(row.groups)
-      .map(([key, n]) => key + " " + n)
-      .join(", ");
+  for (const row of tiers.inventory) {
+    const counts = row.rated
+      ? Object.entries(row.counts)
+          .map(([r, n]) => r + " " + n)
+          .join(", ")
+      : "original experience";
     console.log(
-      row.number.toString().padStart(2, "0") +
-        "  " +
-        row.name +
-        " — " +
-        (row.entries ? row.entries + " entries" : "procedural") +
-        (partitions ? " (" + partitions + ")" : ""),
+      `${String(row.number).padStart(2, "0")}  ${row.name} — ${row.originals} original; ${counts}.`,
     );
   }
   console.log(
-    report.games +
-      " games; " +
-      report.entries +
-      " bank entries; " +
-      report.proceduralGames +
-      " procedural games; " +
-      report.issues.length +
-      " issues.",
+    `${report.games} games; ${report.entries} original entries; ${tiers.ratedGames} rated games; ${tiers.playableEntries} playable entries; ${issues.length} issues.`,
   );
-  report.issues.forEach((issue) => console.error(issue));
+  console.log(
+    tiers.protectedVerified
+      ? "Protected decks decrypted for structure, duplicate and preservation checks."
+      : "Protected key unavailable: reporting sealed manifest counts; private content checks not run.",
+  );
+  for (const issue of issues) console.error(issue);
 }
-if (report.issues.length) process.exitCode = 1;
+if (issues.length) process.exitCode = 1;

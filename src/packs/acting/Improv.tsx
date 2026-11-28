@@ -8,15 +8,20 @@ import {
   useDeck,
 } from "@/components/game-tools";
 import { EndOfDeck, TurnLength } from "./Controls";
-import { banks } from "./content";
+import type { ActingCard } from "./content";
+import { useRoundCards } from "@/components/round-content";
 
 export default function Improv() {
-  const deck = useDeck(banks["gibberish-interpreter"]);
+  const deck = useDeck(useRoundCards<ActingCard>());
   const [names, setNames] = useState<string[]>([]);
   const [turn, setTurn] = useState(0);
   const [phase, setPhase] = useState<"ready" | "live" | "done">("ready");
   const [seconds, setSeconds] = useState(60);
   if (!names.length) return <PlayerSetup min={3} onStart={setNames} />;
+  const skip = () => {
+    setPhase("ready");
+    deck.next();
+  };
   const next = () => {
     setPhase("ready");
     setTurn(turn + 1);
@@ -49,7 +54,7 @@ export default function Improv() {
                 <button className="primary" onClick={() => setPhase("live")}>
                   Start performance
                 </button>
-                <button onClick={deck.next}>Skip scenario</button>
+                <button onClick={skip}>Skip scenario</button>
               </div>
             </>
           )}
@@ -60,7 +65,12 @@ export default function Improv() {
                 autoStart
                 onExpire={() => setPhase("done")}
               />
-              <button onClick={() => setPhase("done")}>End performance</button>
+              <div className="actions">
+                <button onClick={() => setPhase("done")}>
+                  End performance
+                </button>
+                <button onClick={skip}>Skip scenario</button>
+              </div>
             </>
           )}
           {phase === "done" && (

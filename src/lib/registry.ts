@@ -5,6 +5,37 @@ import { games as acting } from "@/packs/acting/registry";
 import { games as privateGames } from "@/packs/private/registry";
 import { games as quiz } from "@/packs/quiz/registry";
 import type { Category, Game } from "./types";
+import { ratings, type Rating } from "./ratings";
+import { ratedSlugs as ratedSocial } from "@/packs/social/rating-support";
+import { ratedSlugs as ratedPeople } from "@/packs/people/rating-support";
+import { ratedSlugs as ratedWords } from "@/packs/words/rating-support";
+import { ratedSlugs as ratedActing } from "@/packs/acting/rating-support";
+import { ratedSlugs as ratedPrivate } from "@/packs/private/rating-support";
+import { ratedSlugs as ratedQuiz } from "@/packs/quiz/rating-support";
+import { ratedSlugs as ratedChoices } from "@/packs/social/choices-rating-support";
+import { ratedSlugs as ratedCreative } from "@/packs/social/creative-rating-support";
+import { variantRules } from "@/content/ratings/variants";
+import { eventGames } from "@/lib/event-games";
+import { ensembleGames } from "@/lib/ensemble-games";
+const ratedGameSlugs = [
+  ...Object.keys(variantRules),
+  ...ensembleGames,
+  ...eventGames,
+  ...ratedChoices,
+  ...ratedCreative,
+  ...ratedQuiz,
+  ...ratedSocial,
+  ...ratedPeople,
+  ...ratedWords,
+  ...ratedActing,
+  ...ratedPrivate,
+];
+// Each game's array is the source of truth for its picker and API authorization.
+const ratingsByGame: Record<string, readonly Rating[]> = Object.fromEntries(
+  ratedGameSlugs.map((slug) => [slug, ratings]),
+);
+export const availableRatingsFor = (slug: string): readonly Rating[] =>
+  ratingsByGame[slug] ?? [];
 const packRegistries = {
   social,
   people,
@@ -17,6 +48,7 @@ export type Pack = keyof typeof packRegistries;
 export interface RegisteredGame extends Game {
   pack: Pack;
   contentKey: string | null;
+  availableRatings: readonly Rating[];
 }
 const procedural = new Set(["count-to-20", "two-truths-and-a-lie"]);
 export const games: RegisteredGame[] = (Object.keys(packRegistries) as Pack[])
@@ -24,7 +56,11 @@ export const games: RegisteredGame[] = (Object.keys(packRegistries) as Pack[])
     packRegistries[pack].map((game) => ({
       ...game,
       pack,
-      contentKey: procedural.has(game.slug) ? null : game.slug,
+      contentKey:
+        procedural.has(game.slug) && !availableRatingsFor(game.slug).length
+          ? null
+          : game.slug,
+      availableRatings: availableRatingsFor(game.slug),
     })),
   )
   .sort((a, b) => a.number - b.number);

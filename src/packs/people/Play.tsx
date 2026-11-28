@@ -2,7 +2,8 @@
 import { useState } from "react";
 import type { Game } from "@/lib/types";
 import { PlayerSetup, useDeck } from "@/components/game-tools";
-import { banks, type PeopleCard } from "./content";
+import type { PeopleCard } from "./content";
+import { useRoundCards } from "@/components/round-content";
 import { Ballot, SplitPrediction } from "./Votes";
 import { Ranking } from "./Ranking";
 import { CommonGround, CountdownRound, Spotlight } from "./Activities";
@@ -24,7 +25,7 @@ export default function Play({ game }: { game: Game }) {
 }
 
 function Session({ game, names }: { game: Game; names: string[] }) {
-  const deck = useDeck(banks[game.slug]);
+  const deck = useDeck(useRoundCards<PeopleCard>());
   const team = game.engine === "pair-countdown";
   const labels = team ? ["Group matches"] : names;
   const [history, setHistory] = useState<number[][]>([]);
