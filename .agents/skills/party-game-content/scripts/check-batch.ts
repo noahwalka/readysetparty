@@ -13,7 +13,7 @@ import {
   withinGameKey,
 } from "../../../../scripts/ratings-audit";
 
-type Disposition = "select" | "reserve" | "reject" | "rewrite";
+type Disposition = "select" | "reserve" | "reject" | "rewrite" | "rerate";
 interface Review {
   card: Entry;
   purpose: string;
@@ -26,6 +26,7 @@ interface Review {
   assigned: Rating;
   safe: boolean;
   ratingReason: string;
+  raunchiness?: "pass" | "fail" | "n/a";
   qcDecision: Disposition;
   decision: Disposition;
   existingId?: string;
@@ -39,7 +40,7 @@ interface Commission {
 }
 
 const hasText = (value: unknown) => typeof value === "string" && !!value.trim();
-const discretionary = new Set(["reject", "rewrite"]);
+const discretionary = new Set(["reject", "rewrite", "rerate"]);
 const decisions = new Set(["select", "reserve", ...discretionary]);
 class BatchError extends Error {}
 type BankRow = { card: Entry; tier: Rating | null };
@@ -104,8 +105,12 @@ function run(path: string) {
     throw new BatchError("The batch needs a nonempty commissions array.");
   const afterDark = readAfterDarkDecks();
   const location = realpathSync(path);
-  const publicFile =
+  const calibrationPacket = resolve(
+    ".agents/skills/party-game-content/references/calibration/pilot.json",
+  );
+  const outsideEditorialWorkspace =
     inside(process.cwd(), location) &&
+    location !== calibrationPacket &&
     !inside(resolve("private-decks"), location);
   const banks = new Map(
     games.map((game) => [game.slug, catalog(game, afterDark)]),
@@ -132,7 +137,7 @@ function run(path: string) {
     )
       throw new BatchError(label + " is unavailable at that rating.");
     if (
-      publicFile &&
+      outsideEditorialWorkspace &&
       (c.tier === "R" ||
         c.candidates.some(
           (r) => r?.assigned === "R" || r?.card?.rating === "R",
@@ -201,6 +206,12 @@ function run(path: string) {
             " needs an explicit decision, independent rating and safety result.",
         );
       const keep = !discretionary.has(r.decision);
+      if (c.tier === "R" || r.assigned === "R") {
+        if (r.raunchiness !== "pass" && r.raunchiness !== "fail")
+          issue(where, "record the independent R raunchiness verdict.");
+        if (keep && r.raunchiness !== "pass")
+          issue(where, "R intensity veto.");
+      }
       if (c.mode === "review" && !r.existingId)
         issue(where, "identify the existing card being reviewed.");
       const replaced = r.existingId

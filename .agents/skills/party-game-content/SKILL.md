@@ -13,18 +13,11 @@ Start with what happens **after someone reads the card aloud**. In Would You Rat
 2. Read the row for this game. [Games 1–22](references/games-01-22.md) · [Games 23–46](references/games-23-46.md) · [Games 47–58](references/games-47-58.md) · [Games 59–80](references/games-59-80.md)
 3. Consult the [research and source register](references/research.md), [rating and audience guide](references/ratings.md) and [scoring and batch-review guide](references/review.md). The research register labels source observations, player opinions, hypotheses and gaps. Recheck the source before extending a claim to another audience or mechanic.
 
-## Run four passes
+## Commission a batch
 
-Use separate subagents when available. Give each the same game, audience, target rating, required fields, number of slots and constraints. Pass the writer's candidate text to both reviewers. Let each deliver a verdict before showing them the other's decision. With one agent, finish and record each pass separately. Identify single-agent review in the handoff.
+Use the [role briefs and handoffs](references/briefs.md). Give the researcher the audience and mechanic first. Hand the writer verified findings and open questions, then send complete drafts to someone who did not write them. With one agent, make separate passes and say who did them. Preserve the first verdict when a card is revised. The six stages and vetoes are in the [review guide](references/review.md).
 
-| Role | Assignment | Output |
-| --- | --- | --- |
-| Research Agent | Inspect the engine and a sample from across its deck. Find evidence for one relevant pattern and one likely failure. Examine contrary or negative observations. Describe what would make the theory fail at this table. | A short brief with verified links, intended participants, an observable player interaction and any evidence gaps. |
-| Creative Writing Agent | Write more complete candidates than the requested slots. A useful first pass is two per slot when genuinely different ideas are available. Rotate premise, type of answer, beneficiary and kind of tension. Read each aloud. | Original cards with all required fields, intended tier, theme, construction and specific entertainment purpose. Preserve rejected alternatives for this review. |
-| Quality Control Agent | Independently try to break each card. Give real possible responses, identify cheap wins, check adjacent tiers and semantic relatives, and record six scores. Look for a reason to cut the writer's favorite. | Per-candidate scores, specific rationale, mechanic rehearsal, novelty check and a proposed selection, rewrite or cut. |
-| Content Rating Agent | Independently classify every candidate from the full player experience, including answers, actions, casting, follow-ups and private reveals. Check agency, practical safety and likely participation pressure. | Assigned rating, separate pass/fail decisions for safety and audience fit, and justification. Flag gates and shared mappings affected by a change. |
-
-A reviewer can send everything back. Choose fewer than the target when the others need work. For a rewrite, preserve the old decision, give the new version an identifiable revision and repeat both reviews. For a review-only task, evaluate the specified existing cards and report findings without silently publishing changes. Procedural games can finish with a decision to keep the mechanic and write zero prompts.
+Keep four kinds of claims distinct. The owner defines what belongs in a tier. A source describes a particular creator, product or table. A rehearsal is an editorial estimate. Evidence about our players requires a human session. [Research register](references/research.md) · [Human playtest plan](references/playtest.md)
 
 ## Write for the people in the room
 
@@ -37,6 +30,6 @@ A reviewer can send everything back. Choose fewer than the target when the other
 
 ## Select and hand off
 
-Use the six-axis gate and mandatory vetoes in the [review guide](references/review.md). Keep unpublished R drafts, alternative answers and review notes under the ignored `private-decks/` directory or a private editorial workspace. Approved R cards live in `src/server/decks/after-dark.json`. Players can choose After Dark in the picker. A saved preference must never auto-select R.
+Keep the rating reviewer’s intensity decision separate from the humor score for every After Dark candidate. Record how this particular mechanic would be funny even if nobody shared any personal history. Cut a premise that needs someone to volunteer a dirty answer before its rating makes sense. [Rating decisions](references/ratings.md)
 
-Run the batch checker before promoting a selection. The checker compares all four live tiers. On content changes, run `npm run validate` and regenerate the inventory with `npm run validate -- --write-inventory`. Exercise the affected game, any derived game and the selected rating in the app. For deck delivery changes, run the Playwright suite and run `npm run validate:public` against a current production build to check for R material in assets delivered before selection. Include the counts by outcome, revisions, mechanical and rating evidence, actual playtest status and any gaps. Distinguish editorial rehearsal from a real player session.
+Use the existing batch checker before promoting any selection. Live content changes additionally require `npm run validate`, a refreshed inventory and play through affected engines and adaptations. Only a separate production commission authorizes editing the live banks. Keep ordinary unpublished R drafts and review notes in the private editorial workspace. The owner-requested [calibration exercise](references/calibration/README.md) is a reusable offline reference for agents. Keep its cards, teaching examples and decisions outside application imports, public assets and deck generators.

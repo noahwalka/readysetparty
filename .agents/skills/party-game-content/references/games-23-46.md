@@ -2,7 +2,7 @@
 
 Review the card as the players will encounter it. A category that supports a leisurely discussion can stall a timed relay. A secret phrase that reads well can be impossible to communicate with the permitted clues. Use unrecorded practice answers for these checks. Put only the intended player-facing fields in the bank.
 
-Games 25–30 and 41–42 use unrated banks. The other games below have G, PG, PG-13 and R decks. If a variant inherits cards, play the **adapted** card in its destination game as well as reviewing the source. Keep the existing rating boundaries, private delivery and free pass available at every tier.
+Games 25–30 and 41–42 use unrated banks. The other games below have G, PG, PG-13 and R decks. If a variant inherits cards, play the **adapted** card in its destination game as well as reviewing the source. Read the [rating criteria](ratings.md) before adapting material. In R, the category, target, line-plus-emotion or scenario must carry the adult comic premise before a player performs. Rehearse a fully clothed solo version of any physical action, including a version each team member could do from their seat. Hands, facial expression and an imaginary prop can tell a story about an adult mishap. Reject cards that require undressing, sexual actions, touching, drinking or involving someone outside the game. Any participant may pass immediately and without explanation. The [catalog check](catalog-calibration.md#passing-in-the-room) documents where advancing the software may require a separate host action.
 
 | # | Game | Slug | What to write and why | Desk-play and reject criteria |
 | --- | --- | --- | --- | --- |

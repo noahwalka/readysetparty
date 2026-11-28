@@ -144,6 +144,8 @@ test("the editorial checker compares drafts against the published After Dark dec
       candidates: [{
         ...review,
         assigned: "R",
+        raunchiness: "fail",
+        scores: [10, 10, 10, 10, 10, 10],
         card: { ...liveCard, id: "editorial-after-dark-duplicate" },
       }, {
         ...review,
@@ -155,5 +157,45 @@ test("the editorial checker compares drafts against the published After Dark dec
   const result = check(file);
   assert.equal(result.status, 1);
   assert.match(result.stderr, /duplicates a live or kept card/);
+  assert.match(result.stderr, /R intensity veto/);
+  assert.match(result.stderr, /record the independent R raunchiness verdict/);
   assert.ok(!result.stderr.includes(liveCard.text));
+});
+
+test("the review-only calibration has its commissioned selections, evidence and separate R gates", () => {
+  const path = join(skill, "references/calibration/pilot.json");
+  const result = check(path);
+  assert.equal(result.status, 0, result.stderr);
+
+  const { commissions } = JSON.parse(readFileSync(path, "utf8"));
+  const handout = readFileSync(join(skill, "references/calibration/cards.md"), "utf8");
+  const gamesInPilot = ["would-you-rather", "most-likely-to", "bad-answers-only"];
+  const quotas = { G: 4, PG: 4, "PG-13": 4, R: 8 } as const;
+  const expected = new Set(gamesInPilot.flatMap((g) =>
+    Object.keys(quotas).map((tier) => g + "/" + tier),
+  ));
+  for (const commission of commissions) {
+    const { gameId, tier, slots, candidates } = commission;
+    assert.ok(expected.delete(gameId + "/" + tier), "unexpected or repeated commission");
+    assert.equal(slots, quotas[tier as keyof typeof quotas]);
+    const selected = candidates.filter((row: { decision: string }) => row.decision === "select");
+    assert.equal(selected.length, slots);
+    for (const candidate of candidates) {
+      assert.equal(candidate.humanPlaytest, "untested");
+      assert.equal(handout.includes("(`" + candidate.card.id + "`)"), candidate.decision === "select");
+      if (candidate.decision === "select") {
+        const prompt = [candidate.card.text, ...(candidate.card.parts ?? [])].join(" **or** ");
+        assert.ok(handout.includes(prompt), candidate.card.id + " differs in the handout");
+      }
+      for (const field of ["clarity", "humor", "purpose", "rehearsal", "novelty", "ratingReason", "reason"]) {
+        assert.ok(candidate[field]?.trim().length, candidate.card.id + " lacks " + field);
+      }
+    }
+    for (const row of selected) {
+      assert.equal(row.safe, true);
+      assert.equal(row.assigned, tier);
+      if (tier === "R") assert.equal(row.raunchiness, "pass");
+    }
+  }
+  assert.equal(expected.size, 0, "missing game or tier");
 });

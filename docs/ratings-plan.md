@@ -2,12 +2,7 @@
 
 Fifty-nine games use four audience decks. Twenty-one use their original rules and content, including the procedural counter in Count to 20. All decks are free to access through the game’s rules screen and the runtime API. [Current inventory](ratings-inventory.md) · [Runtime deck delivery](deck-delivery.md)
 
-| Rating | Audience | Examples of the intended tone |
-| --- | --- | --- |
-| G · Everyone | Mixed-age groups | Everyday choices, imaginative premises and friendly discoveries |
-| PG · Playful | Groups comfortable with light embarrassment | Social mistakes, mischievous misunderstandings and friendly friction |
-| PG-13 · Spicy | Teens and adults | Crushes, dating signals, reputation and awkward social decisions |
-| R · After Dark | Adults 18+ | Adult relationships, nightlife, boundaries and non-explicit suggestive humor |
+The canonical writing brief defines the four internal ratings and the independent After Dark intensity check. The game-by-game audit records how the current inventory compares with that direction. [Writing and rating standards](../.agents/skills/party-game-content/references/ratings.md) · [Catalog audit](../.agents/skills/party-game-content/references/catalog-calibration.md)
 
 The player chooses one deck before starting. The browser may remember G, PG or PG-13 on this device. R applies only to a deliberate game selection. The site does not authenticate players or verify ages.
 
