@@ -14,7 +14,6 @@ import { categories, categorySlug, featured, games } from "@/lib/registry";
 import GameCard from "@/components/game-card";
 import Surprise from "@/components/surprise";
 import Recent from "@/components/recent";
-import PartyWave from "@/components/party-wave";
 export default function Home() {
   const scene = { alt: "", loading: "eager", fetchPriority: "high" } as const;
   const { props: wideScene } = getImageProps({
@@ -78,7 +77,6 @@ export default function Home() {
             </li>
           </ul>
         </div>
-        <PartyWave edge="hero" />
       </section>
       <div className="wrap home-library">
         <section className="section-block">

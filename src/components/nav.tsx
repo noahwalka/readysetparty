@@ -4,7 +4,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { House, LayoutGrid } from "lucide-react";
-import PartyWave from "./party-wave";
 
 export default function Nav() {
   const path = usePathname();
@@ -50,7 +49,6 @@ export default function Nav() {
           </Link>
         </nav>
       </div>
-      <PartyWave edge="header" />
     </header>
   );
 }
