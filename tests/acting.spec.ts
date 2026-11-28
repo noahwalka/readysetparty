@@ -1,9 +1,25 @@
 import { test, expect, type Page } from "@playwright/test";
-import { banks } from "../src/packs/acting/content";
+import type { ActingCard } from "../src/packs/acting/content";
 
-async function launch(page: Page, slug: string) {
+async function launch(
+  page: Page,
+  slug: string,
+  rating: "G" | "PG" | "PG-13" = "G",
+): Promise<ActingCard[]> {
   await page.goto("/games/" + slug);
+  if (rating !== "G")
+    await page.locator('[data-rating="' + rating + '"]').click();
+  const response = page.waitForResponse(
+    (r) =>
+      new URL(r.url()).pathname === "/api/decks/" + slug &&
+      new URL(r.url()).searchParams.get("rating") === rating,
+  );
   await page.getByRole("button", { name: /^start game$/i }).click();
+  const payload = await (await response).json();
+  expect(payload.gameId).toBe(slug);
+  expect(payload.rating).toBe(rating);
+  expect(Array.isArray(payload.cards)).toBe(true);
+  return payload.cards;
 }
 async function hideByBlur(page: Page) {
   await page.evaluate(() => window.dispatchEvent(new Event("blur")));
@@ -12,10 +28,15 @@ async function hideByBlur(page: Page) {
 test("private clue rounds score, discard violations, conceal, correct scores and rotate teams", async ({
   page,
 }) => {
-  await launch(page, "forbidden-clues");
+  const cards = await launch(page, "forbidden-clues", "PG");
   await page.getByLabel("Keep team scores").check();
   await page.getByRole("button", { name: "Reveal", exact: true }).click();
-  const first = (await page.locator(".prompt").last().innerText()).trim();
+  const first = (await page.locator(".prompt").last().textContent())!.trim();
+  const firstCard = cards.find((c) => c.text === first);
+  expect(firstCard?.forbidden).toHaveLength(3);
+  await expect(
+    page.getByText("Forbidden words", { exact: true }).locator(".."),
+  ).toContainText(firstCard!.forbidden!.join(" · "));
   await expect(
     page.getByText("Forbidden words", { exact: true }),
   ).toBeVisible();
@@ -70,13 +91,11 @@ for (const slug of ["telephone", "telephone-charades"]) {
 test("drawing design is hidden until comparison and role swap draws fresh material", async ({
   page,
 }) => {
-  await launch(page, "back-to-back-drawing");
+  const cards = await launch(page, "back-to-back-drawing");
   await page.getByRole("button", { name: "Reveal", exact: true }).click();
   const design = page.locator('svg[role="img"]');
   const description = await design.getAttribute("aria-label");
-  expect(
-    banks["back-to-back-drawing"].some((c) => c.text === description),
-  ).toBe(true);
+  expect(cards.some((c) => c.text === description)).toBe(true);
   await page.getByRole("button", { name: "Drawing finished" }).click();
   await expect(design).toHaveCount(0);
   await page.getByRole("button", { name: "Compare drawings" }).click();
@@ -114,15 +133,18 @@ test("emotion and foreground word cards are visible only to the intended actor o
   page,
 }) => {
   for (const slug of ["emotion-switch", "forehead-guess"]) {
-    await launch(page, slug);
+    const cards = await launch(page, slug, "PG-13");
     await page.getByRole("button", { name: "Reveal", exact: true }).click();
-    const prompt = await page.locator(".prompt").last().innerText();
+    const prompt = (await page.locator(".prompt").last().textContent())!.trim();
+    const card = cards.find((c) => c.text === prompt);
+    expect(card).toBeDefined();
     if (slug === "emotion-switch") {
-      const card = banks[slug].find((c) => c.text === prompt);
       await expect(
         page.getByText("Secret emotion", { exact: true }),
       ).toBeVisible();
-      await expect(page.getByText(new RegExp(card!.emotion!))).toBeVisible();
+      await expect(
+        page.getByText("Secret emotion", { exact: true }).locator(".."),
+      ).toHaveText("Secret emotion · " + card!.emotion);
     } else {
       expect(
         await page
@@ -136,17 +158,25 @@ test("emotion and foreground word cards are visible only to the intended actor o
   }
 });
 
-test("Charades exhausts 40 unique prompts and requires an explicit reshuffle", async ({
+test("Charades exhausts its full selected deck of unique prompts and requires an explicit reshuffle", async ({
   page,
 }) => {
-  await launch(page, "charades");
+  test.slow();
+  const cards = await launch(page, "charades");
   await page.getByRole("button", { name: "Reveal", exact: true }).click();
   await page.getByRole("button", { name: "Pause", exact: true }).click();
   const seen = new Set<string>();
-  for (let i = 0; i < 40; i++) {
-    const prompt = await page.locator(".prompt").last().innerText();
-    expect(seen.has(prompt)).toBe(false);
-    seen.add(prompt);
+  const size = cards.length;
+  const deckInfo = "Card 1 of " + size + " · Charades";
+  await expect(page.getByText(deckInfo, { exact: true })).toBeVisible();
+  const byText = new Map(cards.map((card) => [card.text, card.id]));
+  expect(size).toBeGreaterThanOrEqual(40);
+  for (let i = 0; i < size; i++) {
+    const prompt = (await page.locator(".prompt").last().textContent())!.trim();
+    const id = byText.get(prompt);
+    expect(id).toBeDefined();
+    expect(seen.has(id!)).toBe(false);
+    seen.add(id!);
     await page.getByRole("button", { name: "Pass", exact: true }).click();
   }
   await expect(
@@ -157,7 +187,7 @@ test("Charades exhausts 40 unique prompts and requires an explicit reshuffle", a
   ).toHaveCount(0);
   await page.getByRole("button", { name: "Reshuffle deck" }).click();
   await page.getByRole("button", { name: "Reveal", exact: true }).click();
-  await expect(page.getByText("Card 1 of 40 · Charades")).toBeVisible();
+  await expect(page.getByText(deckInfo)).toBeVisible();
 });
 
 test("a timed acting turn expires while its card is concealed", async ({

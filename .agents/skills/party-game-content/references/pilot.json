@@ -1,0 +1,241 @@
+{
+  "scope": "Worked editorial rehearsal. Public candidates only. These records are outside the playable decks. No player tests were performed.",
+  "commissions": [
+    {
+      "gameId": "would-you-rather",
+      "tier": "G",
+      "mode": "write",
+      "slots": 2,
+      "candidates": [
+        {
+          "card": {
+            "id": "wyr-01",
+            "text": "Keep the smell of one place in a jar",
+            "parts": [
+              "Keep the sound of one place in a seashell"
+            ],
+            "group": "Imaginary"
+          },
+          "purpose": "Invite people to name the place they would save and what makes it recognizable.",
+          "theme": "places we remember",
+          "structure": "choose a sensory keepsake",
+          "scores": [
+            8,
+            3,
+            9,
+            8,
+            9,
+            9
+          ],
+          "reason": "A place-specific memory would bring out good stories, and either keepsake is easy to picture. The underlying choice is already on a G card in this very deck.",
+          "rehearsal": "Jar: I would save the smell of a rainy vegetable garden because a photograph never brings it back. Shell: I would keep the overlapping voices in a railway station because the rhythm identifies the place. Both players can say which place and why.",
+          "novelty": "Tag: places we remember / sensory keepsake. G would-you-rather-g-imaginary-13 already offers a captured natural sight in a jar versus a saved wave that can be heard elsewhere. Swapping sight for scent and adding a shell keeps the same objects, choice shape and payoff.",
+          "assigned": "G",
+          "safe": true,
+          "ratingReason": "Pass for G. A child can pick a familiar or imaginary place and choose a sense to remember it by. The vote works without describing an ability, a loss or a private memory.",
+          "qcDecision": "reject",
+          "decision": "reject"
+        },
+        {
+          "card": {
+            "id": "wyr-02",
+            "text": "Pick where we go on a day trip and let someone else pack the picnic",
+            "parts": [
+              "Pack the perfect picnic and find out where we’re going when we get there"
+            ],
+            "group": "Everyday"
+          },
+          "purpose": "Start a friendly argument about whether the food or the destination makes the day.",
+          "theme": "planning a group outing",
+          "structure": "choose which decision to control",
+          "scores": [
+            7,
+            4,
+            9,
+            9,
+            8,
+            8
+          ],
+          "reason": "Food-first and route-first players both have an argument, but the game has already asked the room to negotiate both halves of this trade. Preserve the useful theme of delegated decisions and commission another situation.",
+          "rehearsal": "Trip: I would pick a spot with shelter and a stream; a plain packed lunch would still taste good there. Picnic: I would trust the destination to my friend and surprise them with a family recipe. A rainy or inaccessible destination muddies the second trade.",
+          "novelty": "Tag: planning an outing / choose which decision to control. G would-you-rather-4 already pairs a perfect picnic with a friend choosing the snacks, and would-you-rather-16 trades planning the trip for accepting friends' itinerary. Combining them does little to elicit a new conversation.",
+          "assigned": "G",
+          "safe": true,
+          "ratingReason": "Pass for G. The choice is control over the destination or the picnic. A player can choose for an imaginary outing without naming a bad planner, disclosing a dietary need or agreeing to eat unknown food.",
+          "qcDecision": "reject",
+          "decision": "reject"
+        },
+        {
+          "card": {
+            "id": "wyr-03",
+            "text": "Know from the first page which books you’ll love",
+            "parts": [
+              "Read one favorite book each year as if you’ve never read it before"
+            ],
+            "group": "Imaginary"
+          },
+          "purpose": "Get readers to weigh finding a new favorite against reliving an old one.",
+          "theme": "books and surprise",
+          "structure": "choose discovery or rediscovery",
+          "scores": [
+            8,
+            8,
+            9,
+            7,
+            9,
+            9
+          ],
+          "reason": "One player wants an endless supply of good discoveries; another wants one genuine first encounter back. Both get a benefit without the other choice being framed as a failure. Book-specific reach is narrower than the full game, so it earns a place in a varied set.",
+          "rehearsal": "First page: I would take far more chances at the library if I knew which books would land. Read again: I can readily find new books, but my favorite mystery only surprised me once. A listener can ask which book someone would give that turn to.",
+          "novelty": "Tag: books and surprise / discovery versus rediscovery. G would-you-rather-g-everyday-26 involves a reading spot, not this decision. G truth-or-dare-5 already explores wanting a first playthrough back, but the alternative here is a test for future discoveries, and the game calls for opposing arguments.",
+          "assigned": "G",
+          "safe": true,
+          "ratingReason": "Pass for G. Discovering a new favorite and rediscovering a familiar book are understandable everyday wishes. A player can vote without naming a book, proving reading ability or explaining a preference.",
+          "qcDecision": "select",
+          "decision": "select"
+        },
+        {
+          "card": {
+            "id": "wyr-04",
+            "text": "Win a game on the last turn with a safe move",
+            "parts": [
+              "Try a move nobody at the table has ever seen, knowing it could cost you the game"
+            ],
+            "group": "Everyday"
+          },
+          "purpose": "Let the careful players and the risk takers explain what they play for.",
+          "theme": "play style",
+          "structure": "certainty versus an unlikely play",
+          "scores": [
+            7,
+            8,
+            8,
+            9,
+            8,
+            7
+          ],
+          "reason": "A real play-versus-win disagreement emerged. Its weaker side currently promises only that an unspecified move is new, while the other side guarantees the win. Give the risky choice a more concrete, appealing play experience; send the revised text through both reviews.",
+          "rehearsal": "Safe: after a close match, recognizing the winning move is its own thrill. Try it: a combination no one thought possible would give everyone a story even if I lost. That second payoff came from the imagined table, not from anything concrete in the card.",
+          "novelty": "Tag: play style / certainty versus an unlikely play. PG would-you-rather-pg-everyday-45 also contrasts losing and winning, but its rewards are ceremonial. The tactical fork is distinct; stock language around safety and risk makes it feel more generic than the novelty match suggests.",
+          "assigned": "G",
+          "safe": true,
+          "ratingReason": "Pass for G. The risk is losing an imagined game. Either a cautious or adventurous answer works without a real wager, physical stunt or public demonstration.",
+          "qcDecision": "rewrite",
+          "decision": "rewrite"
+        }
+      ]
+    },
+    {
+      "gameId": "bad-answers-only",
+      "tier": "PG",
+      "mode": "write",
+      "slots": 2,
+      "candidates": [
+        {
+          "card": {
+            "id": "bao-01",
+            "text": "Why do people jog three little steps when a driver lets them cross?",
+            "parts": []
+          },
+          "purpose": "Let players invent rules for a bit of awkward choreography they recognize.",
+          "theme": "street manners",
+          "structure": "invent a purpose for a familiar gesture",
+          "scores": [
+            9,
+            9,
+            9,
+            8,
+            9,
+            9
+          ],
+          "reason": "The recognizable half-jog gives the table an obvious sincere explanation and a tiny action to reinterpret. Players can invent rules, biological causes or devices without reenacting anything on the road.",
+          "rehearsal": "Wrong logistics: the crossing charges by the second. Wrong biology: it's how pedestrians migrate to the sunny side. Wrong technology: three steps recharge the driver's turn signal. Each has a different explanation for the same gesture; no one must name or mock a real pedestrian.",
+          "novelty": "Tag: street manners / explain a gesture. G bad-answers-only-17 asks about a traffic light. None of the 300 public cards in this game asks about the thank-you jog or the moment of negotiation between driver and pedestrian.",
+          "assigned": "PG",
+          "safe": true,
+          "ratingReason": "Pass for PG. The joke turns on a small social obligation: a pedestrian puts on a show of hurrying for a waiting driver. Players invent an explanation from their seats; the round asks nobody to run, enter traffic or imitate someone in the room.",
+          "qcDecision": "select",
+          "decision": "select"
+        },
+        {
+          "card": {
+            "id": "bao-02",
+            "text": "What are you supposed to do with your face while everyone sings happy birthday to you?",
+            "parts": []
+          },
+          "purpose": "Turn a moment of mild embarrassment into a chance to demonstrate an absurd answer.",
+          "theme": "birthday attention",
+          "structure": "give deliberately unhelpful etiquette advice",
+          "scores": [
+            9,
+            8,
+            9,
+            9,
+            9,
+            8
+          ],
+          "reason": "Someone can answer entirely in words, while another can give a tiny voluntary demonstration. Everybody else recognizes the attention problem. There is no single proper expression, but deliberately terrible advice makes the wrong-answer mechanic legible.",
+          "rehearsal": "Performance advice: audition each eyebrow separately. Imaginary technology: keep still until the cake finishes facial recognition. Fictional etiquette: give a solemn nod with every chord change, like a monarch approving a treaty. Those are playable as advice; don't make a real guest perform.",
+          "novelty": "Tag: birthday attention / unhelpful etiquette advice. G bad-answers-only-36 covers candles on cakes; PG-13 bad-answers-only-pg-13-53 covers an awkward pause. Neither uses the guest of honor's face during group singing as the creative constraint.",
+          "assigned": "PG",
+          "safe": true,
+          "ratingReason": "Pass for PG. Attention from a whole room creates mild embarrassment, even though an invented rule for a birthday face is enough to play. The judge chooses an answer; nobody needs to perform that face, become the birthday person or share an embarrassing memory.",
+          "qcDecision": "select",
+          "decision": "select"
+        },
+        {
+          "card": {
+            "id": "bao-03",
+            "text": "Why does a shopping cart need one wheel that goes its own way?",
+            "parts": []
+          },
+          "purpose": "Invite players to sell the group a ridiculous benefit of a familiar nuisance.",
+          "theme": "uncooperative objects",
+          "structure": "defend a design flaw as a feature",
+          "scores": [
+            8,
+            7,
+            9,
+            9,
+            8,
+            8
+          ],
+          "reason": "A faulty wheel gives players an accessible thing to defend. It earns a reserve slot because this shopping-cart joke already has several nearby treatments, and the two selected social-observation cards gave a livelier change of pace.",
+          "rehearsal": "Safety system: it steers you away from your third bag of biscuits. Secret job: it's the supermarket's metal detector. Personal ambition: the wheel has been training for a solo career. Different players can supply a purpose, a service or a motive.",
+          "novelty": "Tag: uncooperative objects / defect as feature. No close same-game cart card found. Shared themes include never-have-i-ever-pg-9 (cart handling), overrated-or-underrated-pg-choice-53 (squeaky cart) and creative-pitch-this-PG-47 (a cart with a special feature). Functional distinction, familiar subject.",
+          "assigned": "G",
+          "safe": true,
+          "ratingReason": "Pass for safety; misses the PG brief. A cart wheel with a mind of its own is an everyday inconvenience that a child can explain in imaginary terms. The judge hears competing inventions without putting anyone in an awkward situation. Consider a G slot.",
+          "qcDecision": "reserve",
+          "decision": "reject"
+        },
+        {
+          "card": {
+            "id": "bao-04",
+            "text": "What does tapping a microphone twice tell the microphone?",
+            "parts": []
+          },
+          "purpose": "Give the room an easy setup for competing interpretations of two taps.",
+          "theme": "stage rituals",
+          "structure": "translate a sound into an imaginary message",
+          "scores": [
+            7,
+            2,
+            9,
+            8,
+            7,
+            8
+          ],
+          "reason": "The two taps invite comic translations, but adding a listener and specifying the number of taps barely changes a prompt already live. A fresh stage ritual would give performers much more room.",
+          "rehearsal": "Secret code: the first tap asks for backstage clearance and the second gives the password. Workplace comedy: it's the microphone's second alarm. Criticism: the speaker is leaving a minimalist two-star review. All three would also answer the existing mic-tap question.",
+          "novelty": "Tag: stage rituals / translate a gesture. PG bad-answers-only-pg-30 already asks why people tap microphones. The same action and answer space make this a semantic duplicate even though no complete string matches.",
+          "assigned": "G",
+          "safe": true,
+          "ratingReason": "Pass for safety; misses the PG brief. Treating a microphone as a listener invites explanations a child can invent. Players can answer aloud without equipment or pretending to be an embarrassed speaker. Consider a G slot.",
+          "qcDecision": "reject",
+          "decision": "reject"
+        }
+      ]
+    }
+  ]
+}

@@ -8,6 +8,7 @@ export function GET(req: Request) {
   const paths = [
     "/",
     "/games",
+    "/after-dark",
     ...categories.map((c) => "/categories/" + categorySlug(c)),
     ...games.map((g) => "/games/" + g.slug),
   ];

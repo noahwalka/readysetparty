@@ -1,3 +1,9 @@
+# Ready, Set, Party Games product specification
+
+The [ratings and accounts revision](#revision-content-ratings-and-optional-accounts) governs account and backend behavior in the current release. The original game definitions below continue to define the 80-game library.
+
+## Original brief
+
 Build a complete, playable first version of my website, "Ready, Set, Party Games," in the connected repository. Implement the application, content, and tests. Do not stop at a plan, a landing page, or a grid of nonfunctional game cards.
 
 PRODUCT AND SCOPE
@@ -217,3 +223,14 @@ Finish with a concise report of what was built; how to run it; actual game/conte
 If tool/session limits prevent completion, leave the app runnable, record precisely what remains in docs/build-progress.md, and report the real completion count. Never claim all 80 work if they do not.
 
 Start by inspecting the repository, then implement the website.
+---
+
+## Revision: content ratings and optional accounts
+
+This revision supersedes the original account/backend restriction. All 80 shared-device games, their mechanics and the public library remain available. Guests may choose G (Everyone), PG (Playful), or PG-13 (Spicy) without payment or registration. R (After Dark, 18+) is also free. It requires a signed-in, email-confirmed account with an explicit adult self-attestation. These labels are the site's classifications. Self-attestation is not identity or proof-of-age verification.
+
+Each rated game shows four color-coded choices on its pre-game rules screen. The initial preference is G. Only an unrestricted preference may be saved; R requires a deliberate choice and can be resumed after its account flow. Ineligible users see an accessible unlock dialog. The account service supports email and password, confirmation, recovery, optional Google OAuth, sign-out, settings, deletion, and persistent favorites and unrestricted preferences. Session roles, player names and submitted in-game answers remain local to the active round.
+
+A selected deck contains entries with stable card ID, game ID, rating, category, main text and the structured fields its engine needs. A server endpoint resolves the chosen tier. Adult source material and the encryption key stay outside version control. The server authenticates and checks eligibility before decrypting or serving that game's adult deck. Mechanical, memory and factual activities that do not benefit from tiers keep their original experience.
+
+The editorial target is 100 usable entries per applicable game per rating, or 100 truths plus 100 dares per rating. Each tier should differ in subject and tone. Original cards stay in the playable catalog. Keep the no-repeat, skip, consent, and private-handling requirements. The current per-game review, inventory, provenance and any editorial shortfalls are in ratings-inventory.md.

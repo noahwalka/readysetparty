@@ -1,7 +1,7 @@
 "use client";
 import { Scoreboard, useDeck } from "@/components/game-tools";
 import type { Entry, Game } from "@/lib/types";
-import { banks } from "./content";
+import { useRoundCards } from "@/components/round-content";
 import { QuizRound } from "./QuizRound";
 import { NumericPlay } from "./NumericPlay";
 import { MemoryPlay } from "./MemoryPlay";
@@ -47,7 +47,7 @@ function CardTable({ slug, cards }: { slug: string; cards: Entry[] }) {
 }
 export default function Play({ game }: { game: Game }) {
   const { slug } = game;
-  const cards = banks[slug];
+  const cards = useRoundCards();
   if (slug === "closest-guess-wins") return <NumericPlay cards={cards} />;
   if (slug === "memory-flash" || slug === "whats-missing")
     return <MemoryPlay cards={cards} missing={slug === "whats-missing"} />;

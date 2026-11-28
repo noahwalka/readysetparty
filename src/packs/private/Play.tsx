@@ -1,37 +1,24 @@
 "use client";
 import { useState } from "react";
-import type { Game, Entry } from "@/lib/types";
+import type { Game } from "@/lib/types";
 import { PlayerSetup, useDeck } from "@/components/game-tools";
-import { banks } from "./content";
+import { useRoundCards } from "@/components/round-content";
 import { LieRound, AuthorRound, AlibiRound } from "./WrittenRounds";
 import { RoleRound } from "./RoleRound";
 import { MissionRound, RuleRound, StoryRound } from "./OtherRounds";
 import "./private.css";
 
-const empty: Entry[] = [];
-
 function Session({ game, names }: { game: Game; names: string[] }) {
-  const cards = useDeck(banks[game.slug] ?? empty);
+  const entries = useRoundCards();
+  const cards = useDeck(entries);
   const [round, setRound] = useState(0);
   const teller = names[round % names.length];
   function next() {
     cards.next();
     setRound(round + 1);
   }
-  if (game.engine === "lie")
-    return (
-      <>
-        <LieRound
-          key={round}
-          teller={teller}
-          next={() => setRound(round + 1)}
-        />
-        <button className="secondary" onClick={() => setRound(round + 1)}>
-          Skip storyteller
-        </button>
-      </>
-    );
-  if (game.engine === "missions") return <MissionRound names={names} />;
+  if (game.engine === "missions")
+    return <MissionRound names={names} missions={entries.map(c => c.text)} />;
   if (!cards.card)
     return (
       <section className="play-panel">
@@ -45,6 +32,9 @@ function Session({ game, names }: { game: Game; names: string[] }) {
   const card = cards.card;
   let play;
   switch (game.engine) {
+    case "lie":
+      play = <LieRound key={round} teller={teller} cue={card.text} skipCue={cards.index < cards.total - 1 ? cards.next : undefined} next={next} />;
+      break;
     case "story-challenge":
       play = (
         <StoryRound
@@ -108,7 +98,7 @@ function Session({ game, names }: { game: Game; names: string[] }) {
     <>
       {play}
       <button className="secondary" onClick={next}>
-        Skip round
+        {game.engine === "lie" ? "Skip storyteller" : "Skip round"}
       </button>
     </>
   );

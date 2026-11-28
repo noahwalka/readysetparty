@@ -1,5 +1,6 @@
 "use client";
 import Image from "next/image";
+import AccountNav from "./account-nav";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Bookmark, House, LayoutGrid } from "lucide-react";
@@ -26,14 +27,16 @@ export default function Nav() {
         </Link>
         <nav aria-label="Main navigation">
           <Link
+            aria-label="Home"
             className={path === "/" ? "active" : ""}
             aria-current={path === "/" ? "page" : undefined}
             href="/"
           >
             <House size={16} />
-            Home
+            <span>Home</span>
           </Link>
           <Link
+            aria-label="Game library"
             className={
               path.startsWith("/games") || path.startsWith("/categories")
                 ? "active"
@@ -42,7 +45,7 @@ export default function Nav() {
             href="/games"
           >
             <LayoutGrid size={16} />
-            Game library
+            <span>Game library</span>
           </Link>
         </nav>
         <Link
@@ -54,6 +57,7 @@ export default function Nav() {
           <span>Favorites</span>
           {prefs.favorites.length > 0 && <b>{prefs.favorites.length}</b>}
         </Link>
+        <AccountNav key={path} />
       </div>
     </header>
   );

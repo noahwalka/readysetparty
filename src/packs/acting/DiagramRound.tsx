@@ -2,12 +2,12 @@
 
 import { useState } from "react";
 import { Timer, useConceal, useDeck } from "@/components/game-tools";
-import type { Game } from "@/lib/types";
-import { banks } from "./content";
+import type { ActingCard } from "./content";
+import { useRoundCards } from "@/components/round-content";
 import { Concealed, Diagram, EndOfDeck, TurnLength } from "./Controls";
 
-export default function DiagramRound({ game }: { game: Game }) {
-  const deck = useDeck(banks[game.slug]);
+export default function DiagramRound() {
+  const deck = useDeck(useRoundCards<ActingCard>());
   const [seconds, setSeconds] = useState(60);
   const [phase, setPhase] = useState<"ready" | "drawing" | "done" | "compare">(
     "ready",

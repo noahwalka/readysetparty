@@ -2,7 +2,6 @@
 import { useState } from "react";
 import { Handoff } from "./Handoff";
 import { shuffle } from "@/lib/play";
-import { missions } from "./content";
 
 export function StoryRound({
   teller,
@@ -110,7 +109,7 @@ export function RuleRound({
   );
 }
 
-export function MissionRound({ names }: { names: string[] }) {
+export function MissionRound({ names, missions }: { names: string[]; missions: string[] }) {
   const [deck, setDeck] = useState(() => shuffle(missions));
   const [assignments, setAssignments] = useState<(string | null)[]>([]);
   const [reader, setReader] = useState(0);

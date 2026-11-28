@@ -9,17 +9,32 @@ test("dilemmas exhaust a filtered deck and reshuffle deliberately", async ({
   page,
 }) => {
   await play(page, "would-you-rather");
+  const response = await page.request.get(
+    "/api/decks/would-you-rather?rating=G",
+  );
+  expect(response.ok()).toBe(true);
+  const { cards: bank } = (await response.json()) as {
+    cards: { text: string; group: string }[];
+  };
+  const opening = await page.locator(".social-choice h2").first().innerText();
+  const openingCard = bank.find((card) => card.text === opening);
+  expect(openingCard).toBeDefined();
+  const expected =
+    bank.filter((card) => card.group === "Imaginary").length -
+    Number(openingCard?.group === "Imaginary");
+  expect(expected).toBeGreaterThanOrEqual(19);
   await page.getByLabel("Dilemma category").selectOption("Imaginary");
   const cards = new Set<string>();
-  while ((await button(page, "Next card").isVisible()) && cards.size <= 20) {
+  while (
+    (await button(page, "Next card").isVisible()) &&
+    cards.size <= expected
+  ) {
     const text = await page.locator(".social-options").innerText();
     expect(cards.has(text)).toBe(false);
     cards.add(text);
     await button(page, "Next card").click();
   }
-  // The opening unfiltered card can also have been imaginary.
-  expect(cards.size).toBeGreaterThanOrEqual(19);
-  expect(cards.size).toBeLessThanOrEqual(20);
+  expect(cards.size).toBe(expected);
   await expect(
     page.getByRole("heading", { name: "Deck complete" }),
   ).toBeVisible();
@@ -168,5 +183,41 @@ test("dialogue and straight-face rounds accept group decisions", async ({
     await expect(page.getByText("Round result: " + label)).toBeVisible();
     await button(page, "Next card").click();
     await expect(button(page, label)).toBeVisible();
+  }
+});
+
+test("a spicy truth or dare round draws both choices from the selected deck", async ({
+  page,
+}) => {
+  await page.goto("/games/truth-or-dare");
+  await page
+    .getByRole("button", { name: "PG-13 — Spicy", exact: true })
+    .click();
+  const result = page.waitForResponse(
+    (r) => new URL(r.url()).pathname === "/api/decks/truth-or-dare",
+  );
+  await button(page, "Start game").click();
+  const response = await result;
+  expect(response.status()).toBe(200);
+  expect(new URL(response.url()).searchParams.get("rating")).toBe("PG-13");
+  const { cards } = (await response.json()) as {
+    cards: { text: string; group: string; rating: string }[];
+  };
+  for (const group of ["Truth", "Dare"]) {
+    const expected = new Set(
+      cards
+        .filter((c) => c.group === group && c.rating === "PG-13")
+        .map((c) => c.text),
+    );
+    expect(expected.size).toBe(100);
+    await button(page, group).click();
+    const first = await page.locator(".social-play h2.prompt").innerText();
+    expect(expected.has(first)).toBe(true);
+    await button(page, "Skip").click();
+    await button(page, group).click();
+    const next = await page.locator(".social-play h2.prompt").innerText();
+    expect(expected.has(next)).toBe(true);
+    expect(next).not.toBe(first);
+    await button(page, "Finish turn").click();
   }
 });

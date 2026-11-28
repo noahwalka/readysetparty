@@ -14,7 +14,7 @@ test("sitemap lists only public game and library routes at the configured or req
       const urls = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(
         (m) => new URL(m[1]),
       );
-      assert.equal(new Set(urls.map((url) => url.href)).size, 90);
+      assert.equal(new Set(urls.map((url) => url.href)).size, 91);
       assert.equal(
         urls.filter((url) => url.pathname.startsWith("/games/")).length,
         80,

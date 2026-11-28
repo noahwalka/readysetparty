@@ -5,6 +5,7 @@ import Nav from "@/components/nav";
 import "@fontsource-variable/dm-sans/wght.css";
 import "@fontsource-variable/bricolage-grotesque/wght.css";
 import "./globals.css";
+import "@/components/ratings.css";
 export const metadata: Metadata = {
   title: {
     default: "Ready, Set, Party Games",
@@ -16,7 +17,8 @@ export const metadata: Metadata = {
 export default function Layout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
-      <body>
+      {/* Writing-assistant extensions can add body attributes before hydration. */}
+      <body suppressHydrationWarning>
         <a className="skip-link" href="#main">
           Skip to content
         </a>

@@ -115,8 +115,12 @@ test("spotlight rotates, group discoveries can be corrected, and crews have thre
   await expect(page.getByText("2 of 3 shared answers")).toBeVisible();
   await launch(page, "draft-your-crew");
   await expect(page.locator(".people-options li")).toHaveCount(3);
+  const count = await page.request.get("/api/decks/draft-your-crew?rating=G");
+  expect(count.ok()).toBe(true);
+  const total = (await count.json()).cards.length;
+  expect(total).toBeGreaterThanOrEqual(20);
   await button(page, "Next round").click();
-  await expect(page.getByText("Round 2 of 20")).toBeVisible();
+  await expect(page.getByText("Round 2 of " + total)).toBeVisible();
   await launch(page, "group-awards");
   const before = await page.locator(".people-session .prompt").textContent();
   await button(page, "Next round").click();

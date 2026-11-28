@@ -4,7 +4,8 @@ import { useState } from "react";
 import { Check, EyeOff, SkipForward } from "lucide-react";
 import { Timer, useConceal, useDeck } from "@/components/game-tools";
 import type { Game } from "@/lib/types";
-import { banks } from "./content";
+import type { ActingCard } from "./content";
+import { useRoundCards } from "@/components/round-content";
 import { Concealed, EndOfDeck, TurnLength } from "./Controls";
 
 const roles: Record<string, string> = {
@@ -27,7 +28,7 @@ interface Score {
   delta: number;
 }
 export default function ClueRound({ game }: { game: Game }) {
-  const deck = useDeck(banks[game.slug]);
+  const deck = useDeck(useRoundCards<ActingCard>());
   const [phase, setPhase] = useState<"ready" | "playing" | "done">("ready");
   const [shown, setShown] = useState(false);
   const [awaitingReader, setAwaitingReader] = useState(false);
