@@ -2,7 +2,7 @@
 
 **INCOMPLETE.** The work on `content/deck-overhaul` starts from `origin/main` at `1dda440`. The baseline validator counted 80 games, 59 rated games, 1,811 underlying pack entries and 17,709 playable mappings. The count summary covers all 257 game and audience combinations, including Count to 20, which runs without an authored deck. [Counts and partitions](deck-overhaul-counts.csv)
 
-The slot ledger is the authoritative inventory. It names every pending slot and records the batch, SHA-256 of the integrated card, and SHA-256 of the selected review record for each approval. The approved records were reconstructed from the five saved review packets and matched to the assembled catalog. The verifier fails if an approved card drifts or if a deck loses or gains a slot. [Slot ledger](deck-overhaul-slots.json)
+The slot ledger is the authoritative inventory. It names every pending slot and records the batch, SHA-256 of the integrated card, and SHA-256 of the selected review record for each approval. The first 801 approvals were reconstructed from the five saved review packets and matched to the assembled catalog. Later batches were recorded when integrated. The verifier fails if an approved card drifts or if a deck loses or gains a slot. [Slot ledger](deck-overhaul-slots.json)
 
 Run from the repository root after each integration. Run the existing content batch checker before integrating the packet. The approval command takes the reviewed packet from the private editorial workspace.
 
@@ -12,7 +12,7 @@ npx tsx scripts/deck-overhaul-progress.ts
 npm run validate
 ```
 
-Continue with the pending G, PG-13, and R slots in Think Alike and No “Um” Allowed. Read each game's skill guide and its related source and destination games before authoring or reviewing. Keep separate quality and audience verdicts for each candidate and rerun them after a wording revision. [Content-writing skill](../.agents/skills/party-game-content/SKILL.md)
+Continue with the pending slots in Don’t Say Yes or No and Draw and Guess. Use the exact slot IDs in the authoritative ledger. Read each game’s skill guide and related source and destination games. Save separate writer, quality and audience packets in the ignored editorial workspace. Run the batch checker, record the integrated versions, then update the count summary. [Content-writing skill](../.agents/skills/party-game-content/SKILL.md)
 
 A playable mapping is one card in one game and audience. A source ID is the explicit `sourceId` or the card's stable ID when it has no explicit shared source. The baseline has 13,247 distinct active source IDs and 16,071 normalized complete card structures. The catalog snapshots count the same shared source separately in each game where it is played.
 
@@ -33,11 +33,13 @@ A playable mapping is one card in one game and audience. A source ID is the expl
 | Two complete PG decks and four original decks | 122 | 122 | 21 | 20 |
 | Nine original decks and the remaining Bad Answers Only PG slots | 283 | 283 | 42 | 43 |
 | Hot Seat PG and four Excuse Me tiers | 174 | 174 | 7 | 109 |
-| **Total** | **803** | **801** | **112** | **247** |
+| Think Alike, No “Um” Allowed G and PG-13, and Majority Wins PG | 233 | 233 | 25 | 64 |
+| No “Um” Allowed R | 35 | 35 | 3 | 32 |
+| **Total** | **1,071** | **1,069** | **140** | **343** |
 
-The branch has 28 completely replaced decks. All 20 authored original banks are complete. Count to 20 remains procedural. The complete public rated decks include Think Alike PG, No “Um” Allowed PG, Bad Answers Only PG, Hot Seat PG, and Excuse Me G and PG. All four Excuse Me decks are complete.
+The branch has 35 completely replaced decks. All 20 authored original banks are complete. Count to 20 remains procedural. All four tiers of Think Alike and No “Um” Allowed are complete. Majority Wins PG, Bad Answers Only PG, and Hot Seat PG are also complete. All four Excuse Me decks are complete.
 
-No playable slots were added or removed. The 801 replacements use their original slot IDs and introduce new premises. The total remains 17,709 entries, including 16,908 original slots still to rewrite. There are 6,824 unfilled slots against the existing editorial targets. The complete bank now contains 13,380 distinct active source IDs and 16,207 normalized structures. Source counts increase where newly written destination cards replace a shared source premise.
+No playable slots were added or removed. The 1,069 replacements use their original slot IDs and introduce new premises. The total remains 17,709 entries, including 16,640 original slots still to rewrite. There are 6,824 unfilled slots against the existing editorial targets. The complete bank now contains 13,598 distinct active source IDs and 16,316 normalized structures. Source counts increase where newly written destination cards replace a shared source premise.
 
 ## Editorial decisions
 
@@ -51,11 +53,16 @@ The 60-card calibration ran through the batch checker as an offline reference. P
 - **R review.** An ordinary window-seat-versus-booth date dilemma failed intensity. Its comforts and costs gave the room a choice, but the choice did not have an adult sexual premise.
 - **R review.** A purchase choice that varied only the box color of the same vibrator cleared the intensity check and failed quality. Neither option changed the experience or gave a sincere advocate anything to defend. Drafts and detailed reviews are kept in the ignored editorial workspace.
 
+## Delivery
+
+The existing feature branch tracks the remote branch of the same name. The cloud proxy currently returns HTTP 403 on CONNECT to `api.github.com`, and the GitHub web form redirects to sign-in. A draft pull request remains pending. [GitHub compare and draft-PR form](https://github.com/noahwalka/readysetparty/compare/main...content/deck-overhaul?expand=1)
+
 ## Verification
 
-- The repository's batch checker passed for the calibration and each of the five production batches.
-- The catalog validator and inventory generation reported zero issues at `0649eac`. Reconciliation and the slot-ledger verifier found exactly the approved 801 changes in the assembled runtime catalog. Game and tier counts, all partitions, and every slot ID reconcile to the baseline.
+- The repository's batch checker passed for the calibration and each of the seven production batches.
+- The catalog validator and inventory generation reported zero issues for the current batch. Reconciliation and the slot-ledger verifier found exactly 1,069 approved changes in the assembled runtime catalog. Game and tier counts, all partitions, and every slot ID reconcile to the baseline.
 - The production Webpack build, route type generation, TypeScript check, lint and all 46 unit tests passed. The public-asset audit scanned 531 browser assets and prerendered responses for fingerprints from all 4,304 After Dark cards.
 - A direct HTTP check against the production build compared all 257 anonymous deck responses to their runtime sources, including all 17,709 cards. It checked game and tier metadata, supported card fields, IDs, within-game duplicate signatures, cache headers and four invalid requests.
 - All 184 Playwright tests passed in Chromium against the production server. Coverage included anonymous rating selection and delivery, direct entry to all 80 games, advancing and replaying sessions, and responsive layouts.
-- A separate Chromium exercise drew every card in all four Excuse Me tiers and all four Gibberish Interpreter tiers, then verified reshuffle. It checked all 433 draws against the final projection, including the unchanged destination decks where the shared source previously supplied content.
+- A separate Chromium exercise drew every card in all four Excuse Me tiers and all four Gibberish Interpreter tiers, then verified reshuffle. It checked all 433 draws against the projection at that checkpoint, including the unchanged destination decks where the shared source previously supplied content.
+- In the latest production build, a separate Chromium exercise exhausted and reshuffled all seven new Think Alike, No “Um” Allowed, and Majority Wins decks. It matched all 268 draws to the active card text and checked both options on every Majority Wins ballot.

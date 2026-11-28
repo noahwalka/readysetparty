@@ -4536,12 +4536,211 @@
       "replace": [
         {
           "id": "majority-wins-from-this-or-that-pg-12",
-          "text": "You said goodbye and now share the same elevator. Which move wins the room?",
+          "text": "You and a friend are announced as the winners of the wrong contest. Which recovery would you rather use?",
           "options": [
-            "Start a brand-new conversation",
-            "Treat the doors like a curtain and take a bow"
-          ],
-          "sourceId": "pd-3-pg-2-v1"
+            "Give a sincere speech thanking the actual winners",
+            "Bow in sync and point to the right contestants"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-2",
+          "text": "You promised dessert and forgot to make it. Which save gets your vote?",
+          "options": [
+            "Put a candle in the middle of a very tall stack of crackers",
+            "Bring everyone a scoop of ice cream in a coffee mug"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-5",
+          "text": "A host wants to hide a celebration cake in the fridge until the guest of honor arrives. Which disguise would you trust?",
+          "options": [
+            "An empty-looking salad spinner",
+            "A plain produce bag marked Cabbage"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-19",
+          "text": "At a friendly miniature boat race, which rule would you add so the frontrunner cannot relax?",
+          "options": [
+            "The second lap has to be run backward",
+            "The slowest boat gets to choose the next course"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-29",
+          "text": "A family keeps finding clean socks in the snack cupboard. Which gentle reminder would you hang?",
+          "options": [
+            "An arrow labeled Other Way to the Laundry",
+            "A congratulatory note addressed to the cupboard's newly adopted socks"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-38",
+          "text": "One guest practiced an entrance for a surprise party and tripped over the welcome mat instead. How would you redirect the attention?",
+          "options": [
+            "Tell the room the entrance is now officially a group bow",
+            "Ask everyone to cheer for the guest's unexpectedly smooth recovery"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-40",
+          "text": "Which setting would be funniest for a pretend apology to a library book you returned with a jam stain?",
+          "options": [
+            "Under a giant cardboard witness stand",
+            "In a quiet repair shop with the book watching from a little stool"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-41",
+          "text": "A choir mistakes a snack delivery for the cue to begin its encore. Which save works better?",
+          "options": [
+            "Finish the first line and invite the delivery person to set down the box",
+            "Keep humming while the conductor waves the box through"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-42",
+          "text": "A game-night host needs to hide the scoreboard from the player who's winning by a mile. Which cover would you choose?",
+          "options": [
+            "A blank towel clipped over the whole board",
+            "A collection of unrelated postcards covering just the numbers"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-44",
+          "text": "A costume party's main decoration keeps shedding fake cobwebs onto the cookies. Which response would you choose?",
+          "options": [
+            "Move the cobweb to the gift table",
+            "Seal the cookies in a giant jar and leave the decoration where it is"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-45",
+          "text": "A friend jokes that an improvised dinner deserves restaurant prices. Which menu detail sells the bit?",
+          "options": [
+            "Name the frozen peas after the neighborhood's fanciest landmark",
+            "Add a suggested pairing of tap water in your best glass"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-47",
+          "text": "Your fictional teammate is the only person who missed the memo to wear stripes. Which way would you turn it into a team joke?",
+          "options": [
+            "Call them the contrast captain for the day",
+            "Let them choose a single stripe each teammate has to point out"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-55",
+          "text": "A pretend diner has two equally silly ways to conceal an ugly floor patch. What would you vote for?",
+          "options": [
+            "Make it the floor's only dance square",
+            "Cover it with an enormous menu describing the floor patch"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-71",
+          "text": "Every seat at a pretend garden party except the last one got a name tag. How should the host explain it?",
+          "options": [
+            "That seat belongs to the weather forecaster until the weather improves",
+            "It comes with a tiny name-tag kit so the occupant can invent a title"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-75",
+          "text": "A professor plays a fake recording of the world's most dramatic hiccup for every wrong practice answer. Which new timing would you vote for?",
+          "options": [
+            "Play it once before the first answer to warn everyone",
+            "Save it for the one time the room is most sure and turns out wrong"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-86",
+          "text": "A prankster wants the team to open the wrong box first at a harmless dress rehearsal. Which fake label is the better decoy?",
+          "options": [
+            "Emergency backup applause",
+            "Immediate replacement for the missing main prop"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-87",
+          "text": "The first team at the fictional field day got their shirts on inside out. Which announcement would you prefer?",
+          "options": [
+            "They are modeling the limited-edition version",
+            "They made an agreement to let the seams face the sun"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-89",
+          "text": "Two friends tried sneaking the same squeaky toy into each other's gift. Where should they leave it at the end?",
+          "options": [
+            "On the mantel as the prize from a double prank",
+            "In an empty box marked Next Year's Problem"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-14",
+          "text": "A host wants to set up a school fair's pretend rule for suspiciously quiet cake judging. Which hint would you allow?",
+          "options": [
+            "Judges can give one involuntary facial expression",
+            "Judges can point to the size of a second helping"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-17",
+          "text": "Your imaginary family accepts a group-photo pose from a prank calendar. Which pose would you vote for?",
+          "options": [
+            "Everyone reaches for the same nonexistent elbow rest",
+            "Everyone pretends their shoes have a separate camera"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-26",
+          "text": "Someone intended to hand you a gift and passed the bag full of packing paper instead. What would you rather the host say?",
+          "options": [
+            "That is the practice gift, now try the real one",
+            "Congratulations on adopting the family's longest-running prank bag"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-31",
+          "text": "An imaginary cantina waiter accidentally covers the word “fresh” on the menu with one acorn sticker. Which explanation would make the better running joke?",
+          "options": [
+            "The menu is collecting its ingredients directly from the floor",
+            "The acorn has a job as the cantina's smallest food critic"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-33",
+          "text": "You get to deliberately derail a pretend marching band's photo for one moment. Which harmless prop goes in the frame?",
+          "options": [
+            "One stack of toy traffic cones at exactly the height of the conductor",
+            "An oversized foam ear where the music stand should be"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-64",
+          "text": "Every guest has accidentally been told to bring the same thing to a fictional party. How would you make it a joke?",
+          "options": [
+            "Ask each guest to give their contribution a ridiculous stage name",
+            "Set up a contest to see who can display theirs in the oddest position"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-76",
+          "text": "A prankster gives a museum a tiny trophy for losing the same pencil all week. Which placement would you vote for?",
+          "options": [
+            "Beside the biggest award in the entry hall",
+            "Inside the drawer where the pencil was meant to be"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-8",
+          "text": "A pretend food stall's hand-painted sign says ‘Try a Splat’ where it meant to advertise a slice. What fix would you vote for?",
+          "options": [
+            "Add a paper chef with a mop, so the mistake looks like a theme",
+            "Cross it out in giant orange strokes and write Slice so both can be read"
+          ]
         }
       ]
     },
@@ -5226,163 +5425,211 @@
       "replace": [
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-11",
-          "sourceId": "defend-the-ridiculous-11",
-          "text": "The alphabet would benefit from a halftime break."
+          "text": "Teach a familiar game to an imaginary visitor who has never taken turns before. Explain how they know a turn is theirs and what happens when it ends."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-12",
-          "sourceId": "defend-the-ridiculous-12",
-          "text": "Every street sign should rhyme."
+          "text": "Visit a shoe store where you can try on a pair by listening to its footsteps. Which two walking surfaces would you ask to hear before making a choice?"
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-15",
-          "sourceId": "defend-the-ridiculous-15",
-          "text": "Libraries need a section for books that got lost."
+          "text": "Imagine an ordinary sheet of paper sprouting a branch. Say where the first leaf appears and what you could still use that sheet for."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-18",
-          "sourceId": "defend-the-ridiculous-18",
-          "text": "Every backpack should contain a tiny guest room."
+          "text": "Design a little kitchen sign shaped like a person. Give it one pose that means step closer and another that means wait right there."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-4",
-          "sourceId": "defend-the-ridiculous-4",
-          "text": "Umbrellas should come with cup holders."
+          "text": "Give a tour of a raincoat from the point of view of one raindrop. Choose where you land and where you end up when you leave the coat."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-6",
-          "text": "A gull stole your map. Give a tour of the beach using only landmarks you can invent.",
-          "sourceId": "editor-word-46-a"
+          "text": "Describe a game in which aiming for second place is a good plan. Why would one player choose it while another still tries to finish first?"
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-7",
-          "sourceId": "defend-the-ridiculous-7",
-          "text": "Town squares need a designated slow-motion lane."
+          "text": "A puppet made from a paper bag is visiting the shop it came from. Give the puppet one thing to show the shopkeeper and something it wants to learn."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-g-choice-10",
-          "sourceId": "defend-the-ridiculous-g-choice-10",
-          "text": "The best way to measure a room is in cartwheels."
+          "text": "A made-up town puts only two shapes on its flag. Explain why the two shapes belong together and how people across the square recognize them."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-g-choice-12",
-          "sourceId": "defend-the-ridiculous-g-choice-12",
-          "text": "The slowest runner should design the finish line."
+          "text": "A make-believe bakery can use only one cake-pan shape. Pick it and explain why it works for one party and how you would adapt it for a different one."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-g-choice-13",
-          "sourceId": "defend-the-ridiculous-g-choice-13",
-          "text": "A map is better if it includes places to hear a good echo."
+          "text": "Describe the quietest corner of a public pool when it's empty. Picture the first swimmer arriving and choose what changes first."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-g-choice-17",
-          "sourceId": "defend-the-ridiculous-g-choice-17",
-          "text": "Shoes should come with little diaries of where they went."
+          "text": "A schoolyard is painted like a giant sheet of music. Explain one simple game that uses the painted notes as places to stand."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-g-choice-18",
-          "sourceId": "defend-the-ridiculous-g-choice-18",
-          "text": "A bookshop should organize one shelf by weather."
+          "text": "Explain a queue and a parade to a flock of friendly birds. Give them a reason to form each one and say how each line knows to move."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-g-choice-22",
-          "sourceId": "defend-the-ridiculous-g-choice-22",
-          "text": "The best alarm clock smells like toast."
+          "text": "In an imaginary park, a tree stump and a bench trade places for the afternoon. Tell us which visitor notices first and what they do instead of their usual routine."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-g-choice-24",
-          "sourceId": "defend-the-ridiculous-g-choice-24",
-          "text": "A window is a slow television with excellent resolution."
+          "text": "An imaginary inn has one guest room for a whale. Tour the room, showing one detail you had to change and one that could stay the same."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-g-choice-29",
-          "sourceId": "defend-the-ridiculous-g-choice-29",
-          "text": "The first person to spot the moon may name it for the evening."
+          "text": "Describe a map of a morning made only of dots. Describe one place with closely spaced dots and another that needs a wide gap."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-g-choice-34",
-          "sourceId": "defend-the-ridiculous-g-choice-34",
-          "text": "Kites should carry miniature passenger seats for toys."
+          "text": "A little clock can say only early or late. Explain how you would teach it what counts as early for pancakes and for a bus ride."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-g-choice-35",
-          "sourceId": "defend-the-ridiculous-g-choice-35",
-          "text": "You should be able to borrow a shadow on a cloudy day."
+          "text": "Design a sound for a puppet's footsteps that lets the audience tell when it is walking straight to the door and when it is trying to be quiet."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-g-choice-38",
-          "sourceId": "defend-the-ridiculous-g-choice-38",
-          "text": "A game of chess should include a picnic break for the knights."
+          "text": "Design an imaginary window you can carry to show two people two views of the same room. Explain what they see when you turn it around."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-g-choice-41",
-          "sourceId": "defend-the-ridiculous-g-choice-41",
-          "text": "The last page of every atlas should be left blank for discoveries."
+          "text": "Make a miniature museum in an empty egg carton. Explain how visitors tell two displays apart and what one pocket should be left empty for."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-g-choice-44",
-          "sourceId": "defend-the-ridiculous-g-choice-44",
-          "text": "The shortest pencil has the most interesting stories."
+          "text": "A choir is getting ready behind the curtain for a surprise concert. Choose a signal that helps each singer find their place and another that tells you everyone is ready."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-g-choice-48",
-          "sourceId": "defend-the-ridiculous-g-choice-48",
-          "text": "A test about trees should be taken under a tree."
+          "text": "A painting comes with a sound button instead of a title. Pick a noise for something at the front and another farther away. Decide which one visitors hear first."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-g-choice-50",
-          "sourceId": "defend-the-ridiculous-g-choice-50",
-          "text": "The quietest instrument should get the fanciest case."
+          "text": "A branch that became part of a garden fence sends you a thank-you note. Tell us what it misses about being on the tree and what it likes about its new spot."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-g-choice-53",
-          "sourceId": "defend-the-ridiculous-g-choice-53",
-          "text": "A paper boat has just as much dignity as an ocean liner."
+          "text": "Imagine a nest for a creature that likes to sleep upside down and wake up looking outdoors. Tell us how it gets in and what makes its view worth waking up for."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-g-choice-54",
-          "sourceId": "defend-the-ridiculous-g-choice-54",
-          "text": "A forest path should have a guest book for muddy boots."
+          "text": "A promise is written on a paper cup. Describe how you could turn the cup into something new while keeping the promise readable."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-g-choice-56",
-          "sourceId": "defend-the-ridiculous-g-choice-56",
-          "text": "A dictionary needs a word for the best corner of a blanket."
+          "text": "Pick a sound for the quietest character in a story you invent. Say when the reader first hears it and when it means something surprising at the end."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-g-choice-57",
-          "sourceId": "defend-the-ridiculous-g-choice-57",
-          "text": "The hero of a puzzle is the piece nobody wanted to try."
+          "text": "Guide a paper ant all the way around a patterned cushion. Tell us something it notices on two sides and how it knows it has come back to the start."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-g-choice-6",
-          "sourceId": "defend-the-ridiculous-g-choice-6",
-          "text": "Train stations should display a map of imaginary destinations."
+          "text": "A magic box makes any present inside look enormous through its lid. Describe what the person expects before opening it and why they will like the much smaller gift."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-g-choice-62",
-          "sourceId": "defend-the-ridiculous-g-choice-62",
-          "text": "The best monument would be a statue to whoever invented pockets."
+          "text": "A photograph shows two people reaching for the same umbrella. Give two reasons they might be doing that, then imagine an easy way they could share it."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-g-choice-72",
-          "sourceId": "defend-the-ridiculous-g-choice-72",
-          "text": "An orchestra is incomplete without somebody playing the creaky floorboard."
+          "text": "Give some toy animals one hour in a full-size train station. Explain how they make themselves heard beside a train and how they get back to their box when the trip is over."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-g-choice-74",
-          "sourceId": "defend-the-ridiculous-g-choice-74",
-          "text": "Every nature trail needs a sign that says “excellent stick ahead.”"
+          "text": "Design a birthday song for someone who wants the guests to hum and let them make one sound. Explain what sound you give them and how they know when to make it."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-g-choice-76",
-          "sourceId": "defend-the-ridiculous-g-choice-76",
-          "text": "Maps for squirrels would be more interesting than maps for cars."
+          "text": "Choose a food you can cut three different ways. Explain which shape makes it easier to share now and which one you would save for somebody eating later."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-g-choice-8",
-          "sourceId": "defend-the-ridiculous-g-choice-8",
-          "text": "Bicycle bells ought to greet each other at crossings."
+          "text": "A straight line wants to know what a hill is. Explain the difference between a hill you walk over in a minute and a much longer one."
+        },
+        {
+          "id": "no-um-allowed-1",
+          "text": "Choose an everyday sound to open an imaginary radio station. Tell us what listeners hear just before it and what ought to follow it."
+        },
+        {
+          "id": "no-um-allowed-2",
+          "text": "Show a new neighbor around a kitchen drawer with no labels. Pick a tool that looks like it does one thing and explain what it actually does."
+        },
+        {
+          "id": "no-um-allowed-3",
+          "text": "Describe the inside of a toy drum if every sound it had ever made left a mark. What would you notice first, and what would be easy to miss?"
+        },
+        {
+          "id": "no-um-allowed-4",
+          "text": "Teach a friendly giant to place one grape on a tiny birthday cake without squashing it. Give the giant another route if the first one fails."
+        },
+        {
+          "id": "no-um-allowed-5",
+          "text": "Call a race between two ice cubes melting in the shade. Describe their different strategies and tell the spectators what counts as finishing."
+        },
+        {
+          "id": "no-um-allowed-6",
+          "text": "A friend has never seen a puddle reflect anything. Describe two pictures they could find in the same puddle without touching the water."
+        },
+        {
+          "id": "no-um-allowed-7",
+          "text": "A caterpillar and a grasshopper keep passing each other during a dance without meaning to. Tell their first mix-up and what they do together by the end of the song."
+        },
+        {
+          "id": "no-um-allowed-8",
+          "text": "A young dragon wants to whistle without fogging its spectacles. Talk through its first practice and the sign that it is getting better."
+        },
+        {
+          "id": "no-um-allowed-9",
+          "text": "Give a tour of a garden no bigger than a dinner napkin. Start at the entrance, then choose one detail that deserves its own sign."
+        },
+        {
+          "id": "no-um-allowed-10",
+          "text": "A marching band has just one note left to play at the end of the day. Choose who plays it and explain how the audience will know it is time to go home."
+        },
+        {
+          "id": "no-um-allowed-11",
+          "text": "Move an imaginary shelf of teacups into the next room without knocking the cups together. Talk through your first trip and what you change on the second."
+        },
+        {
+          "id": "no-um-allowed-12",
+          "text": "Describe a friendly shadow and a mysterious one made by the same ordinary object. Explain where you would place the light each time."
+        },
+        {
+          "id": "no-um-allowed-13",
+          "text": "A baker shows you a loaf with no name just before the first slice. Tell us what shape you see and the sound of cutting it. Then give it a name that fits."
+        },
+        {
+          "id": "no-um-allowed-14",
+          "text": "An imaginary island has a picnic table but nothing soft enough to set a pole in. Explain how you would make shade using only things already on the table."
+        },
+        {
+          "id": "no-um-allowed-15",
+          "text": "Describe a pretend bridge made from one piece of cardboard. How would you help a toy truck cross it and still leave a little boat room to pass below?"
+        },
+        {
+          "id": "no-um-allowed-16",
+          "text": "You can use one line of colored chalk to guide two visitors to different places. Say where your line divides and give each branch a landmark of its own."
+        },
+        {
+          "id": "no-um-allowed-17",
+          "text": "Invent a robot's way to thank somebody for lending it a screwdriver. How would that signal change if the robot had no hands?"
+        },
+        {
+          "id": "no-um-allowed-18",
+          "text": "An acorn and a pebble arrive on the same doorstep. Give one short explanation that brings them together and a second that gives each a different trip."
+        },
+        {
+          "id": "no-um-allowed-19",
+          "text": "You can paint only the backs of the chairs in a waiting room. Design a clear way to show which seats are saved and which ones are free."
+        },
+        {
+          "id": "no-um-allowed-20",
+          "text": "Invent a way to remember when the sun set without writing down a time. Explain one detail you would watch today and how you would use it tomorrow."
         }
       ]
     },
@@ -5660,138 +5907,111 @@
       "replace": [
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-pg-13-choice-100",
-          "sourceId": "defend-the-ridiculous-pg-13-choice-100",
-          "text": "A romantic movie would be improved by one person asking a reasonable follow-up question."
+          "text": "Give the next announcement in a rom-com after two adults miss a train because they stopped for a kiss. Explain why the new departure board calls their train “Caught Feelings” and what its passengers should expect."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-pg-13-choice-11",
-          "sourceId": "defend-the-ridiculous-pg-13-choice-11",
-          "text": "A crush on a fictional character counts as literary criticism."
+          "text": "At an adult dance class, “hold me closer” could be footwork advice or flirting. Give the instructor's guide to telling the difference and asking before changing partners' distance."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-pg-13-choice-16",
-          "sourceId": "defend-the-ridiculous-pg-13-choice-16",
-          "text": "Dancing badly on purpose is an advanced flirting technique."
+          "text": "In a rom-com, an adult means “It's getting hot in here” as a come-on. Their date opens every window. Narrate the etiquette film that tells both viewers what they could say next."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-pg-13-choice-18",
-          "sourceId": "defend-the-ridiculous-pg-13-choice-18",
-          "text": "Every love triangle needs an independent referee with a whistle."
+          "text": "At a furniture show, an adult flirt sends their date “Ask me about my bedroom.” They meant the model room they're presenting. Give the show host's explanation for the queue suddenly forming by that bed."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-pg-13-choice-2",
-          "sourceId": "defend-the-ridiculous-pg-13-choice-2",
-          "text": "“Seen” notifications should come with a tiny emotional support animal."
+          "text": "An adult says “Make yourself comfortable,” meaning “Come a little closer.” Their date wraps themselves in three blankets. Explain how the first adult can let the date keep the blankets and still make the invitation clear."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-pg-13-choice-21",
-          "sourceId": "defend-the-ridiculous-pg-13-choice-21",
-          "text": "The best time to reveal a terrible nickname is before the family does."
+          "text": "A fictional newspaper accidentally adds “in bed together” to the separate horoscopes of two adult dates. Give the corrections editor's explanation without making claims about either person's actual evening."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-pg-13-choice-26",
-          "sourceId": "defend-the-ridiculous-pg-13-choice-26",
-          "text": "Flirting through snack recommendations is an underrated language."
+          "text": "In a pottery class for adults on dates, someone says, “I'm very hands-on.” Give the instructor a way to handle the flirting and get the conversation back to clay."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-pg-13-choice-32",
-          "sourceId": "defend-the-ridiculous-pg-13-choice-32",
-          "text": "A good crush is partly a great excuse to improve your playlist."
+          "text": "A flustered adult sends flowers to a date and types “Kiss me” in the delivery-instructions box. As the florist, explain how you'd fix the card and the delivery note."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-pg-13-choice-34",
-          "sourceId": "defend-the-ridiculous-pg-13-choice-34",
-          "text": "The worst person to explain your crush to is your past self."
+          "text": "An adult's favorite pickup line is “Come up and see my etchings.” They have sixty etchings and plan to describe every one. Talk them through making the evening work for their date."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-pg-13-choice-36",
-          "sourceId": "defend-the-ridiculous-pg-13-choice-36",
-          "text": "An accidental heart emoji should come with a neutral translation service."
+          "text": "The curator of a rom-com museum wants to display a famous make-out bench like an ancient artifact. Give the audio-guide introduction that helps two adult visitors take it seriously."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-pg-13-choice-38",
-          "text": "You agreed to pick a song for a slow dance. Introduce your choice while the sound crew finds the right file.",
-          "sourceId": "editor-word-49-a"
+          "text": "Two adult rivals doing a crossword start flirting over the answer “chemistry.” Each thinks the other has changed the subject. Explain what the crossword editor should put in the next clue."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-pg-13-choice-39",
-          "sourceId": "defend-the-ridiculous-pg-13-choice-39",
-          "text": "Your old usernames should get one last chance to explain themselves."
+          "text": "An adult flirting in a café tries to compliment their date's smile and blurts, “I love what you've done with the foam on your lip.” Give the character a pep talk for making the next compliment land."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-pg-13-choice-46",
-          "sourceId": "defend-the-ridiculous-pg-13-choice-46",
-          "text": "If you send a song to a crush, you should specify which verse you meant."
+          "text": "An adult on a date jokes, “Turn me on,” and the car's voice assistant starts the engine. Pitch a settings update that keeps the car out of their flirting."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-pg-13-choice-5",
-          "sourceId": "defend-the-ridiculous-pg-13-choice-5",
-          "text": "Every group chat should elect a Minister of Double Texts."
+          "text": "Direct a rom-com scene where two adults almost kiss, but the audience can see only their shadows and an elevator door. Explain how the timing and movement would tell the story."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-pg-13-choice-53",
-          "sourceId": "defend-the-ridiculous-pg-13-choice-53",
-          "text": "A first date should include the right to award the weather a bad review."
+          "text": "An adult's flirty dating profile says “Good with my hands.” Every photo shows a hand-knitted dishcloth. Help them plan a follow-up that keeps both meanings in play."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-pg-13-choice-64",
-          "sourceId": "defend-the-ridiculous-pg-13-choice-64",
-          "text": "A borrowed hoodie needs a return policy with emotional exceptions."
+          "text": "An adult in a rom-com says “Wear something revealing.” Their date arrives in a shirt that reveals the answer to any riddle. Explain when it would be polite to ask what else the shirt can reveal."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-pg-13-choice-70",
-          "sourceId": "defend-the-ridiculous-pg-13-choice-70",
-          "text": "Catching a crush at bad karaoke is the most efficient compatibility test."
+          "text": "A perfume kiosk advertises scents “for the morning after” to two adult dates who only stopped to browse. Give a sales pitch that explains the label without asking either person how their night went."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-pg-13-choice-73",
-          "sourceId": "defend-the-ridiculous-pg-13-choice-73",
-          "text": "The right friend can make an awkward date story better without making anyone the villain."
+          "text": "A stage magician agrees with an adult date to try a flirty dress-disappearing joke. Only the drawing of a dress vanishes. Pitch the misdirection that makes this an intentional ending."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-pg-13-choice-74",
-          "sourceId": "defend-the-ridiculous-pg-13-choice-74",
-          "text": "A pep talk before a first date should be capped at the length of one song."
+          "text": "A waiter announces “Your side piece is here” at an adult date's table, then sets down one piece of toast. Explain the menu correction and a graceful way for the waiter to recover."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-pg-13-choice-77",
-          "sourceId": "defend-the-ridiculous-pg-13-choice-77",
-          "text": "An overprepared picnic proves more affection than a perfect selfie."
+          "text": "A gym class flyer reads “Let's get sweaty together.” An adult takes it as flirting when their date meant a spin class. Give the organizer's new wording for the flyer and a friendly way to clear up the invitation."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-pg-13-choice-8",
-          "sourceId": "defend-the-ridiculous-pg-13-choice-8",
-          "text": "A crush should come with a three-minute practice conversation."
+          "text": "Give the play-by-play as two adult flirts on a Ferris wheel try to time a first kiss for the top, and the wheel keeps stopping one seat short."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-pg-13-choice-80",
-          "sourceId": "defend-the-ridiculous-pg-13-choice-80",
-          "text": "The most honest love song would include a verse about scheduling."
+          "text": "In a romantic comedy, bare ankles are the boldest thing either adult on the date is willing to show. Explain how the director could make the scene feel audacious using lighting, shoes and timing."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-pg-13-choice-86",
-          "sourceId": "defend-the-ridiculous-pg-13-choice-86",
-          "text": "Asking “are we on a date?” should earn a free dessert for clarity."
+          "text": "An adult date takes “Want to see my moves?” as flirting and ends up watching a slow game of checkers. Host the advice segment that helps both adults enjoy the rest of the date."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-pg-13-choice-89",
-          "sourceId": "defend-the-ridiculous-pg-13-choice-89",
-          "text": "A teen romance should have at least one friend with a bus pass and common sense."
+          "text": "An adult dentist in a rom-com says “Open wide” out of habit on a date. The other adult says “I thought you'd never ask.” Offer a line-by-line recovery that gets them both back to the conversation."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-pg-13-choice-9",
-          "sourceId": "defend-the-ridiculous-pg-13-choice-9",
-          "text": "The awkward silence is the most honest person on a first date."
+          "text": "A flirty adult boasts they can tie a cherry stem with their tongue. Their date orders lemon wedges instead. As the adult's coach, talk them through recovering the boast."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-pg-13-choice-93",
-          "sourceId": "defend-the-ridiculous-pg-13-choice-93",
-          "text": "A group chat can't vote a crush into existence."
+          "text": "Explain how a curling contest accidentally gave an adult couple a “make-out medal” for winning. Present two possible acceptance speeches, including one in which the recipients would rather just cheer."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-pg-13-choice-95",
-          "sourceId": "defend-the-ridiculous-pg-13-choice-95",
-          "text": "The best date outfit has enough pockets to look after your own stuff."
+          "text": "An adult sends their date a photo of gardening gloves. The flirty reply reads “Take those off.” Explain how a follow-up shot of a stubborn cactus could steer the conversation in either direction."
         }
       ]
     }
@@ -8651,8 +8871,271 @@
       "replace": [
         {
           "id": "think-alike-from-name-five-g-22",
-          "text": "Name a part of a gingerbread house you would eat first.",
-          "sourceId": "pd-5-g-1-v1"
+          "text": "Something you might recognize from the cloud of steam it releases when it opens."
+        },
+        {
+          "id": "think-alike-2",
+          "text": "A breakfast food you could lay end to end to mark a trail for a toy robot."
+        },
+        {
+          "id": "think-alike-3",
+          "text": "A piece of furniture you might recognize from a close-up of one unusual foot."
+        },
+        {
+          "id": "think-alike-4",
+          "text": "An animal you could guess from its footsteps on a wooden stage."
+        },
+        {
+          "id": "think-alike-6",
+          "text": "A kitchen item you could use to fan a tray of hot muffins."
+        },
+        {
+          "id": "think-alike-8",
+          "text": "A room at home you might recognize from a picture of just its floor."
+        },
+        {
+          "id": "think-alike-9",
+          "text": "A fruit you could eat with a spoon right out of its own skin."
+        },
+        {
+          "id": "think-alike-10",
+          "text": "A part of a train you could draw with just rectangles."
+        },
+        {
+          "id": "think-alike-11",
+          "text": "A tool that leaves a line of tiny holes in paper or fabric."
+        },
+        {
+          "id": "think-alike-12",
+          "text": "A public sign you could understand even if the words fell off."
+        },
+        {
+          "id": "think-alike-13",
+          "text": "A desk object that might tell a visitor you love the sea."
+        },
+        {
+          "id": "think-alike-14",
+          "text": "A school supply that makes a loud clack if it drops on a hard floor."
+        },
+        {
+          "id": "think-alike-15",
+          "text": "A simple way to make a paper puppet move without using string."
+        },
+        {
+          "id": "think-alike-18",
+          "text": "A vegetable you could identify from one slice cut across the middle."
+        },
+        {
+          "id": "think-alike-19",
+          "text": "A room in a school where a roll of paper towels might be used up quickly."
+        },
+        {
+          "id": "think-alike-20",
+          "text": "A bird you might mistake for a tiny boat on a still pond."
+        },
+        {
+          "id": "think-alike-from-name-five-1",
+          "text": "A hand tool for picking up something too small to grasp comfortably with your fingers."
+        },
+        {
+          "id": "think-alike-from-name-five-2",
+          "text": "Something tiny that could swirl instead of snow in a beach-themed snow globe."
+        },
+        {
+          "id": "think-alike-from-name-five-3",
+          "text": "A sport you could recognize from a close-up of the players’ shoes."
+        },
+        {
+          "id": "think-alike-from-name-five-6",
+          "text": "A kind of card that would slide more easily into a pocket with rounded corners."
+        },
+        {
+          "id": "think-alike-from-name-five-7",
+          "text": "A vegetable a little rabbit could use as an umbrella in a cartoon."
+        },
+        {
+          "id": "think-alike-from-name-five-8",
+          "text": "A small marker that would help identify one backpack in a row of same-colored bags."
+        },
+        {
+          "id": "think-alike-from-name-five-9",
+          "text": "A tabletop game piece that could make a good doorknob on a dollhouse."
+        },
+        {
+          "id": "think-alike-from-name-five-12",
+          "text": "A bird call a cartoon alarm clock could use to get its owner out of bed."
+        },
+        {
+          "id": "think-alike-from-name-five-13",
+          "text": "A small job for which you might take off just one mitten."
+        },
+        {
+          "id": "think-alike-from-name-five-15",
+          "text": "A picture a made-up country could put on a stamp to show it grows lots of fruit."
+        },
+        {
+          "id": "think-alike-from-name-five-18",
+          "text": "A part of a stuffed animal that might make a handy grip for carrying it."
+        },
+        {
+          "id": "think-alike-from-name-five-19",
+          "text": "A job that can get someone's knees dirty before their shoes."
+        },
+        {
+          "id": "think-alike-from-name-five-21",
+          "text": "One word you could put beside a picture of a lock on a toy chest."
+        },
+        {
+          "id": "think-alike-from-name-five-23",
+          "text": "A sound from inside a gym that might tell you what everyone is doing."
+        },
+        {
+          "id": "think-alike-from-name-five-29",
+          "text": "A little symbol you could draw at the end of a note to say thank you."
+        },
+        {
+          "id": "think-alike-from-name-five-30",
+          "text": "A shape that would make a good stepping stone in a giant game of hopscotch."
+        },
+        {
+          "id": "think-alike-from-name-five-33",
+          "text": "A reason to bring a small mirror on a scavenger hunt."
+        },
+        {
+          "id": "think-alike-from-name-five-35",
+          "text": "An ordinary object that could be a drawbridge for a castle made from cardboard boxes."
+        },
+        {
+          "id": "think-alike-from-name-five-39",
+          "text": "A game two people can start using their hands without fetching any game pieces."
+        },
+        {
+          "id": "think-alike-from-name-five-g-1",
+          "text": "An accessory a cartoon octopus might need eight of to wear one on every arm."
+        },
+        {
+          "id": "think-alike-from-name-five-g-2",
+          "text": "A sweet treat you could make in a mold shaped like a leaf."
+        },
+        {
+          "id": "think-alike-from-name-five-g-4",
+          "text": "A feature you'd draw to show a fountain even if you left the water out of the picture."
+        },
+        {
+          "id": "think-alike-from-name-five-g-6",
+          "text": "A place you'd expect on a map of a town built for bicycles instead of cars."
+        },
+        {
+          "id": "think-alike-from-name-five-g-7",
+          "text": "An animal you could recognize from an outline of just one wing."
+        },
+        {
+          "id": "think-alike-from-name-five-g-8",
+          "text": "A snack you could use for the hands of a clock on a paper plate."
+        },
+        {
+          "id": "think-alike-from-name-five-g-11",
+          "text": "Something you could use to keep a paper crown from sliding over your eyes."
+        },
+        {
+          "id": "think-alike-from-name-five-g-12",
+          "text": "A kind of ball you might identify by the sound it makes bouncing twice."
+        },
+        {
+          "id": "think-alike-from-name-five-g-15",
+          "text": "A clue at the breakfast table that would make you think someone left in a hurry."
+        },
+        {
+          "id": "think-alike-from-name-five-g-17",
+          "text": "A garnish you'd recognize even if it were frozen inside a clear ice cube."
+        },
+        {
+          "id": "think-alike-from-name-five-g-21",
+          "text": "Something on a beach you could use for a sand sculpture's hair."
+        },
+        {
+          "id": "think-alike-from-name-five-g-24",
+          "text": "A toy that can cross a table after you start it moving once."
+        },
+        {
+          "id": "think-alike-from-name-five-g-29",
+          "text": "An everyday item with ridges that help you grip it."
+        },
+        {
+          "id": "think-alike-from-name-five-g-31",
+          "text": "A picture that would tell you fresh paint is drying behind a door."
+        },
+        {
+          "id": "think-alike-from-name-five-g-37",
+          "text": "A soft food a toy train conductor could use as a seat cushion."
+        },
+        {
+          "id": "think-alike-from-name-five-g-38",
+          "text": "A wall decoration you could notice was crooked from across the room."
+        },
+        {
+          "id": "think-alike-from-name-five-g-39",
+          "text": "A place where a dashed line can show where to go without any words."
+        },
+        {
+          "id": "think-alike-from-name-five-g-41",
+          "text": "Something that could serve as a baton for a marching band made of toy people."
+        },
+        {
+          "id": "think-alike-from-name-five-g-44",
+          "text": "A kind of tree you could recognize in a drawing even if all the leaves were colored blue."
+        },
+        {
+          "id": "think-alike-from-name-five-g-46",
+          "text": "A way a tiny giant could keep a long scarf from dragging on the ground."
+        },
+        {
+          "id": "think-alike-from-name-five-g-47",
+          "text": "A digit you could write without drawing a straight line."
+        },
+        {
+          "id": "think-alike-from-name-five-g-49",
+          "text": "A clear object that adds a color to whatever you see through it."
+        },
+        {
+          "id": "think-alike-from-name-five-g-50",
+          "text": "A detail you could add to a cardboard airplane to show which end is the front."
+        },
+        {
+          "id": "think-alike-from-name-five-g-55",
+          "text": "A tiny spare part that could come with furniture because it might go missing during assembly."
+        },
+        {
+          "id": "think-alike-from-name-five-g-56",
+          "text": "A food you could use to make a believable cloud in a picture."
+        },
+        {
+          "id": "think-alike-from-name-five-g-59",
+          "text": "An animal you'd still recognize in a drawing if it wore a hat hiding its whole head."
+        },
+        {
+          "id": "think-alike-from-name-five-g-25",
+          "text": "An accessory that would show a sock puppet is a chef without giving it a chef's hat."
+        },
+        {
+          "id": "think-alike-from-name-five-g-57",
+          "text": "A straight object you could line up beside a picture frame to see if it's crooked."
+        },
+        {
+          "id": "think-alike-from-name-five-g-32",
+          "text": "A real instrument you could slide into an ordinary coat pocket."
+        },
+        {
+          "id": "think-alike-from-name-five-17",
+          "text": "An everyday object somebody could set outside to see how much snow has fallen without using a ruler."
+        },
+        {
+          "id": "think-alike-from-name-five-g-13",
+          "text": "A costume accessory you could recognize by touching it through a bag without putting it on."
+        },
+        {
+          "id": "think-alike-from-name-five-g-20",
+          "text": "A little sound that would tell you a movie projector stopped working in a cartoon."
         }
       ]
     },
@@ -8887,8 +9370,135 @@
       "replace": [
         {
           "id": "think-alike-from-name-five-pg-13-14",
-          "text": "Name one part of a group selfie people check before they agree to post it.",
-          "sourceId": "pd-5-pg-13-2-v1"
+          "text": "A hiding place for joined hands when two adults flirt in the front row of a comedy show"
+        },
+        {
+          "id": "think-alike-from-name-five-pg-13-2",
+          "text": "An accessory that might clink when two adults lean in for a kiss"
+        },
+        {
+          "id": "think-alike-from-name-five-pg-13-3",
+          "text": "A sound that can kill the mood just as two adults are about to kiss"
+        },
+        {
+          "id": "think-alike-from-name-five-pg-13-5",
+          "text": "A harmless reason a grown-up flirt might want their date to ‘come upstairs for a minute’"
+        },
+        {
+          "id": "think-alike-from-name-five-pg-13-8",
+          "text": "An item of clothing an adult rom-com character could forget after finally accepting a flirty invitation to stay over"
+        },
+        {
+          "id": "think-alike-from-name-five-pg-13-10",
+          "text": "Something an adult might accidentally leave a lipstick print on while flirting at dinner"
+        },
+        {
+          "id": "think-alike-from-name-five-pg-13-15",
+          "text": "A food emoji that could carry a double meaning in a flirty text between adults"
+        },
+        {
+          "id": "think-alike-from-name-five-pg-13-16",
+          "text": "A pet name a nervous adult could blurt out too early on a first date"
+        },
+        {
+          "id": "think-alike-from-name-five-pg-13-17",
+          "text": "A pungent food an adult might skip right before kissing their date"
+        },
+        {
+          "id": "think-alike-from-name-five-pg-13-21",
+          "text": "A job where ‘You're good with your hands’ could be a literal compliment on an adult's date"
+        },
+        {
+          "id": "think-alike-from-name-five-pg-13-26",
+          "text": "A dance two adults might try while flirting, then realize puts them much closer than they expected"
+        },
+        {
+          "id": "think-alike-from-name-five-pg-13-27",
+          "text": "One bit of an outfit an adult would straighten after getting very obviously flustered by a flirt"
+        },
+        {
+          "id": "think-alike-from-name-five-pg-13-43",
+          "text": "A pastry an adult could claim to mean when saying ‘nice buns’ on a flirty brunch date"
+        },
+        {
+          "id": "think-alike-from-name-five-pg-13-47",
+          "text": "One product an adult romantically offering ‘something for your lips’ could actually be offering"
+        },
+        {
+          "id": "think-alike-from-name-five-pg-13-48",
+          "text": "A bit of weather an adult on a flirty date might blame for the urge to move closer"
+        },
+        {
+          "id": "think-alike-from-name-five-pg-13-51",
+          "text": "Something a grown-up could literally add to a pizza after telling their flirty date to ‘make it spicy’"
+        },
+        {
+          "id": "think-alike-from-name-five-pg-13-52",
+          "text": "A film cue that could make a grown-up rom-com kiss feel unexpectedly awkward"
+        },
+        {
+          "id": "think-alike-from-name-five-pg-13-53",
+          "text": "An item a crew might hand a nervous adult actor just before a filmed first kiss"
+        },
+        {
+          "id": "think-alike-from-name-five-pg-13-63",
+          "text": "A visible clue that two adult game-show contestants are flirting before either admits it"
+        },
+        {
+          "id": "think-alike-from-name-five-pg-13-70",
+          "text": "A lift button a flustered adult might suddenly study after blurting out a pickup line to their date"
+        },
+        {
+          "id": "think-alike-from-name-five-pg-13-84",
+          "text": "A sleeping arrangement a flirty adult could propose as evidence an overnight visit would be entirely innocent"
+        },
+        {
+          "id": "think-alike-from-name-five-pg-13-88",
+          "text": "A restaurant worker a grown-up might accidentally say ‘Hey, gorgeous’ to while looking for their date"
+        },
+        {
+          "id": "think-alike-from-name-five-pg-13-92",
+          "text": "Something an adult might offer after telling their flirty date ‘Let me warm you up’ on a cold night"
+        },
+        {
+          "id": "think-alike-from-name-five-pg-13-93",
+          "text": "A furniture-store item a flirty adult might actually be asking about with ‘Do you want it firmer?’"
+        },
+        {
+          "id": "think-alike-from-name-five-pg-13-95",
+          "text": "A costume-party creature whose ‘Want to come back to my lair?’ would sound flirty between adults"
+        },
+        {
+          "id": "think-alike-from-name-five-pg-13-35",
+          "text": "A prop an adult might practice a rom-com kiss with if nobody else is in the rehearsal room"
+        },
+        {
+          "id": "think-alike-from-name-five-pg-13-50",
+          "text": "A lip-balm flavor a fictional adult might pick to make a first kiss sound like dessert"
+        },
+        {
+          "id": "think-alike-from-name-five-pg-13-64",
+          "text": "A bit of exercise an adult could blame for sounding breathless in a flirty voice message"
+        },
+        {
+          "id": "think-alike-from-name-five-pg-13-76",
+          "text": "A screen icon someone might send after panicking about having flirted too obviously with their adult date"
+        },
+        {
+          "id": "think-alike-from-name-five-pg-13-79",
+          "text": "A close-up detail a rom-com could show instead of filming an awkward first kiss between adults"
+        },
+        {
+          "id": "think-alike-from-name-five-pg-13-1",
+          "text": "A container an adult could point to after saying ‘I can take the top off myself’ and getting a teasing look from their date."
+        },
+        {
+          "id": "think-alike-from-name-five-pg-13-32",
+          "text": "A piece of camping gear an adult could point to after saying ‘It's big enough for two’ and getting a flirty reply from their date."
+        },
+        {
+          "id": "think-alike-from-name-five-pg-13-20",
+          "text": "A treat that actually comes wrapped up and could rescue a grown-up who asked their date if they wanted to ‘unwrap something together’ with a wink."
         }
       ]
     }
