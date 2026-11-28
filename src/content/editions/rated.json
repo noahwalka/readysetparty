@@ -17750,9 +17750,9 @@
         },
         {
           "id": "would-you-rather-pg-13-imaginary-28",
-          "text": "Visit your school reunion for one minute and learn who remembers you",
+          "text": "Live as an adult in the town where a bakery ration gives you one bread roll that whispers “I'd butter your buns” as a flirting aid, even if you're the only one who hears it",
           "parts": [
-            "Visit your first date with your future sweetheart for one minute and learn where you meet"
+            "Use the one ration on cinnamon toast that hides your blush before an adult date, but lets the date decide whether the two of you divide it"
           ],
           "group": "Imaginary",
           "sourceId": "cv-1-c-078-4-v2"
@@ -17794,6 +17794,230 @@
           "text": "Take an adult date to a magic theater whose balcony casts your silhouettes on the curtain when you lean in for a kiss",
           "parts": [
             "Take them to hidden seats that squeal like a kettle when you scoot closer"
+          ],
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-pg-13-imaginary-15",
+          "text": "Power an adult singles boat with the embarrassing compliments guests trade, getting safely to shore as long as the next person tops “I'd share a shower with you”",
+          "parts": [
+            "Choose a boat that runs on moments of blushing silence, accepting a longer trip and giving up the compliment competition"
+          ],
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-pg-13-imaginary-16",
+          "text": "At the adult dragon breeders' masquerade, wear the fireproof gloves that let you return a flame-colored admirer’s “you’re too hot to handle” with the warmest handshake imaginable",
+          "parts": [
+            "Go with the cool gloves that make your reply sound effortless but turn any handshake into a tiny fog bank that ruins the romantic silhouette"
+          ],
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-pg-13-imaginary-18",
+          "text": "Take your adult alien date to the one-room museum where “I've never seen one that big” is spoken in awe at the planetarium and you're free to add your own wink",
+          "parts": [
+            "Go to the four-room museum that translates embarrassing compliments into exact measurements and removes your chance to use the one obvious innuendo"
+          ],
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-pg-13-imaginary-20",
+          "text": "In an adult fairytale, ask the frog matchmaker to bring your comfortable date clothes for a midnight walk, accepting that the frog introduces you as “the one who wants a kiss to see what happens”",
+          "parts": [
+            "Wear the already waiting formal gown or coat and make your own calm introduction, losing the freedom to walk through muddy paths"
+          ],
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-pg-13-imaginary-22",
+          "text": "At a time-traveling adult singles night, take the one-minute trip back to the too-long hug so you can shorten it and clear up “I like your coat better off” as an oddly phrased garment compliment",
+          "parts": [
+            "Take the one-minute trip forward, losing the chance to fix the gaffe but hearing whether the other person tells their friend about it fondly"
+          ],
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-pg-13-imaginary-23",
+          "text": "Direct an adult pirate romance in which the captain takes “can I come below?” as an inviting line and strides down an afterdeck hatch into a broom closet",
+          "parts": [
+            "Direct the scene aboard a ship that refuses metaphors, so the other adult can only invite the captain to the hold by being very explicit that they have a crush"
+          ],
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-pg-13-imaginary-27",
+          "text": "Spend a fairy lease's one decorative spell on a “you should see me without my curtains” sign over an adult couple's tiny date cottage",
+          "parts": [
+            "Spend the spell making the windows dim themselves when someone outside calls the cottage “the little love nest,” with a completely unremarkable sign"
+          ],
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-pg-13-imaginary-32",
+          "text": "At a single adults' enchanted mail desk, use the stamp that turns any innocent “come by if you're free” into an unmistakable invitation to a date, with a heart the size of the whole envelope",
+          "parts": [
+            "Use the invisible stamp that leaves your actual words alone and guarantees an answer in a sealed envelope, even if the recipient never catches your flirt"
+          ],
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-pg-13-imaginary-33",
+          "text": "In a fairy comedy about two adult bakers, make the oven only open for their unmistakable pickup line “want to warm up with me?” but give it the power to rescue any underdone loaf",
+          "parts": [
+            "Pick the reliable open oven with no such line, even though the pair won't have a good reason to go near each other when dinner is ruined"
+          ],
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-pg-13-imaginary-35",
+          "text": "Play the adult rom-com lead who gets one prompt from a stage crew to recover after “are you free tonight?” is answered with the price of a ticket",
+          "parts": [
+            "Play the deft side character who gets to identify the invitation as flirting and make a quiet exit but never gets to know how the date goes"
+          ],
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-pg-13-imaginary-37",
+          "text": "Swap bodies with your own adult future self before a date to borrow their startlingly forward “your place or mine?” and give up your familiar sense of comic timing",
+          "parts": [
+            "Borrow their confident timing instead, keeping the shy habit of turning that line into a question about which house has better chairs"
+          ],
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-pg-13-imaginary-38",
+          "text": "Commission a dragon to write a fictional flirty sky-message saying “I melt when you look at me,” risking that a gust leaves only the word “melt” over the castle",
+          "parts": [
+            "Use the same favor on a tiny card that heats up in your adult date's hands whenever they decide to read it, with no chance to make the whole town look up"
+          ],
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-pg-13-imaginary-39",
+          "text": "Play two adult marionettes in a farce who use their one usable line on “you're pulling all the right strings” while their arms flop uselessly",
+          "parts": [
+            "Use the puppets' last mechanical fix to move the arms and stage the flirt as exaggerated pointing at one another's hearts, with no spoken line at all"
+          ],
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-pg-13-imaginary-41",
+          "text": "For a grown-up sky-diving romance, steer the only special-effect parachute that makes the actor saying “fall for me” descend in dramatic slow motion but land on the wrong float",
+          "parts": [
+            "Use the one that lands you beside the fictional crush as intended but throws a little “too fast” sign over the flirt when you pull the cord"
+          ],
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-pg-13-imaginary-42",
+          "text": "Wear an enchanted necklace that sends “I'd love to see you out of that armor” to your adult knight crush who is fully dressed in it, though the charm prolongs the clang for the next hour",
+          "parts": [
+            "Remove the distracting sound with its silent counterpart, which makes that same line politely come out as “would you care for a seat?”"
+          ],
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-pg-13-imaginary-46",
+          "text": "Spend your adult wizard date's one shopping token on flowers that nod approval whenever one of you says the words “going somewhere private?” for any reason",
+          "parts": [
+            "Spend it on a table lantern that gently lights both your faces but displays an arrow pointing to the public exit each time that question is asked"
+          ],
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-pg-13-imaginary-47",
+          "text": "Have the adult animated comedy's love-struck robot shout “let me turn you on” when it presses the other robot's light switch, leaving less time for any reaction before the cut",
+          "parts": [
+            "Keep that line printed on an instruction label and give the other robot enough time on screen to pretend it didn't notice"
+          ],
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-pg-13-imaginary-50",
+          "text": "Ask your adult werewolf date's magical concierge for the “room with a good howling position” and get the terrace with the full-moon view",
+          "parts": [
+            "Book the regular room by the stairs without claiming which position you like, sacrificing the moonrise so the clerk has nothing to tease you about"
+          ],
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-pg-13-imaginary-44",
+          "text": "Pick an enchanted fragrance for an adult dinner date that makes “come here often?” sound as sincere as it would have before it became a pickup line, although your name never sounds clear",
+          "parts": [
+            "Wear the fragrance that makes your introduction ring clearly but plays a tiny cheap sax solo under your best intended flirt"
+          ],
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-pg-13-imaginary-31",
+          "text": "Enable the adult romantics' practice mirror that blushes brighter when the line “you can stay the night” is meant as flirting, even if it also turns the room red",
+          "parts": [
+            "Enable one that stays the normal color and gives you a cringeworthy puppet reenactment later, allowing nobody to check the exact delivery live"
+          ],
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-pg-13-imaginary-40",
+          "text": "At an adult museum gala in a fairy story, bid your only token for a tiny statue of the winged god of desire that says “come to my place” to your fictional date in a booming voice",
+          "parts": [
+            "Bid for a porcelain cupid that only speaks quietly inside your coat and gives the couple a pleasant “you two look lovely,” leaving the louder collectible to somebody else"
+          ],
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-pg-13-imaginary-14",
+          "text": "For a postcard in an adults' ghost movie, use the spectral pen whose “wish you were in my bed and breakfast” leaves the last two words invisible until moonrise",
+          "parts": [
+            "Use the permanent ink that presents the whole sentence and give up the mischievous delayed correction"
+          ],
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-pg-13-imaginary-43",
+          "text": "At a wizard resort in an adult farce, use the living map that treats “somewhere we can take our layers off” as a request for a ski lodge and reliably guides the skier there",
+          "parts": [
+            "Use the complimentary map that marks every possible romantic stop but won't show where the ski lockers are"
+          ],
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-pg-13-imaginary-45",
+          "text": "At an adult sea-monster dating show, keep the host's live translation of “I want to get tangled up with you” even though a flirt sounds like an offer to help coil the anchor line",
+          "parts": [
+            "Choose subtitles that get the overture right but appear too late for the sea monster to ask for an answer before the round ends"
+          ],
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-pg-13-imaginary-17",
+          "text": "In an adult fairy farce, run the wedding on a dance floor that tilts together anyone who says “we have chemistry,” putting the two flustered scientists right in the center",
+          "parts": [
+            "Use the stable dance floor with a moving chalkboard that eagerly gives the chemists balanced formulas, though it never offers them a romantic introduction"
+          ],
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-pg-13-imaginary-29",
+          "text": "For an adult ghost's first date, get a pair of tickets from the old wall clock that whispers “I'd happily sneak out of your place at dawn” each time it gives you a discount",
+          "parts": [
+            "Pay full price at the ticket stand that says nothing except the weather, leaving you too short on coins for the second ride"
+          ],
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-pg-13-imaginary-30",
+          "text": "At an adult wizard's speed-dating booth, give the guest who answers “what are you doing later?” a charm that shows whether their invitation was for a private kiss or a study group, but ends the round immediately",
+          "parts": [
+            "Give them a charm that adds three minutes of conversation without showing what the invitation means, leaving both adults to ask a follow-up in their own words"
+          ],
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-pg-13-imaginary-21",
+          "text": "Have an enchanted sculpture at an adults' beach date call “want my towel or my number?” whenever it hands out the one reliably dry towel",
+          "parts": [
+            "Choose the silent sculptures that hand out just slightly damp towels in pairs, leaving you to work up to your own invitation"
           ],
           "group": "Imaginary"
         }
