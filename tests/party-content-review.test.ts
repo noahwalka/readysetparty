@@ -126,3 +126,34 @@ test("existing IDs, inaccessible difficulty groups and fully procedural games ca
   assert.match(result.stderr, /fails the production field checks/);
   assert.match(result.stderr, /procedural game has no prompt bank/);
 });
+
+test("the editorial checker compares drafts against the published After Dark deck", () => {
+  const dir = mkdtempSync(join(tmpdir(), "party-editorial-after-dark-"));
+  const packet = JSON.parse(readFileSync(pilot, "utf8"));
+  const commission = packet.commissions[0];
+  const catalog = JSON.parse(readFileSync("src/server/decks/after-dark.json", "utf8"));
+  const liveCard = catalog.decks[commission.gameId][0];
+  const review = commission.candidates.find((row: { decision: string }) => row.decision === "select");
+  const file = join(dir, "draft.json");
+  writeFileSync(file, JSON.stringify({
+    commissions: [{
+      ...commission,
+      mode: "write",
+      tier: "R",
+      slots: 1,
+      candidates: [{
+        ...review,
+        assigned: "R",
+        card: { ...liveCard, id: "editorial-after-dark-duplicate" },
+      }, {
+        ...review,
+        decision: "reject",
+        card: { ...liveCard, id: "editorial-after-dark-reserve" },
+      }],
+    }],
+  }));
+  const result = check(file);
+  assert.equal(result.status, 1);
+  assert.match(result.stderr, /duplicates a live or kept card/);
+  assert.ok(!result.stderr.includes(liveCard.text));
+});

@@ -1,14 +1,19 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
+import { spawnSync } from "node:child_process";
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { dirname, join, resolve } from "node:path";
 import {
   auditRatings,
+  readAfterDarkDecks,
   validateTier,
   withinGameKey,
 } from "../scripts/ratings-audit";
 import { inventoryMarkdown } from "../scripts/ratings-inventory";
 import { isRating, ratings } from "../src/lib/ratings";
 
-test("registered banks and archive match all 80 product decisions; all reported shortfalls are explicit", () => {
+test("registered banks and After Dark catalog match all 80 product decisions; all reported shortfalls are explicit", () => {
   const report = auditRatings();
   assert.deepEqual(report.issues, []);
   assert.equal(report.inventory.length, 80);
@@ -100,36 +105,58 @@ test("build inspection handles encoded HTML and escaped Unicode script literals"
   assert.equal(decodedForInspection(String.raw`\u2019\x21\u{1f680}`), "’!🚀");
 });
 
-test("sealed decks authenticate their game, contents and content key before returning any entries", async () => {
-  const { randomBytes, createCipheriv } = await import("node:crypto");
-  const { decodeKey, decryptDeck } = await import("../src/server/decks/crypt");
-  const key = randomBytes(32),
-    iv = randomBytes(12),
-    slug = "fixture-game";
-  const cipher = createCipheriv("aes-256-gcm", key, iv);
-  cipher.setAAD(Buffer.from(slug));
-  const data = Buffer.concat([
-    cipher.update(JSON.stringify([{ id: "fixture", text: "Sample" }]), "utf8"),
-    cipher.final(),
-  ]);
-  const sealed = {
-    count: 1,
-    groups: {},
-    data: data.toString("base64"),
-    iv: iv.toString("base64"),
-    tag: cipher.getAuthTag().toString("base64"),
+test("the build check permits server deck code and detects cards in browser assets and prerendered responses", (t) => {
+  const fixture = mkdtempSync(join(tmpdir(), "party-build-check-"));
+  t.after(() => rmSync(fixture, { recursive: true, force: true }));
+  function write(file: string, data: string) {
+    const path = join(fixture, file);
+    mkdirSync(dirname(path), { recursive: true });
+    writeFileSync(path, data);
+  }
+  function checkBuild() {
+    return spawnSync(
+      process.execPath,
+      ["--import", require.resolve("tsx"), resolve("scripts/check-public-build.ts")],
+      {
+        cwd: fixture,
+        env: { ...process.env, TSX_TSCONFIG_PATH: resolve("tsconfig.json") },
+        encoding: "utf8",
+      },
+    );
+  }
+  const card = {
+    id: "fixture-in-server-deck",
+    text: "A watercolor portrait of a slice of birthday cake",
   };
-  assert.equal(
-    decryptDeck(slug, sealed, decodeKey(key.toString("base64") + "\n")).length,
-    1,
+  write(
+    "src/server/decks/after-dark.json",
+    JSON.stringify({ version: 2, decks: { fixture: [card] } }),
   );
-  assert.throws(() => decryptDeck("different-game", sealed, key));
-  assert.throws(() => decryptDeck(slug, sealed, randomBytes(32)));
-  data[0] ^= 1;
-  assert.throws(() =>
-    decryptDeck(slug, { ...sealed, data: data.toString("base64") }, key),
+  write(".next/BUILD_ID", "build");
+  write(
+    ".next/server/app-paths-manifest.json",
+    JSON.stringify({ "/api/decks/[slug]/route": "app/api/decks/[slug]/route.js" }),
   );
-  assert.throws(() => decodeKey("invalid"));
+  write(".next/server/chunks/deck.js", JSON.stringify([card]));
+  write(".next/static/main.js", "export const ready = true");
+  const clean = checkBuild();
+  assert.equal(clean.status, 0, clean.stderr);
+
+  write("public/accidental.csv", card.text);
+  write(".next/server/app/games/example.rsc", card.id);
+  const contaminated = checkBuild();
+  assert.equal(contaminated.status, 1);
+  assert.match(contaminated.stderr, /public[/\\]accidental.csv/);
+  assert.match(contaminated.stderr, /example.rsc/);
+  assert.equal(contaminated.stderr.includes(card.text), false);
+});
+
+test("the checked-in After Dark catalog includes a playable deck for every supported game", async () => {
+  const { games } = await import("../src/lib/registry");
+  const decks = readAfterDarkDecks();
+  const rated = games.filter((g) => g.availableRatings.includes("R"));
+  assert.deepEqual(Object.keys(decks).sort(), rated.map((g) => g.slug).sort());
+  for (const game of rated) assert.ok(decks[game.slug].length > 0);
 });
 
 test("spoken target variants and a reversed secret pair cannot repeat across tiers", () => {

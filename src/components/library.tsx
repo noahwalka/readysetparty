@@ -12,14 +12,7 @@ import {
 } from "lucide-react";
 import { categories, categorySlug, filterGames, games } from "@/lib/registry";
 import type { Category } from "@/lib/types";
-import {
-  usePrefs,
-  preferPlayers,
-  resetPrefs,
-  usePreferenceError,
-  retryPreferences,
-} from "@/lib/local";
-import { useAccount } from "@/lib/account";
+import { usePrefs, preferPlayers, resetPrefs } from "@/lib/local";
 import GameCard from "./game-card";
 import Surprise from "./surprise";
 export default function Library({
@@ -36,8 +29,6 @@ export default function Library({
     [savedOnly, setSavedOnly] = useState(onlySaved),
     [confirmation, confirm] = useState(false);
   const prefs = usePrefs();
-  const { account } = useAccount();
-  const preferenceError = usePreferenceError();
   const router = useRouter();
   const hasFilters = Boolean(
     query ||
@@ -92,11 +83,9 @@ export default function Library({
           </h1>
           <p>
             {onlySaved
-              ? account
-                ? "Games saved to your account."
-                : "Games you’ve saved on this device."
+              ? "Games you’ve saved on this device."
               : afterDark
-                ? "Pick a game and choose R for its After Dark deck. Free for email-confirmed accounts with an 18+ self-confirmation."
+                ? "Pick a game, then choose R to play its After Dark deck."
                 : "Find a game that fits your group."}
           </p>
         </div>
@@ -189,18 +178,11 @@ export default function Library({
         </div>
       )}
       <div className="device-settings">
-        <h2>{account ? "Account preferences" : "Device preferences"}</h2>
+        <h2>Device preferences</h2>
         <p>
-          {account
-            ? "Favorites, group size, and public rating are saved to your account. Recently played games stay in this session."
-            : "Favorites, recently played games, group size, and public rating are saved on this device."}
+          This device remembers your favorites, recently played games, group size,
+          and last G, PG, or PG-13 selection.
         </p>
-        {preferenceError && (
-          <div role="alert">
-            <p>{preferenceError}</p>
-            <button onClick={retryPreferences}>Retry sync</button>
-          </div>
-        )}
         {confirmation ? (
           <div className="actions">
             <button

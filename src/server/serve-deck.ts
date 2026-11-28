@@ -2,8 +2,6 @@ import "server-only";
 import { games } from "@/lib/registry";
 import { isRating, type PublicRating } from "@/lib/ratings";
 import type { Entry } from "@/lib/types";
-import { getAccount } from "@/lib/auth-server";
-import { readAfterDark } from "./after-dark";
 const originals = {
   social: () => import("@/packs/social/content"),
   people: () => import("@/packs/people/content"),
@@ -17,7 +15,6 @@ function reply(data: unknown, status = 200) {
     status,
     headers: {
       "Cache-Control": "private, no-store, max-age=0",
-      Vary: "Cookie",
       "X-Robots-Tag": "noindex, nofollow",
       "X-Content-Type-Options": "nosniff",
     },
@@ -37,18 +34,8 @@ export async function serveDeck(slug: string, requested: string | null) {
   let cards: Entry[];
   try {
     if (requested === "R") {
-      const viewer = await getAccount();
-      if (!viewer)
-        return reply({ error: "Sign in to unlock After Dark." }, 401);
-      if (!viewer.verified || !viewer.adult)
-        return reply(
-          {
-            error:
-              "Verify your email and confirm you are 18 or older in account settings.",
-          },
-          403,
-        );
-      cards = await readAfterDark(slug);
+      const { readAfterDark } = await import("./after-dark");
+      cards = readAfterDark(slug);
     } else if (game.availableRatings.length) {
       const { publicPacks } = await import("@/content/ratings/catalog");
       const decks: Record<string, Record<PublicRating, Entry[]>> = publicPacks[

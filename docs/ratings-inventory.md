@@ -8,7 +8,7 @@ The mapped total counts a prompt once per playable game. Across all games, there
 
 **0 of 59 rated games** meet the target in all four decks. **5 of 236 offered tiers** meet their target individually.
 
-Targets are 100 distinct entries per offered rating, or 100 truths **and** 100 dares in each Truth or Dare rating. The last column identifies every shortfall. The validator compares functional content across tiers, checks the disposition of original entries, and counts Truth and Dare separately. A clean checkout without the deployment key can validate public banks and encrypted-manifest counts. Full protected-content validation requires the matching key.
+Targets are 100 distinct entries per offered rating, or 100 truths **and** 100 dares in each Truth or Dare rating. The last column identifies every shortfall. The validator compares functional content across tiers, checks the disposition of original entries, and counts Truth and Dare separately. The validator reads all four approved tiers directly from the checkout. After Dark cards are loaded by the server when a player selects R.
 
 | # | Game | Decision and review | Pack bank | G | PG | PG-13 | R | Below target (actual/target) |
 | ---: | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |

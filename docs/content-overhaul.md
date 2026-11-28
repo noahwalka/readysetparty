@@ -1,5 +1,9 @@
 # Party game content overhaul
 
+## Current status
+
+The 17,709 approved game/card mappings remain the current catalog, including all 4,304 After Dark entries. The app now serves each selected deck through its public runtime API without account or key setup. Favorites are device-local. The account, archive and access-control details below describe the environment in which the editorial release was verified. [Current deck delivery](deck-delivery.md) · [Live inventory](ratings-inventory.md)
+
 ## Catalog changes
 
 The catalog began with **24,818** playable entries and now serves **17,709**. A shared source is counted once per game and rating where the site serves it. The counts come from comparing the production public packs, unrated banks and decrypted private archive against the pre-edit banks at `aa2e310`.

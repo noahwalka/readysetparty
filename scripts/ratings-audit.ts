@@ -1,13 +1,8 @@
-import { existsSync, readFileSync } from "node:fs";
+import { readFileSync } from "node:fs";
 import { auditContent, inspectCard, packBanks } from "./content-audit";
-import { games, type RegisteredGame } from "../src/lib/registry";
+import { games } from "../src/lib/registry";
 import { ratings, type Rating, type PublicRating } from "../src/lib/ratings";
 import type { Entry } from "../src/lib/types";
-import {
-  decryptDeck,
-  decodeKey,
-  type SealedDeck,
-} from "../src/server/decks/crypt";
 import { publicPacks as curatedPacks } from "../src/content/ratings/catalog";
 import { publicEditions } from "../src/content/editions/public";
 
@@ -19,17 +14,23 @@ export const publicRatings: PublicRating[] = ["G", "PG", "PG-13"];
 const priority = [
   1, 2, 3, 4, 5, 6, 13, 14, 23, 24, 35, 37, 47, 48, 58, 59, 61, 64, 65, 77,
 ];
-export function readArchive() {
-  return JSON.parse(
+export function readAfterDarkDecks(): Record<string, Entry[]> {
+  const catalog = JSON.parse(
     readFileSync("src/server/decks/after-dark.json", "utf8"),
-  ) as { version: number; decks: Record<string, SealedDeck> };
-}
-export function localContentKey() {
-  const path = ".party-secrets/after-dark.key";
-  const encoded =
-    process.env.AFTER_DARK_CONTENT_KEY ||
-    (existsSync(path) ? readFileSync(path, "utf8") : "");
-  return encoded ? decodeKey(encoded) : null;
+  );
+  if (
+    catalog?.version !== 2 ||
+    !catalog.decks ||
+    typeof catalog.decks !== "object" ||
+    Array.isArray(catalog.decks)
+  )
+    throw Error(
+      "Invalid After Dark catalog. Expected version 2 and a game-to-cards mapping.",
+    );
+  for (const [slug, cards] of Object.entries(catalog.decks))
+    if (!Array.isArray(cards))
+      throw Error("Invalid After Dark card list for " + slug);
+  return catalog.decks;
 }
 
 function normalize(value: unknown): unknown {
@@ -189,8 +190,7 @@ export type RatedRow = {
 };
 export function auditRatings() {
   const legacy = auditContent(),
-    archive = readArchive(),
-    key = localContentKey();
+    afterDark = readAfterDarkDecks();
   const issues: string[] = [];
   const inventory: RatedRow[] = [];
   const ids = new Set<string>();
@@ -207,14 +207,13 @@ export function auditRatings() {
   };
   const rated = games.filter((g) => g.availableRatings.length);
   const registered = new Set(rated.map((g) => g.slug));
-  if (archive.version !== 1) issues.push("Unknown encrypted archive version");
   for (const [pack, bank] of Object.entries(publicPacks))
     for (const slug of Object.keys(bank))
       if (!rated.some((g) => g.slug === slug && g.pack === pack))
         issues.push(pack + ": unsupported public game mapping " + slug);
-  for (const slug of Object.keys(archive.decks))
+  for (const slug of Object.keys(afterDark))
     if (!registered.has(slug))
-      issues.push("Unregistered encrypted deck: " + slug);
+      issues.push("Unregistered After Dark deck: " + slug);
   for (const n of priority)
     if (!rated.some((g) => g.number === n))
       issues.push("Missing rating support for a priority game: " + n);
@@ -241,9 +240,9 @@ export function auditRatings() {
       continue;
     }
     const pack = publicPacks[g.pack]?.[g.slug];
-    const sealed = archive.decks[g.slug];
+    const adultCards = afterDark[g.slug];
     if (!pack) issues.push(g.slug + ": no public deck mapping");
-    if (!sealed) issues.push(g.slug + ": no encrypted deck");
+    if (!adultCards) issues.push(g.slug + ": missing After Dark deck");
     if (!ratings.every((r) => g.availableRatings.includes(r)))
       issues.push(g.slug + ": missing registered rating");
     if (
@@ -254,49 +253,15 @@ export function auditRatings() {
     const seen = new Set<string>(),
       liveById = new Map<string, Entry>();
     for (const r of ratings) {
-      let cards: Entry[] | null;
-      if (r === "R") {
-        if (!sealed) continue;
-        if (
-          !Number.isInteger(sealed.count) ||
-          sealed.count < 1 ||
-          Buffer.from(sealed.iv, "base64").length !== 12 ||
-          Buffer.from(sealed.tag, "base64").length !== 16 ||
-          !sealed.data
-        )
-          issues.push(g.slug + ": malformed encrypted deck");
-        row.counts.R = sealed.count;
-        row.partitions.R = sealed.groups;
-        cards = null;
-        if (key) {
-          try {
-            cards = decryptDeck(g.slug, sealed, key);
-          } catch {
-            issues.push(
-              g.slug + ": encrypted deck failed authenticated decryption",
-            );
-          }
-          if (
-            cards &&
-            (cards.length !== sealed.count ||
-              JSON.stringify(stable(groups(cards))) !==
-                JSON.stringify(stable(sealed.groups)))
-          )
-            issues.push(g.slug + ": encrypted manifest disagrees with cards");
-        }
-      } else {
-        cards = pack?.[r] ?? [];
-        row.counts[r] = cards.length;
-        row.partitions[r] = groups(cards);
-      }
+      const cards = (r === "R" ? adultCards : pack?.[r]) ?? [];
+      row.counts[r] = cards.length;
+      row.partitions[r] = groups(cards);
       if (!row.counts[r])
         issues.push(g.slug + " " + r + ": empty advertised deck");
-      if (cards) {
-        issues.push(...validateTier(g.slug, r, cards, ids, seen));
-        for (const c of cards) {
-          addProvenance(c, r);
-          liveById.set(c.id, c);
-        }
+      issues.push(...validateTier(g.slug, r, cards, ids, seen));
+      for (const c of cards) {
+        addProvenance(c, r);
+        liveById.set(c.id, c);
       }
       if (g.slug === "truth-or-dare") {
         for (const group of ["Truth", "Dare"]) {
@@ -314,28 +279,26 @@ export function auditRatings() {
             issues.push(g.slug + " " + r + ": empty " + group + " setting");
         }
     }
-    if (key) {
-      const editions = Object.values(publicEditions[g.slug] ?? {});
-      const replacements = new Map(
-        editions.flatMap((edition) =>
-          (edition.replace ?? []).map((card) => [card.id, card] as const),
-        ),
-      );
-      const retired = new Set(
-        editions.flatMap((edition) => edition.remove ?? []),
-      );
-      for (const card of legacyDeck) {
-        const live = liveById.get(card.id);
-        if (retired.has(card.id)) {
-          if (live) issues.push(g.slug + ": retired entry is still served");
-        } else if (
-          !live ||
-          original(live) !== original(replacements.get(card.id) ?? card)
-        ) {
-          issues.push(
-            g.slug + ": legacy entry does not match its editorial disposition",
-          );
-        }
+    const editions = Object.values(publicEditions[g.slug] ?? {});
+    const replacements = new Map(
+      editions.flatMap((edition) =>
+        (edition.replace ?? []).map((card) => [card.id, card] as const),
+      ),
+    );
+    const retired = new Set(
+      editions.flatMap((edition) => edition.remove ?? []),
+    );
+    for (const card of legacyDeck) {
+      const live = liveById.get(card.id);
+      if (retired.has(card.id)) {
+        if (live) issues.push(g.slug + ": retired entry is still served");
+      } else if (
+        !live ||
+        original(live) !== original(replacements.get(card.id) ?? card)
+      ) {
+        issues.push(
+          g.slug + ": legacy entry does not match its editorial disposition",
+        );
       }
     }
   }
@@ -359,11 +322,10 @@ export function auditRatings() {
           ).length,
         0,
       ),
-    protectedVerified: !!key,
-    uniqueStructuredCards: key ? structures.size : null,
-    uniqueSourceIds: key ? sourceIds.size : null,
+    uniqueStructuredCards: structures.size,
+    uniqueSourceIds: sourceIds.size,
     perRatingSourceIds: Object.fromEntries(
-      ratings.map((r) => [r, r === "R" && !key ? null : tierSourceIds[r].size]),
+      ratings.map((r) => [r, tierSourceIds[r].size]),
     ),
     originalEntries: legacy.entries,
     tierTotals: Object.fromEntries(
@@ -378,25 +340,4 @@ export function auditRatings() {
       0,
     ),
   };
-}
-export function assertProtectedSources(): Record<string, Entry[]> {
-  const key = localContentKey();
-  if (!key)
-    throw new Error(
-      "Supply AFTER_DARK_CONTENT_KEY or the ignored local key for the protected-content inspection.",
-    );
-  const vault = readArchive();
-  const supported = games.filter((g: RegisteredGame) =>
-    g.availableRatings.includes("R"),
-  );
-  if (!supported.length || Object.keys(vault.decks).length !== supported.length)
-    throw new Error(
-      "Build and seal every rated game's deck before checking public output.",
-    );
-  return Object.fromEntries(
-    supported.map((g) => [
-      g.slug,
-      decryptDeck(g.slug, vault.decks[g.slug], key),
-    ]),
-  );
 }

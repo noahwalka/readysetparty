@@ -24,11 +24,6 @@ if (process.argv.includes("--json")) {
   console.log(
     `${report.games} games; ${report.entries} pack entries; ${tiers.ratedGames} rated games; ${tiers.playableEntries} playable entries; ${issues.length} issues.`,
   );
-  console.log(
-    tiers.protectedVerified
-      ? "Protected decks decrypted for structure, duplicate and editorial disposition checks."
-      : "Protected key unavailable: reporting sealed manifest counts; private content checks not run.",
-  );
   for (const issue of issues) console.error(issue);
 }
 if (issues.length) process.exitCode = 1;

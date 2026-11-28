@@ -7,6 +7,6 @@ playwright-report/
 .env*
 !.env.example
 
-# Owner-only After Dark editorial material and encryption key
+# Unpublished editorial work and legacy local secrets
 private-decks/
 .party-secrets/

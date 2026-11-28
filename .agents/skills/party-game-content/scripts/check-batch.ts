@@ -7,13 +7,11 @@ import type { Entry } from "../../../../src/lib/types";
 import { publicPacks } from "../../../../src/content/ratings/catalog";
 import { inspectCard, packBanks } from "../../../../scripts/content-audit";
 import {
-  localContentKey,
   publicRatings,
-  readArchive,
+  readAfterDarkDecks,
   validateTier,
   withinGameKey,
 } from "../../../../scripts/ratings-audit";
-import { decryptDeck } from "../../../../src/server/decks/crypt";
 
 type Disposition = "select" | "reserve" | "reject" | "rewrite";
 interface Review {
@@ -54,8 +52,7 @@ function inside(parent: string, child: string) {
 
 function catalog(
   game: RegisteredGame,
-  key: Buffer | null,
-  archive: ReturnType<typeof readArchive>,
+  afterDark: Record<string, Entry[]>,
 ): BankRow[] {
   if (game.availableRatings.length === 0)
     return (packBanks[game.pack][game.slug] ?? []).map((card) => ({
@@ -66,8 +63,8 @@ function catalog(
   const all = publicRatings.flatMap((tier) =>
     publicDeck[tier].map((card) => ({ card, tier: tier as Rating })),
   );
-  if (key && game.availableRatings.includes("R")) {
-    const cards = decryptDeck(game.slug, archive.decks[game.slug], key);
+  if (game.availableRatings.includes("R")) {
+    const cards = afterDark[game.slug];
     all.push(...cards.map((card) => ({ card, tier: "R" as const })));
   }
   return all;
@@ -105,14 +102,13 @@ function run(path: string) {
   }
   if (!batch || !Array.isArray(batch.commissions) || !batch.commissions.length)
     throw new BatchError("The batch needs a nonempty commissions array.");
-  const key = localContentKey();
-  const archive = readArchive();
+  const afterDark = readAfterDarkDecks();
   const location = realpathSync(path);
   const publicFile =
     inside(process.cwd(), location) &&
     !inside(resolve("private-decks"), location);
   const banks = new Map(
-    games.map((game) => [game.slug, catalog(game, key, archive)]),
+    games.map((game) => [game.slug, catalog(game, afterDark)]),
   );
   const liveIds = new Set(
     [...banks.values()].flatMap((rows) => rows.map((row) => row.card.id)),
@@ -145,10 +141,6 @@ function run(path: string) {
       throw new BatchError(
         label + " contains an R batch outside the private editorial directory.",
       );
-    if (c.tier === "R" && !key)
-      throw new BatchError(
-        label + " needs the matching content key for protected comparison.",
-      );
     if (
       !["write", "review"].includes(c.mode) ||
       !Number.isInteger(c.slots) ||
@@ -165,7 +157,7 @@ function run(path: string) {
       ...row,
       signature: withinGameKey(g.slug, row.card),
       words: terms(row.card),
-      label: row.tier === "R" ? "a protected card" : row.card.id,
+      label: row.card.id,
     }));
     const incoming = pending.get(g.slug) ?? [];
     pending.set(g.slug, incoming);
@@ -281,10 +273,6 @@ function run(path: string) {
       issue(label, "selection exceeds commissioned slots.");
     console.log(label + " — " + selected + "/" + c.slots + " selected.");
   });
-  if (!key)
-    console.log(
-      "Public comparison only. R content could not be checked in this workspace.",
-    );
   if (failures) throw new BatchError(failures + " batch review issue(s).");
 }
 try {
@@ -293,7 +281,7 @@ try {
   console.error(
     error instanceof BatchError
       ? error.message
-      : "Batch check failed. Check the input format, archive and matching key.",
+      : "Batch check failed. Check the input format and catalog files.",
   );
   process.exitCode = 1;
 }
