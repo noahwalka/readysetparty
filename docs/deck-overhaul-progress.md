@@ -12,7 +12,7 @@ npx tsx scripts/deck-overhaul-progress.ts
 npm run validate
 ```
 
-Continue with the remaining 53 Name Five R slots, the Categories and Word Bomb PG batches, and the Categories G batches. Use the exact slot IDs in the authoritative ledger. Read each game’s skill guide and related source and destination games. Save separate writer, quality and audience packets in the ignored editorial workspace. Run the batch checker, record the integrated versions, then update the count summary. [Content-writing skill](../.agents/skills/party-game-content/SKILL.md)
+Continue with the remaining 27 Name Five R slots, the remaining 39 Categories G slots, and the next Categories and Word Bomb audiences. Use the exact slot IDs in the authoritative ledger. Read each game’s skill guide and related source and destination games. Save separate writer, quality and audience packets in the ignored editorial workspace. Run the batch checker, record the integrated versions, then update the count summary. [Content-writing skill](../.agents/skills/party-game-content/SKILL.md)
 
 A playable mapping is one card in one game and audience. A source ID is the explicit `sourceId` or the card's stable ID when it has no explicit shared source. The baseline has 13,247 distinct active source IDs and 16,071 normalized complete card structures. The catalog snapshots count the same shared source separately in each game where it is played.
 
@@ -49,11 +49,15 @@ A playable mapping is one card in one game and audience. A source ID is the expl
 | Name Five G | 83 | 83 | 21 | 12 |
 | Name Five PG-13 | 76 | 76 | 8 | 38 |
 | First 20 Name Five R slots | 20 | 20 | 2 | 10 |
-| **Total** | **2,042** | **2,040** | **278** | **680** |
+| Next 26 Name Five R slots | 26 | 26 | 0 | 28 |
+| Word Bomb PG | 51 | 51 | 0 | 20 |
+| Categories PG | 52 | 52 | 3 | 32 |
+| First 40 Categories G slots | 40 | 40 | 3 | 9 |
+| **Total** | **2,211** | **2,209** | **284** | **769** |
 
-The branch has 54 completely replaced decks. All 20 authored original banks are complete. Count to 20 remains procedural. All four tiers of Think Alike, No “Um” Allowed, Don’t Say Yes or No, and Draw and Guess are complete. Majority Wins PG, Bad Answers Only PG, and Hot Seat PG are also complete. All four Excuse Me decks are complete. All four One-Word Clues and Forbidden Letter decks are complete. Name Five is complete in G, PG and PG-13, with 20 approved R replacements.
+The branch has 56 completely replaced decks. All 20 authored original banks are complete. Count to 20 remains procedural. All four tiers of Think Alike, No “Um” Allowed, Don’t Say Yes or No, and Draw and Guess are complete. Majority Wins PG, Bad Answers Only PG, and Hot Seat PG are also complete. All four Excuse Me decks are complete. All four One-Word Clues and Forbidden Letter decks are complete. Name Five is complete in G, PG and PG-13, with 46 approved R replacements. Categories PG and Word Bomb PG are complete. The Categories G deck has 40 approved replacements.
 
-No playable slots were added or removed. The 2,040 replacements use their original slot IDs and introduce new premises. The total remains 17,709 entries, including 15,669 original slots still to rewrite. There are 6,824 unfilled slots against the existing editorial targets. The complete bank now contains 14,040 distinct active source IDs and 16,565 normalized structures. Source counts increase where newly written destination cards replace a shared source premise.
+No playable slots were added or removed. The 2,209 replacements use their original slot IDs and introduce new premises. The total remains 17,709 entries, including 15,500 original slots still to rewrite. There are 6,824 unfilled slots against the existing editorial targets. The complete bank now contains 14,080 distinct active source IDs and 16,644 normalized structures. Source counts increase where newly written destination cards replace a shared source premise.
 
 ## Editorial decisions
 
@@ -73,8 +77,8 @@ The existing feature branch tracks the remote branch of the same name. The cloud
 
 ## Verification
 
-- The repository's batch checker passed for the calibration and each of the 21 production batches.
-- The catalog validator and inventory generation reported zero issues for the current batch. Reconciliation and the slot-ledger verifier found exactly 2,040 approved changes in the assembled runtime catalog. Game and tier counts, all partitions, and every slot ID reconcile to the baseline.
+- The repository's batch checker passed for the calibration and each of the 25 production batches.
+- The catalog validator and inventory generation reported zero issues for the current batch. Reconciliation and the slot-ledger verifier found exactly 2,209 approved changes in the assembled runtime catalog. Game and tier counts, all partitions, and every slot ID reconcile to the baseline.
 - The production Webpack build, route type generation, TypeScript check, lint and all 46 unit tests passed. The public-asset audit scanned 531 browser assets and prerendered responses for fingerprints from all 4,304 After Dark cards.
 - A direct HTTP check against the production build compared all 257 anonymous deck responses to their runtime sources, including all 17,709 cards. It checked game and tier metadata, supported card fields, IDs, within-game duplicate signatures, cache headers and four invalid requests.
 - All 184 Playwright tests passed in Chromium against the production server. Coverage included anonymous rating selection and delivery, direct entry to all 80 games, advancing and replaying sessions, and responsive layouts.
@@ -85,3 +89,4 @@ The existing feature branch tracks the remote branch of the same name. The cloud
 - At the 1,753-slot checkpoint, the catalog and inventory, lint, type checking, production build, public-asset audit, 46 unit tests, 26 targeted Chromium tests and checks of all 257 anonymous API responses passed. A separate Chromium exercise drew all 141 G and R One-Word Clues cards without repeats and verified explicit reshuffle in each tier.
 - At the 1,861-slot checkpoint, the catalog and inventory, lint, type checking, production build, public-asset audit, 46 unit tests and 37 targeted Chromium tests passed. All 257 anonymous API responses matched the catalog. A separate Chromium exercise drew all 45 Name Five PG and all 63 Forbidden Letter R cards without repeats and verified both reshuffles. All banned letters across the 215 Forbidden Letter slots still match the baseline.
 - At the 2,040-slot checkpoint, catalog and inventory, lint, type checking, the production build, public-asset audit, all 46 unit tests and all 184 Playwright tests passed. All 257 anonymous API responses matched the assembled catalog. A separate Chromium exercise verified all 232 draws and explicit reshuffles across Name Five G, PG-13 and R, including the 20 approved R replacements.
+- At the 2,209-slot checkpoint, catalog and inventory, lint, type checking, the production build, public-asset audit, 46 unit tests and 37 targeted Chromium tests passed. The 257 anonymous API decks matched the runtime catalog. A separate Chromium exercise checked all 255 draws and reshuffles across the affected Categories, Word Bomb and Name Five audiences, including eight Word Bomb passes on the same hidden fuse. The 51 Word Bomb PG responses are authored independently of Categories PG, with both ordered ID sets preserved.
