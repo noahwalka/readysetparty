@@ -8984,6 +8984,271 @@
             "Sit beside the crown and supply royal sound effects"
           ],
           "sourceId": "pd-4-pg-2-v1"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-everyday-1",
+          "text": "A friend has rigged an empty chair so touching it makes a squelch like wet trousers. Both seats are dry. How do you want to find the rigged one?",
+          "options": [
+            "Try both seats yourself, with first choice of the real cushion",
+            "Watch your friend sit first, in exchange for taking the seat left over"
+          ],
+          "sourceId": "would-you-rather-pg-everyday-1"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-everyday-2",
+          "text": "A local play sells souvenir buttons with your character's name misspelled ‘Slob’ and the proceeds still go to the group. Which button gets your vote?",
+          "options": [
+            "Keep Slob for the fans and initial each button you sell",
+            "Fix the word on fewer buttons and sell the corrected version"
+          ],
+          "sourceId": "would-you-rather-pg-everyday-2"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-everyday-3",
+          "text": "A pretend museum offers two special passes to a gross-out exhibit. Which would you take?",
+          "options": [
+            "Tour the alarmingly realistic model of a wad of spit with a scientist who explains it",
+            "Hear the exhibit's unfiltered squelches from behind a curtain with a sound designer"
+          ],
+          "sourceId": "would-you-rather-pg-everyday-3"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-everyday-4",
+          "text": "At a pretend town debate you began arguing passionately for free parking when the actual topic was free parsley. You have twenty seconds left.",
+          "options": [
+            "Link a parking example to growing parsley in public spaces, then finish",
+            "Yield the floor to your opponent in exchange for a short rebuttal later"
+          ],
+          "sourceId": "would-you-rather-pg-everyday-4"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-everyday-6",
+          "text": "A clean muddy-print stencil is your only prop for a prank among willing neighbors. What do you use it to fake?",
+          "options": [
+            "One enormous footprint beside a yield sign on your own porch",
+            "A trail of tiny prints ending at a tiny shoe store drawn on cardboard"
+          ],
+          "sourceId": "would-you-rather-pg-everyday-6"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-everyday-7",
+          "text": "A museum fiction exhibit has a harmless rubber slug by every doorway. A friend bets they can slip an extra slug into your next exchange. How will you test them?",
+          "options": [
+            "Make one prop trade in full view, where everyone can try to spot the extra slug",
+            "Make three private trades and see if you spot the slug on your own"
+          ],
+          "sourceId": "would-you-rather-pg-everyday-7"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-everyday-8",
+          "text": "Your friend's made-up sandwich shop awards a laminated grinning napkin to anyone who drops a filling. As the first winner, choose the reward you'd actually use.",
+          "options": [
+            "A free replacement filling to rebuild the sandwich on the spot",
+            "A one-use pass to invent the next sandwich on the little shop's chalkboard"
+          ],
+          "sourceId": "would-you-rather-pg-everyday-8"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-everyday-10",
+          "text": "A joke button in a pretend contest plays a very realistic bathroom flush and shuts off everyone's distracting background music. What will you use?",
+          "options": [
+            "The flush button, which clears the sound for the rest of the round",
+            "One quieter switch per table, which only clears the sound while someone holds it"
+          ],
+          "sourceId": "would-you-rather-pg-everyday-10"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-everyday-12",
+          "text": "At a carnival, the winner can choose one deliberately gross souvenir. Which would you take?",
+          "options": [
+            "A usable coin purse that burps every time it shuts",
+            "A squishy display trophy shaped like a great big green bogey"
+          ],
+          "sourceId": "would-you-rather-pg-everyday-12"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-everyday-13",
+          "text": "Your club's fictional prank video needs one cutaway before the gag explains itself. Which would you put in?",
+          "options": [
+            "A close-up of a clean peeled grape posing as an eyeball",
+            "A wide view of the empty fridge with taped drawings of several accusing eyes"
+          ],
+          "sourceId": "would-you-rather-pg-everyday-13"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-everyday-14",
+          "text": "A friend made a clean joke by dedicating their fake guide to people who return borrowed tools backward, including you. What reply would you enjoy?",
+          "options": [
+            "Give them a two-page fake index listing every screw they gave you upside down",
+            "Write a friendly real dedication back, with a single wrong-way arrow for them to find"
+          ],
+          "sourceId": "would-you-rather-pg-everyday-14"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-everyday-15",
+          "text": "A fictional janitor gives you a broom that mocks how messy its user looks while it sweeps a sticky spill clean. You have one minute before guests arrive.",
+          "options": [
+            "Use the talking broom to clean the whole spill and hear it roast your messy cuffs",
+            "Use the ordinary broom to clear a path quietly and finish when the guests leave"
+          ],
+          "sourceId": "would-you-rather-pg-everyday-15"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-everyday-17",
+          "text": "In a rehearsal your prop stomach growls during the character's first confession. You can salvage either the prepared mood or the lucky noise.",
+          "options": [
+            "Keep the growl as a sound cue just after the confession",
+            "Replace the prop and keep the original silence once the confession ends"
+          ],
+          "sourceId": "would-you-rather-pg-everyday-17"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-everyday-18",
+          "text": "The club's fake crime scene offers two clues. Which would get your vote?",
+          "options": [
+            "A complete written clue sealed in a jar of plastic earwax",
+            "A clean photograph you might have to study for a full minute"
+          ],
+          "sourceId": "would-you-rather-pg-everyday-18"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-everyday-19",
+          "text": "A prankster put a placard under their own seat declaring that anyone facing it is a judge. The group will play along. Which bit will you host?",
+          "options": [
+            "Seat the prankster as the only contestant and let them choose their own silly challenge",
+            "Have the willing group judge your own made-up ceremonial apology to the seat"
+          ],
+          "sourceId": "would-you-rather-pg-everyday-19"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-everyday-20",
+          "text": "An invented sports club made a clean cartoon sticker of its mascot slipping on its own snot. Where would you let the club use it?",
+          "options": [
+            "On its only lost-property box, which more people would stop to check",
+            "On one team member's reusable equipment case, as a personal running joke"
+          ],
+          "sourceId": "would-you-rather-pg-everyday-20"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-everyday-22",
+          "text": "At a fake camping awards night, your bit is a weather report on a boot that smells awful. Which prop would give you the better joke as presenter?",
+          "options": [
+            "A weather map showing where the stink is expected to drift",
+            "A tiny wind sock that collapses whenever you bring the boot near"
+          ],
+          "sourceId": "would-you-rather-pg-everyday-22"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-everyday-23",
+          "text": "At a pretend gross-out fair a candy sign says “Tastes like Mold.” You know both are only novelty flavors. Which sample station would get your vote?",
+          "options": [
+            "One sweet candy behind an alarming pretend mold pattern",
+            "A completely plain-looking sample with a surprising smoky aftertaste"
+          ],
+          "sourceId": "would-you-rather-pg-everyday-23"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-everyday-25",
+          "text": "Your voice cracked right on the word “dignity” in an otherwise excellent rehearsal. Only one clip can go to the assembled cast.",
+          "options": [
+            "Use the uncut take so they can hear your best delivery and laugh at the squeal",
+            "Send a new steady take that gets the words right but loses that delivery"
+          ],
+          "sourceId": "would-you-rather-pg-everyday-25"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-everyday-26",
+          "text": "You jumped up to be the first volunteer for a pretend class demo, then heard you'll play a drooling dog made of paper. Which part would you choose to keep?",
+          "options": [
+            "Read the dog's two funniest lines from your seat while a friend moves the puppet",
+            "Control the puppet from behind the screen while the friend reads the lines"
+          ],
+          "sourceId": "would-you-rather-pg-everyday-26"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-everyday-28",
+          "text": "You thanked a museum guide for saying they loved your shirt. They actually said “The next tour starts.” Which recovery gets your vote?",
+          "options": [
+            "Laugh at your mishearing and ask which exhibit starts the tour",
+            "Give a quick thanks for the directions and join the line without revisiting it"
+          ],
+          "sourceId": "would-you-rather-pg-everyday-28"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-everyday-32",
+          "text": "You can add one gentle gross-out to a puppet you will show consenting friends. Which do you want?",
+          "options": [
+            "A single enormous paper tooth that falls out whenever it asks for one more sweet",
+            "A tiny green tongue that stays stuck to its lips whenever it tries to whisper"
+          ],
+          "sourceId": "would-you-rather-pg-everyday-32"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-everyday-33",
+          "text": "At a fictional quiz club your notes say both “Obviously A” and “Obviously B.” Your teammate has gleefully spotted it. What is your best next move?",
+          "options": [
+            "Take ten seconds to explain both, then let that teammate choose your team's answer",
+            "Keep control of the team's vote by volunteering one immediate guess"
+          ],
+          "sourceId": "would-you-rather-pg-everyday-33"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-everyday-34",
+          "text": "A pinch of cocoa left a perfect cheek print on the borrowed cloth you pulled over your head for a silly skit. How do you return it?",
+          "options": [
+            "Wash it before returning it, a day late with your apology",
+            "Return it on time, with a marked spot and an offer to wash it together"
+          ],
+          "sourceId": "would-you-rather-pg-everyday-34"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-everyday-35",
+          "text": "In a pretend mystery game your character is caught licking the prize-pudding spoon in the cupboard. Which prop do you wish you had for your defense?",
+          "options": [
+            "A fake portrait of the spoon as your character's famous accomplice",
+            "A note from the fictional cook proving the character was there to taste-test"
+          ],
+          "sourceId": "would-you-rather-pg-everyday-35"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-everyday-9",
+          "text": "The cast of an amateur mystery just heard you praise the chair for playing the villain. The actor is grinning. You have one sentence left.",
+          "options": [
+            "Correct the roles clearly so each actor gets their proper credit",
+            "Give the actor credit for making the chair look menacing, then hand over the mic"
+          ]
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-everyday-11",
+          "text": "After standing up to welcome the club, you realize a strip of paper stuck to the back of your trousers. Everyone's seen it. What now?",
+          "options": [
+            "Take the strip off and use it as the bookmark for your notes",
+            "Ask for a ten-second pause to get settled, then give the welcome as written"
+          ]
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-everyday-21",
+          "text": "A friend volunteered for a clean sound-prank exchange. Which fake noise are you most willing to set off in your own sketch?",
+          "options": [
+            "One huge cartoon fart that ends the scene on a surprise",
+            "Three small sneezes that get more incongruous as the scene continues"
+          ]
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-everyday-24",
+          "text": "At a fictional tasting game, one of three identical jellies tastes like soap. Which clue would you choose?",
+          "options": [
+            "A dependable flavor hint that costs one of your two guesses",
+            "Two guesses and only a peek at jelly color"
+          ]
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-everyday-29",
+          "text": "At a made-up sports day your team got a barrel-full of clean fake zits instead of tossing balls. Choose the activity it will run.",
+          "options": [
+            "Count how many fake zits the team can quietly balance on a tray",
+            "Race to sort the zits by color using big spoons"
+          ]
         }
       ]
     },
@@ -17979,10 +18244,9 @@
       "replace": [
         {
           "id": "truth-or-dare-pg-13-dare-64",
-          "text": "Give the last ten seconds of a school dance from the viewpoint of a teenager trying to decide whether an outstretched hand means a high five or a slow dance.",
-          "parts": [],
+          "text": "A made-up spa bans “eye contact likely to steam up the windows” near the relaxation pool. Give the dry exception a fictional adult employee makes for two imaginary grown-ups visiting together on a date.",
           "group": "Dare",
-          "sourceId": "cv-3-c-064-4-v2"
+          "parts": []
         },
         {
           "id": "truth-or-dare-pg-13-dare-78",
@@ -18464,6 +18728,150 @@
           "id": "truth-or-dare-pg-13-truth-46",
           "text": "The grown-up leads in a comedy step onto an empty tram after their date. One says, “I would've asked for your number sooner, but I was hoping to spend enough time with you that you'd give me your stop instead.” What small thing would you want the other adult to point out as a playful yes?",
           "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-dare-37",
+          "text": "A fictional adult buys a silk scarf to cover a small hickey from their willing date. Describe the alternate explanation they give when the imaginary train conductor mistakes the bright scarf for a flag and asks which train they meant to stop.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-dare-40",
+          "text": "Two imaginary adults are reading a campy romance aloud. Say the two sound-effect captions for the moment a confident grown-up tells their crush to unbutton their collar and the expensive shirt button bounces straight into their tea. Describe everything out loud.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-dare-42",
+          "text": "Invent a short response as one half of a fictional couple whose new matching towels say “Hot” and “Bothered.” Their adult date just grabbed “Hot.” Make the reply both a compliment and an argument you deserve the other towel.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-dare-43",
+          "text": "Name two different finishes for a greeting card that says “for the first grown-up who makes me bite my lip.” Make one sound like a discreet date invitation and the other like the fictional card maker quietly admitting it already happened.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-dare-44",
+          "text": "A fictional adult flirts by saying “show me what you do best in the dark.” Their imaginary date takes out a night-light themed like a romance book. Say the first line that makes the real invitation clearer, without mentioning anything a player would have to do.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-dare-46",
+          "text": "In an imaginary radio play, two grown-ups flirt in a storm by saying “You're my silver lining.” Give the meteorologist’s quick correction when the desk microphone chooses that instant to turn their whisper into the sound of powerful thunder. Just describe any sound.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-dare-48",
+          "text": "Two fictional adults are about to kiss by mutual choice in a comedy. Their noses bump and one stops to offer an irresistible compliment to the other person's nose. Invent the compliment in exactly five spoken words.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-dare-49",
+          "text": "A fictional adult explains that their imaginary date's outfit “ought to come with a safety rail.” Give the pretended coat check attendant’s one-line comeback that makes the compliment even more obvious.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-dare-51",
+          "text": "In a made-up dating comedy, a grown-up asks another to offer “the sort of kiss that earns a sequel.” Invent a sequel title that hints they are both keen and includes one very unromantic household object.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-dare-52",
+          "text": "A fictional adult gently compliments their partner’s back, and a made-up museum audio guide starts explaining how much support it provides. Give its final label with one obvious change from bones to flirting.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-dare-56",
+          "text": "A cartoon tailor stitches “resist temptation” over the pocket of an adult’s date-night best coat. Their fictional partner asks whether the tailoring comes with exceptions. Say two places the imaginary wearer could offer to put those exceptions on the coat, one clearly teasing.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-dare-59",
+          "text": "A fictional adult gives their date a valentine that says “I only have eyes for you.” The envelope comes with fake eyelashes glued on like hairy brackets. Give the first line their date says that responds to the affection and the harmlessly unnerving envelope.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-dare-62",
+          "text": "A fictional adult is saying goodnight when their date says “stay the night” with the same brave expression they used to try a fierce hot sauce. Give the blushiest four-word answer the first adult could use while still making room for either of them to reconsider.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-dare-65",
+          "text": "Give one flirty fictional rule an adult cartoon sculptor can add to an exhibit called “Two People Thinking About Kissing.” Every sculpture leaves one small gap for a visitor to see between the people. Keep the whole answer spoken.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-dare-68",
+          "text": "An adult enters a fictional beach-house dating farce wearing the words “make me blush” printed across the sunhat brim. Their pretend date says it never mentions returning the favor. Give one brief, flirty extra condition the imaginary hat now needs to show.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-dare-38",
+          "text": "Two fictional adults use the harmless phrase “close the book” as a joke about ducking out of a party to make out. An imaginary publisher hears it and complains that they haven't marked the page. Give the adults’ short reply about where they'd like to resume.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-dare-39",
+          "text": "An imaginary adult gives their adult date an hourglass that measures “how long I can wait to kiss you.” The sand takes a week. Give the fictional person’s one-line clarification that accepts any answer and makes the wait sound flirty.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-dare-45",
+          "text": "One adult in a cartoon editorial meeting suggests “smouldering looks” for a fictional romance. The other adult’s made-up autocue prints only “small derring-do.” Give the short correction that restores the flirt while sounding brave about it.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-dare-53",
+          "text": "A fictional grown-up arrives in a boxing robe with “I can take a hint” on the back, then accidentally leans too close while telling another adult they have a crush on them. Offer their toast that fixes the distance without backing out of the flirt, in words alone.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-dare-57",
+          "text": "A fictional office copier prints the phrase “secretly looking at your lips” across an adult’s make-believe date invitation. Deliver one pretend repair note that can be left on the copier and doesn't involve any real office, note or person.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-dare-61",
+          "text": "A fictional grown-up sees that their date's outrageous silver jacket is covered in little mirrors. Give the comeback to an imaginary adult claiming every mirror is “already showing me who I’m hoping to go home with.”",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-dare-63",
+          "text": "As the imaginary head of a fictional romance picture, give short rehearsed excuses for cutting a kiss from an adult date scene twice. Keep one excuse truly logistical and make the other give away how distracted the director is by the actors flirting.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-dare-66",
+          "text": "A fictional grown-up wearing a “Kiss Me in This Costume” sash is flustered because their adult date wants to ask for a kiss when the costume comes off instead. Give the one playful line that can take both requests seriously without involving anybody in the room.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-dare-67",
+          "text": "A fictional adult draws up a three-image storyboard about an invitation to stay over. Give one ordinary place for the first image and the knowingly flirtatious caption on the last. All the fictional adults can leave whenever they like.",
+          "group": "Dare",
           "parts": []
         }
       ]
