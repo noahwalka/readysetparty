@@ -1,86 +1,4 @@
 {
-  "alphabet-race": {
-    "replace": [
-      {
-        "id": "alphabet-race-10",
-        "text": "Things that can leave an impression in wet clay",
-        "sourceId": "editor-word-116-a"
-      },
-      {
-        "id": "alphabet-race-12",
-        "text": "Things a stagehand might carry onstage between scenes",
-        "sourceId": "editor-word-118-a"
-      },
-      {
-        "id": "alphabet-race-15",
-        "text": "Things that could make a mark on a clean white shirt",
-        "sourceId": "editor-word-120-a"
-      },
-      {
-        "id": "alphabet-race-5",
-        "text": "Things you could sell by the scoop at an ordinary or imaginary shop",
-        "sourceId": "editor-word-112-a"
-      },
-      {
-        "id": "alphabet-race-7",
-        "text": "Things a giant could step on in a toy town",
-        "sourceId": "editor-word-19-a"
-      },
-      {
-        "id": "alphabet-race-8",
-        "text": "Things an artist could use if every paintbrush disappeared",
-        "sourceId": "editor-word-114-a"
-      }
-    ]
-  },
-  "back-to-back-drawing": {
-    "replace": [
-      {
-        "id": "back-to-back-drawing-2",
-        "text": "Two rings share one dot where their edges meet.",
-        "design": [
-          [
-            "ring",
-            34,
-            50,
-            16
-          ],
-          [
-            "ring",
-            66,
-            50,
-            16
-          ],
-          [
-            "dot",
-            50,
-            50,
-            4
-          ]
-        ],
-        "sourceId": "actedit-15-0-2-a"
-      },
-      {
-        "id": "back-to-back-drawing-9",
-        "text": "A large ring contains a small diamond against its left edge.",
-        "design": [
-          [
-            "ring",
-            50,
-            50,
-            28
-          ],
-          [
-            "diamond",
-            30,
-            50,
-            8
-          ]
-        ],
-        "sourceId": "actedit-15-0-9-a"
-      }
-    ]
-  },
   "closest-guess-wins": {
     "replace": [
       {
@@ -188,31 +106,131 @@
     "add": [
       {
         "id": "editor-pv-63-unrated-new-private-word-change-r1",
-        "text": "Offer two different words of equal length. Swapping two letters next to each other in the first must produce the second.",
-        "accepted": "form / from, salt / slat",
-        "rejected": "form / farm, salt / last"
+        "text": "Offer a whole number from 1 to 60. Its standard Roman numeral spelling must include V. Use the usual forms IV for four and IX for nine.",
+        "accepted": "4, 16, 55",
+        "rejected": "3, 9, 20"
       },
       {
         "id": "editor-pv-63-unrated-new-private-word-pattern-r1",
-        "text": "Offer a three-word phrase. Its three initials must run forward in consecutive alphabetical order. Stop at Z; do not loop back to A.",
-        "accepted": "big cats dance, happy iguanas jump",
-        "rejected": "big cats nap, happy giant iguanas"
+        "text": "Offer two letters. Add their usual places in the alphabet, with A at 1 and Z at 26. The total must be 27.",
+        "accepted": "A / Z, J / Q, G / T",
+        "rejected": "B / Z, G / S, M / M"
       }
     ],
     "replace": [
       {
         "id": "pattern-14",
-        "text": "The first and last letters are two different vowels. Count A E I O U as vowels.",
-        "accepted": "echo, idea",
-        "rejected": "area, elm",
-        "sourceId": "editor-pv-63-unrated-14-r1"
+        "text": "Offer two compass points in order. The second must be exactly a quarter turn clockwise from the first. Use N, NE, E, SE, S, SW, W, NW.",
+        "accepted": "N / E, SW / NW, E / S",
+        "rejected": "N / W, NE / S, W / E"
       },
       {
         "id": "pattern-8",
-        "text": "Offer a two-word phrase. The last letter of the first word must be the first letter of the next word.",
-        "accepted": "green notebook, red drum",
-        "rejected": "green pencil, red hat",
-        "sourceId": "editor-pv-63-unrated-8-r2"
+        "text": "Offer three different nonzero digits. They must lie in one straight line on a phone keypad with 1 2 3 on the top row, 4 5 6 in the middle and 7 8 9 on the bottom. The order you say the digits does not matter.",
+        "accepted": "3-2-1, 2-5-8, 7-5-3",
+        "rejected": "1-2-4, 4-5-8, 7-9-1"
+      },
+      {
+        "id": "pattern-1",
+        "text": "Offer two different written English words. The second must be the first word spelled backward.",
+        "accepted": "tip / pit, draw / ward, stressed / desserts",
+        "rejected": "live / veil, level / level, loop / pole"
+      },
+      {
+        "id": "pattern-2",
+        "text": "Offer a written English word of at least three letters. Every letter must come later in the alphabet than the one before it.",
+        "accepted": "boy, first, almost",
+        "rejected": "abbey, fish, from"
+      },
+      {
+        "id": "pattern-3",
+        "text": "Offer one written English word in standard block capitals. Count one enclosed space in A, D, O, P, Q or R, and two in B. The whole word must contain exactly one enclosed space.",
+        "accepted": "FAN, RUST, JUMP",
+        "rejected": "BUZZ, FROG, SIT"
+      },
+      {
+        "id": "pattern-4",
+        "text": "Offer a two-digit number. Its tens digit must be exactly twice its ones digit.",
+        "accepted": "21, 63, 84",
+        "rejected": "12, 64, 22"
+      },
+      {
+        "id": "pattern-5",
+        "text": "Offer two results from ordinary six-sided dice. Multiply them. Accept the pair only if the product is a multiple of six.",
+        "accepted": "2 / 3, 4 / 6, 6 / 1",
+        "rejected": "3 / 3, 2 / 4, 2 / 2"
+      },
+      {
+        "id": "pattern-6",
+        "text": "Offer the length and width of a rectangle in square tiles. Each side must be 1 to 10 tiles long. The number of tiles must be greater than the perimeter measured along the outside edges.",
+        "accepted": "5 / 5, 3 / 7, 10 / 3",
+        "rejected": "4 / 4, 2 / 9, 3 / 5"
+      },
+      {
+        "id": "pattern-7",
+        "text": "Offer a whole number from 1 through 100. Write its usual English name for the keeper. Accept it if the name contains no E.",
+        "accepted": "2, 44, 66",
+        "rejected": "3, 33, 75"
+      },
+      {
+        "id": "pattern-9",
+        "text": "Offer two different letters. They must be immediate neighbors in the same keyboard row. Use QWERTYUIOP, ASDFGHJKL and ZXCVBNM as the three rows.",
+        "accepted": "Q / W, J / H, V / B",
+        "rejected": "Q / E, T / G, M / Z"
+      },
+      {
+        "id": "pattern-10",
+        "text": "Offer one upper-case letter. In the game's plain block forms, a half turn leaves H, I, N, O, S, X and Z looking the same. Only those letters count.",
+        "accepted": "H, S, Z",
+        "rejected": "A, B, W"
+      },
+      {
+        "id": "pattern-11",
+        "text": "Offer two different colors from this ordered list: red, orange, yellow, green, blue, violet. There must be exactly one color between them in the list. You can give the pair in either order.",
+        "accepted": "red / yellow, yellow / blue, violet / green",
+        "rejected": "red / orange, red / green, violet / blue"
+      },
+      {
+        "id": "pattern-12",
+        "text": "Offer two different months. Both must have the same number of days. Use a non-leap year.",
+        "accepted": "January / August, September / June, October / July",
+        "rejected": "January / June, November / February, September / October"
+      },
+      {
+        "id": "pattern-13",
+        "text": "Offer a date as a month number followed by a day number. Swapping the numbers must produce a different valid date. Ignore the year.",
+        "accepted": "6 / 9, 11 / 2, 4 / 12",
+        "rejected": "7 / 30, 10 / 10, 1 / 13"
+      },
+      {
+        "id": "pattern-16",
+        "text": "Offer a written English word that hides one whole animal name from this list as consecutive letters: cat, dog, rat, ant, pig, cow, hen. The animal name alone is too short.",
+        "accepted": "education, dogwood, giant",
+        "rejected": "kitten, animal, acrobat"
+      },
+      {
+        "id": "pattern-17",
+        "text": "Offer one written English word with five or more letters. Remove its first and last letters. The remaining letters must already spell another common English word.",
+        "accepted": "scarf, swing, planes",
+        "rejected": "shirt, bulb, cards"
+      },
+      {
+        "id": "pattern-18",
+        "text": "Offer a written three-letter English word. The middle letter must come later in the alphabet than either outside letter.",
+        "accepted": "ate, eye, owl",
+        "rejected": "cat, tea, art"
+      },
+      {
+        "id": "pattern-19",
+        "text": "Offer one written English word. Remove exactly one letter, from any position, to spell the name of a digit from zero to nine in the usual order.",
+        "accepted": "bone, flour, weight",
+        "rejected": "nine, frost, carbon"
+      },
+      {
+        "id": "pattern-20",
+        "text": "Offer three different written English words. All three must have exactly the same letters, including the same number of repeats. Ignore capital letters.",
+        "accepted": "tap/pat/apt, eat/tea/ate, rat/art/tar",
+        "rejected": "tap/tap/pat, eat/tea/ant, rat/tar/cat"
       }
     ],
     "remove": [
@@ -225,8 +243,8 @@
         "id": "compare-14",
         "text": "Candles needed for birthdays 1 through 9, one cake per year",
         "left": "Candles on seven cakes with six candles each",
-        "a": 42.0,
-        "b": 45.0,
+        "a": 42,
+        "b": 45,
         "unit": "candles",
         "explanation": "Seven times six gives 42; adding 1 through 9 gives 45.",
         "verification": "calculation",
@@ -236,7 +254,7 @@
         "id": "compare-16",
         "text": "Grams in two U.S. dimes",
         "left": "Grams in a U.S. nickel",
-        "a": 5.0,
+        "a": 5,
         "b": 4.536,
         "unit": "grams",
         "explanation": "One nickel weighs 5.00 g. The listed mass of a dime is 2.268 g, so two weigh 4.536 g.",
@@ -249,8 +267,8 @@
         "id": "compare-20",
         "text": "Area of a 7-by-9-inch photo",
         "left": "Area of a 6-by-10-inch photo",
-        "a": 60.0,
-        "b": 63.0,
+        "a": 60,
+        "b": 63,
         "unit": "square inches",
         "explanation": "Six times ten is 60; seven times nine is 63. Both photos have the same perimeter.",
         "verification": "calculation",
@@ -260,8 +278,8 @@
         "id": "compare-3",
         "text": "Squares on an ordinary chessboard",
         "left": "Folds in a paper strip doubled six times, counted as individual creases when unfolded",
-        "a": 63.0,
-        "b": 64.0,
+        "a": 63,
+        "b": 64,
         "unit": "items",
         "explanation": "Successive halvings would divide the strip into 64 panels with 63 boundaries. A chessboard has 8 × 8 squares.",
         "verification": "calculation",
@@ -271,8 +289,8 @@
         "id": "compare-7",
         "text": "Number of possible two-person teams picked from four people",
         "left": "Number of possible winners in a four-person race",
-        "a": 4.0,
-        "b": 6.0,
+        "a": 4,
+        "b": 6,
         "unit": "possibilities",
         "explanation": "There are four possible winners. For teams, four choices times three partners divided by two gives six.",
         "verification": "calculation",
@@ -289,69 +307,6 @@
       {
         "id": "actedit-8-0-ntune-b-b",
         "text": "The Can-Can (Galop infernal)"
-      }
-    ]
-  },
-  "last-letter-chain": {
-    "replace": [
-      {
-        "id": "last-letter-chain-15",
-        "text": "Fork",
-        "extra": "Things at a picnic",
-        "sourceId": "editor-word-22-a"
-      },
-      {
-        "id": "last-letter-chain-20",
-        "text": "Glider",
-        "extra": "Things that move through the air",
-        "sourceId": "editor-word-124-a"
-      },
-      {
-        "id": "last-letter-chain-4",
-        "text": "Clapboard",
-        "extra": "Things a film crew uses",
-        "sourceId": "editor-word-169-a"
-      }
-    ]
-  },
-  "letter-categories": {
-    "replace": [
-      {
-        "id": "letter-categories-15",
-        "text": "J",
-        "extra": "Ways you can move your body",
-        "sourceId": "editor-word-159-a"
-      },
-      {
-        "id": "letter-categories-17",
-        "text": "N",
-        "extra": "Things you might hear while listening to the radio",
-        "sourceId": "editor-word-163-a"
-      },
-      {
-        "id": "letter-categories-19",
-        "text": "V",
-        "extra": "Things a traveler might pack",
-        "sourceId": "editor-word-166-a"
-      }
-    ]
-  },
-  "memory-chain": {
-    "replace": [
-      {
-        "id": "memory-chain-14",
-        "text": "Invent rules for a town run by cats.",
-        "sourceId": "quiz-candidate-7943f27a3613"
-      },
-      {
-        "id": "memory-chain-17",
-        "text": "Name things a lighthouse keeper might see through binoculars.",
-        "sourceId": "quiz-candidate-6fa1d587b306"
-      },
-      {
-        "id": "memory-chain-8",
-        "text": "Name sounds a sleeping giant hopes won't wake it.",
-        "sourceId": "quiz-candidate-46cc8807f54c"
       }
     ]
   },
@@ -386,16 +341,6 @@
         "id": "flash-57",
         "text": "Crown",
         "sourceId": "quiz-candidate-2481e6e3664a"
-      }
-    ]
-  },
-  "opposite-attack": {
-    "replace": [
-      {
-        "id": "opposite-attack-20",
-        "text": "Whisper",
-        "extra": "Shout, yell",
-        "sourceId": "editor-word-129-a"
       }
     ]
   },
@@ -436,25 +381,6 @@
         "source": "https://handbook.fide.com/chapter/E012023",
         "reviewed": "2026-11-28",
         "sourceId": "quiz-candidate-6bc4ab05f877"
-      }
-    ]
-  },
-  "rhyme-round": {
-    "replace": [
-      {
-        "id": "rhyme-round-15",
-        "text": "Squeak",
-        "sourceId": "editor-word-23-a"
-      },
-      {
-        "id": "rhyme-round-16",
-        "text": "Peel",
-        "sourceId": "editor-word-133-a"
-      },
-      {
-        "id": "rhyme-round-18",
-        "text": "Snack",
-        "sourceId": "editor-word-135-a"
       }
     ]
   },
@@ -501,62 +427,6 @@
         "answer": "A belt buckle",
         "explanation": "A buckle's tongue goes through a hole in a belt to hold it in place.",
         "sourceId": "quiz-candidate-55292ea224d0"
-      }
-    ]
-  },
-  "sound-effects-only": {
-    "replace": [
-      {
-        "id": "sound-effects-only-17",
-        "text": "A woodpecker tapping a tree, then pausing to listen",
-        "sourceId": "actedit-7-0-17-a"
-      },
-      {
-        "id": "sound-effects-only-20",
-        "text": "A table-tennis rally that speeds up before the ball rolls away",
-        "sourceId": "actedit-7-0-20-a"
-      },
-      {
-        "id": "sound-effects-only-3",
-        "text": "A coin spinning on a counter until it settles",
-        "sourceId": "actedit-7-0-3-a"
-      },
-      {
-        "id": "sound-effects-only-9",
-        "text": "A spring doorstop twanging after a shoe brushes past",
-        "sourceId": "actedit-7-0-9-b"
-      }
-    ]
-  },
-  "tongue-twister-showdown": {
-    "replace": [
-      {
-        "id": "tongue-twister-showdown-14",
-        "text": "Those thin tin lids tilt, then tumble.",
-        "parts": [],
-        "group": "Tricky",
-        "sourceId": "editor-word-141-a"
-      },
-      {
-        "id": "tongue-twister-showdown-18",
-        "text": "One small snail slips straight through a snug sleeve.",
-        "parts": [],
-        "group": "Tricky",
-        "sourceId": "editor-word-110-a"
-      },
-      {
-        "id": "tongue-twister-showdown-4",
-        "text": "Ruth rolls one ripe lime left.",
-        "parts": [],
-        "group": "Warm-up",
-        "sourceId": "editor-word-137-a"
-      },
-      {
-        "id": "tongue-twister-showdown-9",
-        "text": "A loose leash loops round Lou.",
-        "parts": [],
-        "group": "Warm-up",
-        "sourceId": "editor-word-139-a"
       }
     ]
   },
@@ -928,15 +798,6 @@
         "id": "missing-9",
         "text": "Pumpkin",
         "sourceId": "memory-review-22"
-      }
-    ]
-  },
-  "word-association": {
-    "replace": [
-      {
-        "id": "word-association-19",
-        "text": "Bubble",
-        "sourceId": "editor-word-26-a"
       }
     ]
   }

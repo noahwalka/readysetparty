@@ -520,26 +520,26 @@ Directing a film|camera, action, actor|How do you start a scene? What are rehear
 Leading a walking tour|walk, street, stop|Where do you gather? What do visitors notice first?
 Designing a board game|dice, turn, win|How does a round begin? What makes players cheer?
 Making a nature documentary|animal, wild, film|Where will you go first? What if your subject hides?`,
-  "tongue-twister-showdown": `Milo mends mint mittens.
-Five frogs flip flat flags.
-Wendy winds wobbly wheels.
-Bob's blue boots bounce.
-Pam packs pink plum pies.
-Nell knits neat night nets.
-Six shy shrimp stack shells.
-Fred folds four flat fans.
-Tiny turtles test tall tents.
-Green grapes grip gray plates.
-Brisk brick bakers break brittle bread bricks.
-Three thread traders trim thin theater threads.
-Sharon shifts six short shelves south.
-Clara's crooked clock keeps clicking counterclockwise.
-Blue bloom beetles balance bent brass buttons.
-Twelve twisty twigs tickle two tired turnips.
-Greta grades great gray grape crates.
-Quick quilt quilters quietly question crooked corners.
-Round brass brooches brush bright brown branches.
-Seven silver sieves sift six soft spices.`,
+  "tongue-twister-showdown": `A blue bell bobs below a bubble.
+Tess taps two toy tops.
+A woolly llama licks a lemon.
+Marmots make maps of molehills.
+Chop cherries for a cheerful chipmunk.
+Seven seals sail by a silo.
+A doe dabs dots on a drum.
+Kites kick up clouds of confetti.
+A fox files four forms for a ferret.
+Plump pigeons peck a paper picnic.
+Clean clamps click shut; clay-caked clamps clack.
+The thinnest thimble thumps the thick thimble three times.
+Joy judges jam jars while Jay judges jars of ginger.
+The loyal llama reads a royal letter to the lonely ruler.
+Crisp crackers crack, and crinkly wrappers crackle right back.
+The shoe shop chooses checkered shoes; the cheese shop chooses sharp cheese.
+A crowd of clowns groans when the crown won't clear the clown car.
+Vera weaves violet sleeves while Will trims velvet vests.
+Two dragon drivers drag dried daisies down the driveway.
+A bobbing puppet bumps the paper drum, and the bouncing drum bumps the puppet.`,
   "dont-laugh": `The mayor regrets appointing a loaf of bread as treasurer.
 My shoes have requested separate vacations.
 No duck may enter this elevator without a reservation.

@@ -1,0 +1,44 @@
+# Production deck overhaul progress
+
+The work on `content/deck-overhaul` starts from `origin/main` at `1dda440`. The baseline validator counted 80 games, 59 rated games, 1,811 underlying pack entries and 17,709 playable mappings. [The count ledger](deck-overhaul-counts.csv) covers all 257 game and audience combinations, including Count to 20, which runs without an authored deck. It records stable-slot replacements, additions, removals, targets, shortfalls, remaining original slots and group counts.
+
+A playable mapping is one card in one game and audience. A source ID is the explicit `sourceId` or the card's stable ID when it has no explicit shared source. The baseline has 13,247 distinct active source IDs and 16,071 normalized complete card structures. The catalog snapshots count the same shared source separately in each game where it is played.
+
+| Starting deck audience | Playable mappings | Distinct source IDs within audience |
+| --- | ---: | ---: |
+| G | 5,075 | 3,865 |
+| PG | 3,617 | 2,607 |
+| PG-13 | 4,230 | 3,117 |
+| R | 4,304 | 3,175 |
+| Unrated | 483 | 483 |
+
+## Production batches
+
+| Batch | Commissioned slots | Replaced | Eligible reserves | Rejected |
+| --- | ---: | ---: | ---: | ---: |
+| Four rated games and two original word games | 124 | 122 | 20 | 54 |
+| Five original decks | 100 | 100 | 22 | 21 |
+| Two complete PG decks and four original decks | 122 | 122 | 21 | 20 |
+| **Total** | **346** | **344** | **63** | **95** |
+
+The current branch rewrites 13 complete decks. Eleven are unrated original banks. The other two are Think Alike PG and No “Um” Allowed PG. Would You Rather, Most Likely To, Truth or Dare, and Bad Answers Only have replacements at all four ratings and still need more work. Truth or Dare retains the original number of truths and dares in each tier.
+
+No playable slots were added or removed. The 344 replacements use their original slot IDs and introduce new premises. The total remains 17,709 entries, including 17,365 original slots still to rewrite. There are 6,824 unfilled slots against the existing editorial targets. The complete bank now contains 13,270 distinct active source IDs and 16,096 normalized structures. The extra 23 PG source IDs come from independently written destination cards where shared source prompts previously supplied the slot.
+
+## Editorial decisions
+
+The 60-card calibration ran through the batch checker as an offline reference. Production writers overdrafted commissioned slots. Separate quality and audience passes rehearsed the mechanics, checked eligible selections against the current decks and alternatives, and scored each candidate. For R, the reviews separately considered sexual intensity, humor and voluntary participation. Reviews here were editorial desk rehearsals. No human playtest took place.
+
+- **Would You Rather · G.** The window seat versus quiet café becomes a portrait from one ten-second glance or from ten seconds of a friend's description. One voter can prefer what an artist notices directly. Another can value what their friend notices even if it makes the likeness less predictable.
+- **Bad Answers Only · PG.** The elevator-music audition becomes a price sticker giving away the supposedly homemade cookies. The setup supports distinct wrong explanations, such as a baking prize, a tiny cookie warranty or an excuse from the guest who forgot to remove it.
+- **Letter Categories.** The letter C goes from Animals to Watercraft. Canoe, catamaran and cruise ship offer recognizable starting answers. The final 20 pairs preserve the game's distinct initial letters.
+- **R review.** An ordinary window-seat-versus-booth date dilemma failed intensity. Its comforts and costs gave the room a choice, but the choice did not have an adult sexual premise.
+- **R review.** A purchase choice that varied only the box color of the same vibrator cleared the intensity check and failed quality. Neither option changed the experience or gave a sincere advocate anything to defend. Drafts and detailed reviews are kept in the ignored editorial workspace.
+
+## Verification
+
+- The repository's batch checker passed for the calibration and each of the three production batches.
+- The catalog validator and inventory generation reported zero issues. Reconciliation found exactly the approved 344 changes in the assembled runtime catalog. Game and tier counts, all partitions, and every slot ID reconcile to the baseline.
+- The production Webpack build, route type generation, TypeScript check, lint and all 46 unit tests passed. The public-asset audit scanned 531 browser assets and prerendered responses for fingerprints from all 4,304 After Dark cards.
+- A direct HTTP check against the production build compared all 257 anonymous deck responses to their runtime sources, including all 17,709 cards. It checked game and tier metadata, supported card fields, IDs, within-game duplicate signatures, cache headers and four invalid requests.
+- All 184 Playwright tests passed in Chromium against the production server. Coverage included anonymous rating selection and delivery, direct entry to all 80 games, advancing and replaying sessions, and responsive layouts.

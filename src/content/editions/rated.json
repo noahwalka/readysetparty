@@ -374,6 +374,31 @@
           "text": "What are the little flags on a golf course for?",
           "parts": [],
           "sourceId": "cv-7-a-045-1-v2"
+        },
+        {
+          "id": "bad-answers-only-g-3",
+          "text": "Someone puts a rock on a picnic blanket when the wind picks up. What is the rock there to do?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-g-10",
+          "text": "Why does a couch wear a blanket on moving day even though it isn't cold?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-g-12",
+          "text": "Why does the bakery give you a number before it gives you a bun?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-g-19",
+          "text": "Why is the lid of a jigsaw puzzle box propped up for everyone to see?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-g-20",
+          "text": "Why does a photographer put a big X on the floor and tell you to stand there?",
+          "parts": []
         }
       ]
     },
@@ -417,9 +442,8 @@
         },
         {
           "id": "bad-answers-only-pg-18",
-          "text": "What should a race announcer say when the leader stops to ask for directions?",
-          "parts": [],
-          "sourceId": "cv-7-b-018-1-v2"
+          "text": "Your friend pockets a bread roll just as the server offers a takeout box. What was the box meant to hold?",
+          "parts": []
         },
         {
           "id": "bad-answers-only-pg-19",
@@ -441,9 +465,8 @@
         },
         {
           "id": "bad-answers-only-pg-21",
-          "text": "How do you teach a card game after someone recognizes the instructions from a completely different game?",
-          "parts": [],
-          "sourceId": "cv-7-b-021-2-v2"
+          "text": "The teacher spins around just as someone finishes drawing a moustache on the classroom clock. What was the dry-erase marker supposed to be for?",
+          "parts": []
         },
         {
           "id": "bad-answers-only-pg-22",
@@ -489,9 +512,8 @@
         },
         {
           "id": "bad-answers-only-pg-46",
-          "text": "How do you celebrate after scoring a goal for the wrong team?",
-          "parts": [],
-          "sourceId": "cv-7-b-046-2-v2"
+          "text": "The neighbor's gnome comes back from a prank with a tiny passport. What does the border stamp prove?",
+          "parts": []
         },
         {
           "id": "bad-answers-only-pg-5",
@@ -507,9 +529,8 @@
         },
         {
           "id": "bad-answers-only-pg-7",
-          "text": "How do you open a very loud packet of crisps during the quietest scene in the movie?",
-          "parts": [],
-          "sourceId": "cv-7-b-007-1-v2"
+          "text": "A prankster straightens the USED TOOTHPICKS sign on the cheese tray. Why has everyone stopped eating the cheese?",
+          "parts": []
         },
         {
           "id": "bad-answers-only-pg-78",
@@ -528,6 +549,11 @@
           "text": "How do you give the ribbon-cutting scissors back when you've cut the wrong ribbon?",
           "parts": [],
           "sourceId": "cv-7-b-009-1-v2"
+        },
+        {
+          "id": "bad-answers-only-pg-1",
+          "text": "A guest swears the cookies are homemade. What do they say the price sticker stuck to one is for?",
+          "parts": []
         }
       ],
       "remove": [
@@ -633,6 +659,26 @@
           "text": "What is a graceful answer to “Wait, did you think this was a date?”",
           "parts": [],
           "sourceId": "cv-7-c-086-1-v2"
+        },
+        {
+          "id": "bad-answers-only-pg-13-4",
+          "text": "Two adults on a skating date keep falling into each other's arms and calling it “working on our form.” What form are they pretending to practice?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-pg-13-7",
+          "text": "An adult starts fanning themselves with a cocktail napkin after their date murmurs “stay over.” What is the napkin supposed to cool down?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-pg-13-8",
+          "text": "At a grown-up baking class, your date winks and says, “Show me how you roll. Slowly.” What needs rolling?",
+          "parts": []
+        },
+        {
+          "id": "bad-answers-only-pg-13-18",
+          "text": "An adult date says “The dessert can wait” and leans toward their partner's lips. What was the little spoon supposed to be used for?",
+          "parts": []
         }
       ]
     }
@@ -4642,6 +4688,26 @@
           "id": "most-likely-to-g-edition-8",
           "text": "Who would hear one person humming and quietly supply the missing drum part?",
           "sourceId": "pd-1-g-1-v1"
+        },
+        {
+          "id": "most-likely-to-2",
+          "text": "Who would test every chair in a waiting room and quietly point you toward the good one?"
+        },
+        {
+          "id": "most-likely-to-10",
+          "text": "Who would get up early to spot the exact moment a snowman loses its smile?"
+        },
+        {
+          "id": "most-likely-to-12",
+          "text": "Who could untangle a kite string while its owner explains how it definitely got that way on purpose?"
+        },
+        {
+          "id": "most-likely-to-14",
+          "text": "At a picnic talent show, who could make a four-minute act out of the sound a bottle makes when you blow across it?"
+        },
+        {
+          "id": "most-likely-to-15",
+          "text": "Who would notice the family dog only obeys 'sit' when it's pronounced like a question?"
         }
       ]
     },
@@ -4683,6 +4749,26 @@
           "id": "most-likely-to-pg-edition-9",
           "text": "Who would turn up in the wrong costume and recruit enough people to make it look like the theme?",
           "sourceId": "pd-1-pg-2-v1"
+        },
+        {
+          "id": "most-likely-to-pg-edition-1",
+          "text": "Who would start an innocent game of hide-and-seek and hide the scorekeeper's chair instead?"
+        },
+        {
+          "id": "most-likely-to-pg-edition-7",
+          "text": "Who would sell their own terrible school portrait for a quarter at the family garage sale just to see who's buying?"
+        },
+        {
+          "id": "most-likely-to-pg-edition-8",
+          "text": "Who would find bogus 'VIP' badges in the craft drawer and send the cleanup crew to the front of the dessert line?"
+        },
+        {
+          "id": "most-likely-to-pg-edition-13",
+          "text": "Who could walk into the wrong birthday party, realize halfway through the song, and leave without anyone missing a beat?"
+        },
+        {
+          "id": "most-likely-to-pg-edition-14",
+          "text": "Who would bring a bell to a potluck and ring it every time somebody says their dip is 'really easy'?"
         }
       ]
     },
@@ -4725,6 +4811,26 @@
           "id": "most-likely-to-pg-13-edition-48",
           "text": "Who would ask a crush to help judge the world's smallest film festival: one movie, two seats?",
           "sourceId": "pd-1-pg-13-3-v1"
+        },
+        {
+          "id": "most-likely-to-pg-13-edition-4",
+          "text": "Who could play the flustered date who comes back from fixing a hickey cover-up with their shirt buttoned into their scarf?"
+        },
+        {
+          "id": "most-likely-to-pg-13-edition-7",
+          "text": "In a rom-com, who could sell the moment a date leans in for a kiss and the other leans in just to smell the garlic bread?"
+        },
+        {
+          "id": "most-likely-to-pg-13-edition-12",
+          "text": "Who could sell a mattress to two flirty dates without losing it when they both ask how quiet the springs are?"
+        },
+        {
+          "id": "most-likely-to-pg-13-edition-13",
+          "text": "Who could play the voice coach who teaches a hopeless flirt to say 'come upstairs' without making it sound like there's a fire drill?"
+        },
+        {
+          "id": "most-likely-to-pg-13-edition-17",
+          "text": "Who could play the bookshop clerk who keeps ringing up steamy romances while two dates describe the cover poses as 'probably just a back stretch'?"
         }
       ]
     }
@@ -5195,63 +5301,63 @@
       "add": [
         {
           "id": "editor-word-171-a",
-          "text": "Your marching band came to the parade a day early. Brief the musicians while the neighbors are still watching from their windows."
+          "text": "A prankster hid a toy dinosaur in the coatroom. It just roared at the wrong jacket. Speak for the dinosaur and sort out the mix-up."
         },
         {
           "id": "editor-word-174-a",
-          "text": "Give the weather report for an outdoor picnic after you personally promised everyone perfect weather. There goes the first paper plate."
+          "text": "Lost and found has started a separate drawer for things people only come back for when nobody's looking. Train the new volunteer on the quiet pickup procedure."
         },
         {
           "id": "editor-word-178-a",
-          "text": "Narrate the instant replay. Both relay runners stopped to let the other go first, and now they're bowing."
+          "text": "Your friends appointed a fake houseplant as judge. Give its ruling on the person who cut the first slice out of the middle of the cake."
         },
         {
           "id": "editor-word-179-a",
-          "text": "Your bake sale sign promised free samples. One visitor has started reviewing the entire menu, a crumb at a time. Welcome the rest of the line."
+          "text": "You borrowed an umbrella and returned it turned inside out. Play its publicist and explain why that was a success."
         },
         {
           "id": "editor-word-182-a",
-          "text": "Your rival lemonade stand has started accepting compliments as payment. Tell your staff how you'll win back the line."
+          "text": "A family slideshow introduces your worst vacation picture as the night's feature presentation. Talk the host into showing it without showing it."
         },
         {
           "id": "editor-word-183-a",
-          "text": "You said you could recognize any cereal by sound. The breakfast club has lined up six bowls. Host your first demonstration."
+          "text": "You put your hand up for free pizza and got promoted to cleanup captain. Explain to your new crew how the grand prize will work."
         },
         {
           "id": "editor-word-186-a",
-          "text": "Tonight's play has two people who both learned the part of the moon. Pitch a version that gives each one a grand entrance."
+          "text": "Announce the judging criteria for a competition in which contestants fake a sneeze to dodge a quiz question."
         },
         {
           "id": "editor-word-187-a",
-          "text": "Your friend guessed the surprise ending of your magic trick before you opened the box. Talk the audience into staying for the rest."
+          "text": "Your bowling team's secret victory chant turned out to be the snack bar's lunch order. Explain to the team how you'll keep your next chant confidential."
         },
         {
           "id": "editor-word-189-a",
-          "text": "Explain how the party invitations came to say “dress like a carrot” and what happened when exactly one guest followed directions."
+          "text": "A staring-contest finalist drew eyes on their eyelids and slept through the tiebreak. Give both the official ruling and the finalist's best appeal."
         },
         {
           "id": "editor-word-192-a",
-          "text": "A board-game group says your “quick rules explanation” took longer than the game. Give your side of the story."
+          "text": "Someone issued pretend parking tickets to every pool noodle in the shallow end. Pitch fair rules for the floating parking lot."
         },
         {
           "id": "editor-word-193-a",
-          "text": "A friend thinks the seat you've been saving is for them. It was for the enormous cake arriving behind them. Talk your way to a seating plan."
+          "text": "A kid put a MANAGER badge on the dog, and now nobody can use the good sofa. Read the employee handbook chapter on asking for a seat."
         },
         {
           "id": "editor-word-195-a",
-          "text": "Talk a new volunteer through sorting the lost-and-found box while three people each claim the very same lucky mitten."
+          "text": "The referee is missing a coin. Argue that the noise your stomach just made can decide who goes first."
         },
         {
           "id": "editor-word-198-a",
-          "text": "You've delayed the group picture by trying to get the dog to look at the camera. Describe the picture you'd now be happy to settle for."
+          "text": "A friend's wind-up chattering teeth interrupted a karaoke duet and got the loudest applause. Present the award without starting a fight with the singers."
         },
         {
           "id": "editor-word-200-a",
-          "text": "At the costume contest, the judges praised an outfit you wear every Tuesday. Give a backstage interview about how you put the look together."
+          "text": "A hamster chewed the corner off a calendar. Defend your friend's claim that it canceled their Tuesday chores."
         },
         {
           "id": "editor-word-202-a",
-          "text": "Give the return-desk version of how you ended up with a life-size cardboard referee when all your team wanted was a whistle."
+          "text": "The prank scoreboard at a picnic awards points for carrying a very full plate without spilling anything. Give a ruling when someone only carries their plate an inch."
         }
       ],
       "remove": [
@@ -5350,48 +5456,39 @@
       "replace": [
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-pg-choice-10",
-          "sourceId": "defend-the-ridiculous-pg-choice-10",
-          "text": "All awkward waves should count as an advanced dance move."
+          "text": "The mascot's huge shoes were kicked off the sideline for blocking the team bench. Make the shoes' case to the referee."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-pg-choice-11",
-          "sourceId": "defend-the-ridiculous-pg-choice-11",
-          "text": "A board-game rulebook should include excuses for losing gracefully."
+          "text": "You swapped your sibling's alarm for a recording of yourself asking for breakfast. Pitch a follow-up alarm the rest of the family would actually enjoy."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-pg-choice-18",
-          "sourceId": "defend-the-ridiculous-pg-choice-18",
-          "text": "An unmade bed is a sculpture of a very busy morning."
+          "text": "The train's quiet car has voted you loudest sandwich eater. Describe your comeback plan before the return trip."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-pg-choice-24",
-          "sourceId": "defend-the-ridiculous-pg-choice-24",
-          "text": "The host who loses the remote must provide live commentary."
+          "text": "Open a museum for the stuff people pull out of a shower drain. Describe the first two exhibits and why the gift shop is so clean."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-pg-choice-27",
-          "sourceId": "defend-the-ridiculous-pg-choice-27",
-          "text": "Hiccups should earn bonus points in a spelling bee."
+          "text": "A café is giving out warning slips to people who say “I'll have my usual” on their first visit. Propose a way to earn a clean record."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-pg-choice-38",
-          "text": "You have accepted a trophy by mistake. Give a speech that buys the real winner time to reach the stage.",
-          "sourceId": "editor-word-47-a"
+          "text": "A prankster's paper crown stuck to the back of the mayor's coat instead of landing on their head. Tell the story from the crown's point of view."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-pg-choice-4",
-          "sourceId": "defend-the-ridiculous-pg-choice-4",
-          "text": "One mismatched sock makes an outfit a limited edition."
+          "text": "A prankster stuck a FREE SAMPLE label on the principal's swivel chair. Tell the open-house volunteers how you'll get it back from the snack line."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-pg-choice-50",
-          "sourceId": "defend-the-ridiculous-pg-choice-50",
-          "text": "The correct way to accept a compliment is with a tiny curtain call."
+          "text": "Someone has been hiding tiny toy ducks in increasingly inconvenient places around the house. Propose a truce before anyone finds one in a shoe."
         },
         {
           "id": "no-um-allowed-from-defend-the-ridiculous-pg-choice-78",
-          "sourceId": "defend-the-ridiculous-pg-choice-78",
-          "text": "No picnic is truly official until someone sits on a napkin by mistake."
+          "text": "In the shared fridge, old leftovers get a gold star every time they pass the sniff test. Announce the grading policy before the stew files an appeal."
         }
       ]
     },
@@ -8560,8 +8657,71 @@
       "replace": [
         {
           "id": "think-alike-from-name-five-pg-63",
-          "text": "Name a word you might blurt out just before dropping a tray of desserts.",
-          "sourceId": "pd-5-pg-2-v1"
+          "text": "A fridge snack whose smell could clear a room"
+        },
+        {
+          "id": "think-alike-5",
+          "text": "A tiny gift to hide inside six nested boxes"
+        },
+        {
+          "id": "think-alike-from-name-five-pg-6",
+          "text": "A farm animal you could blame for a fart on a barn tour"
+        },
+        {
+          "id": "think-alike-from-name-five-pg-11",
+          "text": "A place to hide the last slice of pizza from a nosy sibling"
+        },
+        {
+          "id": "think-alike-from-name-five-pg-12",
+          "text": "Something you could put on a garden gnome to disguise it as a party guest"
+        },
+        {
+          "id": "think-alike-from-name-five-pg-15",
+          "text": "A classroom pet that would cause a fuss if it got loose during quiet reading"
+        },
+        {
+          "id": "think-alike-from-name-five-pg-17",
+          "text": "Something to draw on a dusty back window besides 'Wash me'"
+        },
+        {
+          "id": "think-alike-from-name-five-pg-29",
+          "text": "A messy thing you could sweep under a rug before the host comes back"
+        },
+        {
+          "id": "think-alike-from-name-five-pg-32",
+          "text": "A piece of laundry you'd hate to have fall out of your sleeve in the middle of a speech"
+        },
+        {
+          "id": "think-alike-from-name-five-pg-73",
+          "text": "A breakfast food you'd wear as a fake mustache for a joke photo"
+        },
+        {
+          "id": "think-alike-from-name-five-pg-79",
+          "text": "A household object with no moving parts you'd label 'Out of order' as a prank"
+        },
+        {
+          "id": "think-alike-from-name-five-pg-89",
+          "text": "A secret signal you could give a friend to bail out of a bad singalong together"
+        },
+        {
+          "id": "think-alike-from-name-five-pg-3",
+          "text": "A kitchen tool to hand a bragging cook as a fake trophy"
+        },
+        {
+          "id": "think-alike-from-name-five-pg-14",
+          "text": "A flavor nobody wants in a trick jelly bean"
+        },
+        {
+          "id": "think-alike-from-name-five-pg-26",
+          "text": "A condiment that could pass for sundae topping in a messy prank photo"
+        },
+        {
+          "id": "think-alike-from-name-five-pg-47",
+          "text": "Something you'd be embarrassed to fish out of the pool filter while guests are watching"
+        },
+        {
+          "id": "think-alike-from-name-five-pg-55",
+          "text": "A harmless thing to put in an empty chip bag so it sounds like there are chips left"
         }
       ]
     },
@@ -8908,6 +9068,42 @@
           "parts": [],
           "group": "Truth",
           "sourceId": "cv-3-a-179-1-v2"
+        },
+        {
+          "id": "truth-or-dare-4",
+          "text": "What food do you save for the last bite, even when you're really hungry?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-6",
+          "text": "If the things you lose could leave a forwarding address, which thing would get the longest stack of mail?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-8",
+          "text": "Which chore would you happily volunteer for if you could pick the sound it makes?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-21",
+          "text": "Pretend you hold a paintbrush the size of a feather. Sign your name in the air, then show how you'd add one tiny decoration without smudging it.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-23",
+          "text": "Say the same two-word greeting as a penguin who's just found shade, then as one who can't get the gate open.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-25",
+          "text": "Close an imaginary drawer and show us, without words, how you discover a balloon is still inside.",
+          "parts": [],
+          "group": "Dare"
         }
       ],
       "remove": [
@@ -9046,6 +9242,42 @@
           "parts": [],
           "group": "Truth",
           "sourceId": "cv-3-b-195-1-v2"
+        },
+        {
+          "id": "truth-or-dare-pg-truth-1",
+          "text": "If you started a conga line without telling anyone, what would give you away first?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-pg-truth-2",
+          "text": "When you accidentally cheer for the wrong person, do you try to disappear or keep clapping? What gives you away?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-pg-truth-5",
+          "text": "What little mess have you tried to fix before anyone noticed, only to make it twice as obvious?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-pg-dare-4",
+          "text": "You've hidden a whoopee cushion on an imaginary mayor's chair. Spend five seconds trying to warn them without speaking or letting them see who put it there.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-pg-dare-5",
+          "text": "Give a stern one-sentence bakery announcement after somebody has rearranged the doughnuts to spell their own initials.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-pg-dare-7",
+          "text": "Use three ordinary words as an alibi after the snack table's cheese cubes have been replaced with yellow sticky notes.",
+          "parts": [],
+          "group": "Dare"
         }
       ],
       "remove": [
@@ -9180,6 +9412,42 @@
           "parts": [],
           "group": "Truth",
           "sourceId": "cv-3-c-153-3-v2"
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-5",
+          "text": "On a date between adults, would you catch the hint if your date said, 'I bet there's a warmer spot under the blanket,' or go looking for the draft?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-8",
+          "text": "On a date between adults, would you blush more if you heard 'I like being the little spoon' and handed them a teaspoon, or if you moved in closer and they really did mean the spoon?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-9",
+          "text": "In a rom-com, two adults finally admit they want to kiss. Which ordinary sound would make you laugh if it spoiled the moment?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-pg-13-dare-4",
+          "text": "Say 'There's room for two' like you're pointing at a parking spot, then like you're flirting from one side of a big sofa. Address an imaginary adult.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-pg-13-dare-9",
+          "text": "Give one flirty line to an imaginary adult who just caught you straightening a crooked cushion on their side of a love seat for the third time.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-pg-13-dare-11",
+          "text": "An adult on a speed date writes their number so hard it tears the napkin in half. Give their flirty one-liner as they slide just the first half across the table.",
+          "parts": [],
+          "group": "Dare"
         }
       ]
     }
@@ -10032,21 +10300,43 @@
       "replace": [
         {
           "id": "would-you-rather-14",
-          "text": "Get the last two seats beside a stranger with great stories",
+          "text": "Make up the rule for the final round of game night but sit that round out",
           "parts": [
-            "Stand for the ride beside the friend who makes you laugh"
+            "Play the final round under a rule you hear for the first time when it starts"
           ],
-          "group": "Everyday",
-          "sourceId": "cv-1-a-014-2-v2"
+          "group": "Everyday"
         },
         {
           "id": "would-you-rather-g-imaginary-9",
-          "text": "Raise an egg that might hatch something enormous",
+          "text": "Borrow a magic pencil that draws real things small enough to fit in your hand",
           "parts": [
-            "Know exactly what's inside but watch someone else raise it"
+            "Borrow a magic pencil that draws a whole place you can visit but lets you take nothing home"
           ],
-          "group": "Imaginary",
-          "sourceId": "cv-1-a-079-2-v2"
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-5",
+          "text": "Have a street artist draw you from one ten-second glance",
+          "parts": [
+            "Have a street artist draw you from a ten-second description by a friend"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-15",
+          "text": "Decorate a cake with your eyes closed while a friend talks you through it",
+          "parts": [
+            "Talk a friend through decorating your design while they keep their eyes closed"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-22",
+          "text": "Have a magic button that changes any coat's color but makes each pocket half as deep",
+          "parts": [
+            "Have magic pockets that hold anything you can carry, as long as every coat you own is the same color"
+          ],
+          "group": "Imaginary"
         }
       ],
       "remove": [
@@ -10111,12 +10401,11 @@
       "replace": [
         {
           "id": "would-you-rather-pg-everyday-27",
-          "text": "Admit you led the parade the wrong way",
+          "text": "Let a friend do their imitation of you for someone who's never met you",
           "parts": [
-            "Finish the parade and give the other street a very convincing wave"
+            "Do your imitation of that friend for a room that knows them better than you do"
           ],
-          "group": "Everyday",
-          "sourceId": "cv-1-b-027-2-v2"
+          "group": "Everyday"
         },
         {
           "id": "would-you-rather-pg-imaginary-37",
@@ -10126,6 +10415,38 @@
           ],
           "group": "Imaginary",
           "sourceId": "cv-1-b-087-3-v2"
+        },
+        {
+          "id": "would-you-rather-pg-everyday-42",
+          "text": "Tell everyone your shoe makes a fart noise before you cross the quiet hall",
+          "parts": [
+            "Cross the hall without saying a word and offer a squeaky demonstration if anybody asks"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-pg-imaginary-24",
+          "text": "Have a magic washing machine clean your team's muddy uniforms and replay each player's wipeout",
+          "parts": [
+            "Skip the replay and let the machine turn everyone's mud stains into permanent team badges"
+          ],
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-pg-imaginary-30",
+          "text": "Get offstage early by letting your magic microphone announce the punch line to a joke you just forgot",
+          "parts": [
+            "Keep the microphone quiet and have it give you a very loud drumroll while you try to remember"
+          ],
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-pg-imaginary-34",
+          "text": "At a sleepover, use a magic pillow that quietly puts you to sleep but yells 'snorer!' if you snore",
+          "parts": [
+            "Use a pillow that stops every snore but makes you listen to it practicing your laugh before you can sleep"
+          ],
+          "group": "Imaginary"
         }
       ]
     },
@@ -10160,6 +10481,46 @@
           ],
           "group": "Imaginary",
           "sourceId": "cv-1-c-078-4-v2"
+        },
+        {
+          "id": "would-you-rather-pg-13-everyday-1",
+          "text": "Say 'Save me a kiss' to your adult date just as the restaurant goes quiet",
+          "parts": [
+            "Wait until the room gets loud again and risk them hearing 'Save me a chip'"
+          ],
+          "group": "Everyday"
+        },
+        {
+          "id": "would-you-rather-pg-13-imaginary-1",
+          "text": "Slow-dance on a grown-up date to a magic jukebox that doubles the speed just as you're about to kiss",
+          "parts": [
+            "Slow-dance to one that repeats the same chorus every time you lean in for a kiss"
+          ],
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-pg-13-imaginary-10",
+          "text": "At an adult masquerade, wear a mask that winks for you whenever you try a double meaning",
+          "parts": [
+            "Wear a mask that keeps a perfect poker face but giggles for you whenever someone flirts back"
+          ],
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-pg-13-imaginary-24",
+          "text": "Share a magic umbrella with your adult crush that keeps you both dry only if you stand nose to nose",
+          "parts": [
+            "Share one that gives you plenty of elbow room but tilts toward whichever person flirts first"
+          ],
+          "group": "Imaginary"
+        },
+        {
+          "id": "would-you-rather-pg-13-imaginary-34",
+          "text": "Take an adult date to a magic theater whose balcony casts your silhouettes on the curtain when you lean in for a kiss",
+          "parts": [
+            "Take them to hidden seats that squeal like a kettle when you scoot closer"
+          ],
+          "group": "Imaginary"
         }
       ]
     }

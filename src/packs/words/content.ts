@@ -83,126 +83,126 @@ Things that can melt
 Things that can carry water
 Things you might find in a garage
 Things you might see near a harbor`,
-  "letter-categories": `B|Things sold in a bakery
-C|Animals
-S|Items of clothing
-P|Things in a kitchen
-T|Objects in a classroom
-M|Musical instruments
-A|Things that fly
-R|Things in a garden
-L|Foods
-F|Words for movement
-D|Jobs
-G|Things that grow
-H|Things in a bathroom
-W|Things near a beach
-J|Things to wear
-O|Things that are round
-N|Things on a desk
-E|Things that use electricity
-V|Things on a road
-K|Things found in a home`,
-  "alphabet-race": `Things you could pack for a trip
-Things you can see from a car
-Foods and ingredients
-Things in a giant department store
-Living things
-Objects in an imaginary mansion
-Character names for an adventure story
-Things you can draw
-Things that belong in a museum
-Names for a pet
-Things an explorer might discover
-Things a wizard could turn into
-Words to describe a meal
-Things to bring to a festival
-Things that appear in a movie
-Things someone might collect
-Ideas for a costume
-Things a robot could be trained to do
-Words to describe weather
-Things that could fill a toy chest`,
-  "last-letter-chain": `Umbrella|Things you can carry
-Notebook|Things in a classroom
-Dolphin|Animals
-Peach|Food and drink
-Flute|Music
-Bridge|Things out on the street
-Spider|Living things
-Boot|Things people wear
-Hammer|Things you might find in a garage
-Pencil|Things you can hold
-Canyon|Things in nature
-Falcon|Things that move
-Rice|Things in a kitchen
-Tent|Things at a campsite
-Mask|Things in a theater
-Castle|Places
-Shell|Things near the sea
-Glove|Sports and equipment
-Orchid|Things in a garden
-Drum|Things that make sounds`,
-  "rhyme-round": `Lake
-Night
-Spoon
-Tree
-Chair
-Breeze
-Bell
-Stone
-Plate
-Sand
-Ring
-Boat
-Glue
-Mouse
-Cloud
-Corn
-Sheep
-Start
-Clock
-Cream`,
-  "word-association": `Orbit
-Velvet
-Thunder
-Lemon
-Lantern
-Puzzle
-Echo
-Museum
-Mirror
-Pebble
-Paint
-Tunnel
-Steam
-Ticket
-Glacier
-Curtain
-Siren
-Cinnamon
-Velcro
-Compass`,
-  "opposite-attack": `Arrive|Leave, depart
-Heavy|Light
-Early|Late
-Silent|Loud, noisy
-Expand|Contract, shrink
-Above|Below, beneath
-Borrow|Lend
-Ancient|Modern, new
-Include|Exclude, omit
-Rough|Smooth
-Rise|Fall, sink
-Narrow|Wide, broad
-Accept|Reject, refuse
-Temporary|Permanent
-Opaque|Transparent, clear
-Connect|Disconnect, separate
-Maximum|Minimum
-Shallow|Deep
-Exterior|Interior
-Fragile|Sturdy, robust`,
+  "letter-categories": `B|Things that can be folded
+C|Watercraft
+S|Athletes' moves
+P|Things you can pour
+T|Shapes a cookie cutter could make
+M|Things found on a menu
+A|Things you might see at an aquarium
+R|Things a stage crew might roll onto the stage
+L|Things a waiter might bring you
+F|Parts of an animal
+D|Words you might shout during a game
+G|Things you can use to clean something
+H|Household chores
+W|Things you can wrap as a present
+J|Foods that come in a jar
+O|Things with a shell or peel
+N|Things often made of metal
+E|Things with pages
+V|Things commonly kept in a glass container
+K|Things you might see at a playground`,
+  "alphabet-race": `Objects you could identify by touch
+Jobs where a tool matters more than a desk
+Things you could see reflected in a downtown shop window
+Savory pancake toppings
+Sounds that could give away a hiding spot
+Things that could leave tracks on freshly fallen snow
+Things you might find in a tide pool or washed up on a beach
+Things that hang overhead indoors or outdoors
+Things you'd want to label before sharing a storage cupboard
+Things you can open and close without damaging them
+Things that could pass the time in a waiting room without a phone
+Things useful beside a busy bicycle rack
+Materials you could use to make a model building
+Things you could mend with a needle and thread
+Public places where you could meet someone for the first time
+Actions a stage magician could use in a show
+Things you could learn to make at a neighborhood skill swap
+Clues that time has passed even though nobody checked a clock
+Equipment or supplies for putting a paper message somewhere people will read it
+Things a market stall could sell by the bunch, bundle or stack`,
+  "last-letter-chain": `Hail|Words and phrases for weather
+Stir|Things you do when preparing food
+Stamp|Things you need or use to send a letter
+Dream|Words and phrases about sleeping and waking
+Weekend|Words and phrases you might read on a calendar
+Sing|Things a performer does onstage
+Ping|Sounds a machine can make
+Zipper|Fasteners and things used to fasten
+Ladder|Things you see at a construction site
+Float|Things you might see in a parade
+Receipt|Things used or said at a shop checkout
+Shelf|Things you can find at a library
+Banana|Things you can put in a smoothie
+Map|Things you might find in a board-game box
+Sprinkles|Things at an ice cream shop
+Bandage|Things you might find in a first-aid kit
+Paintbrush|Supplies in a craft cupboard
+Feather|Things light enough to blow across a table
+Dresser|Things that can go in a moving van
+Streetlamp|Things that glow outdoors at night`,
+  "rhyme-round": `Bead
+Brush
+Cap
+Twig
+Bean
+Toast
+Zest
+Drift
+Coil
+Fluff
+Cob
+Mint
+Glide
+Flame
+Stripe
+Blot
+Dent
+Clip
+Twins
+Hatch`,
+  "word-association": `Seesaw
+Shoebox
+Hoot
+Flicker
+Static
+Porch
+Rink
+Cymbal
+Lavender
+Latch
+Sawdust
+Stencil
+Beaver
+Yawn
+Jar
+Whisk
+Bill
+Dock
+Juggle
+Flake`,
+  "opposite-attack": `Asleep|Awake
+Buy|Sell
+Tangled|Untangled, free of knots
+Optional|Required, mandatory
+Inhale|Exhale, breathe out
+Rotten|Fresh, unspoiled
+Polite|Rude, impolite
+Clockwise|Counterclockwise, anticlockwise
+Soaked|Dry
+Remember|Forget
+Thaw|Freeze
+Empty|Full, filled
+Upright|Upside down, inverted
+Overestimate|Underestimate
+Publicly|Privately, in private
+Win|Lose
+Intentionally|Accidentally, unintentionally
+Shortage|Surplus, excess
+Unanimous|Divided, split
+Optimistic|Pessimistic`,
   "dont-say-yes-or-no": `Would you trust a pigeon to deliver your lunch?
 Is breakfast better at night?
 Have you ever worn two different socks on purpose?
@@ -283,26 +283,26 @@ Things at a fair
 Things in a park
 Things you might spill
 Things a dog could fetch`,
-  "memory-chain": `Pack a picnic basket
-Stock a pretend space station
-Fill a wizard's coat pockets
-Open a shop that sells only blue things
-Collect souvenirs on a train trip
-Gather props for a play
-Build a monster's breakfast
-Load a delivery bicycle
-Decorate a tiny parade float
-Fill the lost-and-found box
-Put clues in a detective's notebook
-Load supplies onto a pirate ship
-Design exhibits for a toy museum
-Bring supplies to a treehouse
-Plan an extremely long sandwich
-Assemble a superhero's utility belt
-Pack a bag for a rainy holiday
-Invent events for a neighborhood festival
-Name guests at an animal tea party
-Fill a suitcase for a time traveler`,
+  "memory-chain": `Name things you could test with a single drop of water.
+Name objects you could trace around to make a surprisingly good letter.
+Stock a museum display with objects that have springs.
+Name things a duck could stand under to get out of the rain.
+Name games you could slow down by using a balloon instead of a ball.
+Name objects a robot could pick up with a magnet for a hand.
+Put objects that rattle when you shake them into an imaginary band.
+Name small things that could roll through a cat flap.
+Fill a costume trunk with things you wouldn't wear through an ordinary doorway.
+Choose everyday objects to pin on the moon like medals.
+Name things a person could deliver to your door without ringing the bell.
+Name things a museum could label 'This Used to Be Much Bigger.'
+Name sounds a train passenger might mistake for the train starting up.
+Invent things a scarecrow could wear to work besides a hat.
+Name things you'd put on a shelf labeled 'Do Not Turn Upside Down.'
+Name lights a city would switch on before sunrise.
+Name things you could use as a bookmark for exactly one minute.
+Name places where you might find a printed arrow pointing down.
+Name things that a giant could use as a toothpick.
+Name useful things you could make from one sock that's lost its partner.`,
 };
 
 export interface WordCard extends Entry {
