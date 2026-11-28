@@ -19,11 +19,13 @@ A playable mapping is one card in one game and audience. A source ID is the expl
 | Four rated games and two original word games | 124 | 122 | 20 | 54 |
 | Five original decks | 100 | 100 | 22 | 21 |
 | Two complete PG decks and four original decks | 122 | 122 | 21 | 20 |
-| **Total** | **346** | **344** | **63** | **95** |
+| Nine original decks and the remaining Bad Answers Only PG slots | 283 | 283 | 42 | 43 |
+| Hot Seat PG and four Excuse Me tiers | 174 | 174 | 7 | 109 |
+| **Total** | **803** | **801** | **112** | **247** |
 
-The current branch rewrites 13 complete decks. Eleven are unrated original banks. The other two are Think Alike PG and No “Um” Allowed PG. Would You Rather, Most Likely To, Truth or Dare, and Bad Answers Only have replacements at all four ratings and still need more work. Truth or Dare retains the original number of truths and dares in each tier.
+The branch has 28 completely replaced decks. All 20 authored original banks are complete. Count to 20 remains procedural. The complete public rated decks include Think Alike PG, No “Um” Allowed PG, Bad Answers Only PG, Hot Seat PG, and Excuse Me G and PG. All four Excuse Me decks are complete.
 
-No playable slots were added or removed. The 344 replacements use their original slot IDs and introduce new premises. The total remains 17,709 entries, including 17,365 original slots still to rewrite. There are 6,824 unfilled slots against the existing editorial targets. The complete bank now contains 13,270 distinct active source IDs and 16,096 normalized structures. The extra 23 PG source IDs come from independently written destination cards where shared source prompts previously supplied the slot.
+No playable slots were added or removed. The 801 replacements use their original slot IDs and introduce new premises. The total remains 17,709 entries, including 16,908 original slots still to rewrite. There are 6,824 unfilled slots against the existing editorial targets. The complete bank now contains 13,380 distinct active source IDs and 16,207 normalized structures. Source counts increase where newly written destination cards replace a shared source premise.
 
 ## Editorial decisions
 
@@ -32,13 +34,16 @@ The 60-card calibration ran through the batch checker as an offline reference. P
 - **Would You Rather · G.** The window seat versus quiet café becomes a portrait from one ten-second glance or from ten seconds of a friend's description. One voter can prefer what an artist notices directly. Another can value what their friend notices even if it makes the likeness less predictable.
 - **Bad Answers Only · PG.** The elevator-music audition becomes a price sticker giving away the supposedly homemade cookies. The setup supports distinct wrong explanations, such as a baking prize, a tiny cookie warranty or an excuse from the guest who forgot to remove it.
 - **Letter Categories.** The letter C goes from Animals to Watercraft. Canoe, catamaran and cruise ship offer recognizable starting answers. The final 20 pairs preserve the game's distinct initial letters.
+- **Party Trivia.** The first question moves from guessing Australia's capital to comparing Lesotho and Eswatini. The reveal identifies Lesotho and cites the mapped country boundaries.
+- **Memory Flash and What’s Missing.** The primary memory banks have 60 newly selected words apiece. Their six-word rounds preserve the original pool size, and the two word lists have zero shared labels.
 - **R review.** An ordinary window-seat-versus-booth date dilemma failed intensity. Its comforts and costs gave the room a choice, but the choice did not have an adult sexual premise.
 - **R review.** A purchase choice that varied only the box color of the same vibrator cleared the intensity check and failed quality. Neither option changed the experience or gave a sincere advocate anything to defend. Drafts and detailed reviews are kept in the ignored editorial workspace.
 
 ## Verification
 
-- The repository's batch checker passed for the calibration and each of the three production batches.
-- The catalog validator and inventory generation reported zero issues. Reconciliation found exactly the approved 344 changes in the assembled runtime catalog. Game and tier counts, all partitions, and every slot ID reconcile to the baseline.
+- The repository's batch checker passed for the calibration and each of the five production batches.
+- The catalog validator and inventory generation reported zero issues. Reconciliation found exactly the approved 795 changes in the assembled runtime catalog. Game and tier counts, all partitions, and every slot ID reconcile to the baseline.
 - The production Webpack build, route type generation, TypeScript check, lint and all 46 unit tests passed. The public-asset audit scanned 531 browser assets and prerendered responses for fingerprints from all 4,304 After Dark cards.
 - A direct HTTP check against the production build compared all 257 anonymous deck responses to their runtime sources, including all 17,709 cards. It checked game and tier metadata, supported card fields, IDs, within-game duplicate signatures, cache headers and four invalid requests.
 - All 184 Playwright tests passed in Chromium against the production server. Coverage included anonymous rating selection and delivery, direct entry to all 80 games, advancing and replaying sessions, and responsive layouts.
+- A separate Chromium exercise drew every card in all four Excuse Me tiers and all four Gibberish Interpreter tiers, then verified reshuffle. It checked all 433 draws against the final projection, including the unchanged destination decks where the shared source previously supplied content.

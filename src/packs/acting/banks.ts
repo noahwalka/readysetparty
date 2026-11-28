@@ -140,7 +140,7 @@ A shower curtain sliding on its rings just before the shower starts
 A duck giving three quick quacks and one last long quack
 An elephant making two trumpets, the second a little longer`),
   "hum-the-tune": words(
-    "Twinkle, Twinkle, Little Star|Jingle Bells|Happy Birthday to You|Row, Row, Row Your Boat|Frère Jacques|Greensleeves|Ode to Joy|Mary Had a Little Lamb|Old MacDonald Had a Farm|Auld Lang Syne|The Entertainer|The Blue Danube|Amazing Grace|Yankee Doodle|Silent Night|London Bridge Is Falling Down|Bingo|Deck the Halls|Three Blind Mice|The Muffin Man",
+    "Beethoven’s Fifth Symphony (first movement)|Lavender’s Blue|Take Me Out to the Ball Game|In the Hall of the Mountain King|Oh My Darling, Clementine|Brahms’s Lullaby|Daisy Bell (A Bicycle Built for Two)|Pop Goes the Weasel|Eine kleine Nachtmusik (first movement)|Rondo alla turca (Mozart’s Turkish March)|Wedding March (Mendelssohn)|Joy to the World (Christmas carol)|Ave Maria (Schubert)|La Marseillaise (French national anthem)|The First Noel|Toccata in D Minor (Bach, opening)|Aloha ʻOe|Für Elise|Home on the Range|The Stars and Stripes Forever (Sousa)",
   ),
   "impression-guess": prompts(`
 A tour guide fascinated by a parking lot

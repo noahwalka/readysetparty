@@ -406,39 +406,33 @@
       "replace": [
         {
           "id": "bad-answers-only-pg-10",
-          "text": "What should you say to the opposing goalkeeper after cheering for their save by mistake?",
-          "parts": [],
-          "sourceId": "cv-7-b-010-1-v2"
+          "text": "Someone writes “AIR MAIL” on a crumpled homework sheet and sails it toward the teacher. How is homework normally handed in?",
+          "parts": []
         },
         {
           "id": "bad-answers-only-pg-12",
-          "text": "What should you do after saying “Watch the expert” and discovering you've never used this can opener?",
-          "parts": [],
-          "sourceId": "cv-7-b-012-1-v2"
+          "text": "A prankster sets the label maker to print “I DID IT” for every button. What do ordinary office labels tell you?",
+          "parts": []
         },
         {
           "id": "bad-answers-only-pg-13",
-          "text": "What's the polite response when the server brings the candlelit birthday cake to the wrong table?",
-          "parts": [],
-          "sourceId": "cv-7-b-013-1-v2"
+          "text": "Someone brings a squeaky toy as the office “emergency button.” What is an emergency button actually meant to call for?",
+          "parts": []
         },
         {
           "id": "bad-answers-only-pg-14",
-          "text": "What should you do after waving hello at a friend during a very expensive auction?",
-          "parts": [],
-          "sourceId": "cv-7-b-014-2-v2"
+          "text": "While fishing for loose change, a vending-machine customer accidentally puts a house key in the coin slot. What are those little slots supposed to take?",
+          "parts": []
         },
         {
           "id": "bad-answers-only-pg-15",
-          "text": "What do you write in the guest book after you've mistaken it for the lunch menu?",
-          "parts": [],
-          "sourceId": "cv-7-b-015-2-v2"
+          "text": "Someone slips a toy eyeball into the punch bowl. What are the floating lemon slices normally for?",
+          "parts": []
         },
         {
           "id": "bad-answers-only-pg-16",
-          "text": "How should you thank someone for a present you gave them last year?",
-          "parts": [],
-          "sourceId": "cv-7-b-016-2-v2"
+          "text": "A waiter hands over a roll of bubble wrap when someone drops their fork and asks for another. What is bubble wrap usually supposed to protect?",
+          "parts": []
         },
         {
           "id": "bad-answers-only-pg-18",
@@ -447,21 +441,18 @@
         },
         {
           "id": "bad-answers-only-pg-19",
-          "text": "What is the correct response when a stranger hands you their keys because your jacket matches the valet's?",
-          "parts": [],
-          "sourceId": "cv-7-b-019-1-v2"
+          "text": "A prankster makes a “Lost: left eyebrow” poster after a crooked haircut. What contact information usually belongs on a lost poster?",
+          "parts": []
         },
         {
           "id": "bad-answers-only-pg-2",
-          "text": "What should you do when you walk into the wrong classroom and everyone applauds?",
-          "parts": [],
-          "sourceId": "cv-7-b-002-1-v2"
+          "text": "A prankster drops three stray coat buttons into the office suggestion box. What belongs in the box?",
+          "parts": []
         },
         {
           "id": "bad-answers-only-pg-20",
-          "text": "What should a chef call the meal after serving the judges the practice plate?",
-          "parts": [],
-          "sourceId": "cv-7-b-020-2-v2"
+          "text": "A prankster puts a toy raccoon at the top of the guest list. What is a guest list meant to help the host keep track of?",
+          "parts": []
         },
         {
           "id": "bad-answers-only-pg-21",
@@ -470,45 +461,38 @@
         },
         {
           "id": "bad-answers-only-pg-22",
-          "text": "What should a volunteer do when the ventriloquist's puppet asks them for help?",
-          "parts": [],
-          "sourceId": "cv-7-b-022-1-v2"
+          "text": "The host reaches for a roll of streamers and pulls out a length of toilet paper instead. What are party streamers usually hung for?",
+          "parts": []
         },
         {
           "id": "bad-answers-only-pg-23",
-          "text": "What should a team do when its hand-painted banner is upside down on both sides?",
-          "parts": [],
-          "sourceId": "cv-7-b-023-2-v2"
+          "text": "A prankster hides three teaspoons and leaves three tiny IOUs in the drawer. What do you usually measure with a teaspoon?",
+          "parts": []
         },
         {
           "id": "bad-answers-only-pg-24",
-          "text": "What should you announce when the dog show champion refuses to answer to their fancy name?",
-          "parts": [],
-          "sourceId": "cv-7-b-024-1-v2"
+          "text": "At a bake sale, a server thinks the sneeze guard is a window and tries to wave through it. What is the sneeze guard there to stop?",
+          "parts": []
         },
         {
           "id": "bad-answers-only-pg-25",
-          "text": "What is the official signal for admitting you argued so well you changed your own mind?",
-          "parts": [],
-          "sourceId": "cv-7-b-025-2-v2"
+          "text": "Someone puts a DON'T FEED THE BINS sign over overflowing trash cans. Why should the lids normally stay shut?",
+          "parts": []
         },
         {
           "id": "bad-answers-only-pg-26",
-          "text": "How do you return to your seat after a standing ovation you started entirely by standing on your scarf?",
-          "parts": [],
-          "sourceId": "cv-7-b-026-2-v2"
+          "text": "A singer's cheat sheet blows away just before the first note, so they mime reading an imaginary copy. What are the marks on sheet music meant to show?",
+          "parts": []
         },
         {
           "id": "bad-answers-only-pg-3",
-          "text": "How do you end an argument gracefully when you pull the door that says PUSH?",
-          "parts": [],
-          "sourceId": "cv-7-b-003-2-v2"
+          "text": "Someone sneaks into the game-show sound booth and replaces the buzzer with a recording of one very polite burp. When is the buzzer supposed to go off?",
+          "parts": []
         },
         {
           "id": "bad-answers-only-pg-4",
-          "text": "What should you say when you discover you've been waiting in a line of mannequins?",
-          "parts": [],
-          "sourceId": "cv-7-b-004-2-v2"
+          "text": "Halfway through a serious photo, someone slowly lifts a napkin onto their head and calls it formal wear. Why does the table have napkins?",
+          "parts": []
         },
         {
           "id": "bad-answers-only-pg-46",
@@ -517,15 +501,13 @@
         },
         {
           "id": "bad-answers-only-pg-5",
-          "text": "How do you find out whose birthday it is halfway through singing their name?",
-          "parts": [],
-          "sourceId": "cv-7-b-005-2-v2"
+          "text": "The class clown puts a toy crown on a wet-floor cone. What is the cone meant to tell people?",
+          "parts": []
         },
         {
           "id": "bad-answers-only-pg-6",
-          "text": "What should a spy say when the person following them holds the door for them?",
-          "parts": [],
-          "sourceId": "cv-7-b-006-2-v2"
+          "text": "Someone sneaks half an onion into a bouquet of flowers. How can the recipient tell which part is the onion?",
+          "parts": []
         },
         {
           "id": "bad-answers-only-pg-7",
@@ -534,21 +516,18 @@
         },
         {
           "id": "bad-answers-only-pg-78",
-          "text": "What should a magician do when the volunteer finds the secret pocket?",
-          "parts": [],
-          "sourceId": "cv-7-b-078-2-v2"
+          "text": "The host catches a guest blowing up the balloon they were only supposed to pass along. What normally happens after a party balloon is full?",
+          "parts": []
         },
         {
           "id": "bad-answers-only-pg-8",
-          "text": "What is the official procedure when you forget the winner's name halfway through engraving the trophy?",
-          "parts": [],
-          "sourceId": "cv-7-b-008-1-v2"
+          "text": "The assistant gives the “quiet, please” sign to the one person whose hiccups started the interruption. What was the sign meant to stop?",
+          "parts": []
         },
         {
           "id": "bad-answers-only-pg-9",
-          "text": "How do you give the ribbon-cutting scissors back when you've cut the wrong ribbon?",
-          "parts": [],
-          "sourceId": "cv-7-b-009-1-v2"
+          "text": "Someone adds a “wash before wearing” tag to the museum statue's scarf. Why do clothes have care tags?",
+          "parts": []
         },
         {
           "id": "bad-answers-only-pg-1",
@@ -1825,93 +1804,178 @@
       "replace": [
         {
           "id": "creative-excuse-me-G-13",
-          "text": "The curtain rises on a vegetable patch instead of the orchestra.",
-          "parts": [],
-          "sourceId": "creative-scene-G-13"
+          "text": "The table for the charity raffle has 40 keys on it, but the locked prize box is open.",
+          "parts": []
         },
         {
           "id": "creative-excuse-me-G-2",
-          "text": "A biscuit tin contains a working key to the town clock.",
-          "parts": [],
-          "sourceId": "creative-scene-G-2"
+          "text": "The quiet-reading corner has a bell visitors are supposed to ring to promise they’ll be quiet.",
+          "parts": []
         },
         {
           "id": "creative-excuse-me-G-20",
-          "text": "A postbox on stage starts receiving fan mail for the triangle player.",
-          "parts": [],
-          "sourceId": "creative-scene-G-20"
+          "text": "Halfway through the cake walk, the music starts playing only when the walkers stop.",
+          "parts": []
         },
         {
           "id": "creative-excuse-me-G-24",
-          "text": "The front row of the concert is reserved for one polished pebble.",
-          "parts": [],
-          "sourceId": "creative-scene-G-24"
+          "text": "A volunteer calls everyone to the miniature golf awards stand. The only prize is a steering wheel.",
+          "parts": []
         },
         {
           "id": "creative-excuse-me-G-28",
-          "text": "Every clay footprint in the square has six toes.",
-          "parts": [],
-          "sourceId": "creative-scene-G-28"
+          "text": "The town hall’s list of meeting times has been replaced by a small drawing of an egg timer.",
+          "parts": []
         },
         {
           "id": "creative-excuse-me-G-3",
-          "text": "Every sunflower in the garden is wearing the same tiny scarf.",
-          "parts": [],
-          "sourceId": "creative-scene-G-3"
+          "text": "The scoreboard at the miniature bowling alley has been printed on the backs of the pins.",
+          "parts": []
         },
         {
           "id": "creative-excuse-me-G-32",
-          "text": "A ship drops an anchor made of tightly knitted wool.",
-          "parts": [],
-          "sourceId": "creative-scene-G-32"
+          "text": "The bookstore’s return slip has two choices: ‘Needs a Longer Ending’ and ‘Could Use More Pigeons.’",
+          "parts": []
         },
         {
           "id": "creative-excuse-me-G-4",
-          "text": "The playground sandbox has arrived at the harbor with a sail attached.",
-          "parts": [],
-          "sourceId": "creative-scene-G-4"
+          "text": "The camp talent show schedule has a solo for a rocking chair.",
+          "parts": []
         },
         {
           "id": "creative-excuse-me-G-41",
-          "text": "A rope ladder appears between two shelves marked “travel.”",
-          "parts": [],
-          "sourceId": "creative-scene-G-41"
+          "text": "At the fruit-and-vegetable show, every entry has been weighed except one pea. It’s been assigned its own witness.",
+          "parts": []
         },
         {
           "id": "creative-excuse-me-G-52",
-          "text": "A feather crosses the finish line carrying its own numbered bib.",
-          "parts": [],
-          "sourceId": "creative-scene-G-52"
+          "text": "Every birthday candle at the party is arranged by height, and the cake has a sign that says ‘Tallest First.’",
+          "parts": []
         },
         {
           "id": "creative-excuse-me-G-64",
-          "text": "You were asked to set the table. Everyone has a spoon except the teddy bear, who has seven.",
-          "parts": [],
-          "sourceId": "pd-12-g-1-v1"
+          "text": "The pond’s toy boat has sailed back to the dock carrying one tiny raincoat.",
+          "parts": []
         },
         {
           "id": "creative-excuse-me-G-75",
-          "text": "The gatepost beside the bakery has been served afternoon tea.",
-          "parts": [],
-          "sourceId": "creative-scene-G-75"
+          "text": "The welcome stand at the model train show has a timetable for the people watching the trains.",
+          "parts": []
         },
         {
           "id": "creative-excuse-me-G-76",
-          "text": "An ice-cream cart issues mittens with every tiny scoop.",
-          "parts": [],
-          "sourceId": "creative-scene-G-76"
+          "text": "The paper snowflakes at the school open house have each been assigned a name tag.",
+          "parts": []
         },
         {
           "id": "creative-excuse-me-G-8",
-          "text": "A parade marches through town carrying a single lost sock on a cushion.",
-          "parts": [],
-          "sourceId": "creative-scene-G-8"
+          "text": "The longest picnic table is labeled ‘Table for One.’ No one can find any other table labels.",
+          "parts": []
         },
         {
           "id": "creative-excuse-me-G-9",
-          "text": "The museum's oldest map has a bright new purple lake on it.",
-          "parts": [],
-          "sourceId": "creative-scene-G-9"
+          "text": "The shoe shop window has left shoes on every shelf. The right shoes are all standing on a single velvet cushion.",
+          "parts": []
+        },
+        {
+          "id": "excuse-me-1",
+          "text": "The art show has opened, and every picture is hanging with the painted side facing the wall.",
+          "parts": []
+        },
+        {
+          "id": "excuse-me-2",
+          "text": "At the last turn of the beanbag match, the scoreboard reads ‘A Little Bit’ instead of a score.",
+          "parts": []
+        },
+        {
+          "id": "excuse-me-3",
+          "text": "The lemonade stand’s specials board offers three sizes of straw and nothing to drink.",
+          "parts": []
+        },
+        {
+          "id": "excuse-me-4",
+          "text": "The morning weather report contains a four-piece jigsaw puzzle instead of a forecast.",
+          "parts": []
+        },
+        {
+          "id": "excuse-me-5",
+          "text": "The prize envelope at the spelling bee is empty except for the letters ‘P.S.’",
+          "parts": []
+        },
+        {
+          "id": "excuse-me-6",
+          "text": "The winning cup in the trophy case is full of little paper boats.",
+          "parts": []
+        },
+        {
+          "id": "excuse-me-7",
+          "text": "In the middle of the concert, a second conductor starts conducting only the silences between songs.",
+          "parts": []
+        },
+        {
+          "id": "excuse-me-8",
+          "text": "The runners arrive for the park race and find the starting line painted in a tiny circle.",
+          "parts": []
+        },
+        {
+          "id": "excuse-me-10",
+          "text": "The puppet show program credits the curtain as the lead performer.",
+          "parts": []
+        },
+        {
+          "id": "excuse-me-11",
+          "text": "At the ceramics fair, every mug on one table has its handle on the inside.",
+          "parts": []
+        },
+        {
+          "id": "excuse-me-12",
+          "text": "Two playground swings have new signs. One says ‘Departures.’ The other says ‘Arrivals.’",
+          "parts": []
+        },
+        {
+          "id": "excuse-me-13",
+          "text": "The lost-and-found shelf has a sign listing everything inside, including the shelf itself.",
+          "parts": []
+        },
+        {
+          "id": "excuse-me-14",
+          "text": "At the model village, the smallest house has a doorbell the size of a dinner plate.",
+          "parts": []
+        },
+        {
+          "id": "excuse-me-15",
+          "text": "At the tulip show entrance, a polite sign asks every visitor to walk sideways.",
+          "parts": []
+        },
+        {
+          "id": "excuse-me-16",
+          "text": "The kite festival sign-up sheet asks for the kite’s name and has no place for the flyer’s name.",
+          "parts": []
+        },
+        {
+          "id": "excuse-me-18",
+          "text": "The volunteer board is covered in ‘Done’ stickers, but there isn’t a single task written beneath them.",
+          "parts": []
+        },
+        {
+          "id": "excuse-me-19",
+          "text": "At the model canal opening, one boat rides backward to the launch sign while all the others go ahead.",
+          "parts": []
+        },
+        {
+          "id": "excuse-me-20",
+          "text": "A finished jigsaw puzzle at the village fair has a tiny doorknob attached to its last piece.",
+          "parts": []
+        },
+        {
+          "id": "excuse-me-17",
+          "text": "The library craft sale has an empty frame marked ‘Portrait of the Invisible Guest.’ It’s listed at twice the price of every other picture.",
+          "parts": []
+        },
+        {
+          "id": "excuse-me-9",
+          "text": "A square on the town’s giant hopscotch board has been replaced by a doorbell.",
+          "parts": []
         }
       ]
     },
@@ -1919,243 +1983,163 @@
       "replace": [
         {
           "id": "creative-excuse-me-PG-1",
-          "text": "Every serious point in the speech is followed by a tiny rubber squeak.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-1"
+          "text": "A shopping cart has a paper parking ticket on its handle. Three toy traffic cones are guarding it from other shoppers."
         },
         {
           "id": "creative-excuse-me-PG-100",
-          "text": "The confetti committee has scheduled its planning meeting after the parade.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-100"
+          "text": "Before the film starts, the neighborhood movie screen shows a twenty-second close-up of somebody checking whether a banana has gone soft."
         },
         {
           "id": "creative-excuse-me-PG-11",
-          "text": "The cheese platter comes with a contract longer than the menu.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-11"
+          "text": "At a picnic, every lemonade glass arrives with a pickle standing in for the straw."
         },
         {
           "id": "creative-excuse-me-PG-12",
-          "text": "The official apology banner is hanging upside down over the stage.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-12"
+          "text": "The waiting-room radio at a dentist's office keeps interrupting its songs with a recording of someone chewing very loudly."
         },
         {
           "id": "creative-excuse-me-PG-13",
-          "text": "Six people have brought ceremonial cushions, but nobody has brought the trophy.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-13"
+          "text": "Before a beanbag match, both teams find the holes in their scoring boards stuffed with rolled-up newspapers."
         },
         {
           "id": "creative-excuse-me-PG-15",
-          "text": "You just handed the guest of honor a trophy engraved “Third Place.” There is only one contestant.",
-          "parts": [],
-          "sourceId": "pd-12-pg-2-v1"
+          "text": "At a package pickup desk, the small parcel the staff hands over is wrapped in a full roll of “Caution: Slippery Floor” tape."
         },
         {
           "id": "creative-excuse-me-PG-16",
-          "text": "The town statue has bubbles on its head just before the unveiling.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-16"
+          "text": "At a family reunion, the slideshow soundtrack contains three people arguing about who gets the last biscuit. None of them are in the pictures."
         },
         {
           "id": "creative-excuse-me-PG-17",
-          "text": "The presenter opens the envelope and finds a slice of toast.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-17"
+          "text": "Someone at a fictional wedding finds the welcome table's guest book filled with handwritten guesses at what is inside every wrapped gift."
         },
         {
           "id": "creative-excuse-me-PG-2",
-          "text": "A famous guest has signed the host's sandwich instead of the guest book.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-2"
+          "text": "The office cake has an empty square cut out of its middle. All four iced edges are untouched."
         },
         {
           "id": "creative-excuse-me-PG-20",
-          "text": "Every name on the seating chart is Gloria, including the piano.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-20"
+          "text": "Two players arrive at a park's giant chessboard. Each of the empty squares has been filled with a folded takeout menu."
         },
         {
           "id": "creative-excuse-me-PG-24",
-          "text": "Everybody at baggage claim insists the enormous tuba belongs to someone else.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-24"
+          "text": "At bowling night, the score screen counts one pin that never fell. It's the pin somebody stuck a paper crown on."
         },
         {
           "id": "creative-excuse-me-PG-25",
-          "text": "A party guest delivers a heartfelt thank-you speech to a kitchen appliance.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-25"
+          "text": "A server arrives to take an order with a dot of ketchup on each ear and none on their apron."
         },
         {
           "id": "creative-excuse-me-PG-3",
-          "text": "The salad requires a reservation separate from the rest of dinner.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-3"
+          "text": "At the class slideshow, everyone in yesterday's group photo has a picture of an elbow where their face should be."
         },
         {
           "id": "creative-excuse-me-PG-31",
-          "text": "Every fancy shoe at the ball has an identical squeaky sneaker sole.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-31"
+          "text": "The camping noticeboard says when every tent plans to leave in the morning. For one tent, it says “When the snoring stops.”"
         },
         {
           "id": "creative-excuse-me-PG-32",
-          "text": "The guest chef presents a family meal on a dollhouse saucer.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-32"
+          "text": "The scorekeeper has given the empty chair nine points, more than anyone actually playing."
         },
         {
           "id": "creative-excuse-me-PG-34",
-          "text": "An important plaque thanks the banister and forgets the volunteers.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-34"
+          "text": "The counter at a family arcade has a service bell. Each time somebody presses it, a tray of paper number tags slides out of the adjacent prize window."
         },
         {
           "id": "creative-excuse-me-PG-35",
-          "text": "The cafe's calm background playlist turns into a fast-paced auction chant.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-35"
+          "text": "At a practice speech, somebody has replaced all the cue-card headings with pictures of things stuck in a couch cushion."
         },
         {
           "id": "creative-excuse-me-PG-36",
-          "text": "The group portrait features a lovely ceiling and exactly one person's eyebrows.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-36"
+          "text": "At an indoor potluck the host finds a full row of hinged boxes, each marked “NOT THE GOOD LEFTOVERS” in the same handwriting."
         },
         {
           "id": "creative-excuse-me-PG-4",
-          "text": "The entire band is in pajamas except its conductor, who wore a ball gown.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-4"
+          "text": "A luggage locker contains exactly one squeaky dog toy stuck snugly in the key tray. Turning the key squeaks every time."
         },
         {
           "id": "creative-excuse-me-PG-41",
-          "text": "The entire team huddle forms around the coach's houseplant.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-41"
+          "text": "Every bag in the station lost-property area has a different owner's name, but all the labels have the same little drawing of a dirty sock."
         },
         {
           "id": "creative-excuse-me-PG-43",
-          "text": "A coat rack wearing three jackets gets the seat of honor.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-43"
+          "text": "At rehearsal, each knock on the scenery door drops a shower of cracker crumbs onto the stage."
         },
         {
           "id": "creative-excuse-me-PG-45",
-          "text": "The formal dress code illustration shows a tuxedo jacket and swim shorts.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-45"
+          "text": "The clean supply of paintbrushes at a craft class smells strongly of onion. The onions at the snack table smell like fresh soap."
         },
         {
           "id": "creative-excuse-me-PG-46",
-          "text": "The backup instrument for the orchestra's grand solo is a plastic kazoo.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-46"
+          "text": "At the library returns desk, four different books have “THE BIG REVEAL IS ON PAGE TWO” taped to their covers."
         },
         {
           "id": "creative-excuse-me-PG-47",
-          "text": "A gardening lecture ends with a trophy from the neighboring chess tournament.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-47"
+          "text": "People entering a building's lift keep finding one chair inside with a handwritten sign that says “IN THIS ROW, THE AUDIENCE MUST CLAP.”"
         },
         {
           "id": "creative-excuse-me-PG-49",
-          "text": "The victory trophy is filled with soup and everyone is afraid to tilt it.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-49"
+          "text": "At lunch, there are silver name badges in the biscuit tin and a stack of biscuits where the blank badges should be."
         },
         {
           "id": "creative-excuse-me-PG-50",
-          "text": "The library's overdue notices are announced with trumpet fanfares.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-50"
+          "text": "At a hotel pool, a staff member has put paper “OUT OF ORDER” signs on the beach towels. The nearest chair is still sopping wet."
         },
         {
           "id": "creative-excuse-me-PG-51",
-          "text": "The final note of a symphony is printed as a sneeze.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-51"
+          "text": "A neighborhood laundry's lost-and-found basket contains eight single gloves clipped into pairs by exactly the wrong fingers."
         },
         {
           "id": "creative-excuse-me-PG-56",
-          "text": "The ribbon is cut and reveals another ribbon immediately behind it.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-56"
+          "text": "The ice cream counter's order slips have a chocolate thumbprint beside every scoop of vanilla. None of the chocolate orders are marked."
         },
         {
           "id": "creative-excuse-me-PG-57",
-          "text": "The spotlight follows a wandering mop instead of the performer.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-57"
+          "text": "At the pet show's registration desk, the only entry in “Best Behaved” is the show's announcer."
         },
         {
           "id": "creative-excuse-me-PG-61",
-          "text": "The warm-up act lasts longer than the main event and includes a quiz.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-61"
+          "text": "At a cooking class, one apron has loops of cooked spaghetti tied at every corner. Its owner hasn't used a stove yet."
         },
         {
           "id": "creative-excuse-me-PG-62",
-          "text": "A gift bag contains five pre-written apologies for incidents that haven't happened yet.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-62"
+          "text": "The tap-to-pay screen at a shop first shows “CONGRATULATIONS ON YOUR NEW HAMSTER” to every customer. The pet shop is across the street."
         },
         {
           "id": "creative-excuse-me-PG-63",
-          "text": "A party invitation requires guests to reserve one hand for cake at all times.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-63"
+          "text": "A costume workshop carries out a dry inspection. It finds a single clean rain boot filled halfway with damp popcorn."
         },
         {
           "id": "creative-excuse-me-PG-67",
-          "text": "The server arrives with the bill before anyone has seen a menu.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-67"
+          "text": "The cakewalk organizer catches someone walking around the circle with their numbered square tucked under an arm."
         },
         {
           "id": "creative-excuse-me-PG-7",
-          "text": "A single cupcake comes with twenty-seven folded napkins and no plate.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-7"
+          "text": "There's an ice cream cone upside down in the raffle drum. All the tickets are still in the box."
         },
         {
           "id": "creative-excuse-me-PG-72",
-          "text": "A costume labeled “tree” comes with a fifty-page character history.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-72"
+          "text": "A park bench has tiny muddy footprints across a single white cushion. The path and every other seat are spotless."
         },
         {
           "id": "creative-excuse-me-PG-76",
-          "text": "An embroidered dish towel wins a contest intended for main courses.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-76"
+          "text": "The big bowl marked “LOOSE BUTTONS” at a sewing class is full of dried peas. A row of identical buttons is lined up on the kitchen counter."
         },
         {
           "id": "creative-excuse-me-PG-88",
-          "text": "A school form requires an official reason for spontaneous giggling.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-88"
+          "text": "A game host picks up an empty card box. Two decks slide out of their sleeve before they can mention it."
         },
         {
           "id": "creative-excuse-me-PG-9",
-          "text": "A hotel guest has packed a perfectly ordinary lamp and left every sock behind.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-9"
+          "text": "A coat has come back from the coat check with a roll of toilet paper stuffed into each pocket."
         },
         {
           "id": "creative-excuse-me-PG-90",
-          "text": "The dress rehearsal outfits match the wallpaper perfectly.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-90"
+          "text": "People stepping off a ferry walk through a line of volunteers all holding signs that say “SORRY ABOUT THE SOUP.” Nobody ordered lunch."
         },
         {
           "id": "creative-excuse-me-PG-92",
-          "text": "The coveted window seat faces a huge poster of a window.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-92"
+          "text": "The runner at a charity finish line has a number pinned to their back that reads “ASK ME WHY I STOPPED FOR CAKE.” They never passed a cake stand."
         }
       ],
       "remove": [
@@ -2225,219 +2209,183 @@
       "replace": [
         {
           "id": "creative-excuse-me-PG-13-1",
-          "text": "The reservation is under “Someone Cool,” and three different dates answer to it.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-13-1"
+          "text": "In a rom-com, two adult dates finish a round of mini golf. The ball in the last hole has a lipstick kiss stamped on it.",
+          "parts": []
         },
         {
           "id": "creative-excuse-me-PG-13-13",
-          "text": "A couple's carefully cropped photo contains a reflection of the whole group in the penguin tank.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-13-13"
+          "text": "When an adult in a rom-com asks their date to stay over, the concierge sets down two toothbrushes mounted upright on one little trophy base.",
+          "parts": []
         },
         {
           "id": "creative-excuse-me-PG-13-16",
-          "text": "The waiter announces an anniversary during a pair's first ever conversation.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-13-16"
+          "text": "An adult in a romantic comedy comes back from a first kiss with ‘FRAGILE’ printed across one cheek.",
+          "parts": []
         },
         {
           "id": "creative-excuse-me-PG-13-17",
-          "text": "A friend group performs a coordinated cheer during a very quiet first date.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-13-17"
+          "text": "An adult hands their date a library book called How to Sneak a Kiss. The receipt says it has to be back in five minutes.",
+          "parts": []
         },
         {
           "id": "creative-excuse-me-PG-13-18",
-          "text": "A printed invitation now has a hand-drawn “seen” mark but no response.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-13-18"
+          "text": "On a first date in a studio audience, two adults lean in to whisper. Their seat numbers suddenly appear on the cheering sign.",
+          "parts": []
         },
         {
           "id": "creative-excuse-me-PG-13-2",
-          "text": "A heart emoji appears on the seating chart between two people who barely know each other.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-13-2"
+          "text": "At dinner, two flirting adults get a bill with a charge for ‘one prolonged gaze.’",
+          "parts": []
         },
         {
           "id": "creative-excuse-me-PG-13-21",
-          "text": "A dance playlist spreadsheet has separate columns for eye contact, timing, and emergency exits.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-13-21"
+          "text": "An adult at the cinema tries the old fake-yawn move to get closer to their date. A safety strap snaps across the armrest and buckles around the popcorn tub.",
+          "parts": []
         },
         {
           "id": "creative-excuse-me-PG-13-25",
-          "text": "The road-trip playlist is sorted into the five stages of getting over a two-week crush.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-13-25"
+          "text": "In a rom-com, the flirty date's little candle has two different time estimates printed on it: ‘one kiss’ and ‘one very long explanation.’",
+          "parts": []
         },
         {
           "id": "creative-excuse-me-PG-13-27",
-          "text": "A reunion has two queues marked “friends” and “complicated.”",
-          "parts": [],
-          "sourceId": "creative-scene-PG-13-27"
+          "text": "In a rom-com, a couple leans in for their first kiss and the automatic photo booth prints a picture of two empty chairs.",
+          "parts": []
         },
         {
           "id": "creative-excuse-me-PG-13-28",
-          "text": "A formal dance hires an understudy for a date who might cancel.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-13-28"
+          "text": "On an adult date, the bubble bath display has a big red label: ‘Couples must decide who gets the duck first.’",
+          "parts": []
         },
         {
           "id": "creative-excuse-me-PG-13-3",
-          "text": "A practice conversation for a date has been printed on the back of the menu.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-13-3"
+          "text": "At a rom-com audition for adults, the ‘lean in for the kiss’ cue card goes up during the scene about parallel parking.",
+          "parts": []
         },
         {
           "id": "creative-excuse-me-PG-13-31",
-          "text": "A young author's fictional love letter turns up inside somebody's real locker.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-13-31"
+          "text": "An adult at a dating show practice session opens a folding fan. It reads ‘Voltage Warning’ on the side facing their crush.",
+          "parts": []
         },
         {
           "id": "creative-excuse-me-PG-13-33",
-          "text": "A single cinema ticket lists two competing first dates at once.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-13-33"
+          "text": "At the coat check in an adult rom-com, two dates get one claim ticket for ‘two coats and whatever happens next.’",
+          "parts": []
         },
         {
           "id": "creative-excuse-me-PG-13-34",
-          "text": "A screen-share displays everyone's ancient nicknames from a long-forgotten club.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-13-34"
+          "text": "Two flirty neighbors in an adult sitcom discover their shared hallway thermostat has ‘your place’ and ‘my place’ as its only settings.",
+          "parts": []
         },
         {
           "id": "creative-excuse-me-PG-13-37",
-          "text": "A review of a fictional date is accidentally printed beside the school lunch menu.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-13-37"
+          "text": "In a rom-com, two adults who've just kissed find a little plaque on their park bench reading ‘Please sign the guest book.’",
+          "parts": []
         },
         {
           "id": "creative-excuse-me-PG-13-40",
-          "text": "A seating chart leaves one empty chair labeled “unresolved tension.”",
-          "parts": [],
-          "sourceId": "creative-scene-PG-13-40"
+          "text": "At karaoke in a romantic comedy, two adults sing a flirty duet. The lyrics screen suddenly labels the last note ‘meaningful silence.’",
+          "parts": []
         },
         {
           "id": "creative-excuse-me-PG-13-43",
-          "text": "The lost-and-found desk receives a handwritten description of someone's ideal date.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-13-43"
+          "text": "An adult on a flirty date reaches for the pocket mirror. Inside its lid, a red stamp reads ‘Approved for smoldering.’",
+          "parts": []
         },
         {
           "id": "creative-excuse-me-PG-13-44",
-          "text": "A fictional band invented to impress someone gets offered a real campus gig.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-13-44"
+          "text": "Two adult dates have settled in for a late picnic. The blanket has two little ‘go ahead’ arrows pointed straight at each other.",
+          "parts": []
         },
         {
           "id": "creative-excuse-me-PG-13-53",
-          "text": "A crush-inspired grand entrance lands gracefully at the wrong party.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-13-53"
+          "text": "At an adult dance class, a flirty pair receives beginner badges in ‘Advanced Eye Contact.’",
+          "parts": []
         },
         {
           "id": "creative-excuse-me-PG-13-56",
-          "text": "Two classmates accidentally swap yearbook quotes and acquire each other's reputations.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-13-56"
+          "text": "Two adult dates in a romantic comedy pull away from a first kiss. Their sweater cuffs are joined by one long strand of yarn.",
+          "parts": []
         },
         {
           "id": "creative-excuse-me-PG-13-57",
-          "text": "A handwritten breakup note missed its stop and is now on the next town's noticeboard.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-13-57"
+          "text": "Two adult dates in a rom-com lean over a fountain to kiss. A single rose floats up on the jet of water between their noses.",
+          "parts": []
         },
         {
           "id": "creative-excuse-me-PG-13-59",
-          "text": "A chemistry display intended to illustrate attraction is adopted as a prom invitation.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-13-59"
+          "text": "On a flirty evening between adults, the bedside lamp turns red the instant someone asks ‘Should I stay a little longer?’",
+          "parts": []
         },
         {
           "id": "creative-excuse-me-PG-13-6",
-          "text": "A party invitation comes with an audition time for the plus-one.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-13-6"
+          "text": "Two adults try a little footsie at dinner. The tablecloth slides off the table and gathers in a neat heap between their shoes, but not a single plate moves.",
+          "parts": []
         },
         {
           "id": "creative-excuse-me-PG-13-61",
-          "text": "A band's bonus track is an unplanned argument about who the love song is about.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-13-61"
+          "text": "Two adult dates at the roller rink end up wearing identical loose shoelaces tied into tiny hearts instead of ordinary bows.",
+          "parts": []
         },
         {
           "id": "creative-excuse-me-PG-13-62",
-          "text": "A fictional clique issues performance reviews for being a good friend.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-13-62"
+          "text": "At speed dating for adults, the host rings the bell. The table signs all change from ‘two minutes’ to ‘stay for the credits.’",
+          "parts": []
         },
         {
           "id": "creative-excuse-me-PG-13-64",
-          "text": "A sideline interview starts about the game and becomes an obvious attempt at matchmaking.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-13-64"
+          "text": "A flirty adult in a rom-com whispers ‘You could leave some clothes at my place.’ The next morning a full-sized wardrobe on little wheels is parked at their date’s front door.",
+          "parts": []
         },
         {
           "id": "creative-excuse-me-PG-13-66",
-          "text": "An old time capsule contains a prediction of everyone's most embarrassing phase.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-13-66"
+          "text": "In a rom-com, a first kiss sends exactly one square of confetti floating out of an adult's cuff. The rest of the room is completely clean.",
+          "parts": []
         },
         {
           "id": "creative-excuse-me-PG-13-67",
-          "text": "Two rivals insist their perfectly coordinated outfits are completely unrelated.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-13-67"
+          "text": "An adult tries an exaggerated wink at their date. The room's automatic raffle display starts showing a running total of winks.",
+          "parts": []
         },
         {
           "id": "creative-excuse-me-PG-13-7",
-          "text": "The entire audience mistakes a song about a broken kettle for a romantic confession.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-13-7"
+          "text": "Two adult dates reach for the breath mints before saying goodnight. Their two wrappers are tied together in a bow.",
+          "parts": []
         },
         {
           "id": "creative-excuse-me-PG-13-77",
-          "text": "A first date's shared playlist is accidentally controlled by a younger sibling.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-13-77"
+          "text": "In a rom-com, two adult dates return from a long goodnight at the door. One has a single tiny bell stuck to their collar, and the other bells from the coat rack are gone.",
+          "parts": []
         },
         {
           "id": "creative-excuse-me-PG-13-78",
-          "text": "A campus map notes every “accidental” meeting spot used by an aspiring matchmaker.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-13-78"
+          "text": "At an adult first date, the plush chair suddenly releases a tiny card marked ‘I thought you'd never ask.’ Nobody has asked a question yet.",
+          "parts": []
         },
         {
           "id": "creative-excuse-me-PG-13-81",
-          "text": "Two graduating students submit the same allegedly original life advice.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-13-81"
+          "text": "Two adults on a date have just traded the line ‘I’ll show you mine if you show me yours.’ A waiter places one folding privacy screen sideways between their dinner chairs.",
+          "parts": []
         },
         {
           "id": "creative-excuse-me-PG-13-9",
-          "text": "Every mutual friend shows up to the same film as two people on a first date.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-13-9"
+          "text": "Two adults practice a flirty duet for a rom-com. The backing track plays a polite bell every time one of them pauses long enough to go in for a kiss.",
+          "parts": []
         },
         {
           "id": "creative-excuse-me-PG-13-92",
-          "text": "A carefully curated apology playlist accidentally ends with a victory anthem.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-13-92"
+          "text": "At a first date between adults, the server sets down a little high score display labeled ‘Time spent trying to act casual.’",
+          "parts": []
         },
         {
           "id": "creative-excuse-me-PG-13-95",
-          "text": "Your friend asked for help picking an outfit for a casually described hangout. Both people have arrived wearing tuxedos. Explain your advice.",
-          "parts": [],
-          "sourceId": "pd-12-pg-13-1-v1"
+          "text": "An adult in a rom-com tells their date ‘I should probably take a cold shower.’ They get home to find their bathmat lying on the floor in a shallow tray full of ice.",
+          "parts": []
         },
         {
           "id": "creative-excuse-me-PG-13-96",
-          "text": "A supposedly subtle invitation is spelled out with balloons visible from the train station.",
-          "parts": [],
-          "sourceId": "creative-scene-PG-13-96"
+          "text": "After two adult dates finish a flirty board game, the scorekeeper puts one playing piece into a tiny bed made out of the rules leaflet.",
+          "parts": []
         }
       ],
       "remove": [
@@ -4029,57 +3977,198 @@
       "replace": [
         {
           "id": "hot-seat-pg-13",
-          "text": "What sentence will make you look up even when you're pretending to ignore the conversation?",
-          "parts": [],
-          "sourceId": "cv-5-b-013-2-v2"
+          "text": "Which mild food smell would make you question a pretend laundry soap ad promising that your towels are ready for breakfast?",
+          "parts": []
         },
         {
           "id": "hot-seat-pg-16",
-          "text": "How do you celebrate privately when nobody else realizes you just won something?",
-          "parts": [],
-          "sourceId": "cv-5-b-016-2-v2"
+          "text": "What would you put on a fake trophy for the person who always spots the tiny spill just after someone else steps in it?",
+          "parts": []
         },
         {
           "id": "hot-seat-pg-18",
-          "text": "What's a place you should know how to get to by now but still look up?",
-          "parts": [],
-          "sourceId": "cv-5-b-018-1-v2"
+          "text": "What prank would you play on a pretend family who always leaves one spoonful of ice cream in the carton?",
+          "parts": []
         },
         {
           "id": "hot-seat-pg-26",
-          "text": "When do you start saying goodbye and still stay another twenty minutes?",
-          "parts": [],
-          "sourceId": "cv-5-b-026-1-v2"
+          "text": "What innocent superstition would you invent to make a pretend coach stop moving your lucky chair?",
+          "parts": []
         },
         {
           "id": "hot-seat-pg-32",
-          "text": "What detail about yourself do you suddenly forget when a room goes round doing introductions?",
-          "parts": [],
-          "sourceId": "cv-5-b-032-1-v2"
+          "text": "How would you recover from trying to open a pretend restaurant's decorative window instead of its door?",
+          "parts": []
         },
         {
           "id": "hot-seat-pg-39",
-          "text": "What are you a surprisingly loud spectator for?",
-          "parts": [],
-          "sourceId": "cv-5-b-039-1-v2"
+          "text": "You accidentally shout “Encore!” after a fictional fire-drill demonstration. What should the presenter bring back for an encore?",
+          "parts": []
         },
         {
           "id": "hot-seat-pg-64",
-          "text": "What do your hands do when everyone is singing happy birthday to you?",
-          "parts": [],
-          "sourceId": "cv-5-b-064-1-v2"
+          "text": "What silly authority would you blame for the loud squeak in the middle of your imaginary audience's moment of silence?",
+          "parts": []
         },
         {
           "id": "hot-seat-pg-7",
-          "text": "What can you never open elegantly, no matter how carefully you start?",
-          "parts": [],
-          "sourceId": "cv-5-b-007-2-v2"
+          "text": "How would you slow down a pretend food critic who's about to rate the decorative napkin?",
+          "parts": []
         },
         {
           "id": "hot-seat-pg-86",
-          "text": "What harmless rule do you only remember when you're the one keeping score?",
-          "parts": [],
-          "sourceId": "cv-5-b-086-1-v2"
+          "text": "What task would you assign to a mischievous uncle who insists birthdays should come with a refereeing team?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-pg-2",
+          "text": "What innocent job would you hand to a person who just tried opening the gift they brought for someone else?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-pg-3",
+          "text": "What's your most believable excuse for taking the long way past the free samples a fourth time?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-pg-5",
+          "text": "What would you say if a sneeze suddenly became the loudest thing at your pretend awards speech?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-pg-6",
+          "text": "What would you serve to someone who said they could identify any breakfast by its smell?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-pg-9",
+          "text": "What tiny mistake at a costume party would you hope everyone mistook for part of the outfit?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-pg-15",
+          "text": "If you caught a friend entering the same homemade medal in every school reunion competition, what new category would you invent for them?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-pg-22",
+          "text": "What would you say to a friend who just claimed the crumbs on their shirt were part of the design?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-pg-30",
+          "text": "How would you quietly let someone know they're cheering on the practice lap?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-pg-40",
+          "text": "What would you put in a letter to a pet that caught you pretending their birthday was a day later than it really was?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-pg-48",
+          "text": "Which harmless sound would you secretly replace with a bubble pop on a game show set?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-pg-51",
+          "text": "What extra rule would you add to a plain sandwich contest just to make your pretend rival rethink their strategy?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-pg-55",
+          "text": "Which ridiculous warning would you add to the movie credits if you spent the whole shoot cracking up in the background?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-pg-67",
+          "text": "If you overheard someone use a shop's display headphones to order a pizza, what quick hint would you give them?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-pg-70",
+          "text": "What's one rumor you would start about an imaginary cookbook that contains no cooking instructions?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-pg-73",
+          "text": "What little rule would you give a parade marshal wearing a mascot's head backward?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-pg-76",
+          "text": "What's the funniest excuse for a pretend newscaster getting caught doodling in the middle of a serious interview?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-pg-88",
+          "text": "How would you convince a baker that your lopsided doughnut was the only one following the recipe?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-pg-92",
+          "text": "What's an innocently unappetizing name you'd give an excellent green soup?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-pg-4",
+          "text": "How would you fix an imaginary photo booth that tries to take everyone's picture in the middle of a blink?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-pg-8",
+          "text": "What would you give someone a pretend citation for at a very serious indoor paper airplane tournament?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-pg-10",
+          "text": "What funny object would you put between your hands if you were giving a pretend thank-you speech and kept forgetting what to do with them?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-pg-17",
+          "text": "What's the smallest mess you could pretend was a new feature of your imaginary café?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-pg-21",
+          "text": "Your imaginary elevator congratulates people for getting off on the wrong floor. What award should it give?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-pg-31",
+          "text": "Your pretend dance partner has just bowed to a shrub in front of a crowd. What's the kindest way to help them save face?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-pg-38",
+          "text": "What's the most harmless thing you could hide in a friendly rival's display of prize pumpkins that they might take three days to notice?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-pg-49",
+          "text": "What's one tiny tell that would give you away if you tried to pass your chipped thrift-store plate off as a museum treasure?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-pg-63",
+          "text": "What would you ask an imaginary cloakroom attendant who handed you a pirate hat when you turned in the ticket for your raincoat?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-pg-91",
+          "text": "How would you stop an imaginary talking parcel from reading its own embarrassing shipping notes aloud on a crowded bus?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-pg-95",
+          "text": "What small consequence would you invent for a kitchen timer that rings every time someone makes a bad pun?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-pg-97",
+          "text": "When your group photo goes into an imaginary yearbook upside down, what would you point to as proof the printer did that on purpose?",
+          "parts": []
         }
       ]
     },
