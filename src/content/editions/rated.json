@@ -8169,12 +8169,11 @@
       "replace": [
         {
           "id": "minority-wins-from-would-you-rather-g-imaginary-8",
-          "text": "You're in the last row at a puppet show. Choose your seat for the finale.",
+          "text": "You've written one particularly good riddle. Decide where it goes.",
           "options": [
-            "See the puppeteer's hands behind the curtain",
-            "See the puppets' faces through binoculars"
-          ],
-          "sourceId": "pd-4-g-1-v1"
+            "Put it on a card a friend can puzzle over at home",
+            "Read it to a group so you can hear their first guesses"
+          ]
         },
         {
           "id": "minority-wins-1",
@@ -8678,6 +8677,257 @@
           "options": [
             "Show one whole attempt done well",
             "Show the common mistake and the way out"
+          ]
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-g-everyday-12",
+          "text": "Check one thing before your friend's invitation goes out.",
+          "options": [
+            "Make sure a new guest could find the place",
+            "Make sure it sounds like your friend wrote it"
+          ],
+          "sourceId": "would-you-rather-g-everyday-12"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-g-everyday-14",
+          "text": "A tray of sandwiches has just enough for each guest to try two halves.",
+          "options": [
+            "Let each guest pick two halves of one favorite",
+            "Give each guest one half of each kind"
+          ],
+          "sourceId": "would-you-rather-g-everyday-14"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-g-everyday-15",
+          "text": "Two people brought the same story to tell at a club night.",
+          "options": [
+            "Ask both to tell it and listen for what each remembered",
+            "Ask them to tell it together, taking turns with each part"
+          ],
+          "sourceId": "would-you-rather-g-everyday-15"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-g-everyday-16",
+          "text": "You have one minute to look into a tiny tide pool.",
+          "options": [
+            "Watch one creature long enough to catch a detail",
+            "See how many different creatures you can spot"
+          ],
+          "sourceId": "would-you-rather-g-everyday-16"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-g-everyday-17",
+          "text": "Pass a borrowed costume to the next player. Pick what goes with it.",
+          "options": [
+            "Hand it over with a picture of how the last person used it",
+            "Hand it over with an empty card for the next person's idea"
+          ],
+          "sourceId": "would-you-rather-g-everyday-17"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-g-everyday-19",
+          "text": "You get one extra minute in a room full of borrowed instruments.",
+          "options": [
+            "Try to make one clear note on the unfamiliar instrument",
+            "Use a familiar instrument to join the tune already playing"
+          ],
+          "sourceId": "would-you-rather-g-everyday-19"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-g-everyday-20",
+          "text": "Sort a box of paper scraps once for a group craft table.",
+          "options": [
+            "Sort by color so people can find a good match",
+            "Sort by size so people can find a piece that fits"
+          ],
+          "sourceId": "would-you-rather-g-everyday-20"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-g-everyday-21",
+          "text": "You get one extra line in the thank-you card from your whole group.",
+          "options": [
+            "Include a detail about the help everyone received",
+            "Give a smaller moment of help its own mention"
+          ],
+          "sourceId": "would-you-rather-g-everyday-21"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-g-everyday-22",
+          "text": "A paper maze needs a finish before the group can try it. Choose what the page will show.",
+          "options": [
+            "Mark a single finish and let players find the route",
+            "Leave two exits unmarked for players to discover"
+          ],
+          "sourceId": "would-you-rather-g-everyday-22"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-g-everyday-23",
+          "text": "Put one line on a friend's plain lunch bag for a long day.",
+          "options": [
+            "A little joke they'll recognize without explanation",
+            "A straightforward note to read when they need a boost"
+          ],
+          "sourceId": "would-you-rather-g-everyday-23"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-g-everyday-24",
+          "text": "A friendly cooking class has five minutes to look back at the same tray of rolls.",
+          "options": [
+            "Compare the different shapes everyone made",
+            "Compare one small technique that worked for people"
+          ],
+          "sourceId": "would-you-rather-g-everyday-24"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-g-everyday-25",
+          "text": "A small ball keeps rolling under the same furniture. Choose how the group will play the next round.",
+          "options": [
+            "Block the gap and keep playing the usual game",
+            "Use a rug and change the game to one that stays on it"
+          ],
+          "sourceId": "would-you-rather-g-everyday-25"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-g-everyday-26",
+          "text": "The neighborhood garden has one handful of seeds from a favorite flower.",
+          "options": [
+            "Plant all of them in one big patch for the street to see",
+            "Give a few to several people to grow in different spots"
+          ],
+          "sourceId": "would-you-rather-g-everyday-26"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-g-everyday-27",
+          "text": "A group can make only one check of its homemade stage scenery before the show.",
+          "options": [
+            "Check whether the colors stand out from the back row",
+            "Check whether the cast can move the scenery quickly"
+          ],
+          "sourceId": "would-you-rather-g-everyday-27"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-g-everyday-28",
+          "text": "Choose how your group will use an empty half hour at a place you know well.",
+          "options": [
+            "Try to spot three things that have changed since your last visit",
+            "Pick one spot and tell each other what you remember about it"
+          ],
+          "sourceId": "would-you-rather-g-everyday-28"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-g-everyday-30",
+          "text": "Friends are making a sun print with objects on paper. They have room for one style.",
+          "options": [
+            "Use objects you can recognize from their outlines alone",
+            "Overlap objects to make shapes nobody can name"
+          ],
+          "sourceId": "would-you-rather-g-everyday-30"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-g-imaginary-2",
+          "text": "A magic bakery offers one spell for your first bite.",
+          "options": [
+            "Give it the smell of a place you remember fondly",
+            "Make it play two notes that hint at the flavor"
+          ],
+          "sourceId": "would-you-rather-g-imaginary-2"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-g-imaginary-4",
+          "text": "Your ticket to an ant orchestra gets you one borrowed instrument for the song.",
+          "options": [
+            "Listen through a tiny horn that lets you hear every ant",
+            "Ring one small bell with the orchestra at the end"
+          ],
+          "sourceId": "would-you-rather-g-imaginary-4"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-g-imaginary-10",
+          "text": "Enchant a set of dominoes for a whole afternoon of play.",
+          "options": [
+            "Let fallen dominoes show faint outlines so you can rebuild the same pattern",
+            "Let fallen dominoes gather into a neat pile for your next idea"
+          ],
+          "sourceId": "would-you-rather-g-imaginary-10"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-g-imaginary-13",
+          "text": "Pick the main event at a fair for clouds you can gently mold like dough.",
+          "options": [
+            "Make the longest cloud ribbon that can still hang together",
+            "Make the cloud that casts the clearest picture on the grass"
+          ],
+          "sourceId": "would-you-rather-g-imaginary-13"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-g-imaginary-14",
+          "text": "Your borrowed magic lamp will cast exactly one kind of helpful shadow.",
+          "options": [
+            "Show the outline of something inside a box",
+            "Show which way to go to put a borrowed thing back"
+          ],
+          "sourceId": "would-you-rather-g-imaginary-14"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-g-imaginary-15",
+          "text": "A storybook clockmaker can lend you one clock for half a day.",
+          "options": [
+            "One that counts down to the next flower opening nearby",
+            "One that shows how long ago a small animal passed your spot"
+          ],
+          "sourceId": "would-you-rather-g-imaginary-15"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-g-imaginary-16",
+          "text": "A little broom in a magic hall can help put the games away.",
+          "options": [
+            "Gather every loose piece into one bright pile immediately",
+            "Put each piece in its original box after you point it out"
+          ],
+          "sourceId": "would-you-rather-g-imaginary-16"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-g-imaginary-17",
+          "text": "Choose how a magic picnic box will shape its two dozen sandwiches.",
+          "options": [
+            "Make them all the same square so a small tray holds them",
+            "Make each look like a different tiny animal with room around it"
+          ],
+          "sourceId": "would-you-rather-g-imaginary-17"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-g-imaginary-26",
+          "text": "A made-up museum has one empty case for a tiny thunderstorm.",
+          "options": [
+            "Let visitors see how the first little raindrop forms",
+            "Let visitors feel a little of the cool air the storm sends out"
+          ],
+          "sourceId": "would-you-rather-g-imaginary-26"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-g-imaginary-28",
+          "text": "The two hands on a giant's clock have one free minute. Give them a little job.",
+          "options": [
+            "Point to different stars so people can find a pair in the sky",
+            "Turn a giant jump rope slowly for a neighborhood game"
+          ],
+          "sourceId": "would-you-rather-g-imaginary-28"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-g-imaginary-30",
+          "text": "A magic door can give any quiet room one brief sound before a visitor enters.",
+          "options": [
+            "Play a sound from the place the visitor just came from",
+            "Play a sound the people inside choose to welcome them"
+          ],
+          "sourceId": "would-you-rather-g-imaginary-30"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-g-everyday-13",
+          "text": "Pick the note to send a friend who can't get the beginning of a tune back.",
+          "options": [
+            "Tap the rhythm and send that recording",
+            "Write the first few words they can try saying"
           ]
         }
       ]
@@ -16879,17 +17129,15 @@
         },
         {
           "id": "truth-or-dare-pg-truth-79",
-          "text": "What did you once pronounce confidently until someone asked you to say it again?",
-          "parts": [],
+          "text": "What makes you easier to fool for a second when a friend sets a pretend clock to the impossible time of 12:73, finding it placed somewhere official-looking or hearing someone confidently use it for an appointment?",
           "group": "Truth",
-          "sourceId": "cv-3-b-179-1-v2"
+          "parts": []
         },
         {
           "id": "truth-or-dare-pg-truth-95",
-          "text": "Which object in your house needs a note warning guests not to use it the obvious way?",
-          "parts": [],
+          "text": "An imaginary science museum has a perfectly preserved muddy sock displayed as a local find. What detail would make you sympathize with the person who is absolutely sure it’s theirs and too embarrassed to claim it?",
           "group": "Truth",
-          "sourceId": "cv-3-b-195-1-v2"
+          "parts": []
         },
         {
           "id": "truth-or-dare-pg-truth-1",
@@ -17478,6 +17726,150 @@
           "text": "In a pretend spa, which treatment would make you give up trying to look relaxed first, banana mush on your cheek or a clean washcloth that felt like cold spaghetti?",
           "parts": [],
           "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-pg-truth-61",
+          "text": "If you told a very lifelike museum figure, “You can go ahead of me,” and a guide heard you, what would make you more likely to laugh about it right away?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-truth-62",
+          "text": "One corner of an imaginary shoe shop smells as though somebody left wet gym socks under the chairs. What ordinary part of the shop would you check before blaming the first person trying on shoes?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-truth-63",
+          "text": "If you jokingly turned the directions for a pretend game into a set of legal terms, which tiny offense would you make so overcomplicated that your friends would want to read about it first?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-truth-65",
+          "text": "What harmless spill would make you move your chair back sooner, a smoothie creeping down the table leg or a freezing lump of oatmeal already squelching in your shoelaces?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-truth-67",
+          "text": "If a fictional host waved you past the guest register and you proudly signed a list of things that needed fixing, what would you add next to your name to make the mistake worth leaving there?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-truth-69",
+          "text": "A friend catches your character giving their toy delivery van a head start and adds a sign saying “Official Carrier of Unfair Advantages.” What very slow delivery would make you happy to keep the new title?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-truth-70",
+          "text": "In a fake planetarium show, you point to the moon you swear will rise any minute. The light comes on and you've been pointing at the projectionist's lunch bag. What everyday thing would you pretend has just gone into orbit with it?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-truth-71",
+          "text": "At a pretend bakery counter, you’ve made a great speech about saving the best pastry for home, then discover you were carrying the bag of crumpled napkins. What would you want the fictional person who has your pastry to say so you could both laugh?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-truth-72",
+          "text": "Is there a kind of imaginary goo you'd be proud to win in a contest because it sounds genuinely disgusting, even though it washes right off?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-truth-73",
+          "text": "You thank a crowd for giving you a round of applause at an imaginary concert, then find out everyone was swatting mosquitoes. Would you rather the host help you pretend it was applause or immediately offer you something to wave too, and why?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-truth-74",
+          "text": "You joked that you would put a date on the next thing someone forgot to clear away. In the fiction, it's your own drying paint tray and it needs a “date last useful” tag. Which date would you put on it to make the comeback fair?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-truth-76",
+          "text": "Your friend’s imaginary lost-and-found is accepting “anything that looks like lost teeth.” What ordinary thing could you submit to catch them out without making the joke gross enough to spoil lunch?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-truth-82",
+          "text": "Which harmless payback would you laugh at if you’d cheerfully volunteered everyone for a make-believe cleanup, being handed one ceremonial crumb to sweep or getting a little title that sounds grand until you learn it means sorting bins?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-truth-83",
+          "text": "After an imaginary picnic, which find would make you postpone unpacking longer, a banana peel glued to the inside of the basket or a cutting board that turned everything near it faintly onion-scented?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-truth-85",
+          "text": "You intended the name “Biggest Cheeseball” as a tease on the chalkboard at a pretend picnic, and everyone thinks it's the title of the cheese-eating contest. What change to the contest rule would make you laugh enough to let them keep the name?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-truth-87",
+          "text": "If you gave your imaginary hobby club a fake name so they wouldn’t ask you to lead the meeting and put your own real name on the line underneath, which of the two would you feel funnier answering to?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-truth-88",
+          "text": "If a fictional restaurant's novelty menu begged you to order a perfectly edible dish called “cold cupboard sludge,” what word could the cook take out to make your first reaction much friendlier?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-truth-91",
+          "text": "You pretended to be the banker in a game and said your fake vault door only opens when someone whines. Everyone accepts the rule and starts making the silliest complaints they can. What tiny complaint would make you open the door first?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-truth-92",
+          "text": "At a pretend treasure hunt, you spot the beautifully hidden answer somebody has written backwards on the outside of their own glasses. Would you let the pretended secret stay secret, or hint that you know it, and why?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-truth-96",
+          "text": "A friend tells the fictional tour group you’re the person who invented the staircase. What harmless question from a visitor would make you decide to play along instead of correcting the joke?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-truth-99",
+          "text": "What little fake gross detail would give away that an imaginary haunted house has started spending much too much on realism?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-truth-80",
+          "text": "A friend jokes to the guests at an imaginary picnic that you can tell the type of jam just by the sound of a jar opening. What would you say when a guest unexpectedly opens a completely empty jar to test you?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-truth-77",
+          "text": "You confidently vote for a movie in a fictional club meeting and discover you’ve joined a group that was picking names for three rescue rabbits. Which movie title would you be happiest to hear them actually give a rabbit out of sympathy for you?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-truth-84",
+          "text": "You try to get out of a fictional club photo by claiming you’ve accidentally brought your enormous pretend pet snail, and the group happily goes looking for it. Would you act like it escaped or admit it only ever fit in your hand?",
+          "group": "Truth",
+          "parts": []
         }
       ],
       "remove": [
@@ -17783,6 +18175,294 @@
         {
           "id": "truth-or-dare-pg-13-truth-15",
           "text": "In a grown-up comedy, the words “For the one who made me miss three turns on the walk home because I was busy remembering our kiss” appear in tiny print at the front of an atlas. What one short part would you keep if the publisher wanted it down to six or seven words?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-dare-6",
+          "text": "A fictional adult practicing a flirty wink can only blink both eyes. Give their one-line defense to an imaginary date who asks if the lighting is too bright.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-dare-7",
+          "text": "Voice the polite reply from an imaginary tailor when a fictional adult affectionately calls their date “hot stuff” and a steam iron hisses like it just got the compliment.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-dare-12",
+          "text": "A fictional adult gets tangled saying “my hot date” at a bakery counter and accidentally asks for one hot date. Give the baker's flirt-free reply about the fruit.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-dare-15",
+          "text": "An imaginary adult reaches for a pillow to look casual while waiting for a kiss. It has “ASK ME ABOUT MY FEELINGS” stitched on it. Give the short line they say to their consenting, fictional adult date.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-dare-18",
+          "text": "A fictional adult offers their date a kiss under the mistletoe. Its sprig falls neatly into the empty glass already waiting below. Say what the adult claims they rehearsed.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-dare-24",
+          "text": "A fictional adult means to ask their date to stay over, but “spend the night here” comes out as the automated closing announcement at a library. Read one sentence that can save the invitation.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-dare-29",
+          "text": "A fictional adult at a pool looks at their imaginary date and says, “I can take the heat.” The lifeguard thinks it's about the concrete. Give the fictional adult's two short lines to clear that up and keep the flirt.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-dare-36",
+          "text": "A fictional adult planned a dramatic first-kiss invitation beside a fountain. It only turns on when they say the word “kiss,” at which point it becomes too loud to talk over. Give their brief plan for a second try without raising your voice.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-dare-3",
+          "text": "An adult in a fictional duet has to sing “I'm looking at the moon,” but keeps looking at the adult they have a crush on. Give the stage director’s one-sentence amendment to the song.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-dare-28",
+          "text": "An imaginary adult orders flowers for their crush and asks for “an unmistakable invitation.” The florist makes a tiny flower arrangement shaped like a keyhole. Give the fictional adult’s flirty reply to the florist.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-dare-5",
+          "text": "Invent two short names an imaginary independent fragrance shop gives a scent inspired by two fictional adults almost kissing. The shop needs one name for the window and one for the much flirtier box underneath.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-dare-8",
+          "text": "Give a one-sentence summary as a fictional librarian who finds a coy love note filed under Home Repairs that starts “I'd like to tighten our connection.” No reading any real note.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-dare-31",
+          "text": "An adult in a fictional romance opens a flirtatious invitation that says “dress to distract me.” Their imagined date takes that instruction literally and arrives in hypnotic spiral print. Give the first line that admits the invitation worked a little too well.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-dare-13",
+          "text": "A fictional adult opens a lingerie gift at home and discovers every tiny bow on the packaging doubles as a pull tab. Invent the one warning their fictional partner should have included on the card.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-dare-17",
+          "text": "An imaginary doorman in an adult comedy checks the fictional coatroom. Two consenting adults asked for five uninterrupted minutes there to make out, and the coat rack has moved to the other side of the door. Give the doorman’s discreet one-line explanation.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-dare-32",
+          "text": "Read one named entry as a fictional adult writing an attention-grabbing wordbook for grown-up romance. Define “overnight guest” as though the spare bedroom is both definitely available and absolutely beside the point.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-dare-33",
+          "text": "A fictional adult claims they can take all their clothes off with one look. Their consenting adult date unveils a portrait where the figure is wearing six hats and no body is shown. Give the ostentatiously flirty line that now asks them just to lose one hat.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-dare-20",
+          "text": "Two fictional adults plan to sneak away from a dance for a make-out break. The invented hotel elevator has buttons labeled Brief, Lingering and Somebody's Here. Announce which stop the made-up operator selects and give one reason without acting out any contact.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-dare-35",
+          "text": "A fictional adult says “I can’t get you out of my head” to their date while trying on a hat with a removable photo lining. Give the hat shop’s one-line return policy after the salesperson sees which photo they used.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-dare-21",
+          "text": "Two fictional adults are flirting. One says, “There's no harm in a little tension” as an imaginary curtain cord comes loose. Voice one quick reply that makes clear which sort of tension the other adult would rather keep.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-dare-22",
+          "text": "On a fictional adult date, one person invents a lighthearted rule that the tip jar takes compliments. The other starts a very specific compliment about the first person’s lips. Read the pretend bartender's one sentence about how much change that deserves.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-dare-23",
+          "text": "A fictional adult gives their date a pair of earrings with a tag that says “for when I make your ears burn.” The tag wears through and leaves only “make your ears.” Invent the blushing adult's one-line correction before their fictional date opens it.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-dare-26",
+          "text": "A fictional adult gives their imagined date a card saying “We could get out of here and get a little reckless.” It unfolds into a tiny waiver with a box for “only flirt recklessly.” Read the one additional box the adult wishes they'd printed.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-dare-27",
+          "text": "A fictional adult at an after-hours drawing class hands in a still life of two pears called “Your Curves Have My Full Attention.” Their date teaches the class. Give the artist one line that admits what the title was really for.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-28",
+          "text": "In a romantic comedy, an adult says, “I was planning to keep you up all night,” while their date lays out a three-hour board game. Which plan would you hope they admit to having first, and why?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-29",
+          "text": "A grown-up tells their date, “I'd love to see what you're like when the lights go out.” The scene is set in a blackout drill. What would you want the two of them to have planned for the switch back on?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-30",
+          "text": "Two adults in a spy spoof keep borrowing the phrase “My place, after midnight” as an excuse to ask each other out. What small normal detail would give away their very first real date to you?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-31",
+          "text": "An adult shows up for a fictional date in a blouse with twelve buttons and says, “I hope you've got time for more than coffee, because this outfit takes twenty minutes just to get out of.” What mundane place would make that line feel most delightfully out of place to you?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-32",
+          "text": "In a fictional dates club, the custom is to send your crush the dessert you want to eat together. An adult orders tiramisu and adds, “Two forks for now. Something sweeter if you stay.” Would you rather the date match the flirt or send back a literal dessert upgrade?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-33",
+          "text": "A fictional adult gives their date the scarf they've just knitted and says, “Wear this next time and I'll still have something to take off you.” What one detail about the scarf would make that particular flirt funniest to you?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-35",
+          "text": "An adult on a film set tells their grown-up date, “If you keep looking at me like that, I'm going to stop thinking about the script.” The crew is packing up the set. What could the character do without saying another word that would make you see how flustered they are?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-36",
+          "text": "A fictional adult texts their long-time partner, “Bring a change of clothes if you'd like to stay over. Bring a winning voice if you want to argue about who gets the good pillow.” Which small household luxury would make that proposition hardest for you to resist?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-37",
+          "text": "An adult tells their date, “You can try to beat me at miniature golf, or you can flirt with me and see if I forget to keep score.” Where would you want the movie to cut away so the scene leaves you laughing?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-39",
+          "text": "In a fictional date comedy, one adult says, “I'd like to wake up next to you, provided my sleep mask doesn't embarrass us both.” A label claims it lights up every time they open their eyes. Which point in the evening would you want the other adult to find this out?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-40",
+          "text": "An adult tells their fictional date, “I'd love it if we put ‘ran off together’ on the party's sign-out sheet.” What sort of party would make you most willing to put your coat on then and there?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-41",
+          "text": "In a comedy, two grown-up partners leave each other a note saying “Knock first. I might be trying on nothing but the bracelet you gave me.” Which door would you laugh most at either of them choosing as the place to leave it?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-42",
+          "text": "In a cartoon romance, a grown-up tells a date, “I'd undress you with my eyes, but your jacket has forty pockets and I've lost count.” What would be the least glamorous thing the date could pull from pocket forty to make you laugh?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-43",
+          "text": "A grown-up weather presenter fictionalizes a forecast for their adult date: “Strong chance I'll ask you to stay the night.” What would you like to see on the weather map to suggest both of them are in on the joke?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-48",
+          "text": "Two adults in a fake infomercial test a “don't go home yet” lamp. The fictional date the pitch was written for turns the dial from “have another biscuit” to “ask me to stay the night.” What extra setting would you add to finish the sales joke?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-49",
+          "text": "In a romantic comedy an adult moves the entry “the person I'd go home with” from a general wish list to a note addressed to their actual grown-up date. What would you find more charming in the rewrite, a practical detail or one big compliment?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-51",
+          "text": "In a made-up room service comedy, an adult asks a grown-up date, “Should I bring one robe or are we sharing absolutely everything tonight?” What little thing would you insist their characters still get separate versions of?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-47",
+          "text": "An adult dramatizing a fictional house viewing tells their partner, “Keep making eyes at me like that and I’ll forget to ask how thin these walls are.” What would make the partner's following question sound like flirting too instead of a housing complaint?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-45",
+          "text": "The two adults playing the doubles final in a rom-com agree that the loser will help load the net back into the van. One says, “I’d rather flirt with the winner than carry a net.” What makes that a fun line for you to hear after they've both lost?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-34",
+          "text": "An adult musician tells their grown-up crush, “I like the way you say my name. Could I get a private encore of that?” Which word would you want the crush to say instead of their name to make you laugh at the cutaway?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-38",
+          "text": "At a train museum in a fictional romance, an adult tells their date, “Would it be wildly transparent if I pretended to miss the last train so you'd ask me to stay?” What would you want the speaker to offer as the graceful way for each person to end that night?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-50",
+          "text": "An adult magician is on a date in a fictional romance and says, “One card tells me if I get to ask you back to mine,” just as their date draws a supermarket loyalty card from the deck. Which small thing would you want to change on the card to make the date enjoy the mistake?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-44",
+          "text": "A cartoon adult, in silhouette behind a curtain, says to their date, “I wore this under my work clothes because I was hoping you'd ask me out.” What utterly impractical shape would make you laugh at both the boldness and the outfit?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-46",
+          "text": "The grown-up leads in a comedy step onto an empty tram after their date. One says, “I would've asked for your number sooner, but I was hoping to spend enough time with you that you'd give me your stop instead.” What small thing would you want the other adult to point out as a playful yes?",
           "group": "Truth",
           "parts": []
         }
