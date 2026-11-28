@@ -16816,7 +16816,7 @@
       "add": [
         {
           "id": "cv-3-b-045-1-v2",
-          "text": "Act out stealing the last crisp, finding it stale, and deciding whether to put it back.",
+          "text": "Use words or a seated gesture to show an imaginary floor sweeper moving a single smear of very gloopy pretend icing aside. When the smear makes a long moustache shape, leave it there and give one approving little nod or describe your decision.",
           "parts": [],
           "group": "Dare"
         }
@@ -16836,31 +16836,27 @@
         },
         {
           "id": "truth-or-dare-pg-dare-45",
-          "text": "Say “just the usual” as someone who has walked into the completely wrong shop.",
-          "parts": [],
+          "text": "Pretend every seat in a small theater makes a different little squelch when anybody sits on it. Say the two sounds you'd put in the front row if the audience has just agreed to be very quiet.",
           "group": "Dare",
-          "sourceId": "cv-3-b-045-2-v2"
+          "parts": []
         },
         {
           "id": "truth-or-dare-pg-dare-65",
-          "text": "Take a bow, realize nobody was clapping for you, and find a graceful way to stand back up.",
-          "parts": [],
+          "text": "Read “please watch the handle” as a character gently warning their pretend friend about a decidedly drippy fake teapot. Then name the most surprising thing that's completely dry even though they ignored you.",
           "group": "Dare",
-          "sourceId": "cv-3-b-065-1-v2"
+          "parts": []
         },
         {
           "id": "truth-or-dare-pg-dare-77",
-          "text": "Mime finishing the last bite of a cake just as the judge arrives to taste it.",
+          "text": "You forgot the first sentence of a pretend speech because an imaginary sticky paper cup had stuck to the bottom of your script. Hold it as the speech’s unexpectedly important microphone instead, or describe doing it, then deliver one short fake opening.",
           "parts": [],
-          "group": "Dare",
-          "sourceId": "cv-3-b-077-1-v2"
+          "group": "Dare"
         },
         {
           "id": "truth-or-dare-pg-dare-79",
-          "text": "Accept second prize in a race with only one contestant. Defend the result in one sentence.",
+          "text": "Your pretend puppet detective said the room was absolutely quiet. Let its imaginary damp sock give one tiny fart-like squeak, then show or describe the detective deliberately investigating the wrong corner of the room.",
           "parts": [],
-          "group": "Dare",
-          "sourceId": "cv-3-b-079-1-v2"
+          "group": "Dare"
         },
         {
           "id": "truth-or-dare-pg-truth-11",
@@ -16877,10 +16873,9 @@
         },
         {
           "id": "truth-or-dare-pg-truth-38",
-          "text": "What little thing do you forget how to do when someone says, “Show us how you do it”?",
+          "text": "If you sat down and found yourself sitting on the sleeve of somebody else’s coat, what would you do to give it back without making the moment weirder?",
           "parts": [],
-          "group": "Truth",
-          "sourceId": "cv-3-b-138-1-v2"
+          "group": "Truth"
         },
         {
           "id": "truth-or-dare-pg-truth-79",
@@ -17111,6 +17106,378 @@
           "text": "Start an imaginary apology with “I washed almost all the plates.” Then discover your pretend plate still has one enormous smear of gravy and add one short correction.",
           "parts": [],
           "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-pg-dare-67",
+          "text": "In a pretend act of mischief, you swapped the labels on your imaginary sock drawer and snack box. Discover the next guest wants socks, then swap the labels back or describe doing it and confess in one little line.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-pg-dare-68",
+          "text": "Start a very small clap in the air for your fictional friend’s finished speech. Just before your hands meet, realize they are still talking and make the movement look like you were dusting your cuffs. You can describe it.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-pg-dare-72",
+          "text": "In a made-up hats-only club, you’ve taken the last imaginary cookie and put it under your hat. The pretend host asks about it. Say one reply, then mime lifting the cookie-shaped hat an inch, or describe the reveal.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-pg-dare-76",
+          "text": "In a pretend fancy restaurant, you found regular dust drawn on a fake cookie and tried to call it a new topping. Say “This is my signature sprinkle,” then do one small repair when the fictional chef hands the cookie straight back. You can describe it.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-pg-dare-78",
+          "text": "You drew a silly mustache on your name card, then handed it to a pretend party host by mistake. Mime a little reach to take it back, or describe it, then admit the joke in one short line.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-pg-dare-81",
+          "text": "You bragged that your pretend paper boat crossed the finish line on its own. Find your imaginary little fan still pointed at its sails. Turn the fan away or describe doing it, then confess the trick in one short line.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-pg-dare-84",
+          "text": "A pretend family photo is about to start when your shoe leaves a slimy grape-jelly print in the center. Mimic turning the camera away from it and smile for the new angle, or describe both.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-pg-dare-88",
+          "text": "You volunteered to pass an imaginary scoop of ice cream to the guest of honor. It has started to melt straight through the pretend bag. Show changing to a careful bowl shape just in time or describe it, then make your tiny apologetic handoff.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-pg-dare-89",
+          "text": "Start an imaginary poetry reading with “The room was perfectly still.” Your pretend sleeve gives a long gooey peeling sound as you free it from a sticky chair. Finish the poem with one clearly audible short line that lets the sound join the verse.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-pg-dare-90",
+          "text": "Accept a made-up race ribbon meant for a toy duck. On seeing the little duck on the label, change your tiny thank-you gesture into presenting the ribbon to its real winner. You can describe the two beats.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-pg-dare-94",
+          "text": "At a pretend spelling bee, you tried to pass off a paper napkin as your cue card. The imaginary crumbs from it fan out in front of you. Say “My word is…” and let the little pause end in the name of a leftover that gave you away.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-pg-dare-96",
+          "text": "In a pretend fashion show, you tried to pass off one old rubber boot as the newest style. It makes a tiny rude squeak halfway through the pose. Use one little hand movement or words to turn the squeak into your new pose’s cue.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-pg-dare-98",
+          "text": "Your pretend character borrowed a floppy imaginary hat and returned it with a trail of water running out. Hold it out politely, then use words or one small hand movement to catch the last make-believe drip in the exact moment the owner would have seen it.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-pg-dare-99",
+          "text": "You tried to keep a make-believe dessert menu looking clean, but a crumb-sized sticky patch has printed the word “CAKE” onto your sleeve. Say “I’m ready to take orders,” then mime reading your own sleeve or describe the moment.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-pg-dare-92",
+          "text": "Say “I’m saving the good seat for you” to an imaginary guest. The pretend chair's cushion gives a long rude squeak. Quickly change your pitch into one good reason to keep the squeaky seat. You can describe the sound.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-pg-dare-70",
+          "text": "You cheekily gave an imaginary friend a card saying “Official Snack Inspector.” The friend hands it straight back to you with a pretended crumb. Accept the card, then show your friend the stupidly thorough way you inspect the crumb. You can describe both.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-pg-dare-74",
+          "text": "You smudged a pretend postcard with imaginary blueberry jam just before your fictional friend could read it. Hold it up or describe it like a proper little painting, then apologize without suggesting they lick it.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-pg-dare-30",
+          "text": "Switch from whispering “The coast is clear” to saying the first very innocent reason you'd be dragging a trail of popcorn behind you in a pretend movie theater.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-pg-dare-31",
+          "text": "Try to read “the soap smells lovely” once as a regular guest and once as an imaginary guest who just washed their hands with a vanilla dessert.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-pg-dare-34",
+          "text": "Give a one-line denial from your pretend character that there is a gigantic chip on their shoulder. Finish by telling the room what absurd dipping sauce they keep spilling from it.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-pg-dare-37",
+          "text": "Describe or imitate a two-step pretend dance in which you only discover you're holding an enormous sticky sheet of clean tape after it picks up the second dancer's party hat.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-pg-dare-44",
+          "text": "Make up a very easy one-step shoe polish demonstration for a cartoon host. Then explain how they knew the imaginary rag was doing more polishing to their own sleeve than to the shoe.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-pg-dare-49",
+          "text": "Imagine you pointed at the wrong person during a cartoon award ceremony because your paper vote stuck to your hand. Quietly say one graceful correction and name a harmless way to display the vote now.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-pg-dare-57",
+          "text": "Describe the last few seconds of juggling imaginary marshmallows in slow motion, then make one ordinary word do the work of their spectacular splat on the imaginary floor.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-pg-dare-60",
+          "text": "Say “The whole thing is perfectly level,” then explain what just rolled from one side of your pretend cake stand to the other while you were proving it.",
+          "parts": [],
+          "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-pg-dare-32",
+          "text": "Play or describe the first two motions of a cartoon skater who tries an unnecessarily proud bow and spots a wet napkin slowly coming away from the bottom of their pretend foot.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-dare-38",
+          "text": "Describe the first moment an imaginary baker realizes the oven's timer has been issuing a little fake sneeze every minute instead of a ring. Say one word they would use to switch it to a more polite sound.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-dare-42",
+          "text": "Give one short innocent excuse for bringing a very, very soggy box to an imaginary friendship gift swap, then name exactly what remains dry inside it.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-dare-66",
+          "text": "A pretend beanbag tournament has turned formal. Your imaginary teammate gives an outdated password that happens to be “toilet plunger.” Read one deadpan correction that uses the password twice, like a host trying very hard not to laugh.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-dare-46",
+          "text": "In a cartoon newspaper contest, you snuck your imaginary cat's name into every caption. Read the one short apology where the cat's name shows up again, for a different reason.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-dare-47",
+          "text": "Your pretend science fair volcano smells like old socks because you secretly swapped its harmless imaginary ingredients. Give one mock-serious five-word warning that tells the judges what to expect.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-dare-48",
+          "text": "A friend in a puppet town dares everyone to read ceremony cards without giggling. You snuck the word “wobblebottom” onto the mayor’s. As the fictional mayor, say the start of one ceremonial line and get all the way through that word.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-dare-50",
+          "text": "Give your pretend contestant an imaginary soap-bubble machine with two settings, “bubbles” and “week-old dishwater.” From your seat, read the one gracious sales line they would invent after they accidentally selected the second.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-dare-52",
+          "text": "An imaginary camp brochure has accidentally swapped its tornado drill and toilet guide. Read one short line from the cartoon staff member trying to explain why the brochure now asks for an all-clear before flushing.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-dare-55",
+          "text": "On a pretend group hike, somebody calls you a “natural leader” right as a cartoon sign says “no turning back: skunk crossing.” Say one overconfident sentence that makes walking backward sound like the plan all along.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-dare-61",
+          "text": "An imaginary debate team put “maximum bedtime” on a friendly rival’s podium as a prank. Say the one grand opening the surprised fictional speaker invents when they see it and realize all their notes were for minimum bedtime.",
+          "group": "Dare",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-truth-25",
+          "text": "When a sweet turns out much more sour than you expected, do you warn the next person or wait to see whether they make the same face?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-pg-truth-26",
+          "text": "What would you do if you shushed the room and your own stomach immediately made the loudest noise?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-pg-truth-27",
+          "text": "Which do you enjoy more in a harmless prank, falling for it for one second or spotting it and choosing to play along?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-pg-truth-28",
+          "text": "Which food has a smell you’d warn people about even though you’d happily have seconds?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-pg-truth-31",
+          "text": "You’re trying to blend into the audience when your phone flashlight turns on. Do you turn it off immediately or first try to make it look like you needed it?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-pg-truth-42",
+          "text": "If someone politely wished you a happy birthday on the wrong day, would you correct them or enjoy the bonus birthday for a minute?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-pg-truth-43",
+          "text": "Which snack looks so unappealing that you’d be curious enough to pick it first from a plate of prettier snacks?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-pg-truth-50",
+          "text": "You’ve told the end of a joke before the beginning. Do you start over or see whether anyone can guess how it started?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-pg-truth-52",
+          "text": "If an enormous food stain made a surprisingly good shape on your shirt, would you point it out yourself or wait for someone else to see it?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-pg-truth-53",
+          "text": "Which would you play along with longer, a tiny gift hidden in a giant box or a gift wrapped to look exactly like something boring?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-pg-truth-56",
+          "text": "When a friend gives you a joke prize ugly enough to make you laugh, do you leave it out proudly or put it on display only when they visit?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-pg-truth-46",
+          "text": "What detail would make a toy bug gross enough that you’d prefer to move it off the table even after you knew it was fake?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-pg-truth-47",
+          "text": "If you offered someone the best seat and the cushion immediately made a funny air-leaking noise, what would you do next?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-pg-truth-48",
+          "text": "If a friend jokingly counted your warm-up stretches as dance moves and gave them a score, would you accept it or ask for one more try?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-pg-truth-49",
+          "text": "If a friend traced a grin in the dust on your own shelf as a joke, would you clean the grin first or clean around it to see how long it could last?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-pg-truth-51",
+          "text": "If you pointed at the snacks and someone mistook it for an invitation to high-five, would you go along with it?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-pg-truth-54",
+          "text": "If someone thought a silly doodle you put on the bottom of your own mug was a factory mistake, would you claim it or let them think it was rare?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-pg-truth-34",
+          "text": "How long would you try to look polite if the string of cheese from your own slice of pizza stretched all the way back to the plate and still hadn’t broken?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-pg-truth-36",
+          "text": "If a friend handed you a pretend receipt for the time they spent waiting for you to tie your shoes, which silly charge would you have the hardest time disputing?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-pg-truth-59",
+          "text": "If you told everyone a simple puzzle would take you about ten seconds and then got stuck on the first piece, how would you announce your change of plans?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-pg-truth-29",
+          "text": "If a friend drew a chalk outline around their own snapped pencil as a joke, would you take their silly investigation seriously or complain about the quality of the evidence?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-pg-truth-37",
+          "text": "Which would make you laugh more at your own lunch mishap, a bit of lettuce stuck to your glasses or one noodle poking out between your shirt buttons?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-pg-truth-44",
+          "text": "You forgot to wash the pretend whiskers off your face after a make-believe show. What everyday thing would you most want a friend to stop you from doing first?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-pg-truth-45",
+          "text": "If a friend jokingly inspected your own lunch, which verdict would make you keep playing along, a fine for crooked sandwich bread or a warning for an overly aggressive line of mustard?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-pg-truth-32",
+          "text": "If a friend left a pretend puddle right beside your own papers as a joke, what detail would be likeliest to fool you for a moment before you noticed it was fake?",
+          "parts": [],
+          "group": "Truth"
+        },
+        {
+          "id": "truth-or-dare-pg-truth-33",
+          "text": "In a pretend spa, which treatment would make you give up trying to look relaxed first, banana mush on your cheek or a clean washcloth that felt like cold spaghetti?",
+          "parts": [],
+          "group": "Truth"
         }
       ],
       "remove": [
@@ -17234,10 +17601,9 @@
         },
         {
           "id": "truth-or-dare-pg-13-truth-25",
-          "text": "What compliment did you brush off in public and remember all the way home?",
-          "parts": [],
+          "text": "An adult asks their date, “Should this goodnight turn into a kiss?” The other adult says, “I'd rather not tonight.” Which ordinary gesture would you enjoy seeing right after that in a rom-com?",
           "group": "Truth",
-          "sourceId": "cv-3-c-125-2-v2"
+          "parts": []
         },
         {
           "id": "truth-or-dare-pg-13-truth-53",
@@ -17281,6 +17647,144 @@
           "text": "An adult on a speed date writes their number so hard it tears the napkin in half. Give their flirty one-liner as they slide just the first half across the table.",
           "parts": [],
           "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-2",
+          "text": "An adult tells their date, “I keep thinking about the way you offered me your coat. It made me want to kiss you.” What would make that compliment stick with you longer than a generic one?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-3",
+          "text": "An adult in a period comedy asks their crush, “Would you undo my corset later?” then hands them a page of diagrams and starts explaining the knots. At what point would you prefer the crush to tell them they understood the first time?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-4",
+          "text": "In a rom-com, one adult tells another, “I bought the plant because I wanted an excuse to ask you out.” What little thing could come with the plant to make that confession feel thoughtful to you?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-6",
+          "text": "In a fictional hotel bar, an adult about to leave tells the grown-up piano player, “I came for a song. I stayed hoping you'd ask me for your next free evening.” What would make that farewell feel braver to you than asking directly for a date?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-11",
+          "text": "Two adult characters on a blind date wear coats with the same distinctive patch. One says, “I was going to ask if you're seeing anyone, but apparently I'm already trying to dress like your partner.” What detail about the patch would make you most want the two of them to get along?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-12",
+          "text": "One adult jokingly asks another, “Can I put wanting to kiss you in my guestbook?” in a fictional laid-back first date. What would make the question charming to you instead of too forward?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-13",
+          "text": "A fictional adult hears their date say, “I thought this was the part where you kiss me,” in the same calm voice they use for grocery lists. What would make it feel more sincere to you?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-14",
+          "text": "In a comedy, a grown-up jogging alone says to the adult who keeps matching their pace, “Is this my chance to flirt with you or are we both just very slow?” What would help you enjoy that question if you were the other character?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-16",
+          "text": "A grown-up trying to flirt says, “I've been wondering what you'd do if I asked you to undo this button.” Their date reaches for a sewing kit. What would make the misunderstanding funny to you instead of uncomfortable?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-17",
+          "text": "In a grown-up romantic comedy a friend sees an unfinished note saying, “I had a reason to ask you over, and it wasn't the film.” What would make you trust that fictional friend with the rest of the note?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-18",
+          "text": "Two adult leads in a comedy agree to cuddle if they both want to. One says, “Can I borrow your shoulder? Mine doesn't make me blush.” What would you want the other adult to say if they would rather hold hands?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-19",
+          "text": "An adult hears a fictional radio serial where one lead tells another, “You picked a terrible moment to stand where I can reach you. I was about to ask you to kiss me.” What could the actor do with their voice to make that line sound fond instead of stern?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-20",
+          "text": "At a fictional auction of old hotel furnishings, an adult writes, “If I win that bed, want to help me break it in?” on their bid card so only their grown-up date can see it. They lose the auction. What would make their next bit of flirting more charming to you than the first?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-23",
+          "text": "A grown-up tells their date, “The one thing I haven't told my pillow is how much I'd like you here.” The date keeps asking questions about the pillow. What would tell you they are teasing kindly rather than brushing the invitation off?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-24",
+          "text": "In a comedy, a traveling adult shows their grown-up crush an unused train ticket and says, “I bought a second seat in case I found someone worth flirting with all the way to the coast. I think I finally did.” What would you want the destination to have to make that invitation sound like your kind of date?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-26",
+          "text": "A fictional adult says, “Think about me when you get into bed,” and blows it by adding, “If you need to remember to turn the heater off.” What would you rather remember about that line the next day?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-27",
+          "text": "An adult in a romantic comedy tells their partner, “I wore this for you, and the lobby mannequin has been the only one to appreciate it.” What playful sign of appreciation would you enjoy seeing from the partner after that line?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-1",
+          "text": "In a romance scene an adult says, “If you sit any closer, I'll forget how to finish this story.” Would you enjoy that line more during a dull story or a really good one, and why?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-21",
+          "text": "In a film, an adult shows their date the two advice books that helped them prepare “You're here and I'm wearing my best shirt, so how come all I can think about is kissing you?” What obviously unhelpful title would you want one of those books to have?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-7",
+          "text": "In a movie about two adults, one asks their crush, “Could I buy you dinner somewhere I won't have to flirt with you past a glass partition?” What would you want to find out the glass had been there for?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-22",
+          "text": "An adult in a sci-fi romance asks their date, “Would it help if I said I've been thinking about kissing you all afternoon?” A robot says, “I have logged that.” What dry reply from the date would make you laugh?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-10",
+          "text": "At the bakery in a romantic comedy, one adult tells their date, “I've been staring at your mouth instead of figuring out what to order.” What would make it funnier for their date to answer with the name of a pastry than with another flirt?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-15",
+          "text": "In a grown-up comedy, the words “For the one who made me miss three turns on the walk home because I was busy remembering our kiss” appear in tiny print at the front of an atlas. What one short part would you keep if the publisher wanted it down to six or seven words?",
+          "group": "Truth",
+          "parts": []
         }
       ]
     }
