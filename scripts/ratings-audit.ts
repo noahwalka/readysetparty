@@ -79,7 +79,7 @@ const fingerprints = (card: Entry) =>
       ),
     ),
   );
-function withinGameKey(slug: string, card: Entry) {
+export function withinGameKey(slug: string, card: Entry) {
   const symmetric = [
     "would-you-rather",
     "this-or-that",

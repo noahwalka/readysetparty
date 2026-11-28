@@ -18,6 +18,7 @@
   },
   "include": [
     "next-env.d.ts",
+    ".agents/skills/party-game-content/scripts/*.ts",
     "**/*.ts",
     "**/*.tsx",
     ".next/types/**/*.ts",

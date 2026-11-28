@@ -80,6 +80,8 @@ Run `npm run validate -- --json` for machine-readable counts or `npm run validat
 
 Factual trivia uses Natural Earth's city dataset and OpenStax *Astronomy 2e*. Entries in `src/packs/quiz/facts.ts` and `numbers.ts` record the source URL and review date (November 27, 2026) or a reproducible calculation. Numeric prompts supply units and rounding precision where needed. Revealed factual answers include a source link for resolving a table dispute. [Natural Earth source data](https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_110m_populated_places_simple.geojson) · [OpenStax Astronomy sources](https://github.com/openstax/osbooks-astronomy)
 
+For prompt writing, expansion, rating changes or reviews, use the [party-game-content editorial skill](.agents/skills/party-game-content/SKILL.md). It includes research, individual standards for all 80 games, and a scored example batch you can check with `npm run content:review -- .agents/skills/party-game-content/references/pilot.json`.
+
 ### Add or revise a game
 
 1. Add the stable slug, display name, product number, category, description, player requirements, equipment, device-passing flag, rules, engine and supported settings to the relevant pack's registry. Keep existing slugs stable so saved games and links continue to work.
