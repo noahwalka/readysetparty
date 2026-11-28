@@ -6880,8 +6880,336 @@
       "replace": [
         {
           "id": "name-five-g-6",
-          "text": "Things an empty cardboard tube can be for ten seconds",
+          "text": "Everyday compound words beginning with a color word",
           "sourceId": "editor-word-2-a"
+        },
+        {
+          "id": "name-five-1",
+          "text": "Objects you could flip over and find rubber feet that protect the surface underneath"
+        },
+        {
+          "id": "name-five-2",
+          "text": "Things you would hate to find stuck to the bottom of a clean shoe"
+        },
+        {
+          "id": "name-five-3",
+          "text": "Things you might see through the glass of a bakery display case"
+        },
+        {
+          "id": "name-five-4",
+          "text": "Animals you could see climb onto a branch and hold it with their feet"
+        },
+        {
+          "id": "name-five-5",
+          "text": "Ways to make an empty room sound less echoey without whispering"
+        },
+        {
+          "id": "name-five-7",
+          "text": "Jobs that use gloves to keep the work clean"
+        },
+        {
+          "id": "name-five-8",
+          "text": "Things with marks for measuring how much is inside"
+        },
+        {
+          "id": "name-five-9",
+          "text": "Foods baked as one piece that you can sell by the slice"
+        },
+        {
+          "id": "name-five-10",
+          "text": "Things you can go under on an ordinary neighborhood walk"
+        },
+        {
+          "id": "name-five-11",
+          "text": "Things a photographer could change before taking another group photo"
+        },
+        {
+          "id": "name-five-12",
+          "text": "Animals a kid could pick out in an aquarium tank because they have no fins"
+        },
+        {
+          "id": "name-five-13",
+          "text": "Useful objects you can get with exactly three legs to stand them up"
+        },
+        {
+          "id": "name-five-15",
+          "text": "Things you could use as soft padding inside a parcel"
+        },
+        {
+          "id": "name-five-16",
+          "text": "Foods with an outside you can peel off with your bare hands"
+        },
+        {
+          "id": "name-five-17",
+          "text": "Kinds of doors you can open without turning a knob"
+        },
+        {
+          "id": "name-five-18",
+          "text": "Places in a small museum a visitor could reach without going into an exhibit room"
+        },
+        {
+          "id": "name-five-19",
+          "text": "Jobs where someone might use a magnifier to check their work"
+        },
+        {
+          "id": "name-five-20",
+          "text": "Things made to unroll flat across a surface and then roll back up"
+        },
+        {
+          "id": "name-five-21",
+          "text": "How you could tell an animal visited a garden overnight without seeing it"
+        },
+        {
+          "id": "name-five-22",
+          "text": "Things you might share out into equal piles before a craft activity"
+        },
+        {
+          "id": "name-five-23",
+          "text": "Things with a dial you turn by hand to adjust the heat"
+        },
+        {
+          "id": "name-five-24",
+          "text": "Treats you can buy with a stick serving as a handle"
+        },
+        {
+          "id": "name-five-25",
+          "text": "Things you would have to move before pushing a stroller down a narrow hall"
+        },
+        {
+          "id": "name-five-26",
+          "text": "Things you might check when a plant in a pot starts to droop"
+        },
+        {
+          "id": "name-five-28",
+          "text": "Things you can use to make a quiet tapping rhythm without a drum"
+        },
+        {
+          "id": "name-five-29",
+          "text": "Places a city bird could land without landing on the ground"
+        },
+        {
+          "id": "name-five-30",
+          "text": "Things you could uncover by sliding aside one curtain"
+        },
+        {
+          "id": "name-five-31",
+          "text": "Reasons a librarian might carry a book away from the shelf"
+        },
+        {
+          "id": "name-five-32",
+          "text": "Things you can steer by leaning instead of turning a steering wheel"
+        },
+        {
+          "id": "name-five-33",
+          "text": "Things you could deliberately leave unpainted to make a two-color pattern"
+        },
+        {
+          "id": "name-five-34",
+          "text": "Things somebody could draw inside a square to use as a calendar icon"
+        },
+        {
+          "id": "name-five-35",
+          "text": "Things that could be tied to a backpack because they are already wet"
+        },
+        {
+          "id": "name-five-36",
+          "text": "Things that close around a wrist without a knot"
+        },
+        {
+          "id": "name-five-37",
+          "text": "Signals that could start a race when the runners are too far away to hear someone say go"
+        },
+        {
+          "id": "name-five-39",
+          "text": "Jobs for which a person often wears a vest so they stand out"
+        },
+        {
+          "id": "name-five-g-2",
+          "text": "Loose produce shoppers might weigh before bringing it to the checkout"
+        },
+        {
+          "id": "name-five-g-3",
+          "text": "Animals whose ears are obvious even in a shadow picture"
+        },
+        {
+          "id": "name-five-g-4",
+          "text": "Ways a costume maker could give a pretend dragon two horns without using anything sharp"
+        },
+        {
+          "id": "name-five-6",
+          "text": "Things you could press into cookie dough to leave a neat pattern without cutting it out"
+        },
+        {
+          "id": "name-five-g-1",
+          "text": "Things a person could spot going in circles even while standing still at a fair"
+        },
+        {
+          "id": "name-five-g-7",
+          "text": "Breakfast foods commonly cooked in a pan on the stove"
+        },
+        {
+          "id": "name-five-g-8",
+          "text": "Helpful things to do before returning a borrowed item"
+        },
+        {
+          "id": "name-five-g-9",
+          "text": "Kinds of natural landforms printed on maps"
+        },
+        {
+          "id": "name-five-g-10",
+          "text": "Ingredients that thicken a blended soup"
+        },
+        {
+          "id": "name-five-g-12",
+          "text": "Details to settle before a new board game's first turn"
+        },
+        {
+          "id": "name-five-g-13",
+          "text": "Vegetables usually eaten raw in crisp bite-size pieces"
+        },
+        {
+          "id": "name-five-g-15",
+          "text": "Calendar months with the letter R in their English name"
+        },
+        {
+          "id": "name-five-g-16",
+          "text": "Ways readers keep their place in a long story with a lot of moving parts"
+        },
+        {
+          "id": "name-five-g-17",
+          "text": "Meals and snacks you can assemble from ready-to-eat ingredients without heating anything"
+        },
+        {
+          "id": "name-five-g-20",
+          "text": "Everyday words containing a letter people normally don't pronounce"
+        },
+        {
+          "id": "name-five-g-21",
+          "text": "Things that can go on a calendar even when you don't know the hour"
+        },
+        {
+          "id": "name-five-g-23",
+          "text": "Crunchy toppings for a soft dish"
+        },
+        {
+          "id": "name-five-g-24",
+          "text": "Single words people call to get a group's attention"
+        },
+        {
+          "id": "name-five-g-25",
+          "text": "Types of bodies of water named on maps"
+        },
+        {
+          "id": "name-five-g-27",
+          "text": "Spreadable sandwich toppings you could smooth out with a spoon"
+        },
+        {
+          "id": "name-five-g-31",
+          "text": "Pieces of information a clock can display besides the current hour"
+        },
+        {
+          "id": "name-five-g-32",
+          "text": "Ingredients that can make a cooked dish taste pleasantly sour"
+        },
+        {
+          "id": "name-five-g-33",
+          "text": "Words for kinds of groups that do an activity together"
+        },
+        {
+          "id": "name-five-g-34",
+          "text": "Places to find a recipe without opening a phone or computer"
+        },
+        {
+          "id": "name-five-g-35",
+          "text": "Leafy ingredients people eat raw in salads, counting all lettuces as one family"
+        },
+        {
+          "id": "name-five-g-37",
+          "text": "Signs that can help a listener reconstruct what happened during a picnic they missed"
+        },
+        {
+          "id": "name-five-g-38",
+          "text": "Things people usually tally while a shared event is happening"
+        },
+        {
+          "id": "name-five-g-39",
+          "text": "Dishes where egg is one of the main ingredients"
+        },
+        {
+          "id": "name-five-g-40",
+          "text": "English words spelled with exactly two O letters"
+        },
+        {
+          "id": "name-five-g-41",
+          "text": "Kinds of rain, snow or ice that a weather report might say is falling"
+        },
+        {
+          "id": "name-five-g-43",
+          "text": "Foods commonly wrapped in something edible before serving"
+        },
+        {
+          "id": "name-five-g-44",
+          "text": "Things someone can pass down to another person without handing over an object"
+        },
+        {
+          "id": "name-five-g-46",
+          "text": "Common words with one meaning for an animal and another meaning for an ordinary object"
+        },
+        {
+          "id": "name-five-g-47",
+          "text": "Fruits commonly sold as juice as well as whole fruit"
+        },
+        {
+          "id": "name-five-g-48",
+          "text": "Non-school papers where the date often matters"
+        },
+        {
+          "id": "name-five-g-49",
+          "text": "Things to announce before a neighborhood volunteer shift begins"
+        },
+        {
+          "id": "name-five-g-50",
+          "text": "Fruits or vegetables whose small seeds people commonly eat along with the rest"
+        },
+        {
+          "id": "name-five-g-52",
+          "text": "Punctuation marks without a separate dot"
+        },
+        {
+          "id": "name-five-g-54",
+          "text": "Everyday routines people often time for only a few minutes"
+        },
+        {
+          "id": "name-five-g-55",
+          "text": "Food a cook might grate by hand"
+        },
+        {
+          "id": "name-five-g-56",
+          "text": "Things that can go in a neighborhood take-one-leave-one swap other than books"
+        },
+        {
+          "id": "name-five-g-58",
+          "text": "Edible things you can use instead of a spoon to scoop a thick dip"
+        },
+        {
+          "id": "name-five-g-59",
+          "text": "Small decisions a group can take turns making even when they aren't playing a game"
+        },
+        {
+          "id": "name-five-g-60",
+          "text": "Spaces a map legend might identify with a single icon"
+        },
+        {
+          "id": "name-five-g-11",
+          "text": "Common phrases that mention a body part but mean something else"
+        },
+        {
+          "id": "name-five-g-29",
+          "text": "Activities people can put down and later pick up close to where they stopped"
+        },
+        {
+          "id": "name-five-g-57",
+          "text": "Quiet sounds that can be written as one-syllable sound words"
         }
       ]
     },
@@ -7156,8 +7484,307 @@
       "replace": [
         {
           "id": "name-five-pg-13-98",
-          "text": "Things you'd suddenly find fascinating if your crush sat next to you",
-          "sourceId": "editor-word-5-a"
+          "text": "Things a fictional lighting designer could use for mood lighting on an adult make-out scene if the set accidentally sent only outdoor fixtures"
+        },
+        {
+          "id": "name-five-pg-13-1",
+          "text": "Things an adult birdwatcher could reveal after telling a flirty date, “I've got something wild to show you after dark.”"
+        },
+        {
+          "id": "name-five-pg-13-2",
+          "text": "Things an adult could be trying for the first time when a date's teasing “I'll be gentle” distracts the real instructor"
+        },
+        {
+          "id": "name-five-pg-13-4",
+          "text": "Things an adult could pull out at a collectors' fair after telling their date, “I'll show you mine if you show me yours.”"
+        },
+        {
+          "id": "name-five-pg-13-8",
+          "text": "Rules an acutely flustered adult museum guide could invent after a date whispers, “Is sneaking off together permitted here?”"
+        },
+        {
+          "id": "name-five-pg-13-10",
+          "text": "Ordinary café objects a bashful adult could claim to mean after telling their date, “I keep thinking about those curves.”"
+        },
+        {
+          "id": "name-five-pg-13-12",
+          "text": "Things an adult could point to after telling their date “I came here to find a spark” at an overstocked repair shop"
+        },
+        {
+          "id": "name-five-pg-13-13",
+          "text": "Things an adult rom-com crew could send down the aisle instead of the flirty leads after cueing their second date like a royal wedding"
+        },
+        {
+          "id": "name-five-pg-13-19",
+          "text": "Things an adult costume maker could convincingly mean by “Want to see what I'm packing?” after their date takes the question as a flirt"
+        },
+        {
+          "id": "name-five-pg-13-20",
+          "text": "Everyday occasions a florist could misread a flustered adult's bouquet order for “more than friends” as when the card slips off"
+        },
+        {
+          "id": "name-five-pg-13-23",
+          "text": "Warnings a baker could print on a grown-up's flirty sweetheart cookie to reassure their date it's not secretly a proposal"
+        },
+        {
+          "id": "name-five-pg-13-26",
+          "text": "Ordinary manuals a grown-up’s much-too-formal ‘How to kiss me properly’ guide could be mistaken for before a date sees its title"
+        },
+        {
+          "id": "name-five-pg-13-29",
+          "text": "Aquarium souvenirs that could carry ‘Take me home tonight’ after a grown-up date mistakes a shop sign for flirting"
+        },
+        {
+          "id": "name-five-pg-13-30",
+          "text": "Remote buttons a nosy rom-com relative could hit when two grown-ups realize their flirty voice note is playing on TV"
+        },
+        {
+          "id": "name-five-pg-13-32",
+          "text": "Things an adult crafter could need more table space for after asking their date, “Can I spread out at your place tonight?”"
+        },
+        {
+          "id": "name-five-pg-13-33",
+          "text": "Things an adult could recycle a stack of accidentally printed “We’re an item!” cards into after their date says they hadn't announced anything yet"
+        },
+        {
+          "id": "name-five-pg-13-35",
+          "text": "Things with stars a flustered grown-up could mean to show after a flirty date raises an eyebrow at ‘I'll have you seeing stars’"
+        },
+        {
+          "id": "name-five-pg-13-36",
+          "text": "Public events whose commentary could make an adult dating-show contestant laugh when the announcer uses the same voice to describe their intense flirting"
+        },
+        {
+          "id": "name-five-pg-13-38",
+          "text": "Services an adult might advertise with ‘I'm very good at getting things off’ before realizing their date heard it as flirting"
+        },
+        {
+          "id": "name-five-pg-13-42",
+          "text": "Gardening freebies a flirty adult could mean by ‘Plant one on me’ while holding up a garden-center bag to their date"
+        },
+        {
+          "id": "name-five-pg-13-44",
+          "text": "Tags on a borrowed picnic blanket that could embarrass an adult who coyly tells their date ‘We can break it in tonight’"
+        },
+        {
+          "id": "name-five-pg-13-45",
+          "text": "Porch-cleaning mishaps that could ruin an adult's flirty ‘Let me sweep you off your feet’ mid-sweep outside their date's door"
+        },
+        {
+          "id": "name-five-pg-13-48",
+          "text": "Science-fair props two fictional adult dates could be gesturing at after someone overhears them discussing their “frankly explosive chemistry”"
+        },
+        {
+          "id": "name-five-pg-13-50",
+          "text": "Things an adult could mistake for their date's cape at a masquerade after hearing the flirt ‘Come a little closer’"
+        },
+        {
+          "id": "name-five-pg-13-53",
+          "text": "Things a flustered adult could point to at a market after their date asks what they mean by saying “We'd make a nice pair”"
+        },
+        {
+          "id": "name-five-pg-13-56",
+          "text": "Home improvements an adult could actually mean after telling a flirty date, “You'll want to see what I've done in the bedroom”"
+        },
+        {
+          "id": "name-five-pg-13-3",
+          "text": "Changes to an adult's packed bag that would make their flustered “I absolutely didn't plan to stay over” hard to believe"
+        },
+        {
+          "id": "name-five-pg-13-47",
+          "text": "Street-work signs that might sound like flirty replies after an adult whispers ‘Can we get a bit closer?’"
+        },
+        {
+          "id": "name-five-pg-13-40",
+          "text": "Fictional office nameplates that could make a flustered adult's “Want to try a little roleplay?” to their date sound unexpectedly official"
+        },
+        {
+          "id": "name-five-pg-13-43",
+          "text": "Things an adult tailor might shorten after their date hears ‘I like to take off a little more’ as flirting"
+        },
+        {
+          "id": "name-five-pg-13-21",
+          "text": "Backstage things an adult stage manager could put between two castmates when they get so distracted flirting that they forget to prepare the scene"
+        },
+        {
+          "id": "name-five-pg-13-51",
+          "text": "Pet-shop animals an embarrassed adult could claim ‘I only have eyes for you’ was meant for after flirting too loudly"
+        },
+        {
+          "id": "name-five-pg-13-31",
+          "text": "Items an adult kiosk owner could honestly offer a flirty date after boasting “I'm very good at satisfying cravings after midnight.”"
+        },
+        {
+          "id": "name-five-pg-13-52",
+          "text": "Things that could cut off a grown-up’s flirty ‘Wanna get a little wet with me?’ before their date sees the pedal boats"
+        },
+        {
+          "id": "name-five-pg-13-5",
+          "text": "Card-game mistakes that could give away how flustered a grown-up is after a date passes them a note saying ‘Kiss me later?’"
+        },
+        {
+          "id": "name-five-pg-13-54",
+          "text": "Things that could end up on the floor while two consenting adults are making out on a couch in a rom-com"
+        },
+        {
+          "id": "name-five-pg-13-6",
+          "text": "Rhymes a grown-up poet could use to rescue a love poem after they end the first line with ‘undress’"
+        },
+        {
+          "id": "name-five-pg-13-7",
+          "text": "Little start-over rituals two grown-ups could do after bumping noses while leaning in for their first consensual kiss"
+        },
+        {
+          "id": "name-five-pg-13-39",
+          "text": "Visible signals a grown-up could use to request a pause when a very keen date starts leaning in for a kiss"
+        },
+        {
+          "id": "name-five-pg-13-9",
+          "text": "Slow-moving things a grown-up rom-com narrator could compare an interminable mutual lean toward a first kiss to"
+        },
+        {
+          "id": "name-five-pg-13-11",
+          "text": "Things two consenting adults could see going comically wrong with their fake balcony moon just as they're about to kiss"
+        },
+        {
+          "id": "name-five-pg-13-15",
+          "text": "Details that could make a grown-up's flirty ‘Want to stay the night?’ card accidentally look like an official change-of-address form"
+        },
+        {
+          "id": "name-five-pg-13-25",
+          "text": "Tiny awards two adults might jokingly hand each other for managing to laugh off their very awkward first consensual kiss"
+        },
+        {
+          "id": "name-five-pg-13-27",
+          "text": "Shapes two adults might laugh at after their first consensual kiss projects a very awkward shadow on a wall"
+        },
+        {
+          "id": "name-five-pg-13-16",
+          "text": "Clock mishaps that could ruin two fictional grown-ups' plan to try for their first consensual kiss when a big public clock strikes midnight"
+        },
+        {
+          "id": "name-five-pg-13-17",
+          "text": "Musical moves an adult duet could accidentally make while trying to serenade each other before their first consensual kiss"
+        },
+        {
+          "id": "name-five-pg-13-59",
+          "text": "Things an adult flirt needs to take off their lap before their date can accept “I've got a seat for you”"
+        },
+        {
+          "id": "name-five-pg-13-60",
+          "text": "Playful admission requirements for two consenting adults' private make-out booth at a make-believe carnival"
+        },
+        {
+          "id": "name-five-pg-13-61",
+          "text": "Things a photo-lab clerk could really be taking into a darkroom after telling their flirty adult date, “Once the lights are off, I can show you the good stuff.”"
+        },
+        {
+          "id": "name-five-pg-13-63",
+          "text": "Places in an imaginary hotel two thirsty adults could sneak off for a private consensual kiss without being seen from the lobby"
+        },
+        {
+          "id": "name-five-pg-13-64",
+          "text": "Cupcake decorations a grown-up baker could use to decorate an invitation that says, “Kiss me after dessert?”"
+        },
+        {
+          "id": "name-five-pg-13-67",
+          "text": "Things that could accidentally carry a romantic actor's whispered come-on to the wrong side of a theater set"
+        },
+        {
+          "id": "name-five-pg-13-68",
+          "text": "Hair products a stylist could really mean when they tell their adult date “I like it messy after a night together”"
+        },
+        {
+          "id": "name-five-pg-13-70",
+          "text": "Clues that a supposedly steamy film two adults queued up as background for a make-out date is actually a nature documentary"
+        },
+        {
+          "id": "name-five-pg-13-72",
+          "text": "Places a sauna manager could actually take their flirty adult date after promising “I'll show you where it gets hot”"
+        },
+        {
+          "id": "name-five-pg-13-73",
+          "text": "Things a music-video crew should move before filming two adults almost kissing while walking backward"
+        },
+        {
+          "id": "name-five-pg-13-75",
+          "text": "Things a fictional weather presenter could mean when telling a flirty adult date, “It won’t stay dry for long once we’re under my umbrella.”"
+        },
+        {
+          "id": "name-five-pg-13-77",
+          "text": "Types of printed notice a shy adult could pretend to study after being caught staring at their date's mouth"
+        },
+        {
+          "id": "name-five-pg-13-78",
+          "text": "Things that make it impossible to pull off a seductive coat reveal in a cramped costume booth"
+        },
+        {
+          "id": "name-five-pg-13-79",
+          "text": "Things a DJ could blame for playing a blatantly flirty slow song immediately after two adults go in for a kiss"
+        },
+        {
+          "id": "name-five-pg-13-84",
+          "text": "Details that could make a book jacket look like a steamy romance even when the story is about train repair"
+        },
+        {
+          "id": "name-five-pg-13-86",
+          "text": "Spots where a grown-up could have stashed breath mints before a make-out date and now can't find them"
+        },
+        {
+          "id": "name-five-pg-13-87",
+          "text": "Props a rom-com crew could use to catch an adult actor's offscreen spit-take after their scripted flirty line lands"
+        },
+        {
+          "id": "name-five-pg-13-88",
+          "text": "Things a grown-up could actually be asking their flirty date to slip into when they ask “Want to slip into something more comfortable?” at a shoe counter"
+        },
+        {
+          "id": "name-five-pg-13-89",
+          "text": "Reasons a grown-up might jokingly claim a bearskin rug, soft light and two glasses are set out in front of a fireplace when their flirty date guesses they are hoping to make out"
+        },
+        {
+          "id": "name-five-pg-13-90",
+          "text": "Ways a hotel hot tub could ruin the mood when two consenting adults try to make out in it"
+        },
+        {
+          "id": "name-five-pg-13-91",
+          "text": "Things a costumer could actually want to feel after telling a flirty adult date “Can I get my hands on the soft stuff?”"
+        },
+        {
+          "id": "name-five-pg-13-92",
+          "text": "What two grown-ups on a game-show panel could do to pretend they weren't making suggestive eyes across the desk"
+        },
+        {
+          "id": "name-five-pg-13-93",
+          "text": "Sounds a foley artist could use to sell an exaggerated blow-kiss between flirting adults in a radio comedy"
+        },
+        {
+          "id": "name-five-pg-13-95",
+          "text": "Reasons an adult character in a farce might have missed their date's deliberately suggestive whisper at a carnival"
+        },
+        {
+          "id": "name-five-pg-13-96",
+          "text": "Things two adult dates could point at to explain why their private spa night suddenly looks like a wax museum instead of a make-out spot"
+        },
+        {
+          "id": "name-five-pg-13-97",
+          "text": "Items a tinker could genuinely fix after telling a flirty adult customer “I can get that vibrating again”"
+        },
+        {
+          "id": "name-five-pg-13-100",
+          "text": "Short warnings a fictional stage manager could call after two adult actors' pretend make-out rehearsal gets comically overenthusiastic"
+        },
+        {
+          "id": "name-five-pg-13-57",
+          "text": "Ways an adult could emphasize “come up and see me sometime” on a flirty note in a retro comedy"
+        },
+        {
+          "id": "name-five-pg-13-76",
+          "text": "Work roles a fictional dating-show contestant could insist they're hiring for after blurting out “I like someone who's good in the dark” during a very flirty interview"
+        },
+        {
+          "id": "name-five-pg-13-83",
+          "text": "Things a rom-com costume department could put on two adults to make their scripted kiss comically impractical"
         }
       ]
     }
