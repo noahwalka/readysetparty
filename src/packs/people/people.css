@@ -1,0 +1,53 @@
+.people-session {
+  display: grid;
+  gap: 1rem;
+}
+.people-session .people-options {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 0.5rem;
+}
+.people-options li {
+  padding: 0.85rem 1rem;
+  border-radius: 0.75rem;
+  background: #272b39;
+}
+.people-options li b {
+  color: #b8a9ff;
+  margin-inline-end: 0.6rem;
+}
+.people-vote-row {
+  border: 1px solid #535663;
+  border-radius: 0.65rem;
+  margin: 0.7rem 0;
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+.people-vote-row legend {
+  padding: 0 0.4rem;
+  font-weight: 600;
+}
+.people-session .people-vote-row label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  padding: 0 0.75rem;
+  cursor: pointer;
+}
+.people-session .people-vote-row input {
+  width: 1.15rem;
+  height: 1.15rem;
+  min-height: 0;
+  margin: 0;
+  accent-color: #a995ff;
+}
+.people-next {
+  margin-block-start: 1.5rem;
+}
+.people-session ol:not(.people-options) {
+  list-style: decimal inside;
+  padding: 0.6rem;
+}

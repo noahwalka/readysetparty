@@ -1,0 +1,38 @@
+.social-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  gap: 0.8rem;
+  list-style: none;
+  margin: 1rem 0;
+  padding: 0;
+}
+.social-choice {
+  border: 1px solid var(--line, #484252);
+  background: rgba(157, 132, 213, 0.065);
+  padding: 1.2rem;
+  border-radius: 1rem;
+  font-weight: 600;
+}
+.social-choice h2 {
+  font-size: clamp(1.2rem, 3vw, 1.75rem);
+  line-height: 1.26;
+  margin: 0.6rem 0 0.2rem;
+}
+.social-play .social-field {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  align-items: flex-start;
+  font-size: 0.85rem;
+}
+.social-settings {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.social-play .social-catch {
+  font-size: 1.3rem;
+}
+.social-play .actions {
+  margin-block: 1rem;
+}
