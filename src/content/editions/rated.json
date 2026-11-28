@@ -8290,7 +8290,7 @@
       "replace": [
         {
           "id": "most-likely-to-g-edition-8",
-          "text": "Who would hear one person humming and quietly supply the missing drum part?",
+          "text": "Who would rescue a picnic game by drawing the boundary line around the ants that turned up halfway through?",
           "sourceId": "pd-1-g-1-v1"
         },
         {
@@ -8428,6 +8428,118 @@
         {
           "id": "most-likely-to-g-edition-2",
           "text": "Who would switch off their phone before a street musician finishes so they can hear the last chord fade out?"
+        },
+        {
+          "id": "most-likely-to-g-edition-5",
+          "text": "Who would use their turn naming a new book club after the best snack somebody brought to the first meeting?"
+        },
+        {
+          "id": "most-likely-to-g-edition-6",
+          "text": "Who would walk to the park in two unmatched gloves and call the decision “taking both colors for a walk”?"
+        },
+        {
+          "id": "most-likely-to-g-edition-7",
+          "text": "Who would notice that a concert program unfolds into a perfect paper fan during the longest interval?"
+        },
+        {
+          "id": "most-likely-to-g-edition-9",
+          "text": "Who would embroider the invisible back of a hand towel with the date a friend moved into their first apartment?"
+        },
+        {
+          "id": "most-likely-to-g-edition-10",
+          "text": "Who would memorize the names of both teams’ mascots just so they can cheer for the costume race at halftime?"
+        },
+        {
+          "id": "most-likely-to-g-edition-13",
+          "text": "Who would hear a toddler's invented word for mittens and use it at breakfast for exactly one good laugh?"
+        },
+        {
+          "id": "most-likely-to-g-edition-14",
+          "text": "Who would hang an old family apron next to the recipe card that has several fingerprints in the same flour spot?"
+        },
+        {
+          "id": "most-likely-to-g-edition-15",
+          "text": "Who would set the change from an ice cream cone aside to run one additional coin-operated ride with a younger cousin?"
+        },
+        {
+          "id": "most-likely-to-g-edition-17",
+          "text": "Who would take one extra minute at a park telescope to help the next person find the Moon again?"
+        },
+        {
+          "id": "most-likely-to-g-edition-18",
+          "text": "Who would improve a lemonade stand's crooked sign by changing it to read “Some words lean toward better flavor”?"
+        },
+        {
+          "id": "most-likely-to-g-edition-19",
+          "text": "Who would carry a stuffed rabbit around the museum just because its smallest visitor is too busy asking questions to hold it?"
+        },
+        {
+          "id": "most-likely-to-g-edition-20",
+          "text": "Who would donate their extra rubber band to keep a favorite comic closed on a windy beach?"
+        },
+        {
+          "id": "most-likely-to-g-edition-21",
+          "text": "Who would stay after a puzzle tournament to ask the quietest volunteer which clue would have stumped them?"
+        },
+        {
+          "id": "most-likely-to-g-edition-22",
+          "text": "Who would bake a single cookie in the shape of the peculiarly square cloud everyone watched overhead earlier?"
+        },
+        {
+          "id": "most-likely-to-g-edition-23",
+          "text": "Who would look up the original date of a neighbor's annual picnic when they discover everyone remembers a different year?"
+        },
+        {
+          "id": "most-likely-to-g-edition-24",
+          "text": "Who would find a still-open spot for the small present that didn't fit into the rest of the birthday display and put it where everyone will notice?"
+        },
+        {
+          "id": "most-likely-to-g-edition-26",
+          "text": "Who would spread an old beach towel beneath the leaky flower pot before moving it, keeping the stairs free of any little puddles?"
+        },
+        {
+          "id": "most-likely-to-g-edition-30",
+          "text": "Who would frame the home printer's imperfect first copy because its muddy streak happens to look exactly like a mountain?"
+        },
+        {
+          "id": "most-likely-to-g-edition-32",
+          "text": "Who would wave with both hands from the sidewalk until a friend on the second floor realizes which window they're looking through?"
+        },
+        {
+          "id": "most-likely-to-g-edition-33",
+          "text": "Who would make a game of drawing one sunbeam onto a fogged window before everybody comes inside and it vanishes?"
+        },
+        {
+          "id": "most-likely-to-g-edition-25",
+          "text": "Who would remember the exact shape of a friend's childhood bicycle bell and point out its twin at a cluttered flea market?"
+        },
+        {
+          "id": "most-likely-to-g-edition-11",
+          "text": "Who would replant the tiny blossom accidentally pulled while weeding and give it one slightly grander spot in the garden?"
+        },
+        {
+          "id": "most-likely-to-g-edition-27",
+          "text": "Who would put a single square of clean fabric under each wobbly table leg before everyone tries the new puzzle?"
+        },
+        {
+          "id": "most-likely-to-g-edition-28",
+          "text": "Who would turn the group calendar around so you can all see whose turn it is to stamp the little gold star on the current day?"
+        },
+        {
+          "id": "most-likely-to-g-edition-31",
+          "text": "Who would choose the mini marker for the guest who likes writing so small that most of their thank-you note fits one side of a fingernail?"
+        },
+        {
+          "id": "most-likely-to-g-edition-29",
+          "text": "Who would sit on the rug next to the dog so their visiting friend can have the good chair without a discussion?"
+        },
+        {
+          "id": "most-likely-to-g-edition-12",
+          "text": "Who would choose the old baseball cap to catch the first raindrop of a sunny sprinkle and show everybody it definitely happened?"
+        },
+        {
+          "id": "most-likely-to-g-edition-16",
+          "text": "Who would build the centerpiece for a community breakfast out of empty paper cups in the shape of one enormous full cup?"
         }
       ]
     },
@@ -8467,8 +8579,7 @@
       "replace": [
         {
           "id": "most-likely-to-pg-edition-9",
-          "text": "Who would turn up in the wrong costume and recruit enough people to make it look like the theme?",
-          "sourceId": "pd-1-pg-2-v1"
+          "text": "Who would get hot chocolate foam on their nose and carry on calling raffle numbers as though it were part of the uniform?"
         },
         {
           "id": "most-likely-to-pg-edition-1",
@@ -8489,6 +8600,126 @@
         {
           "id": "most-likely-to-pg-edition-14",
           "text": "Who would bring a bell to a potluck and ring it every time somebody says their dip is 'really easy'?"
+        },
+        {
+          "id": "most-likely-to-1",
+          "text": "Who would spot their name tag stuck to the bottom of their cup and start all their introductions by lifting it?"
+        },
+        {
+          "id": "most-likely-to-9",
+          "text": "Who would peel a wet tissue off their key after a rainstorm and hold it up like they just caught a tiny squid?"
+        },
+        {
+          "id": "most-likely-to-pg-edition-4",
+          "text": "Who would finish a scavenger hunt with the wrong list and offer everyone their finds as an unofficial bonus round?"
+        },
+        {
+          "id": "most-likely-to-pg-edition-10",
+          "text": "Who would accidentally hold a card faceup while dealing, then ask the whole room to give it a ceremonial goodbye before shuffling it back in?"
+        },
+        {
+          "id": "most-likely-to-pg-edition-11",
+          "text": "Who would open their own smelly bag of practice gear and ask the team to give it a minute to air its grievances?"
+        },
+        {
+          "id": "most-likely-to-pg-edition-12",
+          "text": "Who would realize the first slide of their presentation is a chore chart that begins with replacing the toilet roll and read it aloud like the opening agenda?"
+        },
+        {
+          "id": "most-likely-to-pg-edition-15",
+          "text": "Who would speak into the wrong end of a karaoke microphone, realize why nobody can hear, and say the announcement was supposed to be private?"
+        },
+        {
+          "id": "most-likely-to-pg-edition-16",
+          "text": "Who would peel a long stripe of dried craft glue off their hand and trace it like a map out of the room?"
+        },
+        {
+          "id": "most-likely-to-pg-edition-17",
+          "text": "Who would bring a soup ladle to a make-your-own-sundae table and announce that they’re only having one scoop?"
+        },
+        {
+          "id": "most-likely-to-pg-edition-18",
+          "text": "Who would pull a hoodie on backward and fish their own snack out of the hood like it was a pocket all along?"
+        },
+        {
+          "id": "most-likely-to-pg-edition-19",
+          "text": "Who would get the end of a roll of raffle tickets stuck to their sleeve and deliver the rest of the roll by walking down the line?"
+        },
+        {
+          "id": "most-likely-to-pg-edition-21",
+          "text": "Who would make a rubber glove sound like it just burped and immediately try to play a second note?"
+        },
+        {
+          "id": "most-likely-to-pg-edition-24",
+          "text": "Who would lift their shoe after a little squish, recognize their own dropped raisin, and give it a three-second memorial before cleaning up?"
+        },
+        {
+          "id": "most-likely-to-pg-edition-25",
+          "text": "Who would discover they put their board-game token in the pretzel bowl and declare it off duty until they fish it out with a pair of tongs?"
+        },
+        {
+          "id": "most-likely-to-pg-edition-26",
+          "text": "Who would put a sign reading ‘No Spoilers’ on a jigsaw box and accidentally cover the picture everybody needs?"
+        },
+        {
+          "id": "most-likely-to-pg-edition-35",
+          "text": "Who would splash their own socks in a shallow puddle, then describe the squelch as their new walk-on music?"
+        },
+        {
+          "id": "most-likely-to-pg-edition-36",
+          "text": "Who would lift the wrong cover while unveiling a group project and give the pile of damp cleanup rags an entire introduction?"
+        },
+        {
+          "id": "most-likely-to-pg-edition-37",
+          "text": "Who would tear a ticket across the printed number by mistake and ask everyone to help reunite the two halves before the prize draw?"
+        },
+        {
+          "id": "most-likely-to-pg-edition-38",
+          "text": "Who would spot a noodle stuck to the kitchen wall after serving dinner and say the rest of the meal is plotting its escape?"
+        },
+        {
+          "id": "most-likely-to-pg-edition-43",
+          "text": "Who would erase the score instead of the doodle and ask everyone to help reconstruct the numbers from their most dramatic memories?"
+        },
+        {
+          "id": "most-likely-to-pg-edition-44",
+          "text": "Who would try to wrap a basketball, then roll the bulging package over to the recipient like a very unconvincing surprise?"
+        },
+        {
+          "id": "most-likely-to-pg-edition-46",
+          "text": "Who would accidentally water their own shoe and spend the rest of the morning checking whether it has sprouted?"
+        },
+        {
+          "id": "most-likely-to-pg-edition-47",
+          "text": "Who would put a sticky reminder on their forehead before a game and play on until somebody asks to read it?"
+        },
+        {
+          "id": "most-likely-to-pg-edition-48",
+          "text": "Who would follow their own muddy footprints backward with a mop and ask whether anyone can spot where they changed their mind?"
+        },
+        {
+          "id": "most-likely-to-pg-edition-29",
+          "text": "Who would bring a baguette to a picnic relay and try to hand it off before a runner notices it's not the baton?"
+        },
+        {
+          "id": "most-likely-to-pg-edition-32",
+          "text": "Who would open one very loud snack bag in a silent room and give everybody a sheepish wave instead of pretending it wasn't them?"
+        },
+        {
+          "id": "most-likely-to-pg-edition-34",
+          "text": "Who would reach for a spoon at the buffet, hear the whole stack clatter, and hold up the one they kept like the lone survivor?"
+        },
+        {
+          "id": "most-likely-to-pg-edition-39",
+          "text": "Who would notice a strip of toilet paper stuck to their own shoe and decide it deserves a cameo in the fancy photo anyway?"
+        },
+        {
+          "id": "most-likely-to-pg-edition-40",
+          "text": "Who would test a bike bell in a quiet repair room, jump at the noise, and roll the bike outside to try it again under its breath?"
+        },
+        {
+          "id": "most-likely-to-pg-edition-42",
+          "text": "Who would lift a glass for a toast, realize it's the cup full of clean spoons, and offer to make the toast one spoon shorter?"
         }
       ]
     },
