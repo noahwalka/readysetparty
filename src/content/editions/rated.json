@@ -8419,6 +8419,266 @@
             "The conductor explaining the whole tune in one plain sentence",
             "The band accidentally finding its best chord on the wrong page"
           ]
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-17",
+          "text": "Start a reunion where some of the guests are meeting for the first time.",
+          "options": [
+            "Take a short walk in pairs",
+            "Play a team game with mixed tables"
+          ],
+          "sourceId": "would-you-rather-17"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-18",
+          "text": "You're behind in a friendly board game. Use your only extra turn.",
+          "options": [
+            "Take it now to catch up",
+            "Save it for a closer finish"
+          ],
+          "sourceId": "would-you-rather-18"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-19",
+          "text": "Pick something you haven't tried at a small café.",
+          "options": [
+            "Ask the cook what they make for themselves",
+            "Order what most other tables chose"
+          ],
+          "sourceId": "would-you-rather-19"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-20",
+          "text": "Welcome a new teammate before a friendly match.",
+          "options": [
+            "Start with an ordinary chat in a circle",
+            "Start with a warm-up that pairs everyone off"
+          ],
+          "sourceId": "would-you-rather-20"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-23",
+          "text": "Your living-room movie gets one pause.",
+          "options": [
+            "Pause before the reveal to make predictions",
+            "Pause after the reveal to compare reactions"
+          ],
+          "sourceId": "would-you-rather-23"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-24",
+          "text": "Decide who gets the last pancake at a group breakfast.",
+          "options": [
+            "Give the cook a whole pancake",
+            "Cut it into a little bite for everyone"
+          ],
+          "sourceId": "would-you-rather-24"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-25",
+          "text": "You and a friend will swap the window seat halfway through a long ride. Pick your turn.",
+          "options": [
+            "First half, to watch familiar places go by",
+            "Second half, to see where you're arriving"
+          ],
+          "sourceId": "would-you-rather-25"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-27",
+          "text": "One side has an extra player in a friendly match. Choose the fix.",
+          "options": [
+            "Move the extra player to the other side at halftime",
+            "Start the smaller side one goal ahead"
+          ],
+          "sourceId": "would-you-rather-27"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-28",
+          "text": "Pick a way through your next grocery list.",
+          "options": [
+            "Find the hardest item first",
+            "Get the familiar items first to build momentum"
+          ],
+          "sourceId": "would-you-rather-28"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-29",
+          "text": "The guest of honor wants a clue before opening the group's gift. Choose the rule.",
+          "options": [
+            "Each friend gets to give one hint",
+            "The guest gets to ask one yes-or-no question"
+          ],
+          "sourceId": "would-you-rather-29"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-30",
+          "text": "Use your only rehearsal before a singalong.",
+          "options": [
+            "Practice getting everyone onto the chorus",
+            "Practice giving the first singer a clear cue"
+          ],
+          "sourceId": "would-you-rather-30"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-31",
+          "text": "Break a tie between two equally good finalists in a friendly contest.",
+          "options": [
+            "Give them one short round head-to-head",
+            "Ask each to explain the choice they're proudest of"
+          ],
+          "sourceId": "would-you-rather-31"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-32",
+          "text": "A latecomer asks why the whole table is laughing.",
+          "options": [
+            "Tell them the joke the way it was told",
+            "Let them try one guess, then tell the joke"
+          ],
+          "sourceId": "would-you-rather-32"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-33",
+          "text": "The whole group has fifteen minutes before leaving. Spend the time one way.",
+          "options": [
+            "Get shoes and coats on early so departure is easy",
+            "Let people finish what they're doing and get ready together at the end"
+          ],
+          "sourceId": "would-you-rather-33"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-34",
+          "text": "Pick an activity for the last half-hour at the public pool.",
+          "options": [
+            "Unhurried lengths for people finding their pace",
+            "An open family float with room to play"
+          ],
+          "sourceId": "would-you-rather-34"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-36",
+          "text": "Choose the first trick a friendly dog shows visitors.",
+          "options": [
+            "Find a favorite toy under a blanket",
+            "Greet people with a raised paw"
+          ],
+          "sourceId": "would-you-rather-36"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-38",
+          "text": "The neighbors walk at different speeds. Set the rule for today's group walk.",
+          "options": [
+            "Let the slowest walker choose the group's pace",
+            "Walk at your own pace and meet at every corner"
+          ],
+          "sourceId": "would-you-rather-38"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-39",
+          "text": "The score has disappeared and your game has ten minutes left.",
+          "options": [
+            "Restart with a shorter version of the game",
+            "Play one last point and let it decide"
+          ],
+          "sourceId": "would-you-rather-39"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-g-everyday-1",
+          "text": "On your first visit to a busy community center, ask for one tip.",
+          "options": [
+            "Where to take a quiet break",
+            "What everybody gets wrong the first time"
+          ],
+          "sourceId": "would-you-rather-g-everyday-1"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-g-everyday-2",
+          "text": "Give a regular get-together one tradition.",
+          "options": [
+            "Open every time with the same quick game",
+            "End by letting someone pick a different activity for next time"
+          ],
+          "sourceId": "would-you-rather-g-everyday-2"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-g-everyday-3",
+          "text": "Set the rule for skipping songs on the next shared playlist.",
+          "options": [
+            "Give everyone one skip they can use",
+            "Let the song play unless two listeners agree to skip"
+          ],
+          "sourceId": "would-you-rather-g-everyday-3"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-g-everyday-4",
+          "text": "Pick the final act at a neighborhood comedy night.",
+          "options": [
+            "A sports commentary on someone's ordinary bus ride",
+            "A silent mime of two people folding an enormous map"
+          ],
+          "sourceId": "would-you-rather-g-everyday-4"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-g-everyday-5",
+          "text": "The place you planned to visit on your outing is closed. Choose the backup.",
+          "options": [
+            "Try a stop nobody planned",
+            "Do the familiar part of your usual outing"
+          ],
+          "sourceId": "would-you-rather-g-everyday-5"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-g-everyday-7",
+          "text": "The band has time for one encore.",
+          "options": [
+            "Repeat the song that got everyone singing",
+            "Play the song they couldn't fit into the show"
+          ],
+          "sourceId": "would-you-rather-g-everyday-7"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-g-everyday-8",
+          "text": "Decide what to do when it starts drizzling before a picnic.",
+          "options": [
+            "Start inside now so everyone has the full lunch together",
+            "Wait a few minutes for a chance to eat outside"
+          ],
+          "sourceId": "would-you-rather-g-everyday-8"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-g-everyday-9",
+          "text": "Your neighborhood cleanup has ten minutes left.",
+          "options": [
+            "Tidy one last busy stretch of path",
+            "Sort the supplies so the next helpers can start faster"
+          ],
+          "sourceId": "would-you-rather-g-everyday-9"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-g-everyday-10",
+          "text": "A friend wants to try telling a joke to the whole group. Choose how you'll help.",
+          "options": [
+            "Listen to one practice version",
+            "Make a gap after the next story so they get a turn"
+          ],
+          "sourceId": "would-you-rather-g-everyday-10"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-g-everyday-11",
+          "text": "A place you've visited for years offers you one memento. Choose yours.",
+          "options": [
+            "Take home the old mug they used every day",
+            "Learn how they do one small familiar job"
+          ],
+          "sourceId": "would-you-rather-g-everyday-11"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-g-everyday-6",
+          "text": "You have one minute to show the next club member a quick job.",
+          "options": [
+            "Show one whole attempt done well",
+            "Show the common mistake and the way out"
+          ]
         }
       ]
     },
@@ -15576,9 +15836,9 @@
       "add": [
         {
           "id": "cv-3-a-179-2-v2",
-          "text": "What did you once carry all the way home because you were proud of finding it?",
-          "parts": [],
-          "group": "Truth"
+          "text": "What kind of detail do you enjoy hearing someone remember differently when they retell a shared story?",
+          "group": "Truth",
+          "parts": []
         }
       ],
       "replace": [
@@ -15603,10 +15863,9 @@
         },
         {
           "id": "truth-or-dare-g-truth-59",
-          "text": "What little job did someone finally trust you to do?",
-          "parts": [],
+          "text": "What small part of an everyday object do you wish was easier to replace when it wears out?",
           "group": "Truth",
-          "sourceId": "cv-3-a-179-1-v2"
+          "parts": []
         },
         {
           "id": "truth-or-dare-4",
@@ -16375,6 +16634,132 @@
           "text": "Give an imaginary broom one small beat to finish its dance, then show it leaving its bristles at the door and borrowing a tiny chair. You can describe both moves.",
           "parts": [],
           "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-g-truth-51",
+          "text": "What do you usually do first to get your place back after you've been interrupted in the middle of a job?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-g-truth-52",
+          "text": "What do you change first if you can tell your directions are confusing someone?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-g-truth-53",
+          "text": "What's a question you like to ask when someone has just told you good news?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-g-truth-54",
+          "text": "Which kind of instructions do you like to read all the way through before you start?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-g-truth-56",
+          "text": "If you were choosing the music at a small gathering, what would tell you to turn it down?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-g-truth-58",
+          "text": "When you look at something secondhand, what small detail tells you how it was used?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-g-truth-60",
+          "text": "What's one ordinary activity that's worth putting down everything you're carrying before you start?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-g-truth-63",
+          "text": "What's a fair way to share the last piece when two people both want it?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-g-truth-64",
+          "text": "How do you decide a doodle is finished when there's still space left on the page?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-g-truth-66",
+          "text": "When you put a stack of things away, how do you decide what belongs on top?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-g-truth-68",
+          "text": "When would you choose to hear an unfamiliar song instead of a favorite you already know?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-g-truth-69",
+          "text": "How do you give somebody a little more time to answer without making them feel rushed?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-g-truth-70",
+          "text": "What do you prefer to do in silence, even when you have company?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-g-truth-71",
+          "text": "When you need to keep something round from rolling off a table, what's your first easy fix?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-g-truth-73",
+          "text": "What's a small problem you'd rather try to solve once before somebody shows you how it works?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-g-truth-74",
+          "text": "How do you talk about a story with a friend who's halfway through it when you already know the ending?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-g-truth-76",
+          "text": "When you're working next to somebody, what little sign tells you to offer them a hand?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-g-truth-77",
+          "text": "When a group has a free hour and nobody has an idea yet, how do you help get the plan started?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-g-truth-78",
+          "text": "What ordinary object would you use to measure something if you didn't have a ruler?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-g-truth-79",
+          "text": "What simple check tells you a small thing you made is sturdy enough to use?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-g-truth-62",
+          "text": "How do you get everyone’s attention when a group needs to start something at the same time?",
+          "group": "Truth",
+          "parts": []
         }
       ],
       "remove": [
