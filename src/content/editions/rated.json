@@ -1156,8 +1156,167 @@
       "replace": [
         {
           "id": "dont-say-yes-or-no-from-never-have-i-ever-22",
-          "text": "If I put a bell on this chair, does that make it a musical instrument?",
-          "sourceId": "editor-word-29-a"
+          "text": "Do you think a place feels more familiar after you've given it a nickname?"
+        },
+        {
+          "id": "dont-say-yes-or-no-1",
+          "text": "Would you trade a perfectly sharp pencil for one that never gets lost but writes a little fainter?"
+        },
+        {
+          "id": "dont-say-yes-or-no-2",
+          "text": "Do you think a line of sidewalk chalk can make a familiar walk feel like a new route?"
+        },
+        {
+          "id": "dont-say-yes-or-no-4",
+          "text": "Could a dog make a fair choice of board game by putting its nose on a box?"
+        },
+        {
+          "id": "dont-say-yes-or-no-5",
+          "text": "Could you enjoy a story whose main character is never given a name?"
+        },
+        {
+          "id": "dont-say-yes-or-no-7",
+          "text": "Can a paper bird look like it's in a hurry even if nobody draws its feet?"
+        },
+        {
+          "id": "dont-say-yes-or-no-8",
+          "text": "Should a jigsaw puzzle show its hardest corner on the box lid?"
+        },
+        {
+          "id": "dont-say-yes-or-no-9",
+          "text": "Is it worth taking the path beside a stream if the walk takes twice as long?"
+        },
+        {
+          "id": "dont-say-yes-or-no-10",
+          "text": "Could you make a toy steering wheel look like a clock without adding anything to it?"
+        },
+        {
+          "id": "dont-say-yes-or-no-11",
+          "text": "Would you leave the last page of a photo album empty for a picture you haven't taken yet?"
+        },
+        {
+          "id": "dont-say-yes-or-no-12",
+          "text": "Would you order from a café menu written backward if you had a little mirror to read it?"
+        },
+        {
+          "id": "dont-say-yes-or-no-13",
+          "text": "Could a broken zipper make a useful bookmark?"
+        },
+        {
+          "id": "dont-say-yes-or-no-14",
+          "text": "Would you use a backpack with a small window in its front pocket?"
+        },
+        {
+          "id": "dont-say-yes-or-no-15",
+          "text": "Is the best seat on a ferry the one closest to the railing?"
+        },
+        {
+          "id": "dont-say-yes-or-no-17",
+          "text": "Would you keep a fruit bowl that whistles every time it runs out of fruit?"
+        },
+        {
+          "id": "dont-say-yes-or-no-18",
+          "text": "Do you notice a room sounding different after someone puts down a rug?"
+        },
+        {
+          "id": "dont-say-yes-or-no-19",
+          "text": "Should a toy shop let you try a kite indoors before you take it home?"
+        },
+        {
+          "id": "dont-say-yes-or-no-20",
+          "text": "Would a watch be useful if it told you only how long you'd been outside?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-6",
+          "text": "Do you turn a mug's handle toward the next person when you set it down?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-10",
+          "text": "Are you more likely to remember a book's cover than its title?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-11",
+          "text": "Would you label three identical keys with three tiny pictures instead of words?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-15",
+          "text": "Should a street musician take requests after starting the first song?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-19",
+          "text": "Could you tell a loaf of bread from a cake without seeing either one?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-27",
+          "text": "Does a blanket have a right side if both sides feel exactly the same?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-28",
+          "text": "Would you use a bus schedule that gives each stop a drawing instead of a name?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-37",
+          "text": "Would you use a calendar that shows only yesterday, today and tomorrow?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-38",
+          "text": "Could a photograph look like rain without showing a single drop?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-g-1",
+          "text": "Is a hat with a removable brim a better idea than carrying two hats?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-g-7",
+          "text": "Would you keep a silent bell that lights up when someone rings it?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-g-9",
+          "text": "Could a library still feel quiet if every page turned with a tiny chime?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-g-14",
+          "text": "Would one long bench be better than several little seats at the edge of a playground?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-g-15",
+          "text": "Would you add a separate little light for each plant on a windowsill if all of them leaned toward the same lamp?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-g-20",
+          "text": "Do you like the idea of shoes with a little compass stitched on each heel?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-g-23",
+          "text": "Do you think an empty box should come with instructions?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-g-38",
+          "text": "Should a museum label tell you what an object smells like as well as what it looks like?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-g-49",
+          "text": "Do you think a row of stepping stones looks inviting even when it leads nowhere?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-g-54",
+          "text": "Is a wordless comic easier to read on a train than a poem?"
+        },
+        {
+          "id": "dont-say-yes-or-no-16",
+          "text": "Could a cloud shape make a good logo even if nobody agrees what it looks like?"
+        },
+        {
+          "id": "dont-say-yes-or-no-6",
+          "text": "Would you wrap a gift so its shape is obvious but what's inside is still a surprise?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-g-29",
+          "text": "Would you hang a poster even if it was printed too small for the frame you picked?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-5",
+          "text": "Would you bring a cup that folds flat if it tasted slightly like its wrapper?"
         }
       ]
     },
@@ -1240,8 +1399,115 @@
       "replace": [
         {
           "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-3",
-          "text": "Did you mean to wave at me, or would you like a second try?",
-          "sourceId": "editor-word-31-a"
+          "text": "Would you judge an imaginary stinky-cheese contest by smell alone?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-6",
+          "text": "Should a pretend referee count it when the wind blows your hat across the finish line ahead of you?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-11",
+          "text": "Would you correct an imaginary waiter who introduced the crumbs on your table as the appetizer?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-12",
+          "text": "Would you applaud a pretend drummer who played a solo on the tabletop to cover up their hiccups?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-14",
+          "text": "Would you put a paper moustache in a portrait's box so the imaginary curator thinks it fell off the painting?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-15",
+          "text": "Could you convince the pretend mitten contest judges that one giant mitten is the complete pair you promised?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-17",
+          "text": "Is one button a fair fine for smuggling a cupcake into an imaginary toy train's cargo hold?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-19",
+          "text": "Would you warn an imaginary magician that their puppet keeps telling the audience how the trick works?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-25",
+          "text": "Are three leftover peas enough to convince you a pretend dog did the washing-up?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-27",
+          "text": "Will a ‘Back in Five’ sign on a pretend shop's row of garden gnomes get the next shopper to wait?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-31",
+          "text": "Could you keep hosting after your script got stuck to the underside of a pretend party's serving tray?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-39",
+          "text": "Would you claim your pretend craft-fair lantern has a pocket to explain its one very lumpy fold?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-40",
+          "text": "Could you ignore a suspiciously rude squeak from a bench labeled ‘Please Sit’ at an imaginary museum?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-45",
+          "text": "Could you finish a pretend winner's speech after the trophy's handle dropped into your empty mug?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-50",
+          "text": "Would you take credit for a pretend bowling strike if a gust knocked over your last pin?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-55",
+          "text": "Would you believe an imaginary dog walker who said every muddy print on the doormat came from their own shoes?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-56",
+          "text": "Could you pass off a spilled soda as the first exhibit in a pretend aquarium?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-60",
+          "text": "Would you keep your lucky bingo card if the pretend caller admitted the last number came from the laundry basket?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-63",
+          "text": "Would you tell the imaginary stage manager your backstage pass only got you into the broom cupboard?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-78",
+          "text": "Could you sit through an imaginary bus guide introducing your squeaky suitcase as the town's new mascot?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-86",
+          "text": "Could you make an imaginary palace tour believe a clean sock dangling from a model archway was a ghost?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-96",
+          "text": "Would you blame the lunch menu if someone put a single noodle in an imaginary suggestion box?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-32",
+          "text": "Would you keep a pretend apology card that arrived with its message accidentally taped to the outside?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-34",
+          "text": "Would you give a pretend player a point for moving their game piece past the finish on a toy skateboard?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-1",
+          "text": "Could you pass off a loud sneeze as the door opening in a pretend radio play?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-73",
+          "text": "Would you exchange an imaginary raffle prize if its box only held the labels for all the other prizes?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-2",
+          "text": "Would you correct the imaginary art guide who called your round painted turnip a self-portrait?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-89",
+          "text": "Would you tell your imaginary dinner guests that the umbrella stand is holding the soup ladles as part of a fashion show?"
         }
       ]
     },
@@ -1321,8 +1587,123 @@
       "replace": [
         {
           "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-13-11",
-          "text": "Would you laugh at a crush's joke if you missed the punchline?",
-          "sourceId": "editor-word-33-a"
+          "text": "Would you keep a slow-dance scene in which an adult says ‘Take my arm’ and their date earnestly asks which elbow?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-13-9",
+          "text": "Would you finish a toast after an adult character accidentally raises their glass ‘to your lips’ instead of ‘to your health’ on a first date?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-13-14",
+          "text": "Can a grown-up rom-com actor make a first kiss seem awkward by looking more worried about where to put their elbows than about the kiss?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-13-17",
+          "text": "At an adults’ speed date, would you trust a buzzer to distinguish flirting from somebody asking to borrow a pen?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-13-21",
+          "text": "Would an adult date take it as teasing if the café's most romantic seat was labeled ‘Reserved for the person about to blush’?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-13-24",
+          "text": "In a grown-up romance, could ‘Everything looks better up close’ count as flirting if an optician says it while handing over new glasses?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-13-33",
+          "text": "Could a director make a grown-up flirting scene work if the chemistry comes from both characters reaching for the same laundromat dryer handle?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-13-35",
+          "text": "Would ‘Follow my lead’ sound flirty at an adult dance lesson if both dates were still standing perfectly still?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-13-38",
+          "text": "Would a written request marked ‘Pending your approval for a kiss’ make an adult date's invitation smoother?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-13-45",
+          "text": "Would you assume an adult magician at a date-night show is flirting if their prediction card says ‘A first kiss, right here’?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-13-47",
+          "text": "Could ‘You have beautiful eyes’ still work as flirting if the adult dates' costume masks have both slipped over their eyes?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-13-48",
+          "text": "Would you believe a fictional adult meant ‘You look good by candlelight’ as a flirt over one tiny birthday candle stuck in a stale muffin?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-13-54",
+          "text": "Would you keep a jacket awarded ‘Best Supporting Prop’ after it hid a first kiss in a grown-up movie?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-13-57",
+          "text": "Does ‘Only if you ask nicely’ sound like flirting when an adult date says it while passing the sugar?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-13-62",
+          "text": "Could a press agent call an adult romance ‘steamy’ if the only fogged window comes from the kettle during the flirtiest scene?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-13-64",
+          "text": "Would you believe the fictional adult who blames a kiss for writing the wrong date on their hotel form?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-13-65",
+          "text": "Does ‘overnight delivery’ sound flirty if an adult says it to a date while they're tying a bow around an ordinary parcel?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-13-71",
+          "text": "Would a fictional adult date's kiss request still sound romantic if an interpreter delivered it as ‘Please confirm receipt’?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-13-74",
+          "text": "Could a tailor in a rom-com say ‘Do you want a closer fit?’ without the grown-up flirt hearing it as an invitation?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-13-77",
+          "text": "Would you cut ‘Let's get out of these shoes’ from a grown-up romantic scene where both dates are trying to sound suave?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-13-80",
+          "text": "Could an adult character's ‘Worth waiting for’ sound like a dessert review even when they say it just after a first kiss?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-13-85",
+          "text": "Would you notice an adult on a flirty date moving their chair one floor tile closer whenever the other person looks away?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-13-92",
+          "text": "Could ‘Pick a side’ sound like an invitation to get closer if two adult dates say it while looking at a single hammock?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-13-94",
+          "text": "Would you change an adult rom-com actor's line if ‘Do you come here often?’ comes immediately after their date asks to kiss them?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-13-32",
+          "text": "In an adult rom-com, would you trust ‘Your place looks cozy’ as a real furniture compliment after the visitor takes out their overnight bag?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-13-99",
+          "text": "Could a film editor make an adult's flirty blink look like a mistaken wink by holding on it for too long?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-13-41",
+          "text": "Would you think a fictional adult is flirting if they ask for more space on the couch and then unfold a blanket labeled ‘Fits two’?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-13-5",
+          "text": "Would you help a grown-up rom-com character save face after they whisper ‘Let's get some privacy’ straight into a powered karaoke mike?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-13-50",
+          "text": "Would an adult rom-com flirt sound shy if their invitation is ‘Please leave a message after the kiss’?"
+        },
+        {
+          "id": "dont-say-yes-or-no-from-never-have-i-ever-pg-13-2",
+          "text": "After an adult pool date, would ‘Come borrow my pajamas’ sound like an invitation to stay over even if both got their clothes wet?"
         }
       ]
     }
@@ -1457,8 +1838,363 @@
       "replace": [
         {
           "id": "draw-and-guess-g-edition-62",
-          "text": "A mouse asleep in the curled trunk of an elephant",
-          "sourceId": "actedit-14-1-82-a"
+          "text": "A person turning the open flap of a cardboard box into a little desk across their lap"
+        },
+        {
+          "id": "draw-and-guess-1",
+          "text": "A toy block bridge connecting two stacks of books."
+        },
+        {
+          "id": "draw-and-guess-2",
+          "text": "A camel carrying a woven basket on each side."
+        },
+        {
+          "id": "draw-and-guess-3",
+          "text": "A folding paper fan casting its striped shadow across a tabletop."
+        },
+        {
+          "id": "draw-and-guess-4",
+          "text": "A basket of yarn balls with two knitting needles sticking out."
+        },
+        {
+          "id": "draw-and-guess-5",
+          "text": "A snow shovel leaning beside a gate at the end of a cleared path."
+        },
+        {
+          "id": "draw-and-guess-6",
+          "text": "A swim mask resting across a pair of flippers on a towel."
+        },
+        {
+          "id": "draw-and-guess-7",
+          "text": "A cone of thread feeding into a sewing machine."
+        },
+        {
+          "id": "draw-and-guess-8",
+          "text": "A rocking horse with a little saddle and two curved wooden rails."
+        },
+        {
+          "id": "draw-and-guess-9",
+          "text": "A half lemon pressed into the cone of a handheld juicer."
+        },
+        {
+          "id": "draw-and-guess-10",
+          "text": "Seedlings of three different heights in clear pots with their roots visible."
+        },
+        {
+          "id": "draw-and-guess-11",
+          "text": "A magnifying glass enlarging the curl at the tip of a fern."
+        },
+        {
+          "id": "draw-and-guess-12",
+          "text": "A dome-shaped pottery kiln with a low open door and a stack of clay bowls beside it."
+        },
+        {
+          "id": "draw-and-guess-13",
+          "text": "Two different-sized handbells sitting upside down in an open case."
+        },
+        {
+          "id": "draw-and-guess-14",
+          "text": "A long scarf fluttering from a pair of ski poles planted in snow."
+        },
+        {
+          "id": "draw-and-guess-15",
+          "text": "A bus-stop bench shaped like a big open book."
+        },
+        {
+          "id": "draw-and-guess-16",
+          "text": "A row of acorns balanced along the top of a fallen branch."
+        },
+        {
+          "id": "draw-and-guess-17",
+          "text": "A stack of flowerpots arranged like a little person with a leaf scarf."
+        },
+        {
+          "id": "draw-and-guess-19",
+          "text": "A tiny snail sitting on the top edge of an open clam shell."
+        },
+        {
+          "id": "draw-and-guess-20",
+          "text": "A row of houses with one roof shaped like a curled shell."
+        },
+        {
+          "id": "draw-and-guess-g-edition-1",
+          "text": "A cable car passing a lone pine on a steep slope."
+        },
+        {
+          "id": "draw-and-guess-g-edition-2",
+          "text": "A hot-air balloon carrying a bird's nest instead of a basket."
+        },
+        {
+          "id": "draw-and-guess-g-edition-3",
+          "text": "A ring of bread rolls cooling on a round wire rack."
+        },
+        {
+          "id": "draw-and-guess-g-edition-5",
+          "text": "A hanging paper lantern shaped like a pear."
+        },
+        {
+          "id": "draw-and-guess-g-edition-6",
+          "text": "A chick peering over the jagged lip of an empty eggshell half."
+        },
+        {
+          "id": "draw-and-guess-g-edition-8",
+          "text": "Two butterflies perched on opposite ends of a pair of binoculars."
+        },
+        {
+          "id": "draw-and-guess-g-edition-9",
+          "text": "A sled half hidden in a pile of fallen leaves."
+        },
+        {
+          "id": "draw-and-guess-g-edition-10",
+          "text": "A path of stepping stones shaped like jigsaw pieces leading to a garden bench."
+        },
+        {
+          "id": "draw-and-guess-g-edition-12",
+          "text": "A patchwork quilt folded into the shape of a wizard's hat."
+        },
+        {
+          "id": "draw-and-guess-g-edition-13",
+          "text": "A pretzel looped over the handle of an upright fork."
+        },
+        {
+          "id": "draw-and-guess-g-edition-14",
+          "text": "An ink blot shaped like a tree beside an uncapped pen."
+        },
+        {
+          "id": "draw-and-guess-g-edition-15",
+          "text": "A rain chain hanging from a gutter into a barrel."
+        },
+        {
+          "id": "draw-and-guess-g-edition-16",
+          "text": "A mushroom-shaped table with a matching tiny mushroom stool."
+        },
+        {
+          "id": "draw-and-guess-g-edition-17",
+          "text": "An elephant-shaped bookend holding up a leaning book with its trunk."
+        },
+        {
+          "id": "draw-and-guess-g-edition-18",
+          "text": "A broad paintbrush with a comb lying across its bristles."
+        },
+        {
+          "id": "draw-and-guess-g-edition-22",
+          "text": "A little chair made from two cardboard boxes with a cushion on its seat."
+        },
+        {
+          "id": "draw-and-guess-g-edition-23",
+          "text": "One big leaf cut into a spiral, with scissors lying beside the stem."
+        },
+        {
+          "id": "draw-and-guess-g-edition-24",
+          "text": "A paper butterfly clipped to the pull chain of a desk lamp."
+        },
+        {
+          "id": "draw-and-guess-g-edition-25",
+          "text": "A jigsaw puzzle piece wedged into the coin slot of a wooden cash box."
+        },
+        {
+          "id": "draw-and-guess-g-edition-26",
+          "text": "An embroidery hoop holding a stitched outline of a hand."
+        },
+        {
+          "id": "draw-and-guess-g-edition-28",
+          "text": "A bean vine threading through a row of hanging round hoops."
+        },
+        {
+          "id": "draw-and-guess-g-edition-29",
+          "text": "A chess pawn made of ice melting into a little puddle on its square."
+        },
+        {
+          "id": "draw-and-guess-g-edition-19",
+          "text": "A frog asleep under a fan of open playing cards."
+        },
+        {
+          "id": "draw-and-guess-g-edition-21",
+          "text": "One tall flower standing in the gap in a garden fence like a missing picket."
+        },
+        {
+          "id": "draw-and-guess-g-edition-4",
+          "text": "A toy wagon with a little flag rigged to it like a sail."
+        },
+        {
+          "id": "draw-and-guess-g-edition-11",
+          "text": "A pair of rabbit ears sticking out above a basket of carrots."
+        },
+        {
+          "id": "draw-and-guess-g-edition-30",
+          "text": "A child gliding across a bare floor in socks, arms out like an ice skater"
+        },
+        {
+          "id": "draw-and-guess-g-edition-31",
+          "text": "A person sitting on the floor with both bare feet holding the far corners of a towel as their hands fold the near corners"
+        },
+        {
+          "id": "draw-and-guess-g-edition-32",
+          "text": "A broom sweeping a fan of crumbs into an open envelope held like a dustpan"
+        },
+        {
+          "id": "draw-and-guess-g-edition-33",
+          "text": "A person carrying a large jar with both hands and ringing a doorbell with their elbow"
+        },
+        {
+          "id": "draw-and-guess-g-edition-34",
+          "text": "Two people rolling opposite ends of a rug until the two rolls meet in the middle"
+        },
+        {
+          "id": "draw-and-guess-g-edition-35",
+          "text": "A door held open by two rolled socks wedged together under its far corner"
+        },
+        {
+          "id": "draw-and-guess-g-edition-36",
+          "text": "A person walking heel to toe with a beanbag balanced on top of their head"
+        },
+        {
+          "id": "draw-and-guess-g-edition-38",
+          "text": "A ping-pong ball bouncing along the tops of three upside-down mixing bowls"
+        },
+        {
+          "id": "draw-and-guess-g-edition-39",
+          "text": "A person lying on their back with an open book balanced above their face on both feet"
+        },
+        {
+          "id": "draw-and-guess-g-edition-40",
+          "text": "A child rolling a toy truck along a paper sheet to stamp tiny tire tracks"
+        },
+        {
+          "id": "draw-and-guess-g-edition-41",
+          "text": "A person snapping out a blanket in a big wave between two chairs"
+        },
+        {
+          "id": "draw-and-guess-g-edition-42",
+          "text": "Two people carrying a single long rolled-up poster through a doorway, one lifting their end high"
+        },
+        {
+          "id": "draw-and-guess-g-edition-43",
+          "text": "An upside-down stool being pulled on a short rope like a sled for a stack of books across a carpet"
+        },
+        {
+          "id": "draw-and-guess-g-edition-44",
+          "text": "A child hopping over a gap in a hopscotch track made from little floor rugs"
+        },
+        {
+          "id": "draw-and-guess-g-edition-45",
+          "text": "A sock puppet sticking out of an open mail slot in a door"
+        },
+        {
+          "id": "draw-and-guess-g-edition-46",
+          "text": "A person catching crumpled paper in an upside-down open umbrella"
+        },
+        {
+          "id": "draw-and-guess-g-edition-47",
+          "text": "A person drumming on a cardboard tube held still between two floor cushions"
+        },
+        {
+          "id": "draw-and-guess-g-edition-48",
+          "text": "A person unfolding a towel across the handlebars of a stationary exercise bike"
+        },
+        {
+          "id": "draw-and-guess-g-edition-49",
+          "text": "Two people flapping a bedsheet like a parachute so a pair of stuffed toys bounces into the air"
+        },
+        {
+          "id": "draw-and-guess-g-edition-51",
+          "text": "A person fitting a big mitten over both hands held together to test how wide it is"
+        },
+        {
+          "id": "draw-and-guess-g-edition-52",
+          "text": "A person brushing the carpet fibers into a row of handprints"
+        },
+        {
+          "id": "draw-and-guess-g-edition-53",
+          "text": "A person shining a flashlight past a row of toy houses to cast giant rooftop shadows on a wall"
+        },
+        {
+          "id": "draw-and-guess-g-edition-54",
+          "text": "Two people playing table tennis over a floor cushion propped on its edge like a net"
+        },
+        {
+          "id": "draw-and-guess-g-edition-55",
+          "text": "A person holding a big exercise ball between their knees while reading a tiny book"
+        },
+        {
+          "id": "draw-and-guess-g-edition-56",
+          "text": "A person wearing one fluffy slipper and reaching into the sofa cushions to pull out its mate"
+        },
+        {
+          "id": "draw-and-guess-g-edition-57",
+          "text": "A person on a stack of cushions on a low stool, finally high enough to look out a window"
+        },
+        {
+          "id": "draw-and-guess-g-edition-61",
+          "text": "A hand using a capped marker to press a row of bubbles flat in a sheet of bubble wrap"
+        },
+        {
+          "id": "draw-and-guess-g-edition-63",
+          "text": "One person holding a hula hoop upright while someone else rolls a ball through it along the floor"
+        },
+        {
+          "id": "draw-and-guess-g-edition-64",
+          "text": "Tall and short players holding a jump rope so a large wooden bead slides toward the lower end"
+        },
+        {
+          "id": "draw-and-guess-g-edition-66",
+          "text": "A person opening a folding street map so wide it rests across both knees and sticks out on either side"
+        },
+        {
+          "id": "draw-and-guess-g-edition-67",
+          "text": "A person threading a long scarf back and forth between the vertical slats of a dining chair"
+        },
+        {
+          "id": "draw-and-guess-g-edition-69",
+          "text": "A person sliding building blocks out of a bucket and down a board across their knees"
+        },
+        {
+          "id": "draw-and-guess-g-edition-70",
+          "text": "A person standing on one foot in front of a big mirror that shows them upside down"
+        },
+        {
+          "id": "draw-and-guess-g-edition-71",
+          "text": "A person drawing a circle with a pencil tied to a string while their other hand holds the center"
+        },
+        {
+          "id": "draw-and-guess-g-edition-72",
+          "text": "A person using a spool between two chair backs to lift a toy by a thread"
+        },
+        {
+          "id": "draw-and-guess-g-edition-73",
+          "text": "A person waving with a mitten slipped over the far end of a broom handle"
+        },
+        {
+          "id": "draw-and-guess-g-edition-75",
+          "text": "A child tracing a zigzag seam on a patchwork quilt with one finger"
+        },
+        {
+          "id": "draw-and-guess-g-edition-76",
+          "text": "A person clapping two empty ice-cube trays together like cymbals"
+        },
+        {
+          "id": "draw-and-guess-g-edition-77",
+          "text": "Two people keeping two feathers in the air over a table with a hand fan on each side"
+        },
+        {
+          "id": "draw-and-guess-g-edition-78",
+          "text": "A person pushing a big ball up a low ramp with one knee while both hands hold an open umbrella"
+        },
+        {
+          "id": "draw-and-guess-g-edition-79",
+          "text": "A person folding several empty picture frames together into an accordion stack"
+        },
+        {
+          "id": "draw-and-guess-g-edition-80",
+          "text": "A person tossing rolled washcloths into a desk drawer that is pulled all the way out"
+        },
+        {
+          "id": "draw-and-guess-g-edition-60",
+          "text": "A person trying to step over a little rope tied between chairs without touching the bells hanging from it"
+        },
+        {
+          "id": "draw-and-guess-g-edition-65",
+          "text": "A person fanning a folded paper note across a flat table without touching it"
         }
       ]
     },
@@ -1535,13 +2271,135 @@
       "replace": [
         {
           "id": "draw-and-guess-pg-edition-27",
-          "text": "A cheerleader shaking two string mops instead of pompoms",
-          "sourceId": "actedit-14-2-27-b"
+          "text": "A smelly sock draped over the handle of a prize trophy."
         },
         {
           "id": "draw-and-guess-pg-edition-28",
-          "text": "A tap dancer with one tap shoe and one enormous swim fin",
-          "sourceId": "actedit-14-2-28-b"
+          "text": "A person in a barber chair with a comb tangled in their enormous bow tie."
+        },
+        {
+          "id": "draw-and-guess-pg-edition-3",
+          "text": "A drink carton squirting juice into the face of the person opening it."
+        },
+        {
+          "id": "draw-and-guess-pg-edition-6",
+          "text": "A wind-up spider floating in a bowl of cereal."
+        },
+        {
+          "id": "draw-and-guess-pg-edition-13",
+          "text": "A string of little party flags caught on the back of someone's trousers."
+        },
+        {
+          "id": "draw-and-guess-pg-edition-21",
+          "text": "A roller skate trailing a long sheet of toilet paper."
+        },
+        {
+          "id": "draw-and-guess-pg-edition-24",
+          "text": "A little toy car winding up the loose end of a person's shoelace."
+        },
+        {
+          "id": "draw-and-guess-pg-edition-26",
+          "text": "A toy dinosaur standing on a soap pump that squirts into an unsuspecting hand."
+        },
+        {
+          "id": "draw-and-guess-pg-edition-33",
+          "text": "A burst piñata spilling a heap of socks."
+        },
+        {
+          "id": "draw-and-guess-pg-edition-36",
+          "text": "Someone stuck to the same big roll of tape with both hands."
+        },
+        {
+          "id": "draw-and-guess-pg-edition-37",
+          "text": "A person pulling a telephone receiver away from their cheek with a strand of gum still stuck between them."
+        },
+        {
+          "id": "draw-and-guess-pg-edition-39",
+          "text": "A person leaning over a paint tray with a big handprint across their own cheek."
+        },
+        {
+          "id": "draw-and-guess-pg-edition-43",
+          "text": "A damp beach towel caught in the back of someone's waistband and dragging on the ground."
+        },
+        {
+          "id": "draw-and-guess-pg-edition-57",
+          "text": "A giant paper clip fastening the back of someone's jacket to a chair they're trying to leave."
+        },
+        {
+          "id": "draw-and-guess-pg-edition-60",
+          "text": "A server bowing while a stack of sandwiches slides off a tray."
+        },
+        {
+          "id": "draw-and-guess-pg-edition-67",
+          "text": "A squirrel pulling a long popcorn garland out of somebody's coat pocket."
+        },
+        {
+          "id": "draw-and-guess-pg-edition-69",
+          "text": "A hand dropping an ice cube into a fuzzy slipper."
+        },
+        {
+          "id": "draw-and-guess-pg-edition-72",
+          "text": "A referee blowing soap bubbles through a whistle."
+        },
+        {
+          "id": "draw-and-guess-pg-edition-73",
+          "text": "A rain boot with a piece of toast stuck to its sole."
+        },
+        {
+          "id": "draw-and-guess-pg-edition-78",
+          "text": "A paper smiley face taped to the back of someone's jacket."
+        },
+        {
+          "id": "draw-and-guess-pg-edition-85",
+          "text": "A basketball stuck halfway through a hoop's net because the bottom of the net is tied in a big bow."
+        },
+        {
+          "id": "draw-and-guess-pg-edition-88",
+          "text": "Two empty shoes on a bench whose laces are tied into one shared bow."
+        },
+        {
+          "id": "draw-and-guess-pg-edition-91",
+          "text": "A baseball glove catching a meatball that trails a piece of spaghetti."
+        },
+        {
+          "id": "draw-and-guess-pg-edition-92",
+          "text": "A table-tennis player holding a dripping kitchen sponge instead of a paddle."
+        },
+        {
+          "id": "draw-and-guess-pg-edition-16",
+          "text": "A giant feather tickling the nose of a cartoon person asleep in a chair."
+        },
+        {
+          "id": "draw-and-guess-pg-edition-17",
+          "text": "A snorkel sticking out of a kitchen sink piled with dirty dishes."
+        },
+        {
+          "id": "draw-and-guess-pg-edition-25",
+          "text": "A toothbrush sticking out of a coat pocket with toothpaste dripping down the front."
+        },
+        {
+          "id": "draw-and-guess-pg-edition-40",
+          "text": "Someone opening a gift box and pulling out a comically long paper chain instead of a present."
+        },
+        {
+          "id": "draw-and-guess-pg-edition-62",
+          "text": "Someone wearing a popcorn bucket like a helmet, with kernels trickling out behind their ears."
+        },
+        {
+          "id": "draw-and-guess-pg-edition-71",
+          "text": "A person closing a briefcase on a sandwich so it sticks out at both ends."
+        },
+        {
+          "id": "draw-and-guess-pg-edition-82",
+          "text": "A tennis racket being carried like a tray while two cupcakes sink into its strings."
+        },
+        {
+          "id": "draw-and-guess-pg-edition-22",
+          "text": "A person brushing dust under a rug and finding a toy crown underneath it."
+        },
+        {
+          "id": "draw-and-guess-pg-edition-89",
+          "text": "A slice of cake falling off an upright fork that someone is holding like a trophy."
         }
       ]
     },
@@ -1614,18 +2472,151 @@
       "replace": [
         {
           "id": "draw-and-guess-pg-13-edition-35",
-          "text": "Two dancers nose to nose with a balloon wedged between them",
-          "sourceId": "actedit-14-3-35-b"
+          "text": "Two adult dates leaning in bashfully while their long scarves have already tied themselves in a big bow between their coats"
         },
         {
           "id": "draw-and-guess-pg-13-edition-55",
-          "text": "Two profiles going in for a kiss while their baseball caps bump first",
-          "sourceId": "actedit-14-3-55-a"
+          "text": "Two adult movie leads leaning in for a kiss as a blank clapperboard snaps shut between their faces"
         },
         {
           "id": "draw-and-guess-pg-13-edition-9",
-          "text": "A chain of paper hearts joining two school lockers",
-          "sourceId": "actedit-14-3-9-b"
+          "text": "A blushing adult cyclist with a lipstick kiss-print on the front of their bike helmet"
+        },
+        {
+          "id": "draw-and-guess-pg-13-edition-2",
+          "text": "An adult on a date puckering at a carnival mirror that stretches their lips across the whole glass"
+        },
+        {
+          "id": "draw-and-guess-pg-13-edition-4",
+          "text": "A flyswatter catching the little heart from an adult's blown kiss before it reaches their date"
+        },
+        {
+          "id": "draw-and-guess-pg-13-edition-8",
+          "text": "Two adult movie dates leaning in for a kiss just as the seat armrest rises between their noses"
+        },
+        {
+          "id": "draw-and-guess-pg-13-edition-13",
+          "text": "A rose stuck in an adult trumpeter's bell just as they try to serenade a blushing date"
+        },
+        {
+          "id": "draw-and-guess-pg-13-edition-17",
+          "text": "A costumed adult Cupid grabbing their own flying heart-tipped arrow before it reaches their crush"
+        },
+        {
+          "id": "draw-and-guess-pg-13-edition-19",
+          "text": "An adult flirt putting an arm around a coat on a café chair while their real date leans into view from the other side"
+        },
+        {
+          "id": "draw-and-guess-pg-13-edition-20",
+          "text": "Two adult dates on opposite escalators blowing kisses to each other as the stairs carry them apart"
+        },
+        {
+          "id": "draw-and-guess-pg-13-edition-23",
+          "text": "Two adults flirting as they try to peek through the same tiny pair of opera glasses from opposite sides"
+        },
+        {
+          "id": "draw-and-guess-pg-13-edition-34",
+          "text": "A tiny puppet in an adult's jacket pocket blowing a kiss at their date while the jacket owner blushes"
+        },
+        {
+          "id": "draw-and-guess-pg-13-edition-37",
+          "text": "A flustered adult trying to hide a blush from their date with a folding fan caught on their own vest button"
+        },
+        {
+          "id": "draw-and-guess-pg-13-edition-40",
+          "text": "An adult winking at their date with a false eyelash dangling down their cheek"
+        },
+        {
+          "id": "draw-and-guess-pg-13-edition-61",
+          "text": "An adult sending a giant lipstick kiss-print on a plate down a sushi conveyor toward their date"
+        },
+        {
+          "id": "draw-and-guess-pg-13-edition-83",
+          "text": "An adult leaning through kettle steam toward a kiss, with their glasses fogging up before they reach their date"
+        },
+        {
+          "id": "draw-and-guess-pg-13-edition-84",
+          "text": "An adult astronaut blowing a kiss that bounces off the inside of their helmet while their date waits in another suit"
+        },
+        {
+          "id": "draw-and-guess-pg-13-edition-89",
+          "text": "Two adult dates leaning close as static lifts the ends of their hair into the shape of a heart between their heads"
+        },
+        {
+          "id": "draw-and-guess-pg-13-edition-91",
+          "text": "A flirty adult's bow tie unfolding into giant cardboard lips as their date leans closer"
+        },
+        {
+          "id": "draw-and-guess-pg-13-edition-92",
+          "text": "An adult blowing a kiss across a double-date booth and sending the little heart toward the wrong partner"
+        },
+        {
+          "id": "draw-and-guess-pg-13-edition-100",
+          "text": "A flustered adult opening a fortune cookie to find a strip covered only in tiny lipstick kiss-prints while their date smiles"
+        },
+        {
+          "id": "draw-and-guess-pg-13-edition-31",
+          "text": "An adult on a date holding up a snow globe in which two little grown-up figures are puckering right before a kiss"
+        },
+        {
+          "id": "draw-and-guess-pg-13-edition-41",
+          "text": "An adult blowing a kiss to their date just as their dessert's glass cover comes down over the little heart"
+        },
+        {
+          "id": "draw-and-guess-pg-13-edition-47",
+          "text": "A giant drawn lipstick kiss-mark spilling out of a grown-up's phone screen toward their surprised date"
+        },
+        {
+          "id": "draw-and-guess-pg-13-edition-53",
+          "text": "Two adults trying to flirt over a pair of toy cup phones with a heart-shaped knot tangling the string halfway across"
+        },
+        {
+          "id": "draw-and-guess-pg-13-edition-56",
+          "text": "An adult trying to play footsie with their date and accidentally nudging the middle leg of the restaurant table instead"
+        },
+        {
+          "id": "draw-and-guess-pg-13-edition-58",
+          "text": "A grown-up on a dinner date trying to hide a hickey behind a collar so high that their fork can't reach their mouth"
+        },
+        {
+          "id": "draw-and-guess-pg-13-edition-59",
+          "text": "An adult trying to look suave on a first date with a lace bra dangling from their jacket pocket like a pocket square"
+        },
+        {
+          "id": "draw-and-guess-pg-13-edition-71",
+          "text": "A grown-up trying to strike an alluring pose on a long couch just as a tipping cushion flips them straight upright"
+        },
+        {
+          "id": "draw-and-guess-pg-13-edition-77",
+          "text": "An adult trying to loosen their tie suggestively for a date and discovering the long tie is trapped in their own jacket zipper"
+        },
+        {
+          "id": "draw-and-guess-pg-13-edition-79",
+          "text": "An adult making bedroom eyes at their date with their chin in one hand, while the other elbow pushes a folded napkin into the date’s drink"
+        },
+        {
+          "id": "draw-and-guess-pg-13-edition-88",
+          "text": "A grown-up attempting a relaxed pose at the start of a flirty bath date while a whole flotilla of rubber ducks drifts toward their elbow"
+        },
+        {
+          "id": "draw-and-guess-pg-13-edition-90",
+          "text": "Two grown-up dates trying to dance a close tango but following opposite sets of painted footprints until their shoes point away from each other"
+        },
+        {
+          "id": "draw-and-guess-pg-13-edition-1",
+          "text": "A fully clothed adult inviting their date to the open side of a double bed just as a giant teddy bear with its own satin eye mask sits up on that pillow"
+        },
+        {
+          "id": "draw-and-guess-pg-13-edition-14",
+          "text": "A flustered adult opening a glasses case on a dinner date and finding an unopened condom packet sitting exactly where the glasses should be"
+        },
+        {
+          "id": "draw-and-guess-pg-13-edition-3",
+          "text": "Two adult dates lock bedroom eyes over separate dinner candles whose flames lean toward each other more dramatically than the adults do"
+        },
+        {
+          "id": "draw-and-guess-pg-13-edition-5",
+          "text": "A grown-up winking and making a coy ‘call me’ phone-hand gesture at their date, while a lobster on their dinner plate raises one claw in the same pose"
         }
       ]
     }
