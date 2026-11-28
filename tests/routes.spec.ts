@@ -16,6 +16,13 @@ for (const game of games) {
     await expect(page).toHaveTitle(
       new RegExp(game.name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")),
     );
+    const picker = page.getByRole("group", { name: "Choose a content rating" });
+    if (game.availableRatings.length) {
+      await expect(picker.getByRole("button")).toHaveCount(game.availableRatings.length);
+      await expect(picker.locator('button[data-rating="G"]')).toHaveAttribute("aria-pressed", "true");
+    } else {
+      await expect(picker).toHaveCount(0);
+    }
     await page.getByRole("button", { name: /^start game$/i }).click();
     const panel = page.locator(".play-panel").first();
     await expect(panel).toBeVisible();

@@ -18,16 +18,11 @@ if (process.argv.includes("--json")) {
           .join(", ")
       : "original experience";
     console.log(
-      `${String(row.number).padStart(2, "0")}  ${row.name} — ${row.originals} original; ${counts}.`,
+      `${String(row.number).padStart(2, "0")}  ${row.name} — ${row.originals} pack entries; ${counts}.`,
     );
   }
   console.log(
-    `${report.games} games; ${report.entries} original entries; ${tiers.ratedGames} rated games; ${tiers.playableEntries} playable entries; ${issues.length} issues.`,
-  );
-  console.log(
-    tiers.protectedVerified
-      ? "Protected decks decrypted for structure, duplicate and preservation checks."
-      : "Protected key unavailable: reporting sealed manifest counts; private content checks not run.",
+    `${report.games} games; ${report.entries} pack entries; ${tiers.ratedGames} rated games; ${tiers.playableEntries} playable entries; ${issues.length} issues.`,
   );
   for (const issue of issues) console.error(issue);
 }

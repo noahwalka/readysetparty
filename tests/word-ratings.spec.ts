@@ -1,4 +1,6 @@
 import { expect, test, type Page } from "@playwright/test";
+import { publicPacks } from "../src/content/ratings/catalog";
+import { games } from "../src/lib/registry";
 
 type RatedCard = { id: string; text: string; rating: string; gameId: string };
 
@@ -13,7 +15,14 @@ async function startTier(page:Page,slug:string, tier:"PG"|"PG-13", setup=false){
   const response=await responsePromise;
   expect(response.status()).toBe(200);
   const {cards}=await response.json() as {cards:RatedCard[]};
-  expect(cards).toHaveLength(100);
+  const game = games.find((entry) => entry.slug === slug);
+  if (!game) throw new Error("Unregistered test game: " + slug);
+  const published = publicPacks[game.pack][slug][tier];
+  expect(cards).toHaveLength(published.length);
+  expect(new Map(cards.map(card => [card.id, card.text]))).toEqual(
+    new Map(published.map(card => [card.id, card.text])),
+  );
+  expect(new Set(cards.map(card => card.text)).size).toBeGreaterThanOrEqual(2);
   expect(cards.every(card => card.gameId===slug && card.rating===tier)).toBe(true);
   if(setup) await page.getByRole("button",{name:"Start playing",exact:true}).click();
   return cards;

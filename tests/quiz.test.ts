@@ -11,6 +11,15 @@ import {
 import { banks } from "../src/packs/quiz/content";
 import { games } from "../src/packs/quiz/registry";
 
+const publishers = new Set([
+  "handbook.fide.com",
+  "oceanservice.noaa.gov",
+  "www.fisheries.noaa.gov",
+  "www.nasa.gov",
+  "www.usmint.gov",
+  "www.fivb.com",
+]);
+
 test("quiz pack includes nine well-formed, mapped decks and traceable factual answers", () => {
   assert.deepEqual(
     games.map((g) => g.number),
@@ -40,9 +49,14 @@ test("quiz pack includes nine well-formed, mapped decks and traceable factual an
         assert.ok(c.answer && c.explanation, c.id);
       }
       if (["party-trivia", "true-or-false"].includes(slug) || c.source) {
-        assert.match(
-          String(c.source),
-          /^https:\/\/raw\.githubusercontent\.com\/(openstax|nvkelso)\//,
+        const source = new URL(String(c.source));
+        assert.equal(source.protocol, "https:");
+        const publicDataset =
+          source.hostname === "raw.githubusercontent.com" &&
+          /^\/(openstax|nvkelso)\//.test(source.pathname);
+        assert.ok(
+          publishers.has(source.hostname) || publicDataset,
+          "Unreviewed factual publisher",
         );
         assert.match(String(c.reviewed), /^\d{4}-\d{2}-\d{2}$/);
       }
@@ -102,6 +116,21 @@ test("recall is case-insensitive and ignores duplication and mismatches", () => 
   );
   assert.deepEqual(recall(["Pinecone"], ""), []);
 });
+test("the two memory games have separate word pools and complete six-word rounds", () => {
+  const flash = new Set(
+    banks["memory-flash"].map((c) => c.text.trim().toLowerCase()),
+  );
+  const missing = banks["whats-missing"].map((c) =>
+    c.text.trim().toLowerCase(),
+  );
+  assert.equal(flash.size % 6, 0);
+  assert.equal(missing.length % 6, 0);
+  assert.deepEqual(
+    missing.filter((word) => flash.has(word)),
+    [],
+  );
+});
+
 test("six-word rounds use the entire bank exactly once, and exactly one word vanishes", () => {
   for (const slug of ["memory-flash", "whats-missing"]) {
     const words = banks[slug].map((c) => c.text);

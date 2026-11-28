@@ -9,6 +9,10 @@ Reviewed November 28, 2026. Use a source for the question it can answer. A ruleb
 | [Player discussions and reviews](research-players.md) | Five archived Reddit discussions, six Steam review records including opposing Quiplash reviews, and three firsthand reviews from a play journal. Look for clues about setup friction, dead time, shared discoveries and forced jokes. Each account has an identifiable source and a stated scope. |
 | [Humor, social psychology and group design](research-behavior.md) | Research on humor judgments and disagreement, debate, conversation openings and development, plus practitioner guidance on writing choices and modeling decisions. Follow each result to its cited source before applying it to a new group. |
 
+## Calibration research
+
+The [creator evidence](research-creators-calibration.md) and [player accounts](research-player-calibration.md) distinguish writing advice, commercial design decisions and first-hand play. Record source date, access date, game version, audience context, counterexamples and uncertainties. Attribute a requested intensity level to the owner. The sample can suggest what to test at that intensity.
+
 ## Findings to take to a writing session
 
 These are editorial applications grounded in the linked observations. The rehearsal in the last column is how to challenge them.

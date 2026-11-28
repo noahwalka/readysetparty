@@ -1,6 +1,20 @@
 # Ready, Set, Party Games product specification
 
-The [ratings and accounts revision](#revision-content-ratings-and-optional-accounts) governs account and backend behavior in the current release. The original game definitions below continue to define the 80-game library.
+## Current shared-device release
+
+The public site offers all 80 games through one shared device. People can enter, play, choose any supported rating and favorite games without signing in. This revision updates the homepage, audience selection, storage and deck delivery. The original brief below preserves the per-game requirements. [Current inventory](ratings-inventory.md)
+
+### Homepage and navigation
+
+The homepage uses the game-night lounge composition, existing brand logo, “Less scrolling. More laughing.” headline, **Find a Game** library link and **Surprise Us** random-game action. Readers can continue to eight featured games, browse categories, explore After Dark and revisit recently played games. The library, Favorites and individual game rules have direct routes. The responsive layout keeps the headline and actions readable beside the neon question-mark cards and dice.
+
+### Ratings and local play
+
+- Fifty-nine games offer G (Everyone), PG (Playful), PG-13 (Spicy) and R (After Dark, 18+). The other 21 keep the original experience. These are the site's editorial classifications.
+- The rules screen defaults to G on a new device. A previously saved G, PG or PG-13 choice can become the initial selection. R requires a deliberate choice within the current game and is never saved as a default. The After Dark directory opens a game's rules.
+- Selecting a rating and starting a game fetches that game's deck from its public runtime endpoint. A fresh checkout can serve all four ratings. Adult labels communicate the intended audience; account creation, age verification and content encryption are outside the current product. [Deck contract](deck-delivery.md)
+- Favorites, recent game slugs, group size and the last G, PG or PG-13 choice are device-local. Resetting saved data clears them. Active play keeps names, secret roles, votes, answers and scores in memory. Players control reveal and conceal during a private handoff.
+- The live catalog has 17,709 playable mappings after editorial review. The review target remains 100 approved entries per applicable tier, or 100 truths plus 100 dares for Truth or Dare. Record actual counts at each release. [Classification rules](ratings-plan.md) · [Editorial history](content-overhaul.md)
 
 ## Original brief
 
@@ -225,12 +239,6 @@ If tool/session limits prevent completion, leave the app runnable, record precis
 Start by inspecting the repository, then implement the website.
 ---
 
-## Revision: content ratings and optional accounts
+## Historical ratings revision
 
-This revision supersedes the original account/backend restriction. All 80 shared-device games, their mechanics and the public library remain available. Guests may choose G (Everyone), PG (Playful), or PG-13 (Spicy) without payment or registration. R (After Dark, 18+) is also free. It requires a signed-in, email-confirmed account with an explicit adult self-attestation. These labels are the site's classifications. Self-attestation is not identity or proof-of-age verification.
-
-Each rated game shows four color-coded choices on its pre-game rules screen. The initial preference is G. Only an unrestricted preference may be saved; R requires a deliberate choice and can be resumed after its account flow. Ineligible users see an accessible unlock dialog. The account service supports email and password, confirmation, recovery, optional Google OAuth, sign-out, settings, deletion, and persistent favorites and unrestricted preferences. Session roles, player names and submitted in-game answers remain local to the active round.
-
-A selected deck contains entries with stable card ID, game ID, rating, category, main text and the structured fields its engine needs. A server endpoint resolves the chosen tier. Adult source material and the encryption key stay outside version control. The server authenticates and checks eligibility before decrypting or serving that game's adult deck. Mechanical, memory and factual activities that do not benefit from tiers keep their original experience.
-
-The editorial target is 100 usable entries per applicable game per rating, or 100 truths plus 100 dares per rating. Each tier should differ in subject and tone. Original cards stay in the playable catalog. Keep the no-repeat, skip, consent, and private-handling requirements. The current per-game review, inventory, provenance and any editorial shortfalls are in ratings-inventory.md.
+An intermediate release introduced four ratings, account-based access to After Dark, and cross-device preferences. It also established the per-tier editorial targets and stable card metadata used in the current game catalog. The current release uses anonymous public runtime delivery and device-local preferences. Historical audit and test figures for the earlier release are preserved in the editorial record. [Editorial release record](content-overhaul.md)

@@ -1,3 +1,4 @@
+import { applyUnratedEditions } from "@/content/editions/unrated";
 // Each row is one playable topic, pair, rule, mission, question, or complete alibi scene.
 export const topics = [
   "A plan that fell apart before it even started",
@@ -314,7 +315,7 @@ function entries(slug: string, data: readonly string[]) {
   return data.map((text, i) => ({ id: slug + "-" + (i + 1), text }));
 }
 
-export const banks: Record<string, Entry[]> = {
+const originalBanks: Record<string, Entry[]> = {
   "true-story-or-fake": entries("story", topics),
   "word-imposter": entries("word", words),
   "odd-word-out": pairs.map(([text, alternate], i) => ({
@@ -336,3 +337,5 @@ export const banks: Record<string, Entry[]> = {
     questions,
   })),
 };
+
+export const banks = applyUnratedEditions(originalBanks);

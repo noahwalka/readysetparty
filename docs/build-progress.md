@@ -1,39 +1,32 @@
 # Build progress
 
-## Ratings and accounts release
+## Current release
 
-All 80 game routes retain their original mechanics. Fifty-nine games offer the four ratings, and the other 21 keep their original public play. All 1,808 original entries are present. All 236 rated game/tier combinations meet the target, including 100 truths and 100 dares per rating. [Game-by-game decisions and counts](ratings-inventory.md) · [Implementation plan](ratings-plan.md) · [Current requirements](product-spec.md#revision-content-ratings-and-optional-accounts)
+The redesigned homepage opens with **Find a Game** and **Surprise Us**, followed by featured games and categories. Every deck is accessible without an account. The game rules page records the player's current selection, and **Start game** fetches only the chosen game and rating. Favorites and preferences live in the shared device's browser. The new release uses no database, identity provider or deployment secrets. [Product specification](product-spec.md#current-shared-device-release) · [Deck delivery](deck-delivery.md)
 
-| Playable cards | G | PG | PG-13 | R | Total |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| Rated games | 6,333 | 6,005 | 6,000 | 6,000 | 24,338 |
-| Unrated games | | | | | 480 |
-| Full catalog | | | | | 24,818 |
+| Catalog measure | Current count |
+| --- | ---: |
+| Games | 80 |
+| Games with four ratings | 59 |
+| Games with an original experience | 21 |
+| G mappings in rated games | 5,075 |
+| PG mappings in rated games | 3,617 |
+| PG-13 mappings in rated games | 4,230 |
+| R mappings in rated games | 4,304 |
+| Mappings in original, unrated experiences | 483 |
+| Total playable mappings | 17,709 |
 
-There are 16,140 distinct source IDs across the full catalog. A preference pair can also form a ballot, and a fictional predicament can supply a story twist and an improv scene. The inventory tracks those adaptations by source ID. Each game gets distinct audience decks. Cards retire as they are drawn or skipped until the group explicitly starts another run.
+Before ratings and game-specific edits, the current six pack banks hold 1,811 entries. The original first-release table below records the 1,808 entries available at that time. The later editorial project began with 24,818 mapped entries and published 17,709. The CSV and current inventory give the per-game figures, including Truth and Dare counts. [Editorial record](content-overhaul.md) · [Current inventory](ratings-inventory.md) · [CSV](editorial-counts.csv)
 
-The pre-game picker remembers the most recent public selection. Guests can return to public play directly from the After Dark lock. Signed-in players can store favorites, group size and a public rating across devices. The account flow supports email/password, optional Google, confirmation, recovery, sign-out and deletion. Verified email and an explicit 18+ declaration unlock the protected content. The server resolves identity and active session on every R request before opening the per-game encrypted record. Responses are private and non-cacheable. Sign-out revokes the current session and clears the active protected round across tabs. [Secure account and database setup](auth-setup.md) · [Archive deployment and private editorial backup](protected-content.md)
+### Screens and verification
 
-### Verification for this release
+The homepage artwork and two primary actions are visible at the top of the redesigned landing page. The After Dark directory shows available games, while each rated game's rules screen presents the four choices. [Desktop homepage](screenshots/homepage.png) · [Mobile homepage](screenshots/homepage-mobile.png) · [Desktop After Dark directory](screenshots/after-dark-desktop.png) · [Mobile After Dark directory](screenshots/after-dark-mobile.png) · [Desktop rating picker](screenshots/rating-picker-desktop.png) · [Mobile rating picker](screenshots/rating-picker-mobile.png)
 
-| Check | Result |
-| --- | --- |
-| Content validation | All 80 games checked, including decrypted R content, source preservation, duplicates, quotas, structured fields and Truth/Dare partitions. Zero issues. |
-| TypeScript, ESLint and Next production build | Passed. All 80 game pages, eight category pages and the After Dark directory built. |
-| Node tests | 40 passed, including the account migrations on PostgreSQL via PGlite, concurrent preference changes, encrypted archive integrity and card validation. |
-| Chromium gameplay and UI | 173 passed against the final production build. Covers direct entry, start and replay for all 80 games, public tier selection, nonrepeating draws, private handoffs, account screens, and layouts at 360, 390, 768 and 1280 pixels. |
-| Account and access integration | 26 passed against production Next.js with a loopback Supabase protocol fixture. Includes all 59 eligible R responses, guest/public and denied requests, sign-up, confirmation, age declaration, recovery, direct links, sign-out, deletion and overlapping preference saves from separate browsers. |
-| Production asset inspection | All 6,000 protected cards checked against 808 Git-visible source and production text files. No matching protected card IDs, prompt fingerprints or content key found. None of the 21 production file-trace manifests included the private editorial directory or the key. |
-| Clean checkout | Public build and play verified using only Git-visible files and dependencies. A guest received all three public tiers and HTTP 401 for R. Missing deck key failed closed. |
-| Accessibility sample | axe-core 4.11.1 found zero WCAG A/AA violations across nine views at 360px and 1280px. Views covered the home and After Dark directories, picker, lock dialog, sign-up, sign-in, both password forms and account settings. Account views used simulated provider responses. |
-
-The linked screens show the production game entry and guest unlock dialog. [Desktop picker](screenshots/rating-picker-desktop.png) · [Phone picker](screenshots/rating-picker-mobile.png) · [Desktop dialog](screenshots/after-dark-desktop.png) · [Phone dialog](screenshots/after-dark-mobile.png)
-
-Live SMTP delivery, Google consent, staging credentials, physical-device browsers and human screen-reader use remain unverified. The owner must configure a Supabase project, apply both migrations, and supply the matching server-side archive key to enable hosted After Dark play. No external services were provisioned.
+The catalog validator checked all 80 games and 17,709 playable entries with zero issues. The production build, TypeScript, lint and 45 unit tests passed. All 184 Playwright tests passed against the production server, including starts and replays for every game and 320 game-and-rating API combinations. A clean checkout built and served all 4,304 After Dark cards without credentials. The production scan found zero After Dark card fingerprints in 531 static assets and prerendered responses. The homepage was also checked at 12 viewport widths from 320 to 1916 pixels. [Verification commands](../README.md#checks)
 
 ## Original 80-game release
 
-The first release began with a two-line README. The shared-device workflow uses the Next.js App Router, TypeScript, Tailwind, local assets, and six independently loaded game packs. The exact brief lives in product-spec.md.
+The first release began with a two-line README. The shared-device workflow uses the Next.js App Router, TypeScript, Tailwind, local assets, and six independently loaded game packs. The original brief is preserved in the product specification. [Product specification](product-spec.md)
 
 | Milestone | Status |
 | --- | --- |
@@ -47,7 +40,7 @@ Milestone A established the app, inspected the checkout, and verified the stack 
 
 ## Original release inventory
 
-Counts are complete playable entries in each game’s bank. The two memory games share the same vocabulary, so the total below counts mappings to games. Two Truths and a Lie and Count to 20 use player input and procedural logic.
+This table records the initial release’s complete playable entries in each game bank. At the initial release the two memory games shared one vocabulary bank. The total below counts the same word once for each game where it appeared. Two Truths and a Lie and Count to 20 use player input and procedural logic.
 
 | # | Game | Mechanic | Entries |
 | ---: | --- | --- | ---: |
@@ -136,7 +129,7 @@ Counts are complete playable entries in each game’s bank. The two memory games
 
 ## Original release verification
 
-Run commands from the project root. These results are from the local Linux cloud workspace, using Node 24.22.3 and its installed Chromium browser.
+These results describe the original release in the local Linux cloud workspace using Node 24.22.3 and its installed Chromium browser. Current checkout commands are in the project README. [Local checks](../README.md#checks)
 
 | Check | Result |
 | --- | --- |
@@ -152,7 +145,7 @@ Run commands from the project root. These results are from the local Linux cloud
 
 The initial integrated run found ambiguous test locators for error messages and a refresh that raced navigation. The browser tests now wait for navigation to commit and check the validation error inside the relevant form. Subsequent checks also verified the mobile Favorites label and the library heading structure.
 
-The supplied logo was prepared for display on the dark navigation bar. Game art and fonts are served locally. Screenshots: [homepage](screenshots/homepage.png), [library](screenshots/library.png), [timed game](screenshots/timed-game.png), [private handoff](screenshots/private-reveal.png).
+The supplied logo was prepared for display on the dark navigation bar. Game art and fonts are served locally. The library, timed-game and private-handoff screenshots illustrate these shared-device flows. [Library](screenshots/library.png) · [Timed game](screenshots/timed-game.png) · [Private handoff](screenshots/private-reveal.png)
 
 ## Original release limits and status
 

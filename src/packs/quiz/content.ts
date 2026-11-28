@@ -1,3 +1,4 @@
+import { applyUnratedEditions } from "@/content/editions/unrated";
 import type { Entry } from "@/lib/types";
 import { trivia, trueFalse } from "./facts";
 import { comparison, numeric } from "./numbers";
@@ -175,7 +176,7 @@ const targets = [
 ];
 const seeds = (slug: string, items: string[]) =>
   items.map((text, i) => ({ id: `${slug}-${i + 1}`, text }));
-export const banks: Record<string, Entry[]> = {
+const originalBanks: Record<string, Entry[]> = {
   "party-trivia": trivia,
   "true-or-false": trueFalse,
   "closest-guess-wins": numeric,
@@ -186,3 +187,5 @@ export const banks: Record<string, Entry[]> = {
   "whats-missing": seeds("missing", words),
   "20-questions": seeds("target", targets),
 };
+
+export const banks = applyUnratedEditions(originalBanks);

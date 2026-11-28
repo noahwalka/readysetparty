@@ -1,16 +1,21 @@
 "use client";
+
 import Image from "next/image";
-import AccountNav from "./account-nav";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Bookmark, House, LayoutGrid } from "lucide-react";
-import { usePrefs } from "@/lib/local";
+import { House, LayoutGrid } from "lucide-react";
+
 export default function Nav() {
-  const path = usePathname(),
-    prefs = usePrefs();
+  const path = usePathname();
+  const inLibrary =
+    path.startsWith("/games") ||
+    path.startsWith("/categories") ||
+    path === "/after-dark" ||
+    path === "/favorites";
+
   return (
     <header className="site-header">
-      <div className="wrap nav-inner">
+      <div className="nav-inner">
         <Link
           className="brand"
           href="/"
@@ -18,46 +23,31 @@ export default function Nav() {
         >
           <Image
             src="/art/logo.webp"
-            priority
-            sizes="145px"
-            width={145}
-            height={61}
-            alt="Ready, Set, Party Games"
+            loading="eager"
+            sizes="(max-width: 610px) 100px, (max-width: 1450px) 12vw, 215px"
+            width={560}
+            height={256}
+            alt=""
           />
         </Link>
         <nav aria-label="Main navigation">
           <Link
-            aria-label="Home"
-            className={path === "/" ? "active" : ""}
+            className={path === "/" ? "active" : undefined}
             aria-current={path === "/" ? "page" : undefined}
             href="/"
           >
-            <House size={16} />
-            <span>Home</span>
+            <House aria-hidden="true" />
+            Home
           </Link>
           <Link
-            aria-label="Game library"
-            className={
-              path.startsWith("/games") || path.startsWith("/categories")
-                ? "active"
-                : ""
-            }
+            className={inLibrary ? "active" : undefined}
+            aria-current={path === "/games" ? "page" : undefined}
             href="/games"
           >
-            <LayoutGrid size={16} />
-            <span>Game library</span>
+            <LayoutGrid aria-hidden="true" />
+            Game Library
           </Link>
         </nav>
-        <Link
-          href="/favorites"
-          aria-label="Favorites"
-          className={"saved-nav " + (path === "/favorites" ? "active" : "")}
-        >
-          <Bookmark size={16} />
-          <span>Favorites</span>
-          {prefs.favorites.length > 0 && <b>{prefs.favorites.length}</b>}
-        </Link>
-        <AccountNav key={path} />
       </div>
     </header>
   );

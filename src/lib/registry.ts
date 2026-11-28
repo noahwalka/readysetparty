@@ -30,7 +30,7 @@ const ratedGameSlugs = [
   ...ratedActing,
   ...ratedPrivate,
 ];
-// Each game's array is the source of truth for its picker and API authorization.
+// Each game's array is the source of truth for the picker and the deck API’s supported ratings.
 const ratingsByGame: Record<string, readonly Rating[]> = Object.fromEntries(
   ratedGameSlugs.map((slug) => [slug, ratings]),
 );

@@ -16,7 +16,6 @@ import {
   UsersRound,
   Pencil,
   Minus,
-  LockKeyhole,
   MoonStar,
 } from "lucide-react";
 import type { Game } from "@/lib/types";
@@ -26,7 +25,6 @@ import {
   availableRatingsFor,
 } from "@/lib/registry";
 import { favorite, usePrefs } from "@/lib/local";
-import { useAccount } from "@/lib/account";
 export const icons = {
   Conversation: MessagesSquare,
   People: UsersRound,
@@ -72,8 +70,6 @@ export function GameArt({ game }: { game: Game }) {
 }
 export default function GameCard({ game }: { game: Game }) {
   const Icon = icons[game.category];
-  const { account } = useAccount();
-  const Mark = account?.verified && account.adult ? MoonStar : LockKeyhole;
   return (
     <article className={"game-card " + categorySlug(game.category)}>
       <Link className="card-link" href={"/games/" + game.slug}>
@@ -87,9 +83,9 @@ export default function GameCard({ game }: { game: Game }) {
             {availableRatingsFor(game.slug).includes("R") && (
               <span
                 className="card-dark"
-                title="Optional After Dark deck for eligible adults"
+                title="Optional R-rated After Dark deck"
               >
-                <Mark size={12} /> 18+
+                <MoonStar size={12} /> R deck
               </span>
             )}
           </div>

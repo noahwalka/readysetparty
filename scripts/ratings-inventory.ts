@@ -90,17 +90,17 @@ export function inventoryMarkdown(report: ReturnType<typeof auditRatings>) {
   const lines = [
     "# Rating inventory",
     "",
-    "All 80 games were reviewed individually. Counts represent distinct mapped cards, including the original cards preserved in each supported game. An em dash means the game uses its original experience. A zero-original game is procedural or player-authored.",
+    "All 80 games were reviewed individually. Counts represent cards as served by each game after editorial decisions. An em dash means the game uses its original experience. A zero-original game is procedural or player-authored.",
     "",
-    `**${report.ratedGames} games with rating selection and ${80 - report.ratedGames} original experiences.** The playable banks contain ${report.playableEntries.toLocaleString("en-US")} entries, including ${report.originalEntries.toLocaleString("en-US")} original entries. The rated decks contain ${ratings.map((r) => r + " " + report.tierTotals[r]).join(", ")}.`,
+    `**${report.ratedGames} games with rating selection and ${80 - report.ratedGames} original experiences.** The playable banks contain ${report.playableEntries.toLocaleString("en-US")} entries. Before rating selection and per-tier edits, the pack banks contain ${report.originalEntries.toLocaleString("en-US")} entries. The rated decks contain ${ratings.map((r) => r + " " + report.tierTotals[r]).join(", ")}.`,
     "",
-    `The mapped total counts a prompt once per playable game. Across all games, there are **${report.uniqueSourceIds ?? "unverified"} distinct source IDs** and **${report.uniqueStructuredCards ?? "unverified"} distinct normalized card structures**. A compatible game may reuse a source with a new card ID. Distinct underlying source IDs by tier are ${ratings.map((r) => r + " " + (report.perRatingSourceIds[r] ?? "unverified")).join(", ")}. Separate vocabulary banks that happen to contain identical words have distinct source IDs but the same normalized structure.`,
+    `The mapped total counts a prompt once per playable game. Across all games, there are **${report.uniqueSourceIds} distinct source IDs** and **${report.uniqueStructuredCards} distinct normalized card structures**. A compatible game may reuse a source with a new card ID. Distinct underlying source IDs by tier are ${ratings.map((r) => r + " " + report.perRatingSourceIds[r]).join(", ")}. Separate vocabulary banks that happen to contain identical words have distinct source IDs but the same normalized structure.`,
     "",
     `**${report.gamesMeetingTargets} of ${report.ratedGames} rated games** meet the target in all four decks. **${report.tiersMeetingTargets} of ${report.ratedGames * 4} offered tiers** meet their target individually.`,
     "",
-    "Targets are 100 distinct entries per offered rating, or 100 truths **and** 100 dares in each Truth or Dare rating. The last column identifies every shortfall. The validator compares functional content across tiers, checks original entries, and counts Truth and Dare separately. A clean checkout without the deployment key can validate public banks and encrypted-manifest counts. Full protected-content validation requires the matching key.",
+    "Targets are 100 distinct entries per offered rating, or 100 truths **and** 100 dares in each Truth or Dare rating. The last column identifies every shortfall. The validator compares functional content across tiers, checks the disposition of original entries, and counts Truth and Dare separately. The validator reads all four approved tiers directly from the checkout. After Dark cards are loaded by the server when a player selects R.",
     "",
-    "| # | Game | Decision and review | Original | G | PG | PG-13 | R | Below target (actual/target) |",
+    "| # | Game | Decision and review | Pack bank | G | PG | PG-13 | R | Below target (actual/target) |",
     "| ---: | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |",
   ];
   for (const row of report.inventory) {

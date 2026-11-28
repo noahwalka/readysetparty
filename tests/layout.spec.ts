@@ -16,10 +16,21 @@ for (const width of [360, 390, 768, 1280]) {
       page.getByRole("link", { name: "Skip to content" }),
     ).toBeFocused();
     await checkWidth();
-    await page.getByRole("link", { name: "Find a game" }).click();
+    const navigation = page.getByRole("navigation", { name: "Main navigation" });
+    await expect(navigation.getByRole("link")).toHaveCount(2);
+    await expect(navigation.getByRole("link", { name: /^Home$/i })).toHaveAttribute("aria-current", "page");
+    await expect(navigation.getByRole("link", { name: /^Game library$/i })).toHaveAttribute("href", "/games");
+    const hero = page.getByRole("region", { name: /Less scrolling.*More laughing/i });
+    await expect(hero.getByRole("heading", { level: 1 })).toBeVisible();
+    await expect(hero.getByText("80+ PARTY GAMES")).toBeVisible();
+    await expect(hero.getByRole("list", { name: "Ways to play" }).getByRole("listitem")).toHaveCount(3);
+    const surprise = hero.getByRole("button", { name: /^surprise us$/i });
+    await expect(surprise).toBeVisible();
+    await hero.getByRole("link", { name: /^find a game$/i }).click();
     await expect(page.getByRole("searchbox")).toBeVisible();
     await checkWidth();
     await page.getByRole("searchbox").fill("Name Five");
+    await expect(page.locator(".card-link")).toHaveCount(1);
     await page.locator(".card-link").click();
     await page.getByRole("button", { name: "Start game", exact: true }).click();
     await expect(

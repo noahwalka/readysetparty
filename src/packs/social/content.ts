@@ -1,3 +1,4 @@
+import { applyUnratedEditions } from "@/content/editions/unrated";
 import type { Entry } from "@/lib/types";
 import { banks as lines } from "./banks";
 
@@ -11,7 +12,7 @@ function groupFor(slug: string, index: number) {
   if (slug === "tongue-twister-showdown")
     return index < 10 ? "Warm-up" : "Tricky";
 }
-export const banks: Record<string, SocialCard[]> = Object.fromEntries(
+const originalBanks: Record<string, SocialCard[]> = Object.fromEntries(
   Object.entries(lines).map(([slug, bank]) => [
     slug,
     bank.split("\n").map((row, i) => {
@@ -20,3 +21,5 @@ export const banks: Record<string, SocialCard[]> = Object.fromEntries(
     }),
   ]),
 );
+
+export const banks = applyUnratedEditions(originalBanks);
