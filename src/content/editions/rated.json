@@ -2783,6 +2783,118 @@
           "id": "charades-pg-edition-76",
           "text": "Wriggling out of a sleeping bag after putting it on upside down",
           "sourceId": "actedit-1-2-81-a"
+        },
+        {
+          "id": "charades-8",
+          "text": "Pull a sock from the laundromat dryer, recoil, and pinch your nose with an imaginary clothes peg."
+        },
+        {
+          "id": "charades-10",
+          "text": "Read in bed, drop the imaginary book onto your own face, then pretend you meant to use it as a sleep mask."
+        },
+        {
+          "id": "charades-36",
+          "text": "Pinch a fry off an imaginary plate, freeze midbite, then cover the empty spot with a napkin."
+        },
+        {
+          "id": "charades-pg-edition-1",
+          "text": "Hug an imaginary balloon that starts to squeak, then hide it under your shirt and act as if nothing happened."
+        },
+        {
+          "id": "charades-pg-edition-2",
+          "text": "Curl an imaginary dumbbell, check whether anyone is watching, then take a sneaky drink from the weight."
+        },
+        {
+          "id": "charades-pg-edition-5",
+          "text": "Blow an imaginary referee whistle, discover gum stuck to it, and awkwardly peel the whistle off your face."
+        },
+        {
+          "id": "charades-pg-edition-7",
+          "text": "Flip an imaginary pancake so it lands at your elbow, then proudly wear it like a patch."
+        },
+        {
+          "id": "charades-pg-edition-9",
+          "text": "Pretend your sleeve is wet, shake it over an imaginary flowerpot, and smile like you meant to water it."
+        },
+        {
+          "id": "charades-pg-edition-10",
+          "text": "Pose with an imaginary soda you secretly shook, open it, then reluctantly clean your pretend glasses."
+        },
+        {
+          "id": "charades-pg-edition-12",
+          "text": "Pick up an imaginary trophy with a grand smile, realize it's full of yesterday's punch, and silently pour it out."
+        },
+        {
+          "id": "charades-pg-edition-13",
+          "text": "Show off an imaginary yo-yo trick, lose track of the string, then proudly exhibit the knot you made."
+        },
+        {
+          "id": "charades-pg-edition-18",
+          "text": "Hold open an imaginary lift door for someone, discover you were rescuing a coat hanger, and nod courteously anyway."
+        },
+        {
+          "id": "charades-pg-edition-20",
+          "text": "Show a pretend dentist your best smile, notice an imaginary bit of spinach, and smile with only half your mouth."
+        },
+        {
+          "id": "charades-pg-edition-22",
+          "text": "Bring up a pretend microphone for a speech, realize it's a wet sponge, and squeeze it discreetly below the imaginary podium."
+        },
+        {
+          "id": "charades-pg-edition-23",
+          "text": "Lean casually near an imaginary wet paint sign, notice a bright stripe on your elbow, and pose to show it was intentional."
+        },
+        {
+          "id": "charades-pg-edition-24",
+          "text": "Guide imaginary binoculars to your face, see they are pointed backward, and wave proudly at a very distant friend."
+        },
+        {
+          "id": "charades-23",
+          "text": "Mime an imaginary slurp so grand that you check both sides for witnesses, then wipe your cup like a detective."
+        },
+        {
+          "id": "charades-pg-edition-3",
+          "text": "Hide an imaginary confetti tube in a gift bag, flinch at the burst, and slowly hand the bag to someone anyway."
+        },
+        {
+          "id": "charades-pg-edition-4",
+          "text": "Practice a grand imaginary toast, notice your napkin still tucked into your collar, and make it an impromptu flag."
+        },
+        {
+          "id": "charades-pg-edition-6",
+          "text": "Silently ring an imaginary cowbell like an orchestra conductor, then freeze to pretend you were just stretching."
+        },
+        {
+          "id": "charades-pg-edition-17",
+          "text": "Spin an imaginary award wheel, notice you are pointing to your own prize, then quickly send the wheel back around."
+        },
+        {
+          "id": "charades-pg-edition-19",
+          "text": "Sprinkle imaginary cheese over a dish, discover you never removed the lid, and serve the garnished lid with a flourish."
+        },
+        {
+          "id": "charades-pg-edition-21",
+          "text": "Set down an imaginary cymbal beside a napping friend, freeze at the wobble, then smother it with a pretend pillow."
+        },
+        {
+          "id": "charades-pg-edition-25",
+          "text": "Seal an imaginary envelope with a smooch, notice somebody watching, and pretend you were checking for a leak."
+        },
+        {
+          "id": "charades-pg-edition-29",
+          "text": "Offer a napkin to an imaginary llama, jump at the spit, then tentatively offer it a much bigger napkin."
+        },
+        {
+          "id": "charades-pg-edition-8",
+          "text": "Polish an imaginary window, discover your own nose left the smudge, then try to polish your nose too."
+        },
+        {
+          "id": "charades-pg-edition-11",
+          "text": "Pump an imaginary bicycle tire, freeze when the handle comes loose, then present it like a magician's wand."
+        },
+        {
+          "id": "charades-pg-edition-16",
+          "text": "Signal an imaginary dog to sit, wait for it to ignore you, then obey your own signal with a sheepish look."
         }
       ]
     },
@@ -37100,6 +37212,146 @@
           "id": "telephone-charades-from-charades-pg-edition-76",
           "text": "Bow after a magic trick, then fish the missing rabbit out of your sleeve.",
           "sourceId": "actedit-12-2-83-b"
+        },
+        {
+          "id": "telephone-charades-from-charades-8",
+          "sourceId": "charades-8",
+          "text": "Pull a sock from the laundromat dryer, recoil, and pinch your nose with an imaginary clothes peg."
+        },
+        {
+          "id": "telephone-charades-from-charades-10",
+          "sourceId": "charades-10",
+          "text": "Read in bed, drop the imaginary book onto your own face, then pretend you meant to use it as a sleep mask."
+        },
+        {
+          "id": "telephone-charades-from-charades-36",
+          "sourceId": "charades-36",
+          "text": "Pinch a fry off an imaginary plate, freeze midbite, then cover the empty spot with a napkin."
+        },
+        {
+          "id": "telephone-charades-from-charades-pg-edition-1",
+          "sourceId": "charades-pg-edition-1",
+          "text": "Hug an imaginary balloon that starts to squeak, then hide it under your shirt and act as if nothing happened."
+        },
+        {
+          "id": "telephone-charades-from-charades-pg-edition-2",
+          "sourceId": "charades-pg-edition-2",
+          "text": "Curl an imaginary dumbbell, check whether anyone is watching, then take a sneaky drink from the weight."
+        },
+        {
+          "id": "telephone-charades-from-charades-pg-edition-5",
+          "sourceId": "charades-pg-edition-5",
+          "text": "Blow an imaginary referee whistle, discover gum stuck to it, and awkwardly peel the whistle off your face."
+        },
+        {
+          "id": "telephone-charades-from-charades-pg-edition-7",
+          "sourceId": "charades-pg-edition-7",
+          "text": "Flip an imaginary pancake so it lands at your elbow, then proudly wear it like a patch."
+        },
+        {
+          "id": "telephone-charades-from-charades-pg-edition-9",
+          "sourceId": "charades-pg-edition-9",
+          "text": "Pretend your sleeve is wet, shake it over an imaginary flowerpot, and smile like you meant to water it."
+        },
+        {
+          "id": "telephone-charades-from-charades-pg-edition-10",
+          "sourceId": "charades-pg-edition-10",
+          "text": "Pose with an imaginary soda you secretly shook, open it, then reluctantly clean your pretend glasses."
+        },
+        {
+          "id": "telephone-charades-from-charades-pg-edition-12",
+          "sourceId": "charades-pg-edition-12",
+          "text": "Pick up an imaginary trophy with a grand smile, realize it's full of yesterday's punch, and silently pour it out."
+        },
+        {
+          "id": "telephone-charades-from-charades-pg-edition-13",
+          "sourceId": "charades-pg-edition-13",
+          "text": "Show off an imaginary yo-yo trick, lose track of the string, then proudly exhibit the knot you made."
+        },
+        {
+          "id": "telephone-charades-from-charades-pg-edition-18",
+          "sourceId": "charades-pg-edition-18",
+          "text": "Hold open an imaginary lift door for someone, discover you were rescuing a coat hanger, and nod courteously anyway."
+        },
+        {
+          "id": "telephone-charades-from-charades-pg-edition-20",
+          "sourceId": "charades-pg-edition-20",
+          "text": "Show a pretend dentist your best smile, notice an imaginary bit of spinach, and smile with only half your mouth."
+        },
+        {
+          "id": "telephone-charades-from-charades-pg-edition-22",
+          "sourceId": "charades-pg-edition-22",
+          "text": "Bring up a pretend microphone for a speech, realize it's a wet sponge, and squeeze it discreetly below the imaginary podium."
+        },
+        {
+          "id": "telephone-charades-from-charades-pg-edition-23",
+          "sourceId": "charades-pg-edition-23",
+          "text": "Lean casually near an imaginary wet paint sign, notice a bright stripe on your elbow, and pose to show it was intentional."
+        },
+        {
+          "id": "telephone-charades-from-charades-pg-edition-24",
+          "sourceId": "charades-pg-edition-24",
+          "text": "Guide imaginary binoculars to your face, see they are pointed backward, and wave proudly at a very distant friend."
+        },
+        {
+          "id": "telephone-charades-from-charades-23",
+          "text": "Mime an imaginary slurp so grand that you check both sides for witnesses, then wipe your cup like a detective.",
+          "sourceId": "charades-23"
+        },
+        {
+          "id": "telephone-charades-from-charades-pg-edition-3",
+          "text": "Hide an imaginary confetti tube in a gift bag, flinch at the burst, and slowly hand the bag to someone anyway.",
+          "sourceId": "charades-pg-edition-3"
+        },
+        {
+          "id": "telephone-charades-from-charades-pg-edition-4",
+          "text": "Practice a grand imaginary toast, notice your napkin still tucked into your collar, and make it an impromptu flag.",
+          "sourceId": "charades-pg-edition-4"
+        },
+        {
+          "id": "telephone-charades-from-charades-pg-edition-6",
+          "text": "Silently ring an imaginary cowbell like an orchestra conductor, then freeze to pretend you were just stretching.",
+          "sourceId": "charades-pg-edition-6"
+        },
+        {
+          "id": "telephone-charades-from-charades-pg-edition-17",
+          "text": "Spin an imaginary award wheel, notice you are pointing to your own prize, then quickly send the wheel back around.",
+          "sourceId": "charades-pg-edition-17"
+        },
+        {
+          "id": "telephone-charades-from-charades-pg-edition-19",
+          "text": "Sprinkle imaginary cheese over a dish, discover you never removed the lid, and serve the garnished lid with a flourish.",
+          "sourceId": "charades-pg-edition-19"
+        },
+        {
+          "id": "telephone-charades-from-charades-pg-edition-21",
+          "text": "Set down an imaginary cymbal beside a napping friend, freeze at the wobble, then smother it with a pretend pillow.",
+          "sourceId": "charades-pg-edition-21"
+        },
+        {
+          "id": "telephone-charades-from-charades-pg-edition-25",
+          "text": "Seal an imaginary envelope with a smooch, notice somebody watching, and pretend you were checking for a leak.",
+          "sourceId": "charades-pg-edition-25"
+        },
+        {
+          "id": "telephone-charades-from-charades-pg-edition-29",
+          "text": "Offer a napkin to an imaginary llama, jump at the spit, then tentatively offer it a much bigger napkin.",
+          "sourceId": "charades-pg-edition-29"
+        },
+        {
+          "id": "telephone-charades-from-charades-pg-edition-8",
+          "text": "Polish an imaginary window, discover your own nose left the smudge, then try to polish your nose too.",
+          "sourceId": "charades-pg-edition-8"
+        },
+        {
+          "id": "telephone-charades-from-charades-pg-edition-11",
+          "text": "Pump an imaginary bicycle tire, freeze when the handle comes loose, then present it like a magician's wand.",
+          "sourceId": "charades-pg-edition-11"
+        },
+        {
+          "id": "telephone-charades-from-charades-pg-edition-16",
+          "text": "Signal an imaginary dog to sit, wait for it to ignore you, then obey your own signal with a sheepish look.",
+          "sourceId": "charades-pg-edition-16"
         }
       ]
     },
