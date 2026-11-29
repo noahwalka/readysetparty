@@ -5139,6 +5139,267 @@
             "Drawn link spotter",
             "Trading receipt reader"
           ]
+        },
+        {
+          "id": "draft-your-crew-event-g-47",
+          "text": "Run an imaginary adoption fair where the dogs do the interviewing, and every dog asks its first question by bringing a different object.",
+          "options": [
+            "Question translator",
+            "Trial visit coach",
+            "Dog's choice recorder"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-g-49",
+          "text": "Set up a pretend tug-of-war with a rope made from six bow ties, and make both teams start with the same amount of rope.",
+          "options": [
+            "Bow tie joiner",
+            "Equal length judge",
+            "Loose knot spotter"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-g-50",
+          "text": "Set up a pretend footrace where the only straight starting line is the border of a chalk picture everyone wants to keep.",
+          "options": [
+            "Start mark designer",
+            "Chalk picture guardian",
+            "Runner spacing referee"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-g-51",
+          "text": "Teach a shy pretend doorbell to announce guests when it has learned six names and can ring only one name-length sound before it freezes.",
+          "options": [
+            "Doorbell murmur coach",
+            "Name pattern arranger",
+            "Guest cue reader"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-g-53",
+          "text": "Balance the accounts of a pretend tiny town that uses plain stones as coins after somebody spends a stone that the town museum also calls a sculpture.",
+          "options": [
+            "Coin value assessor",
+            "Museum loan mediator",
+            "Trade record mender"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-g-54",
+          "text": "Help an imaginary orchestra take a single thank-you bow when each of its three sections wants to keep a different count until the last beat.",
+          "options": [
+            "Section count arranger",
+            "Final bow cue maker",
+            "Back-row bow observer"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-g-56",
+          "text": "Help a lost-and-found return a mysterious cardboard crown when two people say they made it for each other and never got to give it away.",
+          "options": [
+            "Paired gift interviewer",
+            "Crown detail verifier",
+            "Two-way handoff maker"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-g-58",
+          "text": "Seat all the guests at a pretend town hall table that loses one place every time someone tucks a chair underneath it.",
+          "options": [
+            "Table space mapper",
+            "Chair position coach",
+            "Guest count keeper"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-g-60",
+          "text": "Open a pretend hat lending stand where each hat starts to grow when you put it on and reaches its tallest point at a different time.",
+          "options": [
+            "Hat growth measurer",
+            "Wearer practice adviser",
+            "Return timing keeper"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-g-61",
+          "text": "Find one meeting hour for imaginary classmates when a moth reads best at night and a butterfly makes its clearest drawings in the morning.",
+          "options": [
+            "Shared skill interviewer",
+            "Short lesson scheduler",
+            "Midpoint work coordinator"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-g-62",
+          "text": "Help the town's old broom take a holiday when every shop wants one last sweep and the broom only wants to choose its replacement.",
+          "options": [
+            "Sweep request sorter",
+            "Replacement trial judge",
+            "Holiday promise keeper"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-g-63",
+          "text": "Pick a starter tree for a new pretend park when every committee member agreed to a tree called the silver willow, but each drew a different tree.",
+          "options": [
+            "Drawing evidence gatherer",
+            "Park requirement reader",
+            "Tree choice mediator"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-g-65",
+          "text": "Write down two fictional grandparents' favorite recipes on one napkin when both need its only stain as their picture of where to begin.",
+          "options": [
+            "Stain outline adapter",
+            "Recipe abbreviation editor",
+            "First-step rehearsal cook"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-g-66",
+          "text": "Arrange a pretend student photo where the class can agree on one serious pose, but its class mascot reacts to the flash by bowing over the name sign.",
+          "options": [
+            "Mascot pose partner",
+            "Name sign repositioner",
+            "Shutter cue coach"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-g-67",
+          "text": "Welcome a fictional village's first visitor when one side of the square thinks a friendly greeting means coming closer and the other thinks it means giving room.",
+          "options": [
+            "Greeting word translator",
+            "Welcome circle spacer",
+            "Visitor comfort reader"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-g-68",
+          "text": "Share one window between two pretend clubs that promised to compare notes. One watches birds arrive, and the other draws the street after they leave.",
+          "options": [
+            "Viewing turn planner",
+            "Window picture frame maker",
+            "Shared club reporter"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-g-69",
+          "text": "Give a borrowed reading rug back to its owner without flattening its familiar curls. Several fictional cats have put new ones in while napping.",
+          "options": [
+            "Old rug picture comparer",
+            "Corner flattening coach",
+            "Borrower condition explainer"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-g-71",
+          "text": "Save the handprint of a pretend castle builder when a second print has to share the same clay slab and their palms overlap in the best spot.",
+          "options": [
+            "Imprint space sketcher",
+            "Clay depth checker",
+            "Print ownership record keeper"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-g-73",
+          "text": "Pick a name for the only bench two imaginary streets share when each street already promised to name it for a different favorite neighbor.",
+          "options": [
+            "Neighbor story finder",
+            "Bench label composer",
+            "Promise agreement host"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-g-74",
+          "text": "Send a borrowed stage costume back in working order. The jacket and the trousers each need a button, but there's only one reversible spare that matches both.",
+          "options": [
+            "Spare button allocator",
+            "Button fit checker",
+            "Second fastener maker"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-g-75",
+          "text": "Arrange one fictional relay to deliver a thank-you to the person who usually directs the relay, who must know where to wait without learning what's coming.",
+          "options": [
+            "Meeting reason inventor",
+            "Relay baton minder",
+            "Recipient route spotter"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-g-76",
+          "text": "Help two imaginary children trade kites when each likes the other kite's picture and wants to keep the way their own kite flies.",
+          "options": [
+            "Paint transfer artist",
+            "Flight path observer",
+            "Kite trade adviser"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-g-77",
+          "text": "Share a pretend court between two games in the same afternoon. One counts the painted line as in, while the other counts it as out.",
+          "options": [
+            "Court line caller",
+            "Changeover signal maker",
+            "Ball landing witness"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-g-78",
+          "text": "Help a pretend town open a hall of first attempts where artists will only lend their wonky originals if visitors can match each to its polished version.",
+          "options": [
+            "Drawing pair curator",
+            "Line clue tracer",
+            "First-attempt display advocate"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-g-79",
+          "text": "Turn a friendly clay monster into a shared sculpture when every maker gets one change and the last person must keep all the others' changes visible.",
+          "options": [
+            "Visible change recorder",
+            "Clay space allocator",
+            "Final keeper of details"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-g-80",
+          "text": "Choose one item for an imaginary reunion’s memory shelf when every donated object reminds two people of a completely different event.",
+          "options": [
+            "Two-story listener",
+            "Pairing clue arranger",
+            "Shelf choice facilitator"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-g-48",
+          "text": "Create one pretend parade float for three prize pumpkins when the smallest wants the tall spot and the heaviest insists on being right beside it.",
+          "options": [
+            "Pumpkin seat negotiator",
+            "Float weight arranger",
+            "Tall stem clearance checker"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-g-57",
+          "text": "Plan a pretend bird's balcony picnic when the host normally counts visitors by their songs, and one arriving group shares exactly the same song.",
+          "options": [
+            "Song pattern listener",
+            "Perch number coordinator",
+            "Picnic portion checker"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-g-72",
+          "text": "Send three imaginary town mascots the same errand when two remember only pictures and the third remembers only a line it can say aloud.",
+          "options": [
+            "Picture errand drafter",
+            "One-line cue writer",
+            "Same-task verifier"
+          ]
         }
       ],
       "remove": [
@@ -9187,6 +9448,90 @@
         {
           "id": "group-awards-pg-edition-28",
           "text": "The Loyal First Draft Award, for rescuing the paper puzzle everybody wants to flatten because someone drew the exit arrow straight toward the bowl of dip"
+        },
+        {
+          "id": "group-awards-pg-edition-40",
+          "text": "The Shortest Disguise Award, for handing a hide-and-seek player a strip of wall-colored paper after they brightly announce they're hiding behind it"
+        },
+        {
+          "id": "group-awards-pg-edition-41",
+          "text": "The Whispering Sneak Ribbon, for translating “nobody say a word” into a note after the instruction comes out loud enough to ruin the surprise"
+        },
+        {
+          "id": "group-awards-pg-edition-42",
+          "text": "The Nose Goes Medal, for replacing a gross-smelling mystery with a vote on whether its official name should be “Old Onion” or “New Onion”"
+        },
+        {
+          "id": "group-awards-pg-edition-44",
+          "text": "The Surprise Remains Intact Award, for rewrapping the empty lid while the birthday guest is looking so everybody can still hide what was inside"
+        },
+        {
+          "id": "group-awards-pg-edition-45",
+          "text": "For coaching the pretend villain to begin with “Aha!” again after an opening “Uh-oh” gives the whole escape plan away"
+        },
+        {
+          "id": "group-awards-pg-edition-46",
+          "text": "The Rightful Crust Award, for drawing a dotted line around a shared sandwich and making sure the friend who requested “just the edge” gets all edge"
+        },
+        {
+          "id": "group-awards-pg-edition-49",
+          "text": "The Blue Handshake Reprieve, for giving the pretend candidate with a palm full of wet paint a campaign slogan promising to leave no trace"
+        },
+        {
+          "id": "group-awards-pg-edition-50",
+          "text": "The Mystery Prize Ribbon, for unwrapping a prank gift full of “Try again” slips and announcing a prize for whoever wrote the least convincing one"
+        },
+        {
+          "id": "group-awards-pg-edition-54",
+          "text": "The Pardon for Parsley Award, for offering a mirror without comment when the next toast begins with a wave and one very visible bit of salad"
+        },
+        {
+          "id": "group-awards-pg-edition-57",
+          "text": "The Best Blunt Warning Award, for replacing “Enter at your own risk” with “We tried to make slime and it won” before anyone opens the craft room door"
+        },
+        {
+          "id": "group-awards-pg-edition-58",
+          "text": "The Gracious Understudy Award, for handing a pretend puppeteer a new line when their puppet insults the king and its mouth falls off before the apology"
+        },
+        {
+          "id": "group-awards-pg-edition-59",
+          "text": "For noticing the kitchen is giving out “seconds” of a particularly chewy sample and raising a hand to ask how many minutes the first one took"
+        },
+        {
+          "id": "group-awards-pg-edition-61",
+          "text": "The Return of the Lost Voice Award, for pausing a dramatic whisper duel long enough to tell both sides their audience thinks they're still arguing about the rules"
+        },
+        {
+          "id": "group-awards-pg-edition-62",
+          "text": "The Shared Cheer Award, for joining one person's accidental cheer for the other team and suggesting each side repeat the winning move as a tribute"
+        },
+        {
+          "id": "group-awards-pg-edition-64",
+          "text": "For helping a pretend magician admit their trick keeps returning the same lost comb by inviting its owner to make the grand entrance"
+        },
+        {
+          "id": "group-awards-pg-edition-67",
+          "text": "The Plural Problems Award, for asking a pretend exhibit maker whether “No visitor” means two people are technically welcome, then letting them decide together"
+        },
+        {
+          "id": "group-awards-pg-edition-69",
+          "text": "The Exit Poll Medal, for changing “Nobody likes this batch” to “Everybody suspects the cinnamon has a second job” during an imaginary bake-off"
+        },
+        {
+          "id": "group-awards-pg-edition-71",
+          "text": "The Last Postcard Award, for catching a pretend explorer boasting they discovered an island just as the shopkeeper asks which island postcard they want"
+        },
+        {
+          "id": "group-awards-pg-edition-53",
+          "text": "The Best Emergency Name Tag, for writing “Also Me” after two friends jokingly agree nobody can use their shared first name until the party ends"
+        },
+        {
+          "id": "group-awards-pg-edition-63",
+          "text": "The Still Halfway Up Ribbon, for offering a pretend mountain climber a water break on the fourth stair after their grand speech says “once I'm back at ground level”"
+        },
+        {
+          "id": "group-awards-pg-edition-68",
+          "text": "The Wrong Costume Right Hat Award, for suggesting the pretend pirate who borrowed a bee costume change their opening line to “Stand and deliver the pollen”"
         }
       ]
     },
