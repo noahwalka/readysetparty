@@ -2508,9 +2508,309 @@
       "replace": [
         {
           "id": "defend-the-ridiculous-g-choice-31",
-          "text": "A museum should have one empty frame reserved for whatever is happening outside its window.",
+          "text": "A round table at a community hall should have one cardboard corner rented out to people who don't know where to stand.",
           "parts": [],
           "sourceId": "editor-pv-11-g-51-r2"
+        },
+        {
+          "id": "defend-the-ridiculous-1",
+          "text": "The fruit stall should sell apples in order of how easily each one fits in a pocket, rather than by variety.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-2",
+          "text": "The oldest key in a house deserves one more lock even after everybody forgets what it opened.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-3",
+          "text": "If a sidewalk has a tiny hill in it, the town should paint a summit sign at the top.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-4",
+          "text": "The last spoonful of soup should get a proper name so nobody has to pretend they were finished first.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-5",
+          "text": "A school should let the person who finds a missing puzzle piece ring its doorbell at lunchtime.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-6",
+          "text": "The last empty coat hook should keep a tiny diary from the point of view of the coat that never came.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-7",
+          "text": "The last cake to sell at a bake sale should get a five-word review written on the plate by its very first slice.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-8",
+          "text": "A community concert deserves one silent encore for the people who set the chairs up.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-10",
+          "text": "A neighborhood race should announce the person with the best excuse for slowing down before any winners.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-11",
+          "text": "A library needs a shelf for books that everyone thinks they remember finishing.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-12",
+          "text": "A pencil that rolls off a desk should count as the room volunteering five minutes of thinking time.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-13",
+          "text": "A cardboard box used once as a castle has earned a little castle on the label when it gets sent away.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-16",
+          "text": "A clock should leave one blank minute in the middle of the afternoon when you get to decide what comes next.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-19",
+          "text": "The first dance at a fictional garden party should be for the people who are best at carrying a cup with one hand.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-20",
+          "text": "The last bus stop should point to something in the neighborhood nobody can possibly carry home, such as its longest shadow.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-g-choice-1",
+          "text": "A very good bookmark should come with a page it gets to choose about once every book.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-g-choice-2",
+          "text": "The folding chair that is easiest to offer to somebody should be sent ahead as the invitation to its next party.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-g-choice-3",
+          "text": "A bowling pin deserves a curtain call only after it manages to remain standing for three rounds.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-g-choice-4",
+          "text": "For exactly one minute a day, a supermarket should show which item people most often picked up and then put back.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-g-choice-5",
+          "text": "The doormat with the most actual use should host a sandcastle competition just before it gets washed.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-g-choice-6",
+          "text": "The smallest window at a station should be reserved for passengers who want to wave without being recognized.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-g-choice-8",
+          "text": "When a workshop finishes a bookshelf, it should get a short label about the tool that complained the whole time.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-g-choice-9",
+          "text": "An amateur play should pause after two acts so the audience can swap one favorite prop with something completely ordinary.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-g-choice-11",
+          "text": "A borrowed board game should come with a single funny note that someone has to pick without unfolding it until the first round ends.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-g-choice-12",
+          "text": "The quietest corner in a playground should keep a bell for the game everybody forgot how to play.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-g-choice-13",
+          "text": "The first spot where two neighborhood paths meet deserves an annual sale of the things nobody can use to point out directions.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-g-choice-14",
+          "text": "A household should keep a fake weather report for its washing up, with a chance of things looking brighter later.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-g-choice-16",
+          "text": "Train station benches should accept a ticket from every worried traveler who missed a train, even though the bench never moves.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-g-choice-17",
+          "text": "A street parade should pick someone who arrived with a useful spare bag as its last honorary performer.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-9",
+          "text": "A lunchbox with no lunch left should only be allowed to come home with a story about where it went.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-14",
+          "text": "A handmade rug should be modeled on the route somebody takes when they finally remember where they last left their pencil.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-18",
+          "text": "The best corner of a newspaper should be printed entirely with the questions a bent bookmark wants to ask the people who left it there.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-g-choice-10",
+          "text": "A ring of keys should get one spare clip reserved for the key everybody keeps trying on the wrong door.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-g-choice-18",
+          "text": "A garden gate makes an excellent music teacher, because it never sings the same squeak the same way twice.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-g-choice-19",
+          "text": "A difficult jigsaw puzzle should have one good seat reserved for the piece that just won't fit, even if there isn't room for a spectator.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-g-choice-20",
+          "text": "Trees that get pruned at the start of spring ought to be allowed to ask for one very small wooden hat.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-g-choice-21",
+          "text": "A big green recycling bin is more convincing as the mayor of an empty street than any official wearing a fancy hat.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-g-choice-23",
+          "text": "A children's bicycle should be named after the trip it refuses to take instead of the part of it that is bright red.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-g-choice-24",
+          "text": "A silly painting hung upside down for two days ought to get one tiny sign for where even the artist thought the ground would be.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-g-choice-27",
+          "text": "A hand towel used to rescue a fallen ice cube should qualify for every water sport in this household.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-g-choice-28",
+          "text": "The box that holds a hundred blank birthday cards should only be allowed to celebrate one birthday every hundred years.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-g-choice-29",
+          "text": "One slow wide ribbon should get the privilege of crossing every finish line where a fictional school race ends in a tie.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-g-choice-30",
+          "text": "You can get a much better review of an antique clock by asking a person who never arrives early to anything.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-g-choice-32",
+          "text": "The smallest school eraser ought to keep a scrapbook of the mistakes that were so completely erased nobody can remember how they looked.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-g-choice-35",
+          "text": "Any clean doorknocker that looks like an animal should get a morning when only the mail carrier knows what sound it is supposed to make.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-g-choice-36",
+          "text": "A town's noticeboard should make one blank place for any event whose poster was clearer when somebody only saw its back.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-g-choice-37",
+          "text": "The painted fish on a town's longest bus is sensible enough to qualify as the head of a very long school of fish.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-g-choice-38",
+          "text": "A little shelf beside the stairs deserves a room number even when only one shoe can fit there.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-g-choice-39",
+          "text": "A tree full of birds should pause the sunrise every time one of them feels the most interesting thing to look at is a worm.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-g-choice-40",
+          "text": "A pair of children's mittens ought to have one small flag to mark which one was last willing to go on the wrong hand.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-g-choice-41",
+          "text": "The stairs in a house should say how many of them there are from the point of view of a very slow snail.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-g-choice-42",
+          "text": "The reflection of a store in the glass across the street should close ten minutes after the real shop, so it can answer one last question.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-g-choice-43",
+          "text": "The bowl at the doorway where keys go should hold an annual egg roll only for objects everybody agrees have never fit inside it.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-g-choice-46",
+          "text": "A wool blanket should never have to choose its own top side until the first sleepy person under it rolls over twice.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-g-choice-47",
+          "text": "A quiet hill is better equipped to announce changes in a neighborhood than a group of people who keep meeting indoors.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-g-choice-22",
+          "text": "A shop that makes paper kites should hang one kite so low that it only ever sees people's shoes.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-g-choice-25",
+          "text": "The inside of a mailbox should keep a map of the nearby places people have actually come from to mail something.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-g-choice-33",
+          "text": "The one chipped corner on an old tile should get its own exhibit about everything it no longer expects to hold up.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-g-choice-34",
+          "text": "If a library book always falls open to an illustration showing a sheep, that sheep should be named the library's deputy librarian.",
+          "parts": []
+        },
+        {
+          "id": "defend-the-ridiculous-g-choice-44",
+          "text": "A ticket machine should produce a second little stub addressed to any future person who likes standing in exactly the same spot.",
+          "parts": []
         }
       ]
     },
@@ -17292,21 +17592,21 @@
       "replace": [
         {
           "id": "one-has-to-go-pg-choice-67",
-          "text": "Getting to shout “surprise”",
+          "text": "A little trophy filled with sunflower seeds the mascot keeps counting as points",
           "parts": [
-            "Peeking before the guest arrives",
-            "Making the deliberately terrible cover story",
-            "Keeping the one photograph where everyone's grin gives it away"
+            "A pretzel trophy mistakenly designed to look absolutely delicious but not edible",
+            "A trophy cup that can hold only the snack nobody could agree who finished",
+            "A miniature trophy filled with mud from whoever secretly took the shortcut"
           ],
           "sourceId": "editor-pv-10-pg-67-r1"
         },
         {
           "id": "one-has-to-go-pg-choice-99",
-          "text": "The outtakes after a school play",
+          "text": "A practice ball covered in lint from rolling under the best seat twice",
           "parts": [
-            "The silly cast photo",
-            "The backstage good-luck chant",
-            "The bow where everyone holds hands"
+            "A fake juggler's glove made to look as though two hands fit at once",
+            "A numbered apology card for whichever ring heads straight offstage",
+            "A tiny broom carried as the only performer able to finish the failed trick"
           ],
           "sourceId": "editor-pv-10-pg-99-r1"
         },
@@ -17578,6 +17878,231 @@
             "A snow penguin whose very damp newspaper hat can be read only backward",
             "A snow judge holding a soup spoon because they lost the official gavel",
             "A snow giant with a small sign saying “Yes, the carrots are backwards on purpose”"
+          ]
+        },
+        {
+          "id": "one-has-to-go-pg-choice-54",
+          "text": "Leaving a friend in the ice-cream queue holding your invisible place",
+          "parts": [
+            "Letting three friends go in front because they won a race to change their order",
+            "Joining a queue that turns out to be waiting to return the sign that says “Queue here”",
+            "Finding the front of a queue and realizing you have been practicing the wrong order out loud"
+          ]
+        },
+        {
+          "id": "one-has-to-go-pg-choice-55",
+          "text": "A maze shortcut through the hedge shaped like somebody's raised eyebrow",
+          "parts": [
+            "An exit sign reading “You made a very confident bad choice”",
+            "A maze corner where the last person to ask for directions gets to be the guide",
+            "A pretend rescue button that sends you back to the friend you insisted was wrong"
+          ]
+        },
+        {
+          "id": "one-has-to-go-pg-choice-58",
+          "text": "A clean dishtowel draped like a curtain in front of your spilled smoothie",
+          "parts": [
+            "A spoon used to count which drops reached the table leg first",
+            "A cup pedestal that keeps every new drink above the wreckage",
+            "A group vote to name the little smoothie island that reached the placemat"
+          ]
+        },
+        {
+          "id": "one-has-to-go-pg-choice-61",
+          "text": "Starting a parade walk with the tune everybody thought meant the final stop",
+          "parts": [
+            "Starting the outdoor sketch as its only umbrella opens backward",
+            "Giving a temporary solo to the person who offhandedly names the wrong song",
+            "Finally lowering the long party banner just as everybody thinks they should pose under it"
+          ]
+        },
+        {
+          "id": "one-has-to-go-pg-choice-63",
+          "text": "The hopscotch square somebody accidentally made big enough for a picnic",
+          "parts": [
+            "The patch somebody retitled “skip if your shoes have holes” after it became a puddle",
+            "A wrong number that players start counting as its own special move",
+            "A hopscotch lane bent around the dog sleeping across the finish line"
+          ]
+        },
+        {
+          "id": "one-has-to-go-pg-choice-65",
+          "text": "Pressing the elevator button again as if it can erase your wrong floor",
+          "parts": [
+            "Refusing to look at the elevator reflection when your party hat has slipped to one ear",
+            "Letting a box of paper party horns guard the elevator corner like important luggage",
+            "Saying “I'm taking the scenic route” when the silent elevator opens on a broom closet"
+          ]
+        },
+        {
+          "id": "one-has-to-go-pg-choice-68",
+          "text": "A pretend guide pointing to the spot where the lost tour guide first asked for directions",
+          "parts": [
+            "A guide admitting a famous tower only really looks tall from the bench surrounded by tiny flowers",
+            "A guide stopping to introduce the imaginary mayor's unofficial shadow",
+            "A guide celebrating the statue with the hand that everyone mistakes for the way out"
+          ]
+        },
+        {
+          "id": "one-has-to-go-pg-choice-73",
+          "text": "A thick strand of cheese named “chef's leftover shoelace”",
+          "parts": [
+            "One wobbly peach wedge served as the very last edible tongue",
+            "A lump of syrup shaped like the mud somebody tracked to the bin",
+            "A taste of pudding disguised as the cream leaking out of a fake cracked teacup"
+          ]
+        },
+        {
+          "id": "one-has-to-go-pg-choice-77",
+          "text": "Giving your spare gift bag to the person who thought its empty bottom was a prank",
+          "parts": [
+            "Adding a shared note explaining the knitted ring was actually supposed to cover a mug",
+            "Wrapping both odd gifts together so nobody has to admit which wrong label they read first",
+            "Leaving the accidentally mismatched party presents on the table as one very polite swap"
+          ]
+        },
+        {
+          "id": "one-has-to-go-pg-choice-80",
+          "text": "A fake apology waltz that makes every step backward represent one excuse you won't use",
+          "parts": [
+            "Two deliberately small jazz hands that stand in for returning the supposedly lost spoon",
+            "A pretend apology tango where the person who got it wrong keeps missing the cue to bow",
+            "An apology shuffle that lets the friend decide when the dance has gone on too long"
+          ]
+        },
+        {
+          "id": "one-has-to-go-pg-choice-81",
+          "text": "A portrait where the stiff sitting pose makes the cat think it is invited to lunch",
+          "parts": [
+            "A painting of a child holding an enormous fake spoon backward like an official medal",
+            "An elaborate landscape whose painter forgot to show the wordless person dragging the entire picnic",
+            "A portrait where the subject asked for a graceful wave and got a very confident shoo"
+          ]
+        },
+        {
+          "id": "one-has-to-go-pg-choice-83",
+          "text": "A practice bouquet toss using a very unpromising wet tea towel",
+          "parts": [
+            "A pretend entrance where the entire party follows the person carrying spare socks",
+            "A rehearsal toast made to the table instead of to the two people getting married",
+            "A practice ring folded from a napkin with one conspicuous butter mark"
+          ]
+        },
+        {
+          "id": "one-has-to-go-pg-choice-84",
+          "text": "A tally for the last two point losses after “You're definitely done now”",
+          "parts": [
+            "A distinct column for every play that sent loud instructions in the wrong direction",
+            "A score mark for a time nobody moved because everybody thought it was their turn",
+            "A column for the wins loudly claimed before anybody added up the points"
+          ]
+        },
+        {
+          "id": "one-has-to-go-pg-choice-85",
+          "text": "A normally terrible liar offering the first completely truthful hint about their missing lunch",
+          "parts": [
+            "A fake detective refusing one good clue because they don't want to admit it came from a rubber duck",
+            "An imaginary witness bringing the lost sock to the wrong trial on purpose just to see who wears it",
+            "A suspect reading an ordinary shopping list louder every time the next clue gets close to their name"
+          ]
+        },
+        {
+          "id": "one-has-to-go-pg-choice-87",
+          "text": "Saving the last dry corner of a syrup-soaked pancake while it slowly goes under",
+          "parts": [
+            "Scooping oatmeal with a cracker so soft it briefly pretends to be a spoon",
+            "Tasting whipped cream through the hole a small ring of damp cake leaves behind",
+            "Keeping the soup above its own little bridge of bread crumbs until the bridge disappears"
+          ]
+        },
+        {
+          "id": "one-has-to-go-pg-choice-91",
+          "text": "A claim of fixing a chair by moving all the people to the floor",
+          "parts": [
+            "Taking credit for a clean glass because you avoided pouring the purple juice into it",
+            "Showing off a neatly drawn finish line for a race nobody actually agreed to run",
+            "Announcing that none of the missing cookies were in the tin when you finally shut it"
+          ]
+        },
+        {
+          "id": "one-has-to-go-pg-choice-93",
+          "text": "Tying loose cape ends around a carton so the missing person can still arrive",
+          "parts": [
+            "Making two fake glasses arms out of the apron strap the wearer already misplaced twice",
+            "Turning the torn detective pocket into a large window so the wrong clues can wave back",
+            "Pinning a long stripe on a fake police hat when the separate stripes were meant for each boot"
+          ]
+        },
+        {
+          "id": "one-has-to-go-pg-choice-95",
+          "text": "An imaginary party hat with instructions to look much less pleased than you are",
+          "parts": [
+            "A hidden cake whose box has an unhelpfully clear transparent window",
+            "A locked surprise room with a bright gap large enough to show only everybody's matching party shoes",
+            "Whispering “Act normal, the normal thing is behind the door” while everybody tries to act normal"
+          ]
+        },
+        {
+          "id": "one-has-to-go-pg-choice-96",
+          "text": "A fake gardener admitting the scarecrow is pointed at the seat they wanted first",
+          "parts": [
+            "A fake lifeguard admitting the only thing they rescued was their own blowing hat",
+            "A pretend cleaner claiming they saved the wrong rug from a visitor with clean shoes",
+            "An imaginary post worker admitting the local postcard rack combines the two streets they keep mixing up"
+          ]
+        },
+        {
+          "id": "one-has-to-go-pg-choice-98",
+          "text": "The fish nobody can identify because the guide promises they are always on the very next lap",
+          "parts": [
+            "The explanation for why one reflected hand is mistaken for a new species of crab",
+            "The grand map where the tiny air bubble is called “the main upstairs attraction”",
+            "A tour ending where the guide insists an empty shell was waving at them earlier"
+          ]
+        },
+        {
+          "id": "one-has-to-go-pg-choice-53",
+          "text": "A card accidentally marked with one thumbprint shaped exactly like a turnip",
+          "parts": [
+            "A spectator raising their hand because they recognize the magician's borrowed sleeve",
+            "A card trick declaring itself finished while the very last card is still in the air",
+            "An imaginary assistant announcing “The envelope contains a better fake envelope”"
+          ]
+        },
+        {
+          "id": "one-has-to-go-pg-choice-60",
+          "text": "An annual holiday for apologizing to every door you said “push” to before pulling",
+          "parts": [
+            "An annual holiday for everybody handing back the greeting they forgot to return last winter",
+            "A festival where the opening two minutes celebrate jumping at a completely ordinary toast pop",
+            "A town holiday insisting nobody can retire the funniest reason they were a little late"
+          ]
+        },
+        {
+          "id": "one-has-to-go-pg-choice-66",
+          "text": "“Feel free to applaud the step I didn't trip on” after a deliberately pompous entrance",
+          "parts": [
+            "“That was intermediate umbrella work” after a friend pokes only their own empty sleeve",
+            "“I can't take all the credit; my chair fell off a moment earlier” after a fake award",
+            "“The tiny hat is here on my behalf” when a friend is too embarrassed to give a pretend speech"
+          ]
+        },
+        {
+          "id": "one-has-to-go-pg-choice-71",
+          "text": "A sandwich racer using one enormous pickle as a spare tray",
+          "parts": [
+            "A sandwich race's last dab of mustard that makes the judges look as though they frowned",
+            "A sandwich race's favorite bread crumb that gets a whole medal ceremony",
+            "A sandwich race rule letting any very sloppy sandwich receive a towel as the callback prize"
+          ]
+        },
+        {
+          "id": "one-has-to-go-pg-choice-72",
+          "text": "The basketball club that has been warming up in the square reserved for a chess final",
+          "parts": [
+            "The yoga club insisting its absolute most relaxed pose is the one blocking the booking board",
+            "The relay team that brought its baton straight to the stationary exercise bikes",
+            "The dance class that wants the cupboard because the mirror in the main gym keeps reflecting the late arrivals"
           ]
         }
       ]
@@ -25204,6 +25729,216 @@
           "text": "A fictional shop can lend two adult dates a puzzle box that opens on “Would you like to practice our famously terrible dirty talk?” and lets them choose whether to continue the conversation.",
           "parts": [
             "Accepting transfers their ordinary strongbox to the shop for a week. It comes back unopened, but they can't get at the theater vouchers they already locked away for tomorrow."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-13-choice-33",
+          "text": "A fictional ferry mechanic will stop two adult dates' little pedal boat squeaking every time one asks “Want to make out if we ever stop sounding like this?”",
+          "parts": [
+            "The mechanic removes the boat's small storage locker for good. The dates won't be able to take it out with their picnic gear again."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-13-choice-34",
+          "text": "Two adults in a farce can choose the secret prize on a scavenger hunt after proposing the clue “Look where you'd put me if I asked to share your bed.”",
+          "parts": [
+            "By choosing the prize, they forfeit their team's right to set the route for next month's hunt. The route passes to a group known for sending everyone uphill."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-13-choice-35",
+          "text": "A fictional adult can book a coach to help them answer “Not just coffee. I wanted to ask if you'd like to make out afterward” without running straight into a joke about the weather.",
+          "parts": [
+            "Booking cancels their standing table by the bakery oven for the rest of winter. The bakery offers the table to somebody else before the first lesson."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-13-choice-36",
+          "text": "The two adult puppeteers in a farce can make their characters mime “I didn't only invite you upstairs to see the view. Would you like to make out?” using a ridiculous new pair of felt hands.",
+          "parts": [
+            "Buying the new hands spends what they set aside to replace the toy theater's broken stairway. That whole set piece is dropped before opening night."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-13-choice-37",
+          "text": "A fictional adult dance partner can say “What could make you want to be in my bed more than this song?” and then choose the rest of the band's set.",
+          "parts": [
+            "The band takes the signed copy of the first record the two dates bought together. There is no other copy with both names in the dedication."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-13-choice-38",
+          "text": "A fictional adult can borrow a street mime's invisible door to signal “I'd like to make out, but only if you actually come in.”",
+          "parts": [
+            "The door takes the place of the real side exit they use to move the puppet cart. Every show that week gains one slow extra trip around the building."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-13-choice-40",
+          "text": "A fictional adult who says “I am trying to picture how you'd fit in my bed, and this table keeps wobbling” can have the table perfectly leveled before their date answers.",
+          "parts": [
+            "The repair permanently straightens the curved extension that made the table fit snugly around the kitchen wall. It can never be put there again."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-13-choice-41",
+          "text": "Two imaginary adults in a band can finish a long harmony on one good note after the singer whispers “I was practicing what I'd sound like asking you to spend the night in my bed.”",
+          "parts": [
+            "The exchange permanently takes the bell off the bicycle they restored together. They can replace a bell, but the one with their initials is melted into the new instrument."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-13-choice-43",
+          "text": "In a fictional print shop, two adult dates can finish a block print of the dinner table they left after saying “Why are we still pretending we don't want to make out?”",
+          "parts": [
+            "They get the last hour before closing by surrendering their next session in the shop. That later session is the only time they can finish holiday cards before the mailing deadline."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-13-choice-44",
+          "text": "Two fictional adult accordion players who want to make out but keep getting stuck behind their big instruments can trade for a miniature pair that still sounds right.",
+          "parts": [
+            "Taking the pair cancels their reserved storage space at the rehearsal hall. They'll have to carry both instruments there and home after every practice next month."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-13-choice-49",
+          "text": "A fictional bakery gives two grown-ups a dessert class for arguing whether “Come back to my bed and tell me if my wicked plan was too sweet” is a flirt or a review of their tart.",
+          "parts": [
+            "The bakery takes the pie dish they've both used for every shared birthday. The new students must give it away before they can enter the class and won't get it back."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-13-choice-51",
+          "text": "A fictional adult date can borrow the motor from a model train to make the tiny station's announcement say “I want you in my bed. I am willing to say that without a timetable.”",
+          "parts": [
+            "Taking the motor leaves the big club model unable to run on the one day the adult's visiting parents can see it. The timetable announcement can be played back privately."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-13-choice-53",
+          "text": "Two fictional adult climbers can have their favorite wall section remade so they can finish a climb and talk freely about “Could I take you home and make out if you still want to?”",
+          "parts": [
+            "The changes remove the long beginner route where they first learned to get over their nerves. It is scraped out at the start of the remodel."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-13-choice-55",
+          "text": "Two adult dates in a fictional romance can get a half-day lesson in tossing pizza dough together after admitting “We said dinner. I was already thinking about making out in the kitchen.”",
+          "parts": [
+            "Booking uses up their pass to teach the shared dinner at next weekend's festival. A new pair gets that spot even if the dates leave the lesson early."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-13-choice-56",
+          "text": "Two consenting adults in a fictional sound studio can turn “That face you make before asking me to take my shirt off is unfair” into an affectionate sound effect for their own comedy.",
+          "parts": [
+            "The effect uses the studio's last paid hour. Their other reel of family stories, which is already set up, will have to be taken away unfinished."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-13-choice-57",
+          "text": "A fictional adult can get a puppet of themself to act out “I wanted to wake up in your bed and then I remembered that I actually had to ask.”",
+          "parts": [
+            "Taking the puppet gives up the last free place in the theater display. The little puppet of their own first character is sold to another collection to make room."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-13-choice-59",
+          "text": "Two adults in a farce can order a cafe puzzle about the only sensible answers to “Do you want to make out later, or did both of us only want to look at the menu?”",
+          "parts": [
+            "Buying the puzzle means handing over their worn local-food guide as payment. The cafe permanently adds that exact copy and its old handwritten additions to its collection."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-13-choice-61",
+          "text": "In a fictional love story, two adult dates can have a violinist give their flirty dance a ridiculous solo for “I can still lead even though I'd rather be making out with you.”",
+          "parts": [
+            "Booking the violinist permanently gives up the floor at the yearly music evening where both adults normally get to demonstrate their favorite dance. It is their last chance before the venue closes."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-13-choice-63",
+          "text": "A fictional adult water-puppet director can make the two cardboard boats bump exactly as the grown-up characters say “I'd rather be where we can make out than where we can see the race.”",
+          "parts": [
+            "Using the effect permanently removes the gears that send the winning boat across the finish. The finale no longer has a race winner, even though rehearsals advertised one."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-13-choice-65",
+          "text": "A fictional adult cook can pick up a chili recipe titled “Hot Enough to Ask Whether You’d Like to Make Out in the Kitchen.” The date can answer however they wish.",
+          "parts": [
+            "The recipe forfeits the cook's invitation to make the first meal in the new community oven. The next cook gets that first shift immediately."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-13-choice-66",
+          "text": "Two fictional grown-ups can take home a miniature, wind-up version of the porch where one asked “Want to come upstairs and see if we like each other's bedroom voices?”",
+          "parts": [
+            "Taking the keepsake uses the pair's last free Sunday for six weeks. The model maker books them in to run the entire village table at one market as payment. They can't cancel it."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-13-choice-42",
+          "text": "A fictional adult will learn to recognize the best moment to say “I'd really like to ask you to share my bed” while they are at a painting class.",
+          "parts": [
+            "The class takes away their familiarity with three colors they need to restore their favorite garden sign. They won't recognize those shades until the restoration window closes."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-13-choice-46",
+          "text": "Two adults in a farce have a stopwatch that can give them enough time to ask “Would you like to make out?” before either fills the silence by talking about tomorrow again.",
+          "parts": [
+            "Starting it takes the entire time they've already reserved on the court for their planned game. The next group can use the court from the moment they begin."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-13-choice-62",
+          "text": "A tour in a fictional hill town offers two adult dates a private ride to the first house where someone tried “Could we make out without telling people we were admiring the plasterwork?”",
+          "parts": [
+            "Accepting removes the last two blank pages from the little trip journal they're both keeping. There is nowhere to save their drawings from the hilltop the next day."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-13-choice-47",
+          "text": "Two consenting adult dates can find an open doorway in a hedge maze after one says “I wanted to get you back to my bed, but do you know anything about hedge mazes?”",
+          "parts": [
+            "Choosing the shortcut locks their planned viewing platform for the rest of the afternoon. They lose their own chance to see the entire shape from above."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-13-choice-50",
+          "text": "Two fictional adults can take home a perfume called “What I was wearing the night you asked me to make out behind the curtains.”",
+          "parts": [
+            "The perfumer uses up the last cutting from their lavender plant to make it. The pair can't use that cutting to grow another pot when they move houses next month."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-13-choice-60",
+          "text": "An adult costume maker in a farce can record a laugh caused by “If you want to take that off, can I watch you forget my name again?” and use it as a real sound effect.",
+          "parts": [
+            "Accepting uses the last blank sound card they planned to put in a toy for their old cast. They can't make that one farewell gift anymore."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-13-choice-64",
+          "text": "Two grown-ups in a fairy tale can make an apron display “Ask me about making out after I take this off” only on the inside, where both adults can glance at the joke.",
+          "parts": [
+            "Taking it uses the second oven rack that holds their four weekend trays at once. They can still bake but won't finish in time to take any bread to their neighborhood contest."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-13-choice-54",
+          "text": "A fictional adult can get a little wind shelter so two grown-ups can finally say “I was hoping you'd ask me to make out instead of asking if I'd slept well.”",
+          "parts": [
+            "Installing it uses up their only rail vouchers and they have to leave their planned seaside trip until next season. The shelter stays whether they even speak that evening."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-13-choice-58",
+          "text": "A fictional adult can make the gate in a book's illustration swing until the character has time to say “We can stop hiding, or make out, or simply go home. What sounds best?”",
+          "parts": [
+            "Taking that extra room in the picture means cutting the large double-page drawing where the town has its festival. No printer can fit it into the same book afterward."
           ]
         }
       ],
