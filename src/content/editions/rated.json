@@ -2781,7 +2781,7 @@
       "replace": [
         {
           "id": "charades-pg-edition-76",
-          "text": "Wriggling out of a sleeping bag after putting it on upside down",
+          "text": "Zip an imaginary sleeping bag upside down, peek out of its foot end, then wave as if you planned to greet the sunrise from there.",
           "sourceId": "actedit-1-2-81-a"
         },
         {
@@ -3103,6 +3103,18 @@
         {
           "id": "charades-pg-edition-88",
           "text": "Tie on an imaginary kitchen apron, discover it’s bubble wrap, and give yourself a very stern look after every silent pop."
+        },
+        {
+          "id": "charades-pg-edition-26",
+          "text": "Offer an imaginary wedding bouquet, spot a pretend toilet brush among the flowers, and try to hide it behind your elbow."
+        },
+        {
+          "id": "charades-pg-edition-49",
+          "text": "Sip imaginary tap water for a very serious tasting, flinch when an ice cube bumps your nose, and give the glass a dignified shivery nod."
+        },
+        {
+          "id": "charades-pg-edition-44",
+          "text": "Press down an imaginary public-address button, realize you grabbed a pretend doorstop, and conduct the room's silence with the prop anyway."
         }
       ]
     },
@@ -37418,7 +37430,7 @@
       "replace": [
         {
           "id": "telephone-charades-from-charades-pg-edition-76",
-          "text": "Bow after a magic trick, then fish the missing rabbit out of your sleeve.",
+          "text": "Mime producing a rabbit from an empty hat, bow when nothing appears, then discover the missing rabbit is bowing from your sleeve.",
           "sourceId": "actedit-12-2-83-b"
         },
         {
@@ -37820,6 +37832,10 @@
           "id": "telephone-charades-from-charades-pg-edition-88",
           "text": "Tie on an imaginary kitchen apron, discover it’s bubble wrap, and give yourself a very stern look after every silent pop.",
           "sourceId": "charades-pg-edition-88"
+        },
+        {
+          "id": "telephone-charades-4",
+          "text": "Move an imaginary chess knight, notice it gallop off the board, then bow as though its jump was the whole show."
         }
       ]
     },
