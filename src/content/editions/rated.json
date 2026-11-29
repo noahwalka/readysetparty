@@ -2398,7 +2398,7 @@
       "replace": [
         {
           "id": "charades-g-edition-20",
-          "text": "Reeling in a kite that keeps knocking off your cap",
+          "text": "Pushing a swinging grandfather clock pendulum with one finger to get it started",
           "sourceId": "actedit-1-1-55-a"
         },
         {
@@ -2708,6 +2708,54 @@
         {
           "id": "charades-g-edition-59",
           "text": "A party host tries to place a straw in a pretend cup and keeps meeting the same folded paper lid"
+        },
+        {
+          "id": "charades-18",
+          "text": "A bowler nudges the last pin with an imaginary bowling ball that hardly makes it there"
+        },
+        {
+          "id": "charades-21",
+          "text": "Putting a second pair of sunglasses on above the pair already on your nose"
+        },
+        {
+          "id": "charades-g-edition-1",
+          "text": "A conductor punches one ticket held backward, then has to punch the far end"
+        },
+        {
+          "id": "charades-g-edition-4",
+          "text": "An imaginary traffic officer stops both lanes to let one duck waddle through"
+        },
+        {
+          "id": "charades-g-edition-13",
+          "text": "Spinning two imaginary bicycle pedals by hand and pumping the bell with your thumb"
+        },
+        {
+          "id": "charades-g-edition-44",
+          "text": "An ostrich holds up its little wings and lowers its head to look inside a teacup"
+        },
+        {
+          "id": "charades-g-edition-62",
+          "text": "A drummer kicks an imaginary bass pedal and has to stop the drum from creeping away"
+        },
+        {
+          "id": "charades-g-edition-57",
+          "text": "A checkout clerk weighs a single imaginary raisin on an enormous balance scale"
+        },
+        {
+          "id": "charades-g-edition-31",
+          "text": "An inchworm arches over one blade of grass and stretches flat across the next"
+        },
+        {
+          "id": "charades-28",
+          "text": "Lining up a miniature grocery cart, then pulling it free when every other cart comes with it"
+        },
+        {
+          "id": "charades-20",
+          "text": "Thumbing a page of tiny sticky notes and planting exactly one on the tip of your nose"
+        },
+        {
+          "id": "charades-g-edition-39",
+          "text": "Rolling an imaginary burrito that gets one corner tucked in and has the other corner pop out"
         }
       ]
     },
@@ -33972,7 +34020,7 @@
       "replace": [
         {
           "id": "telephone-charades-from-charades-g-edition-58",
-          "text": "Pull a boot from thick mud, tip out a frog, and put it back on.",
+          "text": "A tiny fortune-teller lifts an imaginary crystal ball and gives it a quick polish on their sleeve",
           "sourceId": "actedit-12-1-111-a"
         },
         {
@@ -34359,6 +34407,74 @@
           "id": "telephone-charades-from-charades-g-edition-59",
           "text": "A party host tries to place a straw in a pretend cup and keeps meeting the same folded paper lid",
           "sourceId": "charades-g-edition-59"
+        },
+        {
+          "id": "telephone-charades-1",
+          "text": "An imaginary violinist tightens one peg and moves the bow so slowly it starts to droop"
+        },
+        {
+          "id": "telephone-charades-2",
+          "text": "A sleepy robot tries to pull a long sock onto its square hand"
+        },
+        {
+          "id": "telephone-charades-3",
+          "text": "A long-necked goose wiggles its neck to shake off an imaginary paper collar"
+        },
+        {
+          "id": "telephone-charades-5",
+          "text": "A bug crawls onto an imaginary steering wheel, so the driver makes half a turn to tip it back off"
+        },
+        {
+          "id": "telephone-charades-6",
+          "text": "A pretend ice skater takes a final bow and lifts a very large bouquet with both arms"
+        },
+        {
+          "id": "telephone-charades-8",
+          "text": "A beachcomber swoops a pretend metal detector and digs up a spoon long enough to row with"
+        },
+        {
+          "id": "telephone-charades-9",
+          "text": "A seal bends an imaginary horn so it can toot sideways around its own whiskers"
+        },
+        {
+          "id": "telephone-charades-10",
+          "text": "A lunchbox latch closes on the end of a pretend scarf, then opens with a long strip still coming out"
+        },
+        {
+          "id": "telephone-charades-11",
+          "text": "A tortoise tries to climb onto a low stepping stool and moves the stool away so it can take a step"
+        },
+        {
+          "id": "telephone-charades-12",
+          "text": "A person splashes their reflection by dropping an imaginary skipping stone straight down"
+        },
+        {
+          "id": "telephone-charades-17",
+          "text": "A painter puts an imaginary drop cloth over a chair and forgets where the seat was"
+        },
+        {
+          "id": "telephone-charades-18",
+          "text": "An imaginary teapot pours straight out of its lid when the spout gets covered"
+        },
+        {
+          "id": "telephone-charades-20",
+          "text": "A diver puts a pretend swim fin on each hand and tries to use both as a pair of oars"
+        },
+        {
+          "id": "telephone-charades-16",
+          "text": "A person flips an imaginary egg timer over, then stands it flat to keep the sand from falling either way"
+        },
+        {
+          "id": "telephone-charades-15",
+          "text": "A snowman borrows an imaginary scarf and leaves one mitten hanging from its carrot nose"
+        },
+        {
+          "id": "telephone-charades-14",
+          "text": "A jeweler opens an imaginary ring box and finds a much larger box hinged inside it"
+        },
+        {
+          "id": "telephone-charades-7",
+          "text": "An aquarium visitor imitates a fish with their hands, then the imaginary fish imitates them back"
         }
       ]
     },
