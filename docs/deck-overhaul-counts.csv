@@ -80,7 +80,7 @@ number,game,slug,tier,base_pack_entries_before,base_pack_entries_after,starting_
 20,Draft Your Crew,draft-your-crew,PG-13,20,20,71,0,0,0,0,71,71,100,29,71,71,,,,,,,,,,,,,"{""unpartitioned"":71}","{""unpartitioned"":71}"
 20,Draft Your Crew,draft-your-crew,R,20,20,85,0,0,0,0,85,85,100,15,85,85,,,,,,,,,,,,,"{""unpartitioned"":85}","{""unpartitioned"":85}"
 21,Find Common Ground,find-common-ground,G,20,20,88,0,88,0,0,88,0,100,12,88,88,,,,,,,,,,,,,"{""unpartitioned"":88}","{""unpartitioned"":88}"
-21,Find Common Ground,find-common-ground,PG,20,20,70,0,24,0,0,70,46,100,30,70,70,,,,,,,,,,,,,"{""unpartitioned"":70}","{""unpartitioned"":70}"
+21,Find Common Ground,find-common-ground,PG,20,20,70,0,48,0,0,70,22,100,30,70,70,,,,,,,,,,,,,"{""unpartitioned"":70}","{""unpartitioned"":70}"
 21,Find Common Ground,find-common-ground,PG-13,20,20,82,0,0,0,0,82,82,100,18,82,82,,,,,,,,,,,,,"{""unpartitioned"":82}","{""unpartitioned"":82}"
 21,Find Common Ground,find-common-ground,R,20,20,70,0,0,0,0,70,70,100,30,70,70,,,,,,,,,,,,,"{""unpartitioned"":70}","{""unpartitioned"":70}"
 22,Guess the Group Split,guess-the-group-split,G,20,20,97,0,97,0,0,97,0,100,3,97,97,,,,,,,,,,,,,"{""unpartitioned"":97}","{""unpartitioned"":97}"
