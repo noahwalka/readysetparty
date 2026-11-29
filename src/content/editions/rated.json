@@ -35943,8 +35943,320 @@
       "replace": [
         {
           "id": "reverse-charades-ensemble-pg-10",
-          "text": "A choir passes one pair of hiccups down the row during its final bow",
+          "text": "A choir conductor mistakes one singer's hiccup for the cue to bow and keeps restarting the bow",
           "sourceId": "actedit-2-2-10-a"
+        },
+        {
+          "id": "reverse-charades-ensemble-pg-1",
+          "text": "A bus rider pretends to sleep so they won't have to move their backpack off a seat"
+        },
+        {
+          "id": "reverse-charades-ensemble-pg-2",
+          "text": "A meeting guest hides a loud chip crunch behind a fake coughing fit from a friend"
+        },
+        {
+          "id": "reverse-charades-ensemble-pg-3",
+          "text": "A window cleaner catches a prankster leaving a nose print on each pane as soon as it's wiped"
+        },
+        {
+          "id": "reverse-charades-ensemble-pg-4",
+          "text": "A diner fishes a hair out of their soup while the chef offers more noodles"
+        },
+        {
+          "id": "reverse-charades-ensemble-pg-5",
+          "text": "A piano teacher turns a page and finds the player's chewing gum holding it shut"
+        },
+        {
+          "id": "reverse-charades-ensemble-pg-6",
+          "text": "A pet groomer gives a signal to a dog and the owner accidentally gives a paw"
+        },
+        {
+          "id": "reverse-charades-ensemble-pg-7",
+          "text": "A birdwatcher catches their friend using a pretend beak to fake a rare sighting"
+        },
+        {
+          "id": "reverse-charades-ensemble-pg-8",
+          "text": "A student tries to sneak past a hall monitor by copying their official clipboard walk"
+        },
+        {
+          "id": "reverse-charades-ensemble-pg-9",
+          "text": "A cupcake judge tastes the cake while the baker hides its missing frosting behind their back"
+        },
+        {
+          "id": "reverse-charades-ensemble-pg-11",
+          "text": "A barber takes one snip too many and the customer tries to hide the gap with a comb"
+        },
+        {
+          "id": "reverse-charades-ensemble-pg-12",
+          "text": "A security guard asks for an ID photo and the mascot tries to keep its giant chicken head on"
+        },
+        {
+          "id": "reverse-charades-extended-pg-1",
+          "text": "A librarian catches a reader hiding a slice of pizza inside a big open book"
+        },
+        {
+          "id": "reverse-charades-extended-pg-2",
+          "text": "A ventriloquist blames a burp on their puppet, which immediately points right back"
+        },
+        {
+          "id": "reverse-charades-extended-pg-3",
+          "text": "A houseguest turns a clock back so their host won't see it's time for them to go"
+        },
+        {
+          "id": "reverse-charades-extended-pg-4",
+          "text": "A student naps behind a textbook while their partner turns the pages for them"
+        },
+        {
+          "id": "reverse-charades-extended-pg-5",
+          "text": "An ice cream seller points out the scoop that landed in the customer's shirt pocket"
+        },
+        {
+          "id": "reverse-charades-extended-pg-6",
+          "text": "A flea-market seller catches a shopper switching the fancy hat's price tag with one from a sock"
+        },
+        {
+          "id": "reverse-charades-extended-pg-7",
+          "text": "A mini-golf player misses the hole and tries to erase a stroke while the scorekeeper watches"
+        },
+        {
+          "id": "reverse-charades-extended-pg-9",
+          "text": "A neighbor catches someone raking leaves under the fence instead of into a bag"
+        },
+        {
+          "id": "reverse-charades-extended-pg-12",
+          "text": "A hotel clerk covers the front-desk bell with a tiny pillow and a guest rings it anyway"
+        },
+        {
+          "id": "reverse-charades-extended-pg-13",
+          "text": "A housemate draws huge sideburns in the mirror steam just as the other checks their hair"
+        },
+        {
+          "id": "reverse-charades-extended-pg-14",
+          "text": "A laundromat customer sneaks a muddy sock into a stranger's load of perfectly white sheets"
+        },
+        {
+          "id": "reverse-charades-extended-pg-15",
+          "text": "A customer returns a whoopee cushion and the shopkeeper insists on trying it in the store"
+        },
+        {
+          "id": "reverse-charades-extended-pg-16",
+          "text": "A race starter catches a runner using their own sneeze as the starting signal"
+        },
+        {
+          "id": "reverse-charades-extended-pg-17",
+          "text": "A raccoon hands a trash collector the lid while sneaking off with the entire bag"
+        },
+        {
+          "id": "reverse-charades-extended-pg-19",
+          "text": "A garden-shop customer tries to return a bare plant by putting the leaves back on as the clerk counts them"
+        },
+        {
+          "id": "reverse-charades-extended-pg-20",
+          "text": "A restaurant guest hides a spill behind the menu while the waiter keeps trying to take it"
+        },
+        {
+          "id": "reverse-charades-extended-pg-21",
+          "text": "A bake-sale shopper palms an extra cookie and the cashier keeps coming up one short"
+        },
+        {
+          "id": "reverse-charades-extended-pg-23",
+          "text": "A painter tries to work around a sleeping portrait sitter’s drool, then finally paints it in"
+        },
+        {
+          "id": "reverse-charades-extended-pg-26",
+          "text": "A school mascot swaps the coach’s clipboard for a waffle and the coach tries to write on it anyway"
+        },
+        {
+          "id": "reverse-charades-extended-pg-27",
+          "text": "A dog-show contestant sneaks a fluffy slipper onto the judging table and the judge gives it a ribbon"
+        },
+        {
+          "id": "reverse-charades-extended-pg-28",
+          "text": "A salsa contestant fans their burning mouth while a rival slides the water farther away"
+        },
+        {
+          "id": "reverse-charades-extended-pg-29",
+          "text": "A birthday guest walks off with the tablecloth tucked into their belt and a server catches the place settings"
+        },
+        {
+          "id": "reverse-charades-extended-pg-30",
+          "text": "A dog keeps trying to fetch a dumbbell while an embarrassed gym-goer mimics throwing a ball instead"
+        },
+        {
+          "id": "reverse-charades-extended-pg-31",
+          "text": "A gift-wrap clerk keeps trying to put a bow on a toy drum while its impatient owner keeps playing it"
+        },
+        {
+          "id": "reverse-charades-extended-pg-32",
+          "text": "A magician performs a vanishing trick and an assistant shines a flashlight on the shoes sticking out under the curtain"
+        },
+        {
+          "id": "reverse-charades-extended-pg-33",
+          "text": "A cafeteria worker signals for a missing tray while a diner pretends it’s their personal fan"
+        },
+        {
+          "id": "reverse-charades-extended-pg-34",
+          "text": "A weather reporter tries to stand tall while a prankster turns their umbrella inside out with a hair dryer"
+        },
+        {
+          "id": "reverse-charades-extended-pg-35",
+          "text": "A referee catches a rock-paper-scissors player who keeps changing their answer late"
+        },
+        {
+          "id": "reverse-charades-extended-pg-36",
+          "text": "A cleaner opens the supply cupboard and catches a guest using the feather duster as a toothbrush"
+        },
+        {
+          "id": "reverse-charades-extended-pg-38",
+          "text": "A waiter catches a customer using the table’s pepper grinder as a backscratcher"
+        },
+        {
+          "id": "reverse-charades-extended-pg-39",
+          "text": "A baker sweeps spilled flour under the mat and the manager taps a puff right out of it"
+        },
+        {
+          "id": "reverse-charades-extended-pg-40",
+          "text": "A librarian keeps taking away the book a visitor is using as a fly swatter"
+        },
+        {
+          "id": "reverse-charades-extended-pg-42",
+          "text": "A theater dresser tries to get a fancy glove back while a performer uses it as a sock puppet"
+        },
+        {
+          "id": "reverse-charades-extended-pg-43",
+          "text": "A lifeguard fishes a sandwich out of the pool and its owner pretends it isn’t theirs"
+        },
+        {
+          "id": "reverse-charades-extended-pg-44",
+          "text": "A bingo prankster sneaks a fake spider into the number cage, then acts surprised when the caller finds it"
+        },
+        {
+          "id": "reverse-charades-extended-pg-46",
+          "text": "A picnicker ladles dish suds into a cup and a guest points out the sponge floating in the bucket"
+        },
+        {
+          "id": "reverse-charades-extended-pg-49",
+          "text": "A ride attendant measures a visitor who tries to look taller by balancing a popcorn tub on their head"
+        },
+        {
+          "id": "reverse-charades-extended-pg-22",
+          "text": "At a craft fair, a shopper insists a pottery bowl is a hat and the potter keeps turning it the right way up"
+        },
+        {
+          "id": "reverse-charades-extended-pg-45",
+          "text": "An auctioneer mistakes a bidder's raised sandwich for a paddle while the bidder tries to finish lunch"
+        },
+        {
+          "id": "reverse-charades-extended-pg-47",
+          "text": "A traveler secretly lifts a suitcase by its handle while the baggage clerk tries to weigh it"
+        },
+        {
+          "id": "reverse-charades-extended-pg-48",
+          "text": "A crossing guard catches a prankster licking the giant lollipop they brought to use as a stop sign"
+        },
+        {
+          "id": "reverse-charades-extended-pg-52",
+          "text": "A guest tries to scare someone at a party and their target folds flat like a cardboard cutout."
+        },
+        {
+          "id": "reverse-charades-extended-pg-53",
+          "text": "A hot-dog vendor aims the mustard at the bun and squirts the customer instead."
+        },
+        {
+          "id": "reverse-charades-extended-pg-54",
+          "text": "A sock puppet steals the puppeteer's wristwatch during its own show."
+        },
+        {
+          "id": "reverse-charades-extended-pg-55",
+          "text": "A pet sitter gets up to fetch one treat and the dog grabs the warm seat."
+        },
+        {
+          "id": "reverse-charades-extended-pg-56",
+          "text": "Someone swaps a perfume tester's sample for a sweaty gym sock."
+        },
+        {
+          "id": "reverse-charades-extended-pg-57",
+          "text": "A store mannequin waits for a shopper to turn away and copies their walk."
+        },
+        {
+          "id": "reverse-charades-extended-pg-58",
+          "text": "A camper opens an umbrella inside a portable toilet and can't get it shut again."
+        },
+        {
+          "id": "reverse-charades-extended-pg-59",
+          "text": "A door-to-door salesperson spots a homeowner hiding and the homeowner pretends to be the curtain."
+        },
+        {
+          "id": "reverse-charades-extended-pg-61",
+          "text": "A gym locker snaps shut on its owner's towel every time they try to get it back."
+        },
+        {
+          "id": "reverse-charades-extended-pg-63",
+          "text": "A metal-detector hobbyist keeps finding the same coin because a friend keeps replanting it."
+        },
+        {
+          "id": "reverse-charades-extended-pg-64",
+          "text": "A photographer swaps a champion's trophy for a toilet plunger just before the picture."
+        },
+        {
+          "id": "reverse-charades-extended-pg-66",
+          "text": "A shoe-store prankster ties the display sneaker to the clerk's apron strings."
+        },
+        {
+          "id": "reverse-charades-extended-pg-67",
+          "text": "A lifeguard has to wave a fully equipped scuba diver out of the shallow end."
+        },
+        {
+          "id": "reverse-charades-extended-pg-68",
+          "text": "A librarian pops a reader's oversized gum bubble with the point of a pencil."
+        },
+        {
+          "id": "reverse-charades-extended-pg-69",
+          "text": "A bowler blows on a rolling ball to cheat a curve and the lane attendant fans it the other way."
+        },
+        {
+          "id": "reverse-charades-extended-pg-75",
+          "text": "A diner keeps sliding bigger plates under the waiter's cheese grater."
+        },
+        {
+          "id": "reverse-charades-extended-pg-76",
+          "text": "A cashier tries to scan a banana while the customer steals a bite at every pass."
+        },
+        {
+          "id": "reverse-charades-extended-pg-79",
+          "text": "A bus passenger taps a sandwich on the fare reader and the driver accepts one bite as payment."
+        },
+        {
+          "id": "reverse-charades-extended-pg-80",
+          "text": "A prankster props a wet-paint sign against the painter instead of the fence."
+        },
+        {
+          "id": "reverse-charades-extended-pg-81",
+          "text": "Someone asks an art teacher to open a jammed glitter jar, and the teacher opens it upside down."
+        },
+        {
+          "id": "reverse-charades-extended-pg-82",
+          "text": "A driving examiner tries to stay stern in a passenger seat that won't stop reclining."
+        },
+        {
+          "id": "reverse-charades-extended-pg-85",
+          "text": "A tailor tries to hem trousers while the customer keeps hiking them higher."
+        },
+        {
+          "id": "reverse-charades-extended-pg-86",
+          "text": "A tourist pretends to toss a coin in a wishing fountain and the fountain holds out its hand."
+        },
+        {
+          "id": "reverse-charades-extended-pg-62",
+          "text": "A snack seller keeps adjusting a pretzel stand because the first customer will only buy the pretzel that looks most like them."
+        },
+        {
+          "id": "reverse-charades-extended-pg-51",
+          "text": "A skater flags down a tow truck for a skateboard with a loose wheel."
+        },
+        {
+          "id": "reverse-charades-extended-pg-83",
+          "text": "A gardener catches a prankster giving their neat hedge a mohawk."
         }
       ],
       "remove": [
