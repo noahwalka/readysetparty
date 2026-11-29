@@ -2895,6 +2895,110 @@
         {
           "id": "charades-pg-edition-16",
           "text": "Signal an imaginary dog to sit, wait for it to ignore you, then obey your own signal with a sheepish look."
+        },
+        {
+          "id": "charades-pg-edition-30",
+          "text": "Polish an imaginary bowling ball, catch the rag in a hole, then wave the trapped rag at an imaginary coach."
+        },
+        {
+          "id": "charades-pg-edition-32",
+          "text": "Lift a pretend laundry basket, catch a falling pair of underpants, then hold them up like a team flag."
+        },
+        {
+          "id": "charades-pg-edition-33",
+          "text": "Tell off an imaginary hand puppet after its mouth grabs the sock on your other hand and won't let go."
+        },
+        {
+          "id": "charades-pg-edition-34",
+          "text": "Check your imaginary garlic breath, recoil from your own hand, then try to hide behind a folding fan."
+        },
+        {
+          "id": "charades-pg-edition-35",
+          "text": "Start an imaginary lecture, realize your notes are a sandwich, and carefully turn over a slice like a page."
+        },
+        {
+          "id": "charades-pg-edition-36",
+          "text": "Open an imaginary umbrella, react to a drip through its center, then flip the umbrella upside down to catch it."
+        },
+        {
+          "id": "charades-pg-edition-37",
+          "text": "Clip your pretend suspenders to an imaginary curtain, start a stage bow, then freeze when the curtain follows you."
+        },
+        {
+          "id": "charades-pg-edition-45",
+          "text": "Toast an imaginary marshmallow, spot the burnt lump on your stick, then turn it around to show off the clean side."
+        },
+        {
+          "id": "charades-pg-edition-47",
+          "text": "Lift a pretend sports helmet, realize you took a mixing bowl instead, and carry on calling the match from underneath."
+        },
+        {
+          "id": "charades-pg-edition-48",
+          "text": "Help an imaginary mannequin put on a glove, accidentally wave on its behalf, and pretend it waved first."
+        },
+        {
+          "id": "charades-pg-edition-51",
+          "text": "Balance a pretend cereal box on your head, discover the bottom is open, and try to catch an imaginary breakfast shower."
+        },
+        {
+          "id": "charades-pg-edition-57",
+          "text": "Mime blowing up a pretend pool toy, discover it has a leak, and protect your own hairstyle from the invisible blast."
+        },
+        {
+          "id": "charades-pg-edition-60",
+          "text": "Cover a pretend cookie jar with a lid, try to smile innocently, and slowly tug your sleeve out from under it."
+        },
+        {
+          "id": "charades-pg-edition-38",
+          "text": "Open an imaginary toothpaste tube too hard, draw a long strip of escaped paste, and award yourself a foam mustache."
+        },
+        {
+          "id": "charades-pg-edition-40",
+          "text": "Get caught knitting with imaginary paintbrushes, then boldly dab one of the brushes at the scarf as if that was the plan."
+        },
+        {
+          "id": "charades-pg-edition-52",
+          "text": "Offer an imaginary slice of pizza with a ribbon tied around it, see the cheese stretching, and try to gift-wrap the whole strand."
+        },
+        {
+          "id": "charades-pg-edition-54",
+          "text": "Raise an imaginary phone camera to photograph a quiet parade, realize you're holding a hair roller, and give it an embarrassed press."
+        },
+        {
+          "id": "charades-pg-edition-55",
+          "text": "Open a pretend beach chair for a visitor, realize it faces the wrong way, and mime a tour of the imaginary wall."
+        },
+        {
+          "id": "charades-pg-edition-56",
+          "text": "Pack an imaginary lunchbox, realize the handle is actually your bracelet, then walk it away with just one finger."
+        },
+        {
+          "id": "charades-pg-edition-58",
+          "text": "Pack an imaginary drum into a case, realize the drumsticks are still inside your sleeves, then make one last accidental solo."
+        },
+        {
+          "id": "charades-pg-edition-39",
+          "text": "Pull an imaginary parking ticket from a meter, watch the paper reach the floor, then try to roll it up before anyone notices."
+        },
+        {
+          "id": "charades-pg-edition-43",
+          "text": "Pull down an imaginary window blind for privacy, pull it completely off, and hold it in front of your face like a disguise."
+        },
+        {
+          "id": "charades-pg-edition-50",
+          "text": "Mime bandaging a pretend teddy bear, realize you wrapped your own elbow, then hold up the untouched teddy like a success."
+        },
+        {
+          "id": "charades-pg-edition-53",
+          "text": "Win an imaginary claw-machine prize, pull out your own missing slipper, then indignantly try to put it back."
+        },
+        {
+          "id": "charades-pg-edition-59",
+          "text": "Mime juggling pretend apples, drop the lot into your lap, then hand one out like there was always going to be a snack break."
+        },
+        {
+          "id": "charades-pg-edition-62",
+          "text": "Zip an imaginary rain boot into a pretend handbag, pull it out when the heel sticks through, and model the boot as today's purse."
         }
       ]
     },
@@ -37352,6 +37456,136 @@
           "id": "telephone-charades-from-charades-pg-edition-16",
           "text": "Signal an imaginary dog to sit, wait for it to ignore you, then obey your own signal with a sheepish look.",
           "sourceId": "charades-pg-edition-16"
+        },
+        {
+          "id": "telephone-charades-from-charades-pg-edition-30",
+          "sourceId": "charades-pg-edition-30",
+          "text": "Polish an imaginary bowling ball, catch the rag in a hole, then wave the trapped rag at an imaginary coach."
+        },
+        {
+          "id": "telephone-charades-from-charades-pg-edition-32",
+          "sourceId": "charades-pg-edition-32",
+          "text": "Lift a pretend laundry basket, catch a falling pair of underpants, then hold them up like a team flag."
+        },
+        {
+          "id": "telephone-charades-from-charades-pg-edition-33",
+          "sourceId": "charades-pg-edition-33",
+          "text": "Tell off an imaginary hand puppet after its mouth grabs the sock on your other hand and won't let go."
+        },
+        {
+          "id": "telephone-charades-from-charades-pg-edition-34",
+          "sourceId": "charades-pg-edition-34",
+          "text": "Check your imaginary garlic breath, recoil from your own hand, then try to hide behind a folding fan."
+        },
+        {
+          "id": "telephone-charades-from-charades-pg-edition-35",
+          "sourceId": "charades-pg-edition-35",
+          "text": "Start an imaginary lecture, realize your notes are a sandwich, and carefully turn over a slice like a page."
+        },
+        {
+          "id": "telephone-charades-from-charades-pg-edition-36",
+          "sourceId": "charades-pg-edition-36",
+          "text": "Open an imaginary umbrella, react to a drip through its center, then flip the umbrella upside down to catch it."
+        },
+        {
+          "id": "telephone-charades-from-charades-pg-edition-37",
+          "sourceId": "charades-pg-edition-37",
+          "text": "Clip your pretend suspenders to an imaginary curtain, start a stage bow, then freeze when the curtain follows you."
+        },
+        {
+          "id": "telephone-charades-from-charades-pg-edition-45",
+          "sourceId": "charades-pg-edition-45",
+          "text": "Toast an imaginary marshmallow, spot the burnt lump on your stick, then turn it around to show off the clean side."
+        },
+        {
+          "id": "telephone-charades-from-charades-pg-edition-47",
+          "sourceId": "charades-pg-edition-47",
+          "text": "Lift a pretend sports helmet, realize you took a mixing bowl instead, and carry on calling the match from underneath."
+        },
+        {
+          "id": "telephone-charades-from-charades-pg-edition-48",
+          "sourceId": "charades-pg-edition-48",
+          "text": "Help an imaginary mannequin put on a glove, accidentally wave on its behalf, and pretend it waved first."
+        },
+        {
+          "id": "telephone-charades-from-charades-pg-edition-51",
+          "sourceId": "charades-pg-edition-51",
+          "text": "Balance a pretend cereal box on your head, discover the bottom is open, and try to catch an imaginary breakfast shower."
+        },
+        {
+          "id": "telephone-charades-from-charades-pg-edition-57",
+          "sourceId": "charades-pg-edition-57",
+          "text": "Mime blowing up a pretend pool toy, discover it has a leak, and protect your own hairstyle from the invisible blast."
+        },
+        {
+          "id": "telephone-charades-from-charades-pg-edition-60",
+          "sourceId": "charades-pg-edition-60",
+          "text": "Cover a pretend cookie jar with a lid, try to smile innocently, and slowly tug your sleeve out from under it."
+        },
+        {
+          "id": "telephone-charades-from-charades-pg-edition-38",
+          "text": "Open an imaginary toothpaste tube too hard, draw a long strip of escaped paste, and award yourself a foam mustache.",
+          "sourceId": "charades-pg-edition-38"
+        },
+        {
+          "id": "telephone-charades-from-charades-pg-edition-40",
+          "text": "Get caught knitting with imaginary paintbrushes, then boldly dab one of the brushes at the scarf as if that was the plan.",
+          "sourceId": "charades-pg-edition-40"
+        },
+        {
+          "id": "telephone-charades-from-charades-pg-edition-52",
+          "text": "Offer an imaginary slice of pizza with a ribbon tied around it, see the cheese stretching, and try to gift-wrap the whole strand.",
+          "sourceId": "charades-pg-edition-52"
+        },
+        {
+          "id": "telephone-charades-from-charades-pg-edition-54",
+          "text": "Raise an imaginary phone camera to photograph a quiet parade, realize you're holding a hair roller, and give it an embarrassed press.",
+          "sourceId": "charades-pg-edition-54"
+        },
+        {
+          "id": "telephone-charades-from-charades-pg-edition-55",
+          "text": "Open a pretend beach chair for a visitor, realize it faces the wrong way, and mime a tour of the imaginary wall.",
+          "sourceId": "charades-pg-edition-55"
+        },
+        {
+          "id": "telephone-charades-from-charades-pg-edition-56",
+          "text": "Pack an imaginary lunchbox, realize the handle is actually your bracelet, then walk it away with just one finger.",
+          "sourceId": "charades-pg-edition-56"
+        },
+        {
+          "id": "telephone-charades-from-charades-pg-edition-58",
+          "text": "Pack an imaginary drum into a case, realize the drumsticks are still inside your sleeves, then make one last accidental solo.",
+          "sourceId": "charades-pg-edition-58"
+        },
+        {
+          "id": "telephone-charades-from-charades-pg-edition-39",
+          "text": "Pull an imaginary parking ticket from a meter, watch the paper reach the floor, then try to roll it up before anyone notices.",
+          "sourceId": "charades-pg-edition-39"
+        },
+        {
+          "id": "telephone-charades-from-charades-pg-edition-43",
+          "text": "Pull down an imaginary window blind for privacy, pull it completely off, and hold it in front of your face like a disguise.",
+          "sourceId": "charades-pg-edition-43"
+        },
+        {
+          "id": "telephone-charades-from-charades-pg-edition-50",
+          "text": "Mime bandaging a pretend teddy bear, realize you wrapped your own elbow, then hold up the untouched teddy like a success.",
+          "sourceId": "charades-pg-edition-50"
+        },
+        {
+          "id": "telephone-charades-from-charades-pg-edition-53",
+          "text": "Win an imaginary claw-machine prize, pull out your own missing slipper, then indignantly try to put it back.",
+          "sourceId": "charades-pg-edition-53"
+        },
+        {
+          "id": "telephone-charades-from-charades-pg-edition-59",
+          "text": "Mime juggling pretend apples, drop the lot into your lap, then hand one out like there was always going to be a snack break.",
+          "sourceId": "charades-pg-edition-59"
+        },
+        {
+          "id": "telephone-charades-from-charades-pg-edition-62",
+          "text": "Zip an imaginary rain boot into a pretend handbag, pull it out when the heel sticks through, and model the boot as today's purse.",
+          "sourceId": "charades-pg-edition-62"
         }
       ]
     },
