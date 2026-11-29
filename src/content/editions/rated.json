@@ -5445,11 +5445,11 @@
       "replace": [
         {
           "id": "draft-your-crew-event-pg-81",
-          "text": "Your school play's cardboard horse just won Best Actor. Get it through the award ceremony.",
+          "text": "A pretend photo booth prints “Welcome, next guest” on the first photo. The person in it thinks they are the new host and starts giving funny introductions to everybody in line.",
           "options": [
-            "Acceptance speechwriter",
-            "Horse puppeteer",
-            "Backstage distraction crew"
+            "Guest caption corrector",
+            "Host-role explainer",
+            "Photo keepsake swapper"
           ],
           "sourceId": "pd-8-pg-1-v1"
         },
@@ -5937,6 +5937,204 @@
             "Burping clasp inspector",
             "Practice bag substitute finder",
             "Opening exercise moderator"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-72",
+          "text": "A pretend block party lets a bucket of tennis balls stand in for applause. One guest tips it right after the host thanks a neighbor for being very quiet.",
+          "options": [
+            "Rolling ball corraler",
+            "Quiet neighbor liaison",
+            "Applause switch designer"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-73",
+          "text": "A fictional supper host saves a place for their “old friend Stool.” The first guest sits there, and the host accidentally introduces them to the table as Stool.",
+          "options": [
+            "Duplicate place-name fixer",
+            "Seating reassigner",
+            "Graceful introduction helper"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-74",
+          "text": "Two pretend neighbors exchange gift boxes. A joking “I found this in the park” sticker from a spare box makes one of them try to return their brand-new scarf to the park keeper.",
+          "options": [
+            "Gift origins checker",
+            "Park lost-property contact",
+            "Sticker joke explainer"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-76",
+          "text": "During a pretend indoor campout, the leader shakes the dust off a blanket onto somebody else's freshly drawn star map. They praise its new “excellent constellation.”",
+          "options": [
+            "Dust drift stopper",
+            "Original sky map reader",
+            "New constellation greeter"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-77",
+          "text": "An imaginary picnic host loudly says they're leaving out the onions. A tray label says “Onion-Free,” and a joker changes it to “Free Onions.” The line for the dish doubles.",
+          "options": [
+            "Printed promise checker",
+            "Actual tray contents sorter",
+            "Pick-up queue repointer"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-79",
+          "text": "A pretend shuttle driver tries to be considerate by whispering where they'll stop. Three guests hear an entirely different stop name and each gives the wrong person a goodbye wave.",
+          "options": [
+            "Stop name repeater",
+            "Still-aboard seat checker",
+            "Goodbye mix-up mediator"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-80",
+          "text": "At a fictional community picture night, a child starts clapping when their still photograph appears. The host assumes it is a video and asks everyone to wait for the dance to start.",
+          "options": [
+            "Still-image signal keeper",
+            "Show running-order editor",
+            "Compliment handoff lead"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-82",
+          "text": "A pretend neighborhood bake sale hands out “cleanest spoon” awards. The host picks the spoon that still has a lemon stuck over its handle because they think the lemon is the prize badge.",
+          "options": [
+            "Spoon mark judge",
+            "Lemon prop lifter",
+            "Award explanation host"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-83",
+          "text": "At a fictional storytelling picnic, one person writes “Please interrupt me” on the cushion they saved for questions. A visitor wears it like a hat and gets asked to interrupt every story.",
+          "options": [
+            "Question cushion locator",
+            "Hat label messenger",
+            "Story floor restorer"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-85",
+          "text": "In a pretend fireflies' concert, the tall guest offers to hold umbrellas for the light show. Someone takes “I'll keep them raised” as permission to shelter the stage and nobody can see the lights.",
+          "options": [
+            "Umbrella angle caller",
+            "Light display tester",
+            "Guest role negotiator"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-86",
+          "text": "At a pretend washing-up race, a contestant adds so many suds that their teammate thanks a pile of foam for handing them the next dish.",
+          "options": [
+            "Sudsy pile describer",
+            "Clean dish handoff lead",
+            "Lap credit corrector"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-88",
+          "text": "At a fictional festival, people line up for the “best way to see the parade.” The volunteer follows the parade's printed instructions and marches the entire viewing line into the unofficial route.",
+          "options": [
+            "Parade orders reader",
+            "Viewing-line return guide",
+            "Accessible sightline picker"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-89",
+          "text": "At a pretend community supper, the host calls “Bring a dish if you can.” A joker brings an empty satellite dish and three more guests follow with things they think can receive dinner.",
+          "options": [
+            "Dish meaning host",
+            "Bulky prop parking guide",
+            "Real supper option steward"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-90",
+          "text": "At a pretend welcome desk, a ghost costume is mistaken for a clean stack of napkins. The visitor is thanked for the delivery, handed another stack and told to set themselves left of the plates.",
+          "options": [
+            "Costume identity greeter",
+            "Napkin supply checker",
+            "Guest welcome signaller"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-92",
+          "text": "At a fictional reading circle, somebody rings the “one minute left” bell when silence feels awkward. Half the guests close their books and the rest start cheering for a speed-reading contest.",
+          "options": [
+            "False bell origin listener",
+            "Reading place restorer",
+            "Remaining time mediator"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-94",
+          "text": "At a pretend town welcome, somebody compares a guest's speech to a quiet breeze. The two people inside the inflatable wind costume take it as their cue and offer to give the whole speech a second time.",
+          "options": [
+            "Costume cue interpreter",
+            "Duplicate speech cutoff",
+            "Guest choice restorer"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-95",
+          "text": "At a pretend drawing lesson, a student brags their crayon can roll a straight line. It rolls into the next model and leaves a heroic-looking mustache nobody knows is removable.",
+          "options": [
+            "Flying crayon boundary keeper",
+            "Removable mark examiner",
+            "Model feedback host"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-97",
+          "text": "A fictional mayor agrees to show the town's new footpath. A dropped bar of soap slides into view first, and half the gathered visitors calmly follow it as the official guide.",
+          "options": [
+            "Soap run catcher",
+            "Actual route marker",
+            "Official explanation peacemaker"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-98",
+          "text": "At a pretend workshop, the register says “Guests with two pencils count as two.” Three people bring spares and a friendly volunteer starts rearranging everybody into groups for twice as many seats.",
+          "options": [
+            "Plural rule reader",
+            "Spare-pencil collector",
+            "Group place balancer"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-99",
+          "text": "At a pretend potluck, an especially loud lid rattles whenever someone criticizes the soup. Half the group starts thanking the lid for being more diplomatic than the cook.",
+          "options": [
+            "Lid rattle isolator",
+            "Soup response redirector",
+            "Serving rotation tuner"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-100",
+          "text": "At a pretend concert, a sponsor offers signed posters. A volunteer solemnly starts signing before attention falls on the star's photo and realizes every signature is in their own name.",
+          "options": [
+            "Signature line salvage clerk",
+            "Artist permission seeker",
+            "Waiting poster distributor"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-93",
+          "text": "At a fictional kite meet, a guest offers the spare streamer “to whoever needs a lift.” A helpful volunteer starts attaching it to the people waiting for transport.",
+          "options": [
+            "Literal offer translator",
+            "Streamer clip releaser",
+            "Ride waiting-area guide"
           ]
         }
       ]
@@ -8172,6 +8370,102 @@
           "id": "find-common-ground-pg-edition-74",
           "text": "Invent three polite ways your group could tell a host that the fancy “dip” is actually cake frosting.",
           "sourceId": "pd-9-pg-2-v1"
+        },
+        {
+          "id": "find-common-ground-pg-edition-4",
+          "text": "A yard sale's “FREE” sticker has migrated to the seller's chair. What would you all say to keep the chair and the joke?"
+        },
+        {
+          "id": "find-common-ground-pg-edition-5",
+          "text": "Someone saves a jar of sounds for a puppet show, and the lid squeaks out the ending. How could the whole group rescue the surprise?"
+        },
+        {
+          "id": "find-common-ground-pg-edition-6",
+          "text": "An imaginary hotel offers a bowl of loose windup teeth as mints. What fixes would you all enjoy seeing the staff try?"
+        },
+        {
+          "id": "find-common-ground-pg-edition-8",
+          "text": "A reader's bookmark says “I got lost around here” and slides out at a make-believe reading. How could everyone help the reader recover?"
+        },
+        {
+          "id": "find-common-ground-pg-edition-10",
+          "text": "A chalk line sends everyone waiting in a pretend bakery behind a ghost cutout. Which corrections would you all make to the queue?"
+        },
+        {
+          "id": "find-common-ground-pg-edition-11",
+          "text": "A label says “wet paint” on a roll with a stripe of mustard. What other tiny mistakes would you all let that label warn customers about?"
+        },
+        {
+          "id": "find-common-ground-pg-edition-12",
+          "text": "A plaque thanks the “public pigeon” instead of the public. How could the fictional ceremony include its accidental guest?"
+        },
+        {
+          "id": "find-common-ground-pg-edition-17",
+          "text": "A menu printed on a crinkly chip bag won't stay quiet during a pretend speech. Which responses would you all be willing to make part of the show?"
+        },
+        {
+          "id": "find-common-ground-pg-edition-18",
+          "text": "An imaginary finish ribbon wraps around the first stationary spectator. How could the crowd correct the result and let the spectator in on the joke?"
+        },
+        {
+          "id": "find-common-ground-pg-edition-20",
+          "text": "A pretend prize bucket keeps catching the organizer's dropped pen instead of the winning slips. What changes would you all make before the next draw?"
+        },
+        {
+          "id": "find-common-ground-pg-edition-21",
+          "text": "A costume shop's lost laundry comes out in the wrong outfits. Which mismatches would everyone find worth displaying with a wink?"
+        },
+        {
+          "id": "find-common-ground-pg-edition-25",
+          "text": "A pretend announcer starts one long cheer while the tiny parade is already packing up. What surprise edits could everyone enjoy?"
+        },
+        {
+          "id": "find-common-ground-pg-edition-26",
+          "text": "A pretend judge proudly tastes the pie's folded instruction card. What would you all say to correct the mistake gently?"
+        },
+        {
+          "id": "find-common-ground-pg-edition-27",
+          "text": "A fictional community center's name tag machine introduces everyone as “the caretaker.” What could the room all cheerfully do with its accidental title?"
+        },
+        {
+          "id": "find-common-ground-pg-edition-28",
+          "text": "A shopper brings home a bag of bakery display weights instead of buns. How could everyone make a nice scene out of returning it?"
+        },
+        {
+          "id": "find-common-ground-pg-edition-29",
+          "text": "An imaginary bench dedication starts while half the inked words are still stuck to the covering cloth. What ways would everyone enjoy finishing it?"
+        },
+        {
+          "id": "find-common-ground-pg-edition-32",
+          "text": "A party's paper mole gets mistaken for an actual animal and starts a whisper chain. How could everyone reveal it was a decoration?"
+        },
+        {
+          "id": "find-common-ground-pg-edition-14",
+          "text": "A pretend hall's bunting was hung upside down and spells its welcome only on the shiny floor. How would everyone let arriving guests read it?"
+        },
+        {
+          "id": "find-common-ground-pg-edition-15",
+          "text": "A pretend magician is hired to make a cabbage vanish and accidentally returns with a second cabbage. What would you all give that trick credit for?"
+        },
+        {
+          "id": "find-common-ground-pg-edition-16",
+          "text": "A pretend band's only drumstick turns out to be a wrapped breadstick. What clean joke could everyone put in its brief appearance?"
+        },
+        {
+          "id": "find-common-ground-pg-edition-19",
+          "text": "A fictional clock chimes during one character's loud stomach growl. How could everyone turn the mistake into a friendly hourly ritual?"
+        },
+        {
+          "id": "find-common-ground-pg-edition-22",
+          "text": "An ice cube slides across a pretend judge's paperwork and melts next to the wrong champion. What small fixes would everyone accept?"
+        },
+        {
+          "id": "find-common-ground-pg-edition-23",
+          "text": "A pretend table centerpiece swallows its place card in a collapsing pastry. Which replacements would everyone put out so nobody misses their seat?"
+        },
+        {
+          "id": "find-common-ground-pg-edition-30",
+          "text": "A sound effects booth uses a squeaky chair for a tense fictional walk, then someone sits down too early. What would you all put on screen to match the surprise sound?"
         }
       ]
     },
@@ -10565,6 +10859,122 @@
         {
           "id": "group-awards-pg-13-edition-28",
           "text": "For writing the grown-up character's exact alternative to “You should probably get changed” after their date admits “I thought you were going to suggest I take something off. You can still suggest it”"
+        },
+        {
+          "id": "group-awards-pg-13-edition-33",
+          "text": "The Mutual Objection Medal, for giving two grown-up leads a graceful way to agree “I object to the distance between us” was a request to share a very long kiss before resuming the imaginary trial"
+        },
+        {
+          "id": "group-awards-pg-13-edition-34",
+          "text": "For giving a fictional grown-up bartender a way to note that “I'd like something smoky on your lips” is meant for their willing date and says nothing about how to finish the mocktail"
+        },
+        {
+          "id": "group-awards-pg-13-edition-35",
+          "text": "The Credit for an Excellent Catch, for suggesting the fictional adult trapeze artist answer “I only fall like that for you” after an adult date asks whether grabbing their waist was really in the script"
+        },
+        {
+          "id": "group-awards-pg-13-edition-37",
+          "text": "The Not a Lemon Award, for letting a grown-up character keep their adult date's line “You do make my mouth water” out of the imaginary citrus tasting notes"
+        },
+        {
+          "id": "group-awards-pg-13-edition-38",
+          "text": "For helping a consenting adult date in a fictional spa comedy answer “It would be easier to relax if you stopped looking like a reason to stay tense” without calling over a massage therapist"
+        },
+        {
+          "id": "group-awards-pg-13-edition-40",
+          "text": "The Pause for Reconsideration Award, for letting a fictional adult diner recall the phrase “I'd like the whole table cleared” after their adult date asks whether “so I can kiss you properly” changes the order"
+        },
+        {
+          "id": "group-awards-pg-13-edition-44",
+          "text": "The Double Take for Fingerprints Award, for giving a consenting grown-up detective a way out after their adult date says “I rather hoped you'd leave your fingerprints” while showing off a spotless lipstick print"
+        },
+        {
+          "id": "group-awards-pg-13-edition-46",
+          "text": "For catching why a grown-up in an invented orchestra keeps telling their adult date “You're making it very difficult to play with both hands” even after the other adults go home"
+        },
+        {
+          "id": "group-awards-pg-13-edition-49",
+          "text": "The Excellent Use of Forms of Address, for showing a grown-up in a farce why their adult date wants to be called “My temptation” exactly once before they return to “Would you like a napkin?”"
+        },
+        {
+          "id": "group-awards-pg-13-edition-52",
+          "text": "The See You More Award, for giving an adult character a way to say “I'd like our commitment to be less brief” after their grown-up date mistakes it for a joke about their very short swimwear"
+        },
+        {
+          "id": "group-awards-pg-13-edition-56",
+          "text": "For proposing that a grown-up character change “You're making a good point” to “I wasn't thinking about your argument” after their adult rival rests a hand on their thigh in a mutually flirty fictional debate"
+        },
+        {
+          "id": "group-awards-pg-13-edition-58",
+          "text": "The Natural Hand-Off Award, for giving one grown-up at an imaginary relay room to explain “I had rather more in mind for these hands” after their adult date tries to pass them the baton"
+        },
+        {
+          "id": "group-awards-pg-13-edition-59",
+          "text": "For helping two grown-up bakers in a farce keep “I'll need one more taste first” directed to each other after both have already confirmed they were flirting and not asking for more batter"
+        },
+        {
+          "id": "group-awards-pg-13-edition-61",
+          "text": "For giving a grown-up copyist a way to own the mistake when their fictional adult date discovers “I'm tired of behaving in this chair” isn't a description of the chair being difficult to sit in"
+        },
+        {
+          "id": "group-awards-pg-13-edition-62",
+          "text": "The Not a Group Invitation Award, for suggesting how a grown-up climber can accept their fictional adult date's “I'll be hoping for your hands on me when we get down” without asking the rest of the team what it means"
+        },
+        {
+          "id": "group-awards-pg-13-edition-65",
+          "text": "The Pace Notes Award, for giving a grown-up racing announcer a harmless alternate line after a consenting adult driver tells their adult date “I wish you'd look at me like you want me to take my foot off the brake” through the wrong headset"
+        },
+        {
+          "id": "group-awards-pg-13-edition-66",
+          "text": "For finding the funniest answer to “What would you like this curtain to hide?” after a grown-up set builder admits the whole fictional reason it exists is their grown-up date's habit of taking foreplay very seriously"
+        },
+        {
+          "id": "group-awards-pg-13-edition-39",
+          "text": "The Jury Is Still Out Ribbon, for helping a grown-up in an imaginary awards speech explain “You've left me speechless” once their adult date whispers “That's hardly what your mouth was doing a second ago”"
+        },
+        {
+          "id": "group-awards-pg-13-edition-43",
+          "text": "The Excellent Forecast of Goosebumps, for giving a discerning grown-up a better comeback than “There's a very local breeze” after their adult date asks why a hand near their neck had that effect"
+        },
+        {
+          "id": "group-awards-pg-13-edition-47",
+          "text": "For offering the grown-up character in a weather farce a simple “I'd like that” after their adult date says “I'm more interested in what you're wearing under that than in the temperature”"
+        },
+        {
+          "id": "group-awards-pg-13-edition-48",
+          "text": "The A Little Less Figuratively Award, for helping a fictional adult dancer respond when their willing adult partner says “It's the way you keep me on my toes that makes me want to sit on your lap”"
+        },
+        {
+          "id": "group-awards-pg-13-edition-50",
+          "text": "The Safer Use of Words Award, for warning a grown-up dramatic reader that “I'd build a bed worthy of you” stops sounding like a carpentry boast when addressed straight to their consenting adult date"
+        },
+        {
+          "id": "group-awards-pg-13-edition-53",
+          "text": "The No More Practical Questions Award, for helping an adult in a farce stop asking which kind of tape holds a fantasy together after their willing adult date says “I meant I want to get tangled up in you”"
+        },
+        {
+          "id": "group-awards-pg-13-edition-54",
+          "text": "The Kind Reply to a False Start, for giving a grown-up athlete in a rom-com a better answer than “That's a good warmup” after their adult date asks whether one very long hug was meant as a warmup for kissing"
+        },
+        {
+          "id": "group-awards-pg-13-edition-55",
+          "text": "For helping a fictional grown-up sculptor accept “Perfectly cast for a private fantasy” as a compliment from their consenting adult date instead of asking to see the mold"
+        },
+        {
+          "id": "group-awards-pg-13-edition-60",
+          "text": "The Involuntary Metaphor Award, for explaining to a grown-up actor why their adult scene partner says “You got under my clothes” when the script used to say “You got under my skin”"
+        },
+        {
+          "id": "group-awards-pg-13-edition-64",
+          "text": "The Second Look at Gravity Medal, for giving a grown-up pilot a way to respond when their adult date says “The only part I'd like you to hold down is me, assuming you're interested” before a fake parabolic flight"
+        },
+        {
+          "id": "group-awards-pg-13-edition-67",
+          "text": "The Positive Identification Award, for helping a fictional grown-up distinguish “I want to feel you looking at me” from a request to move their consenting adult date closer to the camera"
+        },
+        {
+          "id": "group-awards-pg-13-edition-68",
+          "text": "For telling a grown-up ghost in a comedy to translate “You'll feel me before you see me” after their adult date answers “That was rather what I was hoping for”"
         }
       ],
       "add": [
