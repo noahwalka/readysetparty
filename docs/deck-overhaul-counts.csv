@@ -84,7 +84,7 @@ number,game,slug,tier,base_pack_entries_before,base_pack_entries_after,starting_
 21,Find Common Ground,find-common-ground,PG-13,20,20,82,0,0,0,0,82,82,100,18,82,82,,,,,,,,,,,,,"{""unpartitioned"":82}","{""unpartitioned"":82}"
 21,Find Common Ground,find-common-ground,R,20,20,70,0,0,0,0,70,70,100,30,70,70,,,,,,,,,,,,,"{""unpartitioned"":70}","{""unpartitioned"":70}"
 22,Guess the Group Split,guess-the-group-split,G,20,20,97,0,97,0,0,97,0,100,3,97,97,,,,,,,,,,,,,"{""unpartitioned"":97}","{""unpartitioned"":97}"
-22,Guess the Group Split,guess-the-group-split,PG,20,20,77,0,51,0,0,77,26,100,23,77,77,,,,,,,,,,,,,"{""unpartitioned"":77}","{""unpartitioned"":77}"
+22,Guess the Group Split,guess-the-group-split,PG,20,20,77,0,77,0,0,77,0,100,23,77,77,,,,,,,,,,,,,"{""unpartitioned"":77}","{""unpartitioned"":77}"
 22,Guess the Group Split,guess-the-group-split,PG-13,20,20,62,0,0,0,0,62,62,100,38,62,62,,,,,,,,,,,,,"{""unpartitioned"":62}","{""unpartitioned"":62}"
 22,Guess the Group Split,guess-the-group-split,R,20,20,37,0,0,0,0,37,37,100,63,37,37,,,,,,,,,,,,,"{""unpartitioned"":37}","{""unpartitioned"":37}"
 23,Name Five,name-five,G,40,40,83,0,83,0,0,83,0,100,17,83,83,,,,,,,,,,,,,"{""unpartitioned"":83}","{""unpartitioned"":83}"
