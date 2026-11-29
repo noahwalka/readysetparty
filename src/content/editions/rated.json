@@ -12704,6 +12704,128 @@
         "forehead-guess-from-guess-the-word-pg-13-edition-96",
         "forehead-guess-from-guess-the-word-pg-13-edition-97",
         "forehead-guess-from-guess-the-word-pg-13-edition-99"
+      ],
+      "replace": [
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-13-edition-2",
+          "sourceId": "guess-the-word-pg-13-edition-2",
+          "text": "Make-out intermission"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-13-edition-6",
+          "sourceId": "guess-the-word-pg-13-edition-6",
+          "text": "Sultry tango stumble"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-13-edition-8",
+          "sourceId": "guess-the-word-pg-13-edition-8",
+          "text": "Flirty mirror rehearsal"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-13-edition-9",
+          "sourceId": "guess-the-word-pg-13-edition-9",
+          "text": "Innuendo in a recipe"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-13-edition-12",
+          "sourceId": "guess-the-word-pg-13-edition-12",
+          "text": "Seductive button fumble"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-13-edition-16",
+          "sourceId": "guess-the-word-pg-13-edition-16",
+          "text": "Steamy raincoat pose"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-13-edition-18",
+          "sourceId": "guess-the-word-pg-13-edition-18",
+          "text": "Flirty fan signal"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-13-edition-20",
+          "sourceId": "guess-the-word-pg-13-edition-20",
+          "text": "Caught checking out a date"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-13-edition-24",
+          "sourceId": "guess-the-word-pg-13-edition-24",
+          "text": "Blushing at a steamy novel"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-13-edition-25",
+          "sourceId": "guess-the-word-pg-13-edition-25",
+          "text": "Towel drop fake-out"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-13-edition-27",
+          "sourceId": "guess-the-word-pg-13-edition-27",
+          "text": "Steamy letter to wrong door"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-13-edition-1",
+          "text": "Flirty goggles wink",
+          "sourceId": "guess-the-word-pg-13-edition-1"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-13-edition-10",
+          "text": "Flirty webcam freeze",
+          "sourceId": "guess-the-word-pg-13-edition-10"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-13-edition-11",
+          "text": "Cheesy date-night serenade",
+          "sourceId": "guess-the-word-pg-13-edition-11"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-13-edition-17",
+          "text": "Lingerie advert blooper",
+          "sourceId": "guess-the-word-pg-13-edition-17"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-13-edition-26",
+          "text": "Winking motel room sign",
+          "sourceId": "guess-the-word-pg-13-edition-26"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-13-edition-3",
+          "text": "Sensual perfume mix-up",
+          "sourceId": "guess-the-word-pg-13-edition-3"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-13-edition-7",
+          "text": "Sexy dream, loud snore",
+          "sourceId": "guess-the-word-pg-13-edition-7"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-13-edition-13",
+          "text": "Come-hither ice sculpture",
+          "sourceId": "guess-the-word-pg-13-edition-13"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-13-edition-14",
+          "text": "Steamy cartoon subtitles",
+          "sourceId": "guess-the-word-pg-13-edition-14"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-13-edition-15",
+          "text": "Sexy apron mix-up",
+          "sourceId": "guess-the-word-pg-13-edition-15"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-13-edition-19",
+          "text": "Flirty limerick challenge",
+          "sourceId": "guess-the-word-pg-13-edition-19"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-13-edition-21",
+          "text": "Suggestive vending machine",
+          "sourceId": "guess-the-word-pg-13-edition-21"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-13-edition-23",
+          "text": "Flirt written in steam",
+          "sourceId": "guess-the-word-pg-13-edition-23"
+        }
       ]
     }
   },
@@ -15776,6 +15898,102 @@
           "id": "guess-the-word-pg-13-edition-63",
           "text": "Chaperone",
           "sourceId": "actedit-3-3-63-b"
+        },
+        {
+          "id": "guess-the-word-pg-13-edition-2",
+          "text": "Make-out intermission"
+        },
+        {
+          "id": "guess-the-word-pg-13-edition-6",
+          "text": "Sultry tango stumble"
+        },
+        {
+          "id": "guess-the-word-pg-13-edition-8",
+          "text": "Flirty mirror rehearsal"
+        },
+        {
+          "id": "guess-the-word-pg-13-edition-9",
+          "text": "Innuendo in a recipe"
+        },
+        {
+          "id": "guess-the-word-pg-13-edition-12",
+          "text": "Seductive button fumble"
+        },
+        {
+          "id": "guess-the-word-pg-13-edition-16",
+          "text": "Steamy raincoat pose"
+        },
+        {
+          "id": "guess-the-word-pg-13-edition-18",
+          "text": "Flirty fan signal"
+        },
+        {
+          "id": "guess-the-word-pg-13-edition-20",
+          "text": "Caught checking out a date"
+        },
+        {
+          "id": "guess-the-word-pg-13-edition-24",
+          "text": "Blushing at a steamy novel"
+        },
+        {
+          "id": "guess-the-word-pg-13-edition-25",
+          "text": "Towel drop fake-out"
+        },
+        {
+          "id": "guess-the-word-pg-13-edition-27",
+          "text": "Steamy letter to wrong door"
+        },
+        {
+          "id": "guess-the-word-pg-13-edition-1",
+          "text": "Flirty goggles wink"
+        },
+        {
+          "id": "guess-the-word-pg-13-edition-10",
+          "text": "Flirty webcam freeze"
+        },
+        {
+          "id": "guess-the-word-pg-13-edition-11",
+          "text": "Cheesy date-night serenade"
+        },
+        {
+          "id": "guess-the-word-pg-13-edition-17",
+          "text": "Lingerie advert blooper"
+        },
+        {
+          "id": "guess-the-word-pg-13-edition-26",
+          "text": "Winking motel room sign"
+        },
+        {
+          "id": "guess-the-word-pg-13-edition-3",
+          "text": "Sensual perfume mix-up"
+        },
+        {
+          "id": "guess-the-word-pg-13-edition-7",
+          "text": "Sexy dream, loud snore"
+        },
+        {
+          "id": "guess-the-word-pg-13-edition-13",
+          "text": "Come-hither ice sculpture"
+        },
+        {
+          "id": "guess-the-word-pg-13-edition-14",
+          "text": "Steamy cartoon subtitles"
+        },
+        {
+          "id": "guess-the-word-pg-13-edition-15",
+          "text": "Sexy apron mix-up"
+        },
+        {
+          "id": "guess-the-word-pg-13-edition-19",
+          "text": "Flirty limerick challenge"
+        },
+        {
+          "id": "guess-the-word-pg-13-edition-21",
+          "text": "Suggestive vending machine"
+        },
+        {
+          "id": "guess-the-word-pg-13-edition-23",
+          "text": "Flirt written in steam"
         }
       ]
     }
