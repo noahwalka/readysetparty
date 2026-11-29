@@ -16360,13 +16360,364 @@
       "replace": [
         {
           "id": "one-has-to-go-g-choice-7",
-          "text": "A treasure map's compass rose",
+          "text": "Rain drumming on a parked bus",
           "parts": [
-            "Its dotted route",
-            "Its drawings of landmarks",
-            "The X at the end"
+            "The last open shop pulling down its shutter",
+            "Tires sending a fan of water sideways",
+            "The first umbrella opening under a roof"
           ],
           "sourceId": "editor-pv-10-g-27-r1"
+        },
+        {
+          "id": "one-has-to-go-1",
+          "text": "The click of a lid fitting",
+          "parts": [
+            "The chirp of a walk signal",
+            "The chatter of a zipper reaching the top",
+            "The chime of a message arriving"
+          ]
+        },
+        {
+          "id": "one-has-to-go-2",
+          "text": "A rough outer mat for the first still-muddy step",
+          "parts": [
+            "A tall boot scraper with a rail to hold",
+            "A folded cloth for one muddy paw at a time",
+            "A waterproof tray tall enough for dripping boots"
+          ]
+        },
+        {
+          "id": "one-has-to-go-3",
+          "text": "A low rail to lean on",
+          "parts": [
+            "A broad patch of shade",
+            "A dry spot just under an awning",
+            "A little board that gives an honest wait time"
+          ]
+        },
+        {
+          "id": "one-has-to-go-4",
+          "text": "Drawers shallow enough to find socks",
+          "parts": [
+            "A shelf just tall enough for boots",
+            "Hooks for whatever you'll wear tomorrow",
+            "One low cubby where slippers always go"
+          ]
+        },
+        {
+          "id": "one-has-to-go-5",
+          "text": "Leaving a gap at a doorway",
+          "parts": [
+            "Walking single file to let two people pass",
+            "Calling out before passing someone from behind",
+            "Waiting until the way is clear to stop and look"
+          ]
+        },
+        {
+          "id": "one-has-to-go-6",
+          "text": "A folded corner marking the page",
+          "parts": [
+            "Accordion-folded paper hiding the next clue",
+            "A folded paper pocket holding receipts",
+            "A standing fold that keeps a place card upright"
+          ]
+        },
+        {
+          "id": "one-has-to-go-7",
+          "text": "The first late breakfast",
+          "parts": [
+            "A work bag left completely unpacked",
+            "A whole afternoon missing from the planner",
+            "A neighbor asking if you have time to sit"
+          ]
+        },
+        {
+          "id": "one-has-to-go-9",
+          "text": "Wrapping it in the recipient's favorite color",
+          "parts": [
+            "Including a short note that says why it suited them",
+            "Adding one tiny homemade extra",
+            "Waiting to give it on an ordinary day"
+          ]
+        },
+        {
+          "id": "one-has-to-go-10",
+          "text": "A moving wall making a different room",
+          "parts": [
+            "An actor calling out the next location",
+            "A weather sound behind a closed curtain",
+            "A single lamp switching its color"
+          ]
+        },
+        {
+          "id": "one-has-to-go-11",
+          "text": "The wide rim where people can sit",
+          "parts": [
+            "The smallest spray you can dodge by one step",
+            "The shallow part that reflects roof lines",
+            "One jet that leaps higher than the rest"
+          ]
+        },
+        {
+          "id": "one-has-to-go-12",
+          "text": "An empty box for things still needing repair",
+          "parts": [
+            "One label giving the size of an item",
+            "A spot for supplies somebody can finish using",
+            "A note saying who might enjoy a complicated puzzle"
+          ]
+        },
+        {
+          "id": "one-has-to-go-13",
+          "text": "Keeping a tall stack from leaning",
+          "parts": [
+            "Carrying books too wide for a small bag",
+            "Making space to put return slips",
+            "Letting somebody stop and pull out one last title"
+          ]
+        },
+        {
+          "id": "one-has-to-go-14",
+          "text": "An outline showing where the borrowed tool goes",
+          "parts": [
+            "An outline to trace around an old slipper in need of a new sole",
+            "An outline to see how much bigger a leaf grew",
+            "An outline on the wall for lining up tiny picture frames"
+          ]
+        },
+        {
+          "id": "one-has-to-go-15",
+          "text": "Fold every fitted sheet",
+          "parts": [
+            "Sort every mixed-up stack of lids",
+            "Find the one shoe that slid under something",
+            "Carry the whole bag of groceries inside gently"
+          ]
+        },
+        {
+          "id": "one-has-to-go-16",
+          "text": "Steps with a handrail",
+          "parts": [
+            "A clock you can read from the water",
+            "A place to put wet things without a puddle",
+            "Two different depths you can choose between"
+          ]
+        },
+        {
+          "id": "one-has-to-go-17",
+          "text": "A spare ball with three sets of finger holes",
+          "parts": [
+            "Bowling shoes nicknamed by how much they squeak",
+            "A score screen that says “Good try” when everyone misses",
+            "One replay button that only plays the pins falling"
+          ]
+        },
+        {
+          "id": "one-has-to-go-18",
+          "text": "A clear marker for where you are",
+          "parts": [
+            "A drawn slope before a steep hill",
+            "A key that explains the strange symbols",
+            "A quiet route marked separately"
+          ]
+        },
+        {
+          "id": "one-has-to-go-19",
+          "text": "A light switch that glows softly",
+          "parts": [
+            "A handrail that starts before the first step",
+            "A wall strip you can see beside the floor",
+            "A night light pointed away from bedrooms"
+          ]
+        },
+        {
+          "id": "one-has-to-go-20",
+          "text": "A tiny wheel print in the flour",
+          "parts": [
+            "A bare patch on a dusty shelf",
+            "A single toy button in the laundry",
+            "A drawing showing the toy in a new spot"
+          ]
+        },
+        {
+          "id": "one-has-to-go-g-choice-1",
+          "text": "A sleepy doodle beside the slow rise",
+          "parts": [
+            "A serving-size note from the last cook",
+            "The one ingredient that worked as a substitute",
+            "A little stain on the best-used instruction"
+          ]
+        },
+        {
+          "id": "one-has-to-go-g-choice-2",
+          "text": "A raised hand held still",
+          "parts": [
+            "A short, familiar clap pattern",
+            "A quick flash of a lamp",
+            "A friend at the front standing up"
+          ]
+        },
+        {
+          "id": "one-has-to-go-g-choice-3",
+          "text": "A jar of loose buttons that need a new shirt",
+          "parts": [
+            "A marked jar that catches enough rain to measure",
+            "A jar for the brushes still damp with paint",
+            "A jar with just enough leftover dressing for one lunch"
+          ]
+        },
+        {
+          "id": "one-has-to-go-g-choice-4",
+          "text": "You can watch people arrive",
+          "parts": [
+            "You can stretch one leg to the side",
+            "You can leave without making anyone stand",
+            "You can talk to both rows without turning much"
+          ]
+        },
+        {
+          "id": "one-has-to-go-g-choice-5",
+          "text": "A very short mystery to solve",
+          "parts": [
+            "A page where someone started a drawing",
+            "A task peeling labels off clean jars",
+            "A seat where you can watch a game without joining"
+          ]
+        },
+        {
+          "id": "one-has-to-go-g-choice-6",
+          "text": "Ears made from wooden spoons",
+          "parts": [
+            "An apron made from an old shopping bag",
+            "Three stick fingers pointing the wrong way",
+            "One eyebrows-up expression made of twigs"
+          ]
+        },
+        {
+          "id": "one-has-to-go-g-choice-8",
+          "text": "A scarf looped so far down a coat peg it has a second floor",
+          "parts": [
+            "A scarf stretched out as an entire finish ribbon",
+            "A scarf folded into a respectable little seat cushion",
+            "A scarf wound around a row of wrapped presents as one ribbon"
+          ]
+        },
+        {
+          "id": "one-has-to-go-g-choice-9",
+          "text": "The whisk that fits inside a narrow cup",
+          "parts": [
+            "The old spoon that will never scratch a pan",
+            "The grater that catches all its own shavings",
+            "The pan that browns a pancake evenly"
+          ]
+        },
+        {
+          "id": "one-has-to-go-g-choice-11",
+          "text": "A hat in one unmistakable shape",
+          "parts": [
+            "A cloak with an exaggerated corner",
+            "A badge almost comically oversized",
+            "A recognizable object carried at arm's length"
+          ]
+        },
+        {
+          "id": "one-has-to-go-g-choice-12",
+          "text": "A counter long enough to fold one large sheet",
+          "parts": [
+            "A bench that doesn't face the machines",
+            "A sorter basket everyone can borrow",
+            "A shelf for one lonely sock awaiting a match"
+          ]
+        },
+        {
+          "id": "one-has-to-go-g-choice-13",
+          "text": "An ordinary menu with its prices intact",
+          "parts": [
+            "A small hand-drawn picture of the street",
+            "A page explaining everyone's most common saying",
+            "An unopened packet of the year's favorite seeds"
+          ]
+        },
+        {
+          "id": "one-has-to-go-g-choice-14",
+          "text": "A drum roll on an upside-down mixing bowl",
+          "parts": [
+            "Four little clicks of wooden tongs",
+            "A low note blown across an empty juice bottle",
+            "An almighty clang from a pair of pot lids"
+          ]
+        },
+        {
+          "id": "one-has-to-go-g-choice-15",
+          "text": "A drawing of where the heel points",
+          "parts": [
+            "Three taps in the rhythm of the step",
+            "A made-up name for the difficult turn",
+            "A removable marker where you need to land"
+          ]
+        },
+        {
+          "id": "one-has-to-go-g-choice-16",
+          "text": "Make a moving patch of shade for the lane's longest walk",
+          "parts": [
+            "Save exactly one garden's worth of rain for tomorrow",
+            "Float just low enough to hide an unpleasant roof view",
+            "Make a deep warning rumble before any drops fall"
+          ]
+        },
+        {
+          "id": "one-has-to-go-g-choice-17",
+          "text": "Which shop has a queue worth avoiding",
+          "parts": [
+            "Whether the day's bus route has moved",
+            "When an outdoor show might move inside",
+            "Where a lost thing was turned in"
+          ]
+        },
+        {
+          "id": "one-has-to-go-g-choice-18",
+          "text": "How much longer you can sleep without missing breakfast",
+          "parts": [
+            "Whether your first room will be chilly",
+            "What time you actually went to sleep last night",
+            "How long it will wait before asking you to get up again"
+          ]
+        },
+        {
+          "id": "one-has-to-go-g-choice-19",
+          "text": "A slot cut into the spool's edge",
+          "parts": [
+            "A scrap of card with two neat notches",
+            "A paper envelope marked by color",
+            "A clip that grips only the loose end"
+          ]
+        },
+        {
+          "id": "one-has-to-go-g-choice-20",
+          "text": "Put the napkins at both ends",
+          "parts": [
+            "Cut every large piece in half",
+            "Leave a space to rest full hands",
+            "Set the baked and fresh things apart"
+          ]
+        },
+        {
+          "id": "one-has-to-go-8",
+          "text": "A cardboard flap just large enough to pass in snacks",
+          "parts": [
+            "A tiny mailbox somebody can reach from either side",
+            "A peephole pointing at the room's busiest corner",
+            "A hinged gate wide enough for the cushions"
+          ]
+        },
+        {
+          "id": "one-has-to-go-g-choice-10",
+          "text": "Show whether your hat is straight",
+          "parts": [
+            "Bounce one little patch of sunlight farther inside",
+            "Let someone see who is coming round the corner",
+            "Catch one last bit of the garden before you leave"
+          ]
         }
       ]
     },
@@ -18501,6 +18852,166 @@
         {
           "id": "overrated-or-underrated-pg-13-choice-26",
           "text": "A grown-up character drawing a box on an imaginary lease marked “Definitely not asking you to move in, just to stay in my bed”",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-35",
+          "text": "An adult in a rom-com practicing bedroom talk by giving a very slow bicycle safety announcement",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-36",
+          "text": "A grown-up folding a tea towel twice after their date asks “What else can you do with those hands?”",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-37",
+          "text": "An adult date ordering decaf because “If you keep me up tonight, I'd like to blame the right thing”",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-38",
+          "text": "A grown-up choosing the slow setting at the car wash after their date says “I'd be happy to hear more of that bedroom talk”",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-39",
+          "text": "A grown-up redeeming a grocery loyalty reward for cereal the moment their date asks “Want to wake up in my bed?”",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-40",
+          "text": "Two grown-up dates arguing whose perfume belongs on the spare pillow before either one has the nerve to suggest staying over",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-41",
+          "text": "A fictional grown-up flirting “I'd take you home, but the self-checkout voice sounds strict” while it requests an attendant",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-42",
+          "text": "An adult date hearing “I'd like to see you with fewer layers on” and taking the top three fillings off their sandwich",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-43",
+          "text": "An adult in a tailoring farce saying “I'd rather you pinned me than the trousers” during a fitting with their crush",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-45",
+          "text": "A grown-up setting the kitchen timer after their date says “Tell me when I should stop thinking about those lips”",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-47",
+          "text": "A fictional grown-up asking “Could you try that blindfold again after hours?” when their adult date tests a silk tie at a costume stall",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-48",
+          "text": "An adult helping their date build a flat-pack bed after hearing “If it squeaks tonight, we can blame the instructions”",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-49",
+          "text": "An adult at a laundromat starting “You could come to bed with me” just as the washer swallows everything between “could” and “me”",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-58",
+          "text": "A grown-up hearing “I'd like to find out what else that mouth can do” after talking their date into free chips",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-59",
+          "text": "An adult in a rom-com trying to beat a toy lie detector with “I don't mind if you go home instead of staying in my bed”",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-60",
+          "text": "A grown-up looking up whether “tryst” covers making out with their date while waiting for takeaway",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-62",
+          "text": "An adult adding an oven-mitt sticker to “You made my goodnight sound like it belonged under the covers” in a fictional flirt",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-63",
+          "text": "A grown-up using a ten-second undo window after sending “I keep thinking about your bed,” then spending all ten admiring the nerve",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-65",
+          "text": "An adult building a sundae for a date saying “Tell me when to stop. With the syrup, I mean. Save the other answer for upstairs”",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-44",
+          "text": "Two grown-up dates debating whether “I want to wake up beside you” is specific enough for the wish they get at a fountain",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-46",
+          "text": "Two fictional adult dates trying to write the shortest text that still conveys “I'd love to see you wearing only my shirt”",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-50",
+          "text": "A fictional adult saying “Only call me that in your bed” after their date uses “Professor” at a pub quiz",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-61",
+          "text": "A grown-up in a bicycle shop nodding at “Are you impressed with how long I can keep it up?” during a very ordinary tire inflation",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-51",
+          "text": "An adult actor answering their fictional date’s “What was your first impression?” by impersonating them asking to make out",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-52",
+          "text": "An adult in a rom-com offering their date a ridiculous headshot after hearing “I like that face you make before you kiss me”",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-64",
+          "text": "An adult in a comic sailing lesson taking “Sooner or later you'll see me with everything untied” as tips on mooring the boat",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-53",
+          "text": "A grown-up practicing “Let's keep the goodnight going upstairs” in a voice-to-text message that inserts a comma after each word",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-55",
+          "text": "An adult dinner guest pocketing a roast potato once their date murmurs “I want you alone before dessert”",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-66",
+          "text": "An adult character handing their crush a toy walkie-talkie after “Does the sound of my voice change when I ask you to stay over?”",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-56",
+          "text": "A grown-up trying to finish a wall sit in a rom-com after their date admits “I'd rather see you trying that in my bedroom”",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-67",
+          "text": "A grown-up writing “how close is too close?” with a ruler between them and their adult date just before asking for a kiss",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-57",
+          "text": "A fictional adult leaving their bedroom door propped open with a vacuum when their date asks “Could you make inviting me to bed sound a little more mysterious?”",
           "parts": []
         }
       ],
@@ -21112,6 +21623,326 @@
             "Asking them to pick the song for the ride home"
           ],
           "sourceId": "editor-pv-8-pg-13-65-r1"
+        },
+        {
+          "id": "rank-it-pg-13-choice-1",
+          "text": "A grown-up date saying “That reading voice belongs at the other end of my pillow”",
+          "parts": [
+            "An adult date asking “Can I hear you say my name at that volume again?”",
+            "A date telling another adult “Read the boring part. I want to see if it's still doing that to me.”"
+          ]
+        },
+        {
+          "id": "rank-it-pg-13-choice-2",
+          "text": "An adult date promising “I'll show you the view from my bed” and forwarding a picture of the air vent",
+          "parts": [
+            "An adult innkeeper offering “A place to make out in peace” while leading two dates to a revolving restaurant table",
+            "Two adult dates agreeing to “a night under one blanket” before discovering it barely covers their toes"
+          ]
+        },
+        {
+          "id": "rank-it-pg-13-choice-3",
+          "text": "An adult date asking “Am I slightly underdressed, or are you actually glad I lost the jacket?”",
+          "parts": [
+            "A grown-up telling a date “If you're trying to make me blush, you can stop trying now”",
+            "An adult saying “We're standing close enough to find out what you meant about kissing me”"
+          ]
+        },
+        {
+          "id": "rank-it-pg-13-choice-5",
+          "text": "A grown-up date responding to “I can't think straight around that shirt” by adding a cardigan",
+          "parts": [
+            "An adult date replying to “Stop making that suit look like an invitation” with “I also own it in green”",
+            "A grown-up replying to “I like how little work that robe would take” by adding one unnecessary bow"
+          ]
+        },
+        {
+          "id": "rank-it-pg-13-choice-6",
+          "text": "An adult date finding the “stay in my bed” note at the bottom of the bowl they took home",
+          "parts": [
+            "A grown-up retrieving an overnight invite only after peeling the price sticker off the borrowed bathrobe",
+            "An adult reading “I hoped you'd stay the night” on the receipt after both insisted on keeping separate copies"
+          ]
+        },
+        {
+          "id": "rank-it-pg-13-choice-8",
+          "text": "An adult painting instructor saying “I was praising the curve in the statue, honest” after staring at their date",
+          "parts": [
+            "A grown-up judging a dance saying “The hips I meant were the ones in the choreography” to their date",
+            "An adult produce seller telling their date “That was about the peach” after calling the view from behind magnificent"
+          ]
+        },
+        {
+          "id": "rank-it-pg-13-choice-9",
+          "text": "An adult magician asking “What else should I remove?” while a scarf emerging from their sleeve just keeps coming",
+          "parts": [
+            "An adult puppeteer promising their date “The suggestive part is below the curtain” when it sticks at shoulder height",
+            "An adult singer dedicating the “moaning section” to a date before clearing their throat for a perfect note"
+          ]
+        },
+        {
+          "id": "rank-it-pg-13-choice-10",
+          "text": "Two adult dates lowering a tall sofa arm so it stops poking the person who asks to make out",
+          "parts": [
+            "Two adult dates installing a dimmer they can reach without breaking their very deliberate “almost kissed” pose",
+            "Two adults christening the only seat wide enough to ask “Your side of the bed or mine?”"
+          ]
+        },
+        {
+          "id": "rank-it-pg-13-choice-11",
+          "text": "A fictional boiler repairer asking their adult date “Am I the permanent source of heat under your blankets or on call?”",
+          "parts": [
+            "An adult date welcoming another grown-up with “Your assigned position is under this blanket when ready”",
+            "An adult telling their date “I warmed both sides of the bed. I still wanted you to choose one.”"
+          ]
+        },
+        {
+          "id": "rank-it-pg-13-choice-13",
+          "text": "An adult's subtitles turning “Hold that pose” into “Hold me close” every time their date adjusts a portrait",
+          "parts": [
+            "A fictional grown-up's spellcheck changing “please bring a sweater” to “please lose the sweater” on a date's draft",
+            "An adult director accidentally leaving “I want you in bed” on their own fake teleprompter during a house tour"
+          ]
+        },
+        {
+          "id": "rank-it-pg-13-choice-14",
+          "text": "An adult date's “Want to see what's underneath?” ending with their jacket spilling forty coins",
+          "parts": [
+            "An adult flirt asking “Want to try this in the dark?” right before the projector starts to whine",
+            "One grown-up date whispering “Take it off slowly” while their date's peeling name sticker makes a tearing noise"
+          ]
+        },
+        {
+          "id": "rank-it-pg-13-choice-15",
+          "text": "An adult couple asking to share a bed in such formal language the porter thinks they're bargaining over a mattress",
+          "parts": [
+            "A grown-up flirt whispering “That nickname is only for bed” just as their date's dinner reservation is called",
+            "Two adult dates passing a room key instead of a dessert menu just as the waiter asks what they'd like"
+          ]
+        },
+        {
+          "id": "rank-it-pg-13-choice-16",
+          "text": "A grown-up practicing “Take off anything that isn't keeping you warm” on a mannequin wearing five scarves",
+          "parts": [
+            "An adult date accidentally saying “I'd rather be in your bed” to their own reflection while checking their teeth",
+            "A fictional adult reading “That kiss left me speechless” off a very detailed notecard in front of their date"
+          ]
+        },
+        {
+          "id": "rank-it-pg-13-choice-20",
+          "text": "An adult saying “Come closer if you'd like a kiss” just as the porch swing carries them away from their date",
+          "parts": [
+            "A grown-up promising “Whatever you want from me after midnight” just before the clock at their date's table resets to noon",
+            "An adult date saying “I'm much more seductive with the lights off” exactly when their motion sensor turns everything on"
+          ]
+        },
+        {
+          "id": "rank-it-pg-13-choice-22",
+          "text": "A grown-up's diner special called “Two straws if you'd rather practice looking at each other's mouths”",
+          "parts": [
+            "A fake adults' matinee pairing blankets with “Optional whisper about what you'd take off first”",
+            "A fictional cab fare labeled “Drive slow while we decide which grown-up wants to invite the other inside”"
+          ]
+        },
+        {
+          "id": "rank-it-pg-13-choice-23",
+          "text": "An adult film character softening “I want you in my bed” by adding “but I can flirt from this chair”",
+          "parts": [
+            "An adult date unfolding “I'd like another kiss if you would” with “Not an obligation” squeezed in the margin",
+            "A grown-up answering “Take me home” with “To the front step or with the extended invitation?”"
+          ]
+        },
+        {
+          "id": "rank-it-pg-13-choice-25",
+          "text": "Two grown-ups admitting “We were about to make out” through a pretend flood advisory for their dry sofa",
+          "parts": [
+            "A fake traffic notice for two grown-ups who've held the same positions for a kiss through three traffic lights",
+            "A fictional astronomy alert telling two adult dates that their mouths are approaching at a dangerously slow rate"
+          ]
+        },
+        {
+          "id": "rank-it-pg-13-choice-26",
+          "text": "An adult's “Come upstairs” text followed by “To see the broken fan. Unless you were interpreting that more interestingly.”",
+          "parts": [
+            "An adult softening “Hands where I can see them” to “Mine shake whenever you mention that kiss”",
+            "An adult date's “Sleep here” made clearer by “It was an offer, not a critique of how much you're yawning”"
+          ]
+        },
+        {
+          "id": "rank-it-pg-13-choice-31",
+          "text": "Two grown-up scene partners asking for “one more kissing take” before learning there was never a camera",
+          "parts": [
+            "An adult auditioning with “I was told to stare at the mouth of the person opposite me” just before meeting a date",
+            "Two adults hoping to practice a kiss whose spare script only says “Look convincingly busy until invited”"
+          ]
+        },
+        {
+          "id": "rank-it-pg-13-choice-32",
+          "text": "An adult borrowing a decorative pillow with “I want to return it to your bed personally”",
+          "parts": [
+            "A grown-up holding over a spare key like “a tiny reason to be at your place tonight”",
+            "An adult date asking to keep a dressing gown “until future negotiations about taking it off”"
+          ]
+        },
+        {
+          "id": "rank-it-pg-13-choice-33",
+          "text": "Two adult dates calling three stars “The room key I kept trying to mention”",
+          "parts": [
+            "A grown-up mapping “your mouth when you heard me ask you upstairs” into a crooked line of stars",
+            "Two adult dates naming a blank patch of sky “Exactly the right amount of lighting for making out”"
+          ]
+        },
+        {
+          "id": "rank-it-pg-13-choice-35",
+          "text": "An adult mail carrier delivering an envelope “To the person who might like a second make-out break” with no surname",
+          "parts": [
+            "An adult date returning an unaddressed postcard “Please forward to wherever we left off kissing”",
+            "A grown-up receiving a letter billed “Confidential bedroom correspondence” that only says “Tea first?”"
+          ]
+        },
+        {
+          "id": "rank-it-pg-13-choice-36",
+          "text": "An adult in a photo booth trying “Move closer if you want to make out” while the machine demands exact change",
+          "parts": [
+            "An adult date's “Is this the part where I ask to come upstairs?” cut off by an automatic parking gate",
+            "An adult at a jukebox asking “How long would you make out to this song?” before the machine refuses to play it"
+          ]
+        },
+        {
+          "id": "rank-it-pg-13-choice-37",
+          "text": "An adult saying “I flirt at a walking pace, but I make out at a complete stop”",
+          "parts": [
+            "A grown-up warning “Tell me before you use that bedroom voice. I need two breaths and somewhere to sit.”",
+            "An adult date saying “You can ask for a kiss in half a sentence. I'll probably need the other half to answer.”"
+          ]
+        },
+        {
+          "id": "rank-it-pg-13-choice-39",
+          "text": "“Their fogged glasses were the first indication they'd both meant the kiss” in an adult romance preview",
+          "parts": [
+            "“They agreed that the bed was huge. And still started discussing sides” in a fictional grown-up love story",
+            "“Every witness remembers the jacket coming off, except the two adult dates who were busy flirting” in a fake romance trailer"
+          ]
+        },
+        {
+          "id": "rank-it-pg-13-choice-41",
+          "text": "Two grown-ups splitting a bookmark into “this is where we stopped reading” and “this is where we stopped kissing”",
+          "parts": [
+            "An adult couple labeling a drawer “Not undressing now” to keep an unfinished joke for later",
+            "An adult date setting a nonbinding reminder “On Tuesday, see if I'm still brave enough to ask about their bed”"
+          ]
+        },
+        {
+          "id": "rank-it-pg-13-choice-42",
+          "text": "A grown-up charging their date “one flirty answer about staying the night” for the plate's last olive",
+          "parts": [
+            "An adult date quietly moving the candle closer after “I can't tell whether you're giving me bedroom eyes”",
+            "Two adult dates dividing leftovers while one asks “Is this for breakfast at my place, or am I going home alone?”"
+          ]
+        },
+        {
+          "id": "rank-it-pg-13-choice-34",
+          "text": "Two adult dates moving a loud floorboard so their “Want to make out?” sofa approach can actually be quiet",
+          "parts": [
+            "Two grown-ups muffling an alarm that loudly says “Prepare to get into bed” before one asks to share",
+            "An adult date laying a cloth over the ice bucket before they try “Would you kiss me again?”"
+          ]
+        },
+        {
+          "id": "rank-it-pg-13-choice-38",
+          "text": "Two adult dates at opposite ends of a couch mouthing “Make out later?” in what each thinks is a private close-up",
+          "parts": [
+            "Two adults each leaving a bedroom light on so the other can ask if they'd like company",
+            "Two grown-ups silently pushing a chair aside at the same time to make room to pretend they didn't plan a kiss"
+          ]
+        },
+        {
+          "id": "rank-it-pg-13-choice-40",
+          "text": "A grown-up's recipe margin saying “If you came to my place for more than dinner, I'll keep the bowl warm”",
+          "parts": [
+            "Two adult dates labeling the spare pillow “For the adult who asks to stay in my bed”",
+            "An adult wardrobe note for their date reading “Everything I thought about taking off last night goes on this hook”"
+          ]
+        },
+        {
+          "id": "rank-it-pg-13-choice-4",
+          "text": "A grown-up restarting the drawbridge clock because “When it opens, I'd like to ask for another kiss”",
+          "parts": [
+            "An adult date pausing at the last piano key until their date asks what the bedroom song is called",
+            "Two adult dates letting their ice melt after one asks “Want to work up to taking off that jacket?”"
+          ]
+        },
+        {
+          "id": "rank-it-pg-13-choice-7",
+          "text": "An adult date giving a wide-brimmed hat card reading “Keeps the rain off while I ask about making out”",
+          "parts": [
+            "An adult giving a hotel-quality pillowcase tagged “Guest side of my bed, if interested”",
+            "A grown-up giving their date a cardigan with the claim “Works equally well on or off”"
+          ]
+        },
+        {
+          "id": "rank-it-pg-13-choice-17",
+          "text": "An adult knight asking “Want to take this off together?” while undoing the seventh dull strap on their armor",
+          "parts": [
+            "A grown-up detective saying “Check my inner pocket” because their jacket is full of discarded invitations to bed",
+            "An adult astronaut writing “I planned for us to make out. I forgot the helmet latches.”"
+          ]
+        },
+        {
+          "id": "rank-it-pg-13-choice-18",
+          "text": "An adult saving the singing card that interrupted “Want me in your bed?” and penciling WAIT beside the greeting",
+          "parts": [
+            "An adult hanging a coat hook below “Only take this off if you understood what I meant” after their robe snagged there",
+            "Two adult dates turning the restaurant buzzer that rang during their first kiss into their signal to flirt somewhere quieter"
+          ]
+        },
+        {
+          "id": "rank-it-pg-13-choice-19",
+          "text": "An adult singing “Would you say my name like that after midnight?” before a metronome's much too cheerful click",
+          "parts": [
+            "A grown-up about to say “Do that in your bedroom voice” when the kettle whistles in the same register",
+            "An adult Sunday-radio performer vowing to save their seductive whisper for later before their date notices the silent microphone"
+          ]
+        },
+        {
+          "id": "rank-it-pg-13-choice-21",
+          "text": "A grown-up keeping the two tickets stamped “We missed the second half after asking if we should make out”",
+          "parts": [
+            "An adult date saving a grocery sticker from “the peach I compared your legs to and then pretended I didn't”",
+            "Two adult dates keeping a long measuring tape reading “Exactly as much of the blanket as we agreed to share tonight”"
+          ]
+        },
+        {
+          "id": "rank-it-pg-13-choice-24",
+          "text": "A grown-up putting two glasses on the table after their date admits “I accidentally called this a bedroom audition”",
+          "parts": [
+            "An adult date holding up their own scribbled script after “I wrote a practice line for asking to make out”",
+            "Two adult dates both retrieving their coats after accidentally agreeing “Let's undress” when they only meant leaving the picnic"
+          ]
+        },
+        {
+          "id": "rank-it-pg-13-choice-27",
+          "text": "Two grown-ups agreeing a spare half of the hammock is for “asking how long you'd stay in the other one's bed”",
+          "parts": [
+            "Adult dates turning a swimming lane rope into “the actual line we'll cross once we've asked about a kiss”",
+            "Two grown-ups rolling a rug from both ends after “Close enough to ask you to undress, or hold it there?”"
+          ]
+        },
+        {
+          "id": "rank-it-pg-13-choice-28",
+          "text": "An adult date hearing “Let's talk about your goodnight kiss again” while the diner serves them its first breakfast of the day",
+          "parts": [
+            "Two grown-ups realizing “We can come up for air between kisses” applies literally when the fog clears around their bench",
+            "An adult usher offering two grown-up dates the coatroom key after realizing their long conversation about an overnight visit is mutual"
+          ]
+        },
+        {
+          "id": "rank-it-pg-13-choice-30",
+          "text": "An adult asking “Do I lean in before the kiss?” and realizing the director has switched to the painting close-up",
+          "parts": [
+            "A grown-up taking “Offer to share the bed first” from a furniture salesperson trained to offer extended warranties",
+            "An adult taking “Make a bold comment about their lips” from a fictional wind-up toy with an enormous mouth"
+          ]
         }
       ]
     }
@@ -22139,11 +22970,284 @@
       "replace": [
         {
           "id": "take-the-deal-pg-choice-37",
-          "text": "Nobody ever forgets your name",
+          "text": "A sandwich press toasts any roll exactly to the crunch you ask for without squashing the center.",
           "parts": [
-            "They introduce you by singing it, even in a silent room."
+            "Its grill marks always spell the complaint you last made about a sandwich, even when that complaint is about its size."
           ],
           "sourceId": "editor-pv-9-pg-37-r1"
+        },
+        {
+          "id": "take-the-deal-pg-choice-4",
+          "text": "You get first pick of potluck leftovers and your pick fits neatly into your usual lunch container.",
+          "parts": [
+            "You have to take the ugliest dish nobody touched as well, in the very dish it is stuck to."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-choice-5",
+          "text": "A library will extend the polite loan of any book you haven't finished, even when someone else requests it.",
+          "parts": [
+            "The bookmark names a transparently silly excuse and the next reader gets to see it."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-choice-6",
+          "text": "A paperback puzzle makes every clue easy to understand without automatically telling you its answer.",
+          "parts": [
+            "After you finish one, the puzzle magazine prints a solemn apology from you for overlooking the most obvious clue."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-choice-8",
+          "text": "In a karaoke show, you can put any melody back where your voice can reach it.",
+          "parts": [
+            "At the highest note, the monitor has to display the name of the singer you always try too hard to sound like."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-choice-9",
+          "text": "You can have a spot at every sold-out dog show with a close view of the final parade.",
+          "parts": [
+            "Your seat is the model for a pretend pet-owner howling demonstration and the floor doodle of your face is always reused."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-choice-12",
+          "text": "Your bakery booth gets free spare display space for anything you made yourself.",
+          "parts": [
+            "The first item takes the spot labeled “Needs Work” until somebody gives it a well-informed compliment."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-choice-16",
+          "text": "You can pay the lowest possible ticket price for any traveling fair ride.",
+          "parts": [
+            "Your receipt permanently enrolls you in that ride's own souvenir photo instead of giving you a loose ticket."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-choice-17",
+          "text": "A garden club lends you a shovel that finds any buried medal from its summer events.",
+          "parts": [
+            "The same shovel buries each found medal again whenever you claim an award for digging it up."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-choice-21",
+          "text": "The best sunny patch of a crowded park stays warm and vacant whenever your friends bring a picnic.",
+          "parts": [
+            "The table there is reserved by a large portrait of whichever guest spilled the biggest drink at the previous picnic."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-choice-23",
+          "text": "You can find one harmonica that plays every missing note in a familiar tune exactly right.",
+          "parts": [
+            "Each play permanently inserts one very convincing stomach rumble where you used to flub a note."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-choice-26",
+          "text": "A lost board-game piece instantly returns as one that moves exactly the same way and fits the original box.",
+          "parts": [
+            "It comes in the shape of whatever snack caused the most argument at your last game night."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-choice-31",
+          "text": "A spare umbrella can get every person at an outdoor picnic to the car dry in a single trip.",
+          "parts": [
+            "The handle recites the picnic host's least polite one-line opinion about store-bought coleslaw for each person it shelters."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-choice-33",
+          "text": "At your club's next big event, your microphone makes every proper noun come out right.",
+          "parts": [
+            "It announces “Practice round” before the only speech you actually spent hours practicing already."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-choice-38",
+          "text": "You always get a working thumbtack and a free spot on a jammed bulletin board.",
+          "parts": [
+            "The magic only clears a space shaped exactly like your worst homemade haircut, even if your notice has to be folded to fit."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-choice-39",
+          "text": "You get first taste of every new batch of ice cream at a local fair.",
+          "parts": [
+            "The sample spoon first delivers a tiny frozen taste of whatever strange flavor you last said was “surprisingly good” to be polite."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-choice-40",
+          "text": "A car windshield wipes away a week's bird droppings in one clean sweep.",
+          "parts": [
+            "All of them appear in a clear sealed compartment shaped like a little slide at the top of the windshield until the next car wash."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-choice-1",
+          "text": "A fantastic park bench keeps your pants dry in the hardest rain.",
+          "parts": [
+            "Sitting on it gives your coat the smell of wet dog until you put it through a wash."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-choice-2",
+          "text": "A mop removes every trace of a small spill in one swipe.",
+          "parts": [
+            "The mop leaves your least successful dance move drawn around the spill mark as a big, dry outline for the rest of the evening."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-choice-22",
+          "text": "You can speak to everybody within an outdoor gathering in a perfectly comfortable voice, however far apart they are.",
+          "parts": [
+            "The person farthest across the lawn has to hear you through a megaphone stuck on “mildly offended.”"
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-choice-3",
+          "text": "A concession counter will double any ticket-sized snack tub at no charge.",
+          "parts": [
+            "You have to eat from the bowl it uses to demonstrate the smell of burned popcorn, even if you asked for a very different snack."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-choice-7",
+          "text": "A fantastic oven makes a whole plate of snacks hot at once, down to the last one.",
+          "parts": [
+            "Every snack makes a convincing tiny burp the moment someone picks it up, before they can graciously blame anybody else."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-choice-24",
+          "text": "A frisbee magically comes back the first time it goes over a fence.",
+          "parts": [
+            "It brings back the next thing it hits, so you must return both the frisbee and a stranger's lawn ornament to exactly where they belong before a second throw."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-choice-10",
+          "text": "A worn chair will get its comfortable cushion completely restored overnight.",
+          "parts": [
+            "The chair now lets out one extremely rude-sounding squeak whenever you sit down in a room otherwise quiet enough to hear the clock."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-choice-25",
+          "text": "A pool float shrinks to pocket size without needing to be deflated.",
+          "parts": [
+            "While inflated it veers toward one spot where someone recently did the most spectacular belly flop and has to reach it before floating normally again."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-choice-34",
+          "text": "A pub quiz pencil lets you remember any correct answer you once knew, without telling you new facts.",
+          "parts": [
+            "The pencil makes everyone use it for the next completely obvious question, loudly squeaking for each letter the winner is sure of."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-choice-11",
+          "text": "A badge guarantees you'll correctly remember the name of everyone you meet at a reunion.",
+          "parts": [
+            "You have to pass each person the name you originally confused theirs with, printed big on a removable label."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-choice-13",
+          "text": "A washcloth removes a thick layer of leftover dried oatmeal from any bowl in one swipe.",
+          "parts": [
+            "The oatmeal reappears over your bath drain in a tight warm ring that has to be scooped by hand before the drain works."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-choice-42",
+          "text": "A community orchestra can play your favorite instrumental tune on demand from a bare corner of the changing room.",
+          "parts": [
+            "Its percussionists sandwich in an entire replay of the tempo you use to applaud before a speech is finished."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-choice-28",
+          "text": "A tiny traveling plant shop sends you a healthy cutting of any of its rare plants the morning after you see it.",
+          "parts": [
+            "The plant's first leaf grows into an unflattering sketch of the guilty face you made when you secretly bought it after saying you were through buying pots."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-choice-29",
+          "text": "A pair of hiking boots repels every crushed berry you step on during a normal walk.",
+          "parts": [
+            "You have to squeeze the sticky juice out of the rolled-up laces at home before you can untie the boots to get them off."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-choice-35",
+          "text": "Your amateur magic show at an imaginary party can guarantee the audiences never notice how the cards get under a cup.",
+          "parts": [
+            "The only cups that hide the trick are the ones that jitter when a spectator says “I know what you did.” Any cup already used must stay on the table and keep jittering until the end."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-choice-30",
+          "text": "A trolley line lets you bring your bike aboard in the dry whenever you reserve a spot.",
+          "parts": [
+            "The rack won't release the bike at your stop until it plays a little recorded replay of all the deep sighs you made waiting behind someone with a bike yesterday."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-choice-32",
+          "text": "A special zipper bag will keep a bunch of deliciously warm fries crisp until the last one comes out.",
+          "parts": [
+            "It opens only if the adult whose fries you last stole a small handful of in jest agrees aloud that snack theft is funny once, and they hear the exact word you use to describe how few you took."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-choice-14",
+          "text": "A garden watering can gives each seedling the exact right amount of water while you get on with other work.",
+          "parts": [
+            "When it finishes a row, the can kicks a little glob of cool wet dirt into the hand you were keeping clean for something else, so both hands now need a wash."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-choice-36",
+          "text": "At a street fair you can borrow a pocket knife that will slice open any jammed plastic snack box without crushing what's inside.",
+          "parts": [
+            "When you're ready to open the next snack, it won't fold out until one person reminds you which floor, seat or lap was spattered with the last snack you tried to open the old way."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-choice-18",
+          "text": "A lost swimming cap will float straight back to the end of the pool where you last remember wearing it.",
+          "parts": [
+            "It collects all the stray strands of hair it passes. You have to remove them before the cap comes free."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-choice-41",
+          "text": "You can be guaranteed a hot sit-down breakfast despite taking the earliest train in a fictional railway station.",
+          "parts": [
+            "The ticket comes with every little excuse you told family about skipping breakfast printed on a new menu the next time they come with you."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-choice-19",
+          "text": "A lazy river in a pretend amusement park will collect and return anything you drop without having to get out to look.",
+          "parts": [
+            "The thing rides a tiny raft all the way past the snack stand marked “Winner in the Accidental Throw,” and the owner has to wait until it loops behind the exit again before taking it."
+          ]
+        },
+        {
+          "id": "take-the-deal-pg-choice-20",
+          "text": "A café stamp will open a special reserve cupboard with any lost umbrella available to borrow straight away.",
+          "parts": [
+            "Its checkout slot takes an unclaimed wet sock in exchange, and the sock sits taped with a silly honorary name to the umbrella handle until it comes back."
+          ]
         }
       ]
     },
