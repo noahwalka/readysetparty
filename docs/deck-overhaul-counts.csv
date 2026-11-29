@@ -124,7 +124,7 @@ number,game,slug,tier,base_pack_entries_before,base_pack_entries_after,starting_
 36,Reverse Charades,reverse-charades,G,20,20,82,0,82,0,0,82,0,100,18,82,82,,,,,,,,,,,,,"{""unpartitioned"":82}","{""unpartitioned"":82}"
 36,Reverse Charades,reverse-charades,PG,20,20,79,0,79,0,0,79,0,100,21,79,79,,,,,,,,,,,,,"{""unpartitioned"":79}","{""unpartitioned"":79}"
 36,Reverse Charades,reverse-charades,PG-13,20,20,54,0,54,0,0,54,0,100,46,54,54,,,,,,,,,,,,,"{""unpartitioned"":54}","{""unpartitioned"":54}"
-36,Reverse Charades,reverse-charades,R,20,20,57,0,0,0,0,57,57,100,43,57,57,,,,,,,,,,,,,"{""unpartitioned"":57}","{""unpartitioned"":57}"
+36,Reverse Charades,reverse-charades,R,20,20,57,0,57,0,0,57,0,100,43,57,57,,,,,,,,,,,,,"{""unpartitioned"":57}","{""unpartitioned"":57}"
 37,Guess the Word,guess-the-word,G,20,20,97,0,97,0,0,97,0,100,3,97,97,,,,,,,,,,,,,"{""unpartitioned"":97}","{""unpartitioned"":97}"
 37,Guess the Word,guess-the-word,PG,20,20,38,0,38,0,0,38,0,100,62,38,38,,,,,,,,,,,,,"{""unpartitioned"":38}","{""unpartitioned"":38}"
 37,Guess the Word,guess-the-word,PG-13,20,20,76,0,76,0,0,76,0,100,24,76,76,,,,,,,,,,,,,"{""unpartitioned"":76}","{""unpartitioned"":76}"
