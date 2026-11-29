@@ -12485,6 +12485,101 @@
           "id": "forehead-guess-from-guess-the-word-pg-edition-85",
           "text": "Hat hair",
           "sourceId": "actedit-5-2-85-a"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-edition-1",
+          "sourceId": "guess-the-word-pg-edition-1",
+          "text": "Jump scare"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-edition-2",
+          "sourceId": "guess-the-word-pg-edition-2",
+          "text": "Torn grocery bag"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-edition-3",
+          "sourceId": "guess-the-word-pg-edition-3",
+          "text": "Dog breath"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-edition-4",
+          "sourceId": "guess-the-word-pg-edition-4",
+          "text": "Belly button lint"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-edition-5",
+          "sourceId": "guess-the-word-pg-edition-5",
+          "text": "Speakerphone mistake"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-edition-7",
+          "sourceId": "guess-the-word-pg-edition-7",
+          "text": "Face plant"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-edition-13",
+          "sourceId": "guess-the-word-pg-edition-13",
+          "text": "Broken flip-flop"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-edition-15",
+          "sourceId": "guess-the-word-pg-edition-15",
+          "text": "Swallowed gum"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-edition-16",
+          "sourceId": "guess-the-word-pg-edition-16",
+          "text": "Thumb in a photo"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-edition-22",
+          "sourceId": "guess-the-word-pg-edition-22",
+          "text": "Shirt tucked into underwear"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-edition-23",
+          "sourceId": "guess-the-word-pg-edition-23",
+          "text": "Snagged tights"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-edition-26",
+          "sourceId": "guess-the-word-pg-edition-26",
+          "text": "Elevator fart"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-edition-27",
+          "sourceId": "guess-the-word-pg-edition-27",
+          "text": "Hair in the shower drain"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-edition-30",
+          "sourceId": "guess-the-word-pg-edition-30",
+          "text": "Eggshell in an omelet"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-edition-14",
+          "text": "Sweaty gym bag",
+          "sourceId": "guess-the-word-pg-edition-14"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-edition-17",
+          "text": "Backwards apron",
+          "sourceId": "guess-the-word-pg-edition-17"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-edition-24",
+          "text": "April Fools' joke",
+          "sourceId": "guess-the-word-pg-edition-24"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-edition-25",
+          "text": "Gravy on a necktie",
+          "sourceId": "guess-the-word-pg-edition-25"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-edition-21",
+          "text": "Chewed pen cap",
+          "sourceId": "guess-the-word-pg-edition-21"
         }
       ]
     },
@@ -15408,6 +15503,82 @@
           "id": "guess-the-word-pg-edition-85",
           "text": "Spit take",
           "sourceId": "actedit-3-2-85-a"
+        },
+        {
+          "id": "guess-the-word-pg-edition-1",
+          "text": "Jump scare"
+        },
+        {
+          "id": "guess-the-word-pg-edition-2",
+          "text": "Torn grocery bag"
+        },
+        {
+          "id": "guess-the-word-pg-edition-3",
+          "text": "Dog breath"
+        },
+        {
+          "id": "guess-the-word-pg-edition-4",
+          "text": "Belly button lint"
+        },
+        {
+          "id": "guess-the-word-pg-edition-5",
+          "text": "Speakerphone mistake"
+        },
+        {
+          "id": "guess-the-word-pg-edition-7",
+          "text": "Face plant"
+        },
+        {
+          "id": "guess-the-word-pg-edition-13",
+          "text": "Broken flip-flop"
+        },
+        {
+          "id": "guess-the-word-pg-edition-15",
+          "text": "Swallowed gum"
+        },
+        {
+          "id": "guess-the-word-pg-edition-16",
+          "text": "Thumb in a photo"
+        },
+        {
+          "id": "guess-the-word-pg-edition-22",
+          "text": "Shirt tucked into underwear"
+        },
+        {
+          "id": "guess-the-word-pg-edition-23",
+          "text": "Snagged tights"
+        },
+        {
+          "id": "guess-the-word-pg-edition-26",
+          "text": "Elevator fart"
+        },
+        {
+          "id": "guess-the-word-pg-edition-27",
+          "text": "Hair in the shower drain"
+        },
+        {
+          "id": "guess-the-word-pg-edition-30",
+          "text": "Eggshell in an omelet"
+        },
+        {
+          "id": "guess-the-word-pg-edition-14",
+          "text": "Sweaty gym bag"
+        },
+        {
+          "id": "guess-the-word-pg-edition-17",
+          "text": "Backwards apron"
+        },
+        {
+          "id": "guess-the-word-pg-edition-24",
+          "text": "April Fools' joke"
+        },
+        {
+          "id": "guess-the-word-pg-edition-25",
+          "text": "Gravy on a necktie"
+        },
+        {
+          "id": "guess-the-word-pg-edition-21",
+          "text": "Chewed pen cap"
         }
       ]
     },

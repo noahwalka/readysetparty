@@ -4,7 +4,7 @@ All 80 games were reviewed individually. Counts represent cards as served by eac
 
 **59 games with rating selection and 21 original experiences.** The playable banks contain 17,709 entries. Before rating selection and per-tier edits, the pack banks contain 1,811 entries. The rated decks contain G 5075, PG 3617, PG-13 4230, R 4304.
 
-The mapped total counts a prompt once per playable game. Across all games, there are **14330 distinct source IDs** and **16797 distinct normalized card structures**. A compatible game may reuse a source with a new card ID. Distinct underlying source IDs by tier are G 4166, PG 2833, PG-13 3389, R 3459. Separate vocabulary banks that happen to contain identical words have distinct source IDs but the same normalized structure.
+The mapped total counts a prompt once per playable game. Across all games, there are **14330 distinct source IDs** and **16800 distinct normalized card structures**. A compatible game may reuse a source with a new card ID. Distinct underlying source IDs by tier are G 4166, PG 2833, PG-13 3389, R 3459. Separate vocabulary banks that happen to contain identical words have distinct source IDs but the same normalized structure.
 
 **0 of 59 rated games** meet the target in all four decks. **5 of 236 offered tiers** meet their target individually.
 
