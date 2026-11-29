@@ -8402,6 +8402,110 @@
         {
           "id": "group-awards-g-edition-33",
           "text": "The Two Plates Award for putting the sticky craft pieces on a different plate from the good cookies before a gluestick gets asked to take a turn at refreshments"
+        },
+        {
+          "id": "group-awards-g-edition-47",
+          "text": "The Unclaimed Idea Award for asking where a good suggestion came from before the group gives credit to the person who repeated it"
+        },
+        {
+          "id": "group-awards-g-edition-48",
+          "text": "For marking the low branch with a bright cloth before the group comes back carrying things that block their view"
+        },
+        {
+          "id": "group-awards-g-edition-51",
+          "text": "For moving the questions to the back of a shared quiz sheet so somebody can read the first page without seeing all the answers"
+        },
+        {
+          "id": "group-awards-g-edition-53",
+          "text": "For finding one short way to describe what both people like before a friendly disagreement about the best ending gets underway"
+        },
+        {
+          "id": "group-awards-g-edition-54",
+          "text": "The Unhurried Handoff for putting the marker down beside the paper so the next person can pick it up instead of feeling rushed to take it"
+        },
+        {
+          "id": "group-awards-g-edition-55",
+          "text": "For saving the one good photograph of the unsteady first attempt before everybody agrees to photograph only the finished result"
+        },
+        {
+          "id": "group-awards-g-edition-58",
+          "text": "The Which Way Up Award for drawing an arrow on the box after finding out the thing that looks like a handle is only a flap"
+        },
+        {
+          "id": "group-awards-g-edition-59",
+          "text": "For making the only spare pencil available to the person whose plan needs a drawing before anybody starts taking turns with it"
+        },
+        {
+          "id": "group-awards-g-edition-60",
+          "text": "For letting someone return to the start of a sentence when everybody kindly tried to finish it for them"
+        },
+        {
+          "id": "group-awards-g-edition-61",
+          "text": "The Light Footprint Award for checking that the path is still open after a group sets its things down on both sides"
+        },
+        {
+          "id": "group-awards-g-edition-63",
+          "text": "For checking whether the person who offered a story wants an audience or just somebody to trade small stories with"
+        },
+        {
+          "id": "group-awards-g-edition-64",
+          "text": "The Spare Space Award for remembering to write the day at the top of a short note so nobody has to keep guessing which tomorrow it means"
+        },
+        {
+          "id": "group-awards-g-edition-65",
+          "text": "For putting two familiar words beside the strange one on a borrowed game sheet so a new player can ask about it without interrupting the first turn"
+        },
+        {
+          "id": "group-awards-g-edition-66",
+          "text": "For leaving the next person a drawing of how the last pieces fitted together so they can take them apart and still know how to use the set"
+        },
+        {
+          "id": "group-awards-g-edition-67",
+          "text": "For knowing which pocket of a shared tote should stay empty so every person can return a borrowed item to it without unpacking the whole bag"
+        },
+        {
+          "id": "group-awards-g-edition-68",
+          "text": "The Trial Line Award for giving the new pencil a spare bit of paper to be a little too dark on before anybody marks the good copy"
+        },
+        {
+          "id": "group-awards-g-edition-69",
+          "text": "For joining a big conversation late and asking for one detail somebody can explain without having to start the whole story again"
+        },
+        {
+          "id": "group-awards-g-edition-70",
+          "text": "The Familiar Face Award for waving to confirm somebody has found the group before making them cross the room to check"
+        },
+        {
+          "id": "group-awards-g-edition-71",
+          "text": "For suggesting everyone listen for an echo before trying to guess how big an empty hall is"
+        },
+        {
+          "id": "group-awards-g-edition-73",
+          "text": "For reading a sign's last line aloud because it says what to do next when the big title only says what not to do"
+        },
+        {
+          "id": "group-awards-g-edition-74",
+          "text": "The Very Local Forecast for noticing that the breeze only reaches one corner of the table and offering that corner to anyone who wants it"
+        },
+        {
+          "id": "group-awards-g-edition-78",
+          "text": "The Two Empty Hands Award for remembering to finish passing out the cups before asking anyone to make the toast"
+        },
+        {
+          "id": "group-awards-g-edition-80",
+          "text": "The Point in Common Award for finding one thing different teams are already doing alike and asking them to share that rule before they play again"
+        },
+        {
+          "id": "group-awards-g-edition-62",
+          "text": "For finding how to open the snack box without making its metal latch the loudest part of everybody’s conversation"
+        },
+        {
+          "id": "group-awards-g-edition-77",
+          "text": "The Quietly Corrected Map Award for leaving the landmark where it really is when a beautifully tidy new map puts it somewhere neater"
+        },
+        {
+          "id": "group-awards-g-edition-79",
+          "text": "For spotting that a group can use both of its favorite game names if one goes to the whole event and the other to its final round"
         }
       ]
     },
@@ -37071,7 +37175,7 @@
       "replace": [
         {
           "id": "who-knows-me-best-pg-edition-98",
-          "text": "A shop clerk says my hat is on backward. Would I fix it, check a mirror, or claim I started a trend?",
+          "text": "If I call a pretend host “the birthday child” and then learn they were only taking the empty center chair to reach the water, would I say sorry, sing the shortest possible imaginary birthday song, or move myself into a different empty chair?",
           "sourceId": "pd-2-pg-1-v1"
         },
         {
@@ -37177,6 +37281,98 @@
         {
           "id": "who-knows-me-best-pg-edition-15",
           "text": "If the chair I borrowed for a fake interview spins me away from the audience right after the first question, would I turn back, answer to the wall, or make the audience ask the wall to speak?"
+        },
+        {
+          "id": "who-knows-me-best-pg-edition-49",
+          "text": "If a friend says “Act natural” just as we catch each other making the same extravagant face while waiting for a group picture, would I keep my face exactly as it is, try my blankest expression, or ask for a fresh photo with everybody making the face?"
+        },
+        {
+          "id": "who-knows-me-best-pg-edition-52",
+          "text": "If I boast that I can draw a horse from memory and the first sketch looks exactly like a worried teapot, would I give the horse a handle, turn it into a teapot outright, or try drawing the horse without looking at the first one?"
+        },
+        {
+          "id": "who-knows-me-best-pg-edition-53",
+          "text": "If I hiccup just as a friend does their best frog impression and everybody laughs at my timing, which would I rather do: offer a second hiccup as an encore, give my friend all the credit, or claim we rehearsed the interruption?"
+        },
+        {
+          "id": "who-knows-me-best-pg-edition-59",
+          "text": "If I mime a very delicate perfume on a pretend stage and my partner asks if I smelled a wet dog, would I mime a dog, make a second exaggerated perfume face, or say what smell I meant?"
+        },
+        {
+          "id": "who-knows-me-best-pg-edition-61",
+          "text": "If I heave a very small picnic basket onto a bench with such an impressive grunt that someone asks to carry it back for me, would I pretend it was heavy, admit it was almost empty, or ask them to try the same grand lift?"
+        },
+        {
+          "id": "who-knows-me-best-pg-edition-68",
+          "text": "If I take credit for thinking of the team's new name before discovering it's exactly what one friend calls their broom, would I admit the coincidence, defend the broom as our official mascot, or ask them for a completely different pitch?"
+        },
+        {
+          "id": "who-knows-me-best-pg-edition-69",
+          "text": "If I ask for help finding my play money and a friend immediately points to it stuck to my own arm, would I thank them, insist it's my luck charm, or offer them a pretend finder’s fee?"
+        },
+        {
+          "id": "who-knows-me-best-pg-edition-73",
+          "text": "If a friend catches me accidentally using a piece of fruit peel for a bookmark and the next page comes up stuck to it, would I remove the peel, read the stuck pages as one nonsense sentence, or trade the book for a fresh copy?"
+        },
+        {
+          "id": "who-knows-me-best-pg-edition-74",
+          "text": "If I promise to snap a folding chair open with a flourish and accidentally hand it to a friend still closed, would I ask them to show me, declare it a surprise puzzle, or go get a chair that’s already open?"
+        },
+        {
+          "id": "who-knows-me-best-pg-edition-80",
+          "text": "If a friend opens a gift and I blurt out “I have one just like it!” just before they admit they picked the exact same gift for me, would I ask to open mine next, pretend to have a very silly big surprise anyway, or explain what gave it away?"
+        },
+        {
+          "id": "who-knows-me-best-pg-edition-81",
+          "text": "If I insist I’ve checked my whole face at a pretend pool and wave goodbye with a big white bubble still stuck to one eyebrow, would I wipe it, let the friend see if it lasts until the door, or move it to my other eyebrow for symmetry?"
+        },
+        {
+          "id": "who-knows-me-best-pg-edition-84",
+          "text": "If my friend starts brushing a crumb from their own sleeve just as I put up my hand for a high five, would I high-five the air, wait until they're done, or pretend I was only brushing off my own sleeve?"
+        },
+        {
+          "id": "who-knows-me-best-pg-edition-85",
+          "text": "If I proudly say a sip of lemon juice won't make me pull a face and my cheeks immediately give up on looking dignified, would I declare it a tiny smile, admit it's sour, or see if I can hold the face as a statue?"
+        },
+        {
+          "id": "who-knows-me-best-pg-edition-90",
+          "text": "If I read “deep sigh” as two actual words during a pretend play and my friend continues the scene without missing a beat, would I sigh now, read the next stage direction aloud too, or pause to admit which words were never meant to be spoken?"
+        },
+        {
+          "id": "who-knows-me-best-pg-edition-95",
+          "text": "If I sneak a tiny peace sign behind a friend posing for a pretend portrait and learn the artist has already drawn my fingers as a pair of antennae, would I admit the joke, invent a polite alien character, or ask for the hand removed?"
+        },
+        {
+          "id": "who-knows-me-best-pg-edition-50",
+          "text": "If I challenge a friend to see who can shuffle furthest on a smooth imaginary rug and my slipper wins by sliding off without me, would I declare it the winner, reset the finish line, or make my friend the new opponent of the slipper?"
+        },
+        {
+          "id": "who-knows-me-best-pg-edition-54",
+          "text": "If I arrive at an imaginary gathering to show off a napkin folded into a fan and discover I brought the pair of short socks I practiced the folds on instead, would I call them fans for two toes, offer to make something new, or put them away before describing the mistake?"
+        },
+        {
+          "id": "who-knows-me-best-pg-edition-56",
+          "text": "If I try a supposedly secret whisper and my own imaginary echo bursts out with it far louder than I spoke, would I give the echo a stern correction, switch to a quiet gesture, or let it repeat a deliberately silly new phrase?"
+        },
+        {
+          "id": "who-knows-me-best-pg-edition-57",
+          "text": "If I'm the first one to make a tiny pretend hop in a follow-the-leader game and my landing makes an enormous fake splat, would I add the noise to the choreography, pick a quieter move, or congratulate the landing spot as the most dramatic performer?"
+        },
+        {
+          "id": "who-knows-me-best-pg-edition-65",
+          "text": "If I start a make-believe interview by joking “Any chance the questions need to be easier?” and my guest immediately asks me which ones I can't answer, would I change roles, answer their question, or ask for a new opening line?"
+        },
+        {
+          "id": "who-knows-me-best-pg-edition-87",
+          "text": "If I promise to be the least obvious person in a game of pretend hide-and-seek and forget to take my squeaky sandals off, which strategy would I try first: stop moving, use the sandals to make a distracting noise from a new spot, or give the others a dramatic false clue?"
+        },
+        {
+          "id": "who-knows-me-best-pg-edition-91",
+          "text": "If I tell a friend they're about to see my grandest move in a pretend lawn game and my beanbag lands neatly at my own feet, would I grab it for a retry, tell everyone I invented a very short course, or see whether a friend can land even closer to themself?"
+        },
+        {
+          "id": "who-knows-me-best-pg-edition-92",
+          "text": "If my friend says they can tell I'm about to giggle during a silly stare-off because one foot is starting to tap, would I swap feet, try a distracting rhythm, or give up the match?"
         }
       ]
     },
