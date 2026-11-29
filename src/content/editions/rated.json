@@ -19846,8 +19846,372 @@
       "replace": [
         {
           "id": "impression-guess-ensemble-g-5",
-          "text": "A crossing guard who has to get a line of ducklings across before the light changes",
+          "text": "A crossing guard giving every duckling a turn to lead over a pretend crosswalk",
           "sourceId": "actedit-9-1-25-a"
+        },
+        {
+          "id": "impression-guess-1",
+          "text": "A librarian negotiating a bedtime with a book that will not shut"
+        },
+        {
+          "id": "impression-guess-2",
+          "text": "A bakery cashier processing a warranty claim on a croissant’s broken corner"
+        },
+        {
+          "id": "impression-guess-3",
+          "text": "An elevator operator giving a single helium balloon its own floor"
+        },
+        {
+          "id": "impression-guess-4",
+          "text": "A locksmith testing a key made out of a dried biscuit"
+        },
+        {
+          "id": "impression-guess-5",
+          "text": "An orchestra conductor with a spotlight reserved for a missing pause"
+        },
+        {
+          "id": "impression-guess-6",
+          "text": "A supermarket sample demonstrator unveiling an empty cracker tin"
+        },
+        {
+          "id": "impression-guess-8",
+          "text": "A hotel concierge checking in a pillow and its shadow as twins"
+        },
+        {
+          "id": "impression-guess-10",
+          "text": "A paint-store assistant mixing a color called “The wall behind the sofa”"
+        },
+        {
+          "id": "impression-guess-11",
+          "text": "A park ranger returning a lost pinecone to its tree"
+        },
+        {
+          "id": "impression-guess-12",
+          "text": "A city gardener mailing a flowerpot its first water bill"
+        },
+        {
+          "id": "impression-guess-13",
+          "text": "A museum guide asking a sundial to observe daylight saving time"
+        },
+        {
+          "id": "impression-guess-14",
+          "text": "A bicycle mechanic looking for the matching half of a unicycle"
+        },
+        {
+          "id": "impression-guess-15",
+          "text": "A snowplow driver clearing a single dusty bookshelf"
+        },
+        {
+          "id": "impression-guess-17",
+          "text": "A chess referee deciding whether a pawn can take a lunch break"
+        },
+        {
+          "id": "impression-guess-18",
+          "text": "A hatmaker fitting a hat onto a shadow that changes size every hour"
+        },
+        {
+          "id": "impression-guess-19",
+          "text": "A stationery clerk giving a paperclip a price for straightening out"
+        },
+        {
+          "id": "impression-guess-20",
+          "text": "A jeweler appraising the popcorn kernel in a display ring"
+        },
+        {
+          "id": "impression-guess-ensemble-g-1",
+          "text": "A boat safety inspector fastening an imaginary life jacket onto a paper boat"
+        },
+        {
+          "id": "impression-guess-ensemble-g-2",
+          "text": "A laundry attendant declaring one clean sock unclaimed property"
+        },
+        {
+          "id": "impression-guess-16",
+          "text": "An astronaut asking ground control how to put a lid on a floating thermos"
+        },
+        {
+          "id": "impression-guess-7",
+          "text": "A video-game repair technician interviewing a controller that can only turn left"
+        },
+        {
+          "id": "impression-guess-9",
+          "text": "A bowling-lane attendant testing a paper ball that keeps being folded into a hat"
+        },
+        {
+          "id": "impression-guess-ensemble-g-3",
+          "text": "A book illustrator trying to draw rain that keeps escaping the margins"
+        },
+        {
+          "id": "impression-guess-ensemble-g-4",
+          "text": "A theater usher getting an empty folding seat to make room for a latecomer"
+        },
+        {
+          "id": "impression-guess-ensemble-g-6",
+          "text": "A weather presenter realizing the forecast symbols are all upside down"
+        },
+        {
+          "id": "impression-guess-ensemble-g-7",
+          "text": "A team mascot deputizing a foam finger while taking a snack break"
+        },
+        {
+          "id": "impression-guess-ensemble-g-8",
+          "text": "A bridge troll accepting compliments as payment at the crossing"
+        },
+        {
+          "id": "impression-guess-ensemble-g-9",
+          "text": "An ice-rink organist holding the last note until a skater finishes a very slow spin"
+        },
+        {
+          "id": "impression-guess-ensemble-g-10",
+          "text": "An aquarium guide presenting the little treasure chest because the fish are all hiding"
+        },
+        {
+          "id": "impression-guess-ensemble-g-12",
+          "text": "A superhero rehearsing a secret name that keeps making people check the door"
+        },
+        {
+          "id": "impression-guess-extended-g-1",
+          "text": "A pottery teacher taking a mug with two handles to its first handshake lesson"
+        },
+        {
+          "id": "impression-guess-extended-g-2",
+          "text": "A school announcement reader calling for the little backpack inside a bigger backpack"
+        },
+        {
+          "id": "impression-guess-extended-g-3",
+          "text": "A swimming instructor helping an overconfident cardboard submarine practice on dry land"
+        },
+        {
+          "id": "impression-guess-extended-g-6",
+          "text": "A sound engineer chasing a squeak that goes quiet as soon as recording begins"
+        },
+        {
+          "id": "impression-guess-extended-g-7",
+          "text": "A train ticket checker accepting a bookmark for one station between chapters"
+        },
+        {
+          "id": "impression-guess-extended-g-8",
+          "text": "A falconer trying to persuade a kite to perch on a glove"
+        },
+        {
+          "id": "impression-guess-extended-g-9",
+          "text": "A busker asking a metronome what else it would like to hear"
+        },
+        {
+          "id": "impression-guess-extended-g-10",
+          "text": "A royal messenger reading a proclamation that both castle gates may sleep in"
+        },
+        {
+          "id": "impression-guess-extended-g-11",
+          "text": "A mapmaker redrawing a piece of toast every time another crumb breaks off"
+        },
+        {
+          "id": "impression-guess-extended-g-12",
+          "text": "A beekeeper hanging a quiet-room sign so one bee can finish a nap"
+        },
+        {
+          "id": "impression-guess-extended-g-14",
+          "text": "A town bell ringer giving a whole concert on the rim of one teacup"
+        },
+        {
+          "id": "impression-guess-extended-g-15",
+          "text": "A fruit-stand seller turning one melon in its crate so it can watch a parade"
+        },
+        {
+          "id": "impression-guess-extended-g-16",
+          "text": "A time traveler stuck hearing the same round of applause"
+        },
+        {
+          "id": "impression-guess-extended-g-13",
+          "text": "A speech coach slowing a contestant who reads the entire bus timetable as a tongue twister"
+        },
+        {
+          "id": "impression-guess-extended-g-4",
+          "text": "A wallpaper hanger trying to join two halves of a fish pattern on either side of a window"
+        },
+        {
+          "id": "impression-guess-extended-g-17",
+          "text": "A stage magician making a tablecloth disappear one stripe at a time"
+        },
+        {
+          "id": "impression-guess-extended-g-18",
+          "text": "A basketball coach planning a game around a ball that will bounce only on the painted lines"
+        },
+        {
+          "id": "impression-guess-extended-g-21",
+          "text": "A crossword writer trying to fit a giraffe into a three-letter answer"
+        },
+        {
+          "id": "impression-guess-extended-g-22",
+          "text": "A festival face painter whose ladybug spots keep changing cheeks"
+        },
+        {
+          "id": "impression-guess-extended-g-24",
+          "text": "A movie-theater projectionist discovering the intermission slide is the entire feature"
+        },
+        {
+          "id": "impression-guess-extended-g-26",
+          "text": "A ticket taker at the door trying to scan the barcode on a folding fan"
+        },
+        {
+          "id": "impression-guess-extended-g-28",
+          "text": "A store returns clerk asking a silent alarm clock to demonstrate how it failed"
+        },
+        {
+          "id": "impression-guess-extended-g-29",
+          "text": "A courtroom sketch artist trying to draw a witness who keeps leaning out of view to honk"
+        },
+        {
+          "id": "impression-guess-extended-g-30",
+          "text": "A spelling-bee judge waiting for a contestant's last letter to arrive from the far end of the stage"
+        },
+        {
+          "id": "impression-guess-extended-g-31",
+          "text": "A dog trainer teaching an automatic door to sit and stay"
+        },
+        {
+          "id": "impression-guess-extended-g-32",
+          "text": "An ice cream truck driver offering a traffic light a sample to make it change faster"
+        },
+        {
+          "id": "impression-guess-extended-g-34",
+          "text": "A roller-skate rental attendant waiting for a skate to finish circling the counter"
+        },
+        {
+          "id": "impression-guess-extended-g-36",
+          "text": "A hardware store clerk trying to sell a rope that coils back onto the spool before it can be measured"
+        },
+        {
+          "id": "impression-guess-extended-g-37",
+          "text": "A stand-up comedian performing to a row of clocks that only laugh on the hour"
+        },
+        {
+          "id": "impression-guess-extended-g-38",
+          "text": "A restaurant host seating a sandwich and its picked-out pickle at separate tables"
+        },
+        {
+          "id": "impression-guess-extended-g-39",
+          "text": "A telephone operator trying to put a knock on hold"
+        },
+        {
+          "id": "impression-guess-extended-g-40",
+          "text": "A bank teller helping three small piggy banks deposit themselves in one large piggy bank"
+        },
+        {
+          "id": "impression-guess-extended-g-41",
+          "text": "A pizza delivery worker at a building where each apartment number is drawn as a topping"
+        },
+        {
+          "id": "impression-guess-extended-g-43",
+          "text": "A scarecrow giving directions while pointing both ways at once"
+        },
+        {
+          "id": "impression-guess-extended-g-44",
+          "text": "A toy-factory inspector testing a race car that will only cross the finish line upside down"
+        },
+        {
+          "id": "impression-guess-extended-g-25",
+          "text": "A juice bar worker pouring orange juice that wants its peel put back on"
+        },
+        {
+          "id": "impression-guess-extended-g-42",
+          "text": "A hula-hoop instructor teaching a tabletop globe to spin in the opposite direction"
+        },
+        {
+          "id": "impression-guess-extended-g-23",
+          "text": "A garbage-truck driver whose only pickup is the sticker saying the bin is empty"
+        },
+        {
+          "id": "impression-guess-extended-g-45",
+          "text": "A pet sitter trying to finish the handover notes while a cat sits on the checklist"
+        },
+        {
+          "id": "impression-guess-extended-g-46",
+          "text": "A dentist showing a nervous comb how to floss between its teeth"
+        },
+        {
+          "id": "impression-guess-extended-g-47",
+          "text": "A bus driver diverting a make-believe bus route around the hopscotch finals"
+        },
+        {
+          "id": "impression-guess-extended-g-48",
+          "text": "An auctioneer taking bids on the empty space between two coat hooks"
+        },
+        {
+          "id": "impression-guess-extended-g-49",
+          "text": "A voice actor recording a protest from a pie before it gets thrown in a movie"
+        },
+        {
+          "id": "impression-guess-extended-g-51",
+          "text": "A food critic calmly trying to finish a review after mistaking a wax display for dinner"
+        },
+        {
+          "id": "impression-guess-extended-g-52",
+          "text": "An ice-rink announcer giving a figure-skating score to the machine that smooths the ice"
+        },
+        {
+          "id": "impression-guess-extended-g-53",
+          "text": "A mover whose hallway rug keeps hiding shoes as it rolls up"
+        },
+        {
+          "id": "impression-guess-extended-g-54",
+          "text": "A ghost at a sleepover whose sheet was borrowed for a blanket fort"
+        },
+        {
+          "id": "impression-guess-extended-g-55",
+          "text": "A basketball scoreboard operator entering half a point for a shot that got stuck on the rim"
+        },
+        {
+          "id": "impression-guess-extended-g-56",
+          "text": "A radio astronomer mistaking their own snack wrapper for a signal from space"
+        },
+        {
+          "id": "impression-guess-extended-g-57",
+          "text": "A grocer filling an order for exactly the orange in the middle of the display pyramid"
+        },
+        {
+          "id": "impression-guess-extended-g-61",
+          "text": "A barista restoring a portrait on a half-finished cup of cocoa"
+        },
+        {
+          "id": "impression-guess-extended-g-62",
+          "text": "A fairy godparent whose coach turns back into a pumpkin whenever the driver uses the horn"
+        },
+        {
+          "id": "impression-guess-extended-g-63",
+          "text": "A crossword editor interviewing a contestant who entered MAYBE in every answer space"
+        },
+        {
+          "id": "impression-guess-extended-g-66",
+          "text": "A restaurant host putting a customer on a waiting list that loops through the revolving door"
+        },
+        {
+          "id": "impression-guess-extended-g-67",
+          "text": "A school custodian whose freshly polished hallway is being used as a mirror before class"
+        },
+        {
+          "id": "impression-guess-extended-g-50",
+          "text": "A bingo caller checking a winning card that turned out to be a grocery list"
+        },
+        {
+          "id": "impression-guess-extended-g-59",
+          "text": "A summer-camp counselor setting the center of a tug-of-war rope with three knots in the middle"
+        },
+        {
+          "id": "impression-guess-extended-g-60",
+          "text": "A windshield-wiper tester conducting a duet that only one wiper has rehearsed"
+        },
+        {
+          "id": "impression-guess-extended-g-65",
+          "text": "A delivery worker trying to set down a box marked This Side Up on every side"
+        },
+        {
+          "id": "impression-guess-extended-g-68",
+          "text": "A hedge maze designer trying to keep the exit visible from every turn"
+        },
+        {
+          "id": "impression-guess-extended-g-58",
+          "text": "An indoor climbing instructor teaching on a wall whose handholds keep climbing ahead of the beginners"
         }
       ]
     },
@@ -19878,8 +20242,320 @@
       "replace": [
         {
           "id": "impression-guess-extended-pg-78",
-          "text": "A line judge who has just called their own sneeze out of bounds",
+          "text": "A tennis line judge reviewing a disputed call and discovering their own sneeze was the only sound on the replay",
           "sourceId": "actedit-9-2-90-a"
+        },
+        {
+          "id": "impression-guess-ensemble-pg-3",
+          "text": "A plumber testing a fixed toilet and ducking its first flush"
+        },
+        {
+          "id": "impression-guess-ensemble-pg-4",
+          "text": "A wedding ring bearer offering a piece of cereal after the ring cushion comes up empty"
+        },
+        {
+          "id": "impression-guess-ensemble-pg-5",
+          "text": "A babysitter outsmarted by a bedtime rule that leaves them cleaning up all the toys"
+        },
+        {
+          "id": "impression-guess-ensemble-pg-8",
+          "text": "A pet groomer wearing a stripe of dog shampoo at pickup"
+        },
+        {
+          "id": "impression-guess-ensemble-pg-11",
+          "text": "A court stenographer who typed the judge’s stomach growl into the official transcript"
+        },
+        {
+          "id": "impression-guess-ensemble-pg-12",
+          "text": "A haunted-house actor trying to keep an ominous voice while asking for their dropped plastic teeth back"
+        },
+        {
+          "id": "impression-guess-extended-pg-1",
+          "text": "A soccer goalkeeper insisting the goal that just went in was part of warm-ups"
+        },
+        {
+          "id": "impression-guess-extended-pg-6",
+          "text": "An insurance adjuster investigating tiny footprints in a birthday cake"
+        },
+        {
+          "id": "impression-guess-extended-pg-8",
+          "text": "An apartment superintendent explaining the “Out of order” sign they put on their office door just to finish lunch"
+        },
+        {
+          "id": "impression-guess-extended-pg-9",
+          "text": "A school hall monitor confiscating their own paper airplane before the teacher sees it"
+        },
+        {
+          "id": "impression-guess-extended-pg-12",
+          "text": "A museum audio-guide narrator caught leaving their lunch order at the end of the recording"
+        },
+        {
+          "id": "impression-guess-extended-pg-13",
+          "text": "A singing-telegram performer stuck finishing a birthday song at the wrong front door"
+        },
+        {
+          "id": "impression-guess-extended-pg-15",
+          "text": "A veterinarian delivering serious instructions while the dog's toy squeaks in their coat pocket"
+        },
+        {
+          "id": "impression-guess-extended-pg-16",
+          "text": "An antique dealer caught making a new chair look older with instant coffee"
+        },
+        {
+          "id": "impression-guess-extended-pg-18",
+          "text": "An archaeologist celebrating the discovery of their own forgotten sandwich"
+        },
+        {
+          "id": "impression-guess-extended-pg-20",
+          "text": "A houseguest quietly turning a torn sofa cushion over while pretending to admire the room"
+        },
+        {
+          "id": "impression-guess-ensemble-pg-1",
+          "text": "A parking valet trying to hand back the right keys while setting off the wrong car alarms"
+        },
+        {
+          "id": "impression-guess-ensemble-pg-7",
+          "text": "A moving crew leader relabeling the box of dishes they just dropped as “Wind Chimes”"
+        },
+        {
+          "id": "impression-guess-extended-pg-10",
+          "text": "A theater ticket clerk giving all the good seats to anyone who guesses their favorite chip flavor"
+        },
+        {
+          "id": "impression-guess-extended-pg-17",
+          "text": "A grocery bagger calling the eggs they cracked under a can “omelette-ready”"
+        },
+        {
+          "id": "impression-guess-extended-pg-21",
+          "text": "A school newspaper photographer cropping a picture so nobody can see whose bag scattered bottles across the assembly stage"
+        },
+        {
+          "id": "impression-guess-extended-pg-22",
+          "text": "A parking officer having to write a ticket for their own car parked over two spaces"
+        },
+        {
+          "id": "impression-guess-extended-pg-23",
+          "text": "A neighborhood newsletter editor turning their own folding chair collapse into a dramatic weather report"
+        },
+        {
+          "id": "impression-guess-extended-pg-24",
+          "text": "A pancake breakfast volunteer caught stamping admission tickets with a pat of butter"
+        },
+        {
+          "id": "impression-guess-extended-pg-26",
+          "text": "A board-game tournament referee trying to call a coin toss that got stuck sideways in their name badge"
+        },
+        {
+          "id": "impression-guess-extended-pg-28",
+          "text": "A self-checkout attendant whose elbow scans as a clearance peach after a coworker's sticker prank"
+        },
+        {
+          "id": "impression-guess-extended-pg-29",
+          "text": "A garden-club judge who put the first-prize ribbon on the plastic practice plant"
+        },
+        {
+          "id": "impression-guess-extended-pg-30",
+          "text": "A school lunch server reaching into the confiscated-toy cart after reading it as today's side dish menu"
+        },
+        {
+          "id": "impression-guess-extended-pg-31",
+          "text": "A potluck organizer caught swapping the labels to save the brownies under the green-beans sign"
+        },
+        {
+          "id": "impression-guess-extended-pg-32",
+          "text": "A shoe-shine worker pretending that polishing their own dusty boot was a demonstration for the waiting customer"
+        },
+        {
+          "id": "impression-guess-extended-pg-33",
+          "text": "A diner dishwasher accused of keeping a spoon that is stuck to their wet sleeve"
+        },
+        {
+          "id": "impression-guess-extended-pg-36",
+          "text": "A stagehand lowering the moon backdrop before the play is ready and announcing an unexpected eclipse"
+        },
+        {
+          "id": "impression-guess-extended-pg-37",
+          "text": "A school gym teacher declaring a cleanup relay after their own bag of pom-poms splits on the floor"
+        },
+        {
+          "id": "impression-guess-extended-pg-39",
+          "text": "A bike-rental mechanic who accidentally locked their own stool to the bike the next customer wants"
+        },
+        {
+          "id": "impression-guess-extended-pg-40",
+          "text": "A museum guide confidently giving the tour to reflections in the glass before noticing the actual visitors are behind them"
+        },
+        {
+          "id": "impression-guess-extended-pg-41",
+          "text": "An airport gate agent pretending to board the line that formed in front of a picture of a gate, with their manager at the front"
+        },
+        {
+          "id": "impression-guess-extended-pg-42",
+          "text": "A carnival ring-toss operator pretending their own apron was the target after the first ring gets stuck on it"
+        },
+        {
+          "id": "impression-guess-extended-pg-25",
+          "text": "A zoo gift-shop clerk offering a giant stuffed snake in exchange for a better place in the lunch line"
+        },
+        {
+          "id": "impression-guess-extended-pg-38",
+          "text": "A marching-band uniform volunteer who used the drum major's missing sash to tie up the lost-and-found sign"
+        },
+        {
+          "id": "impression-guess-extended-pg-35",
+          "text": "An optician trying to showcase their flattest glasses after sitting on the sample pair"
+        },
+        {
+          "id": "impression-guess-extended-pg-43",
+          "text": "A trombonist pretending their solo needs a grand pause after pulling the slide all the way off"
+        },
+        {
+          "id": "impression-guess-extended-pg-46",
+          "text": "A mini-golf attendant taking a practice putt on a hole they just closed for ‘repairs’"
+        },
+        {
+          "id": "impression-guess-extended-pg-47",
+          "text": "A carnival game attendant handing out the big prize they were using to stop their booth from wobbling"
+        },
+        {
+          "id": "impression-guess-extended-pg-48",
+          "text": "A mystery novelist who writes the culprit's name in a fan's book instead of the fan's name"
+        },
+        {
+          "id": "impression-guess-extended-pg-49",
+          "text": "A florist intercepting the tip-jar sign they accidentally tucked into the mayor's ribbon-cutting bouquet"
+        },
+        {
+          "id": "impression-guess-extended-pg-50",
+          "text": "A tennis chair umpire pretending the players' break timer isn't the egg timer from their kitchen"
+        },
+        {
+          "id": "impression-guess-extended-pg-51",
+          "text": "A party DJ trying to make the crowd dance through a beginner exercise lesson that came on instead of their next song"
+        },
+        {
+          "id": "impression-guess-extended-pg-52",
+          "text": "An etiquette teacher changing the rule for who sits first after taking the last chair before the guests"
+        },
+        {
+          "id": "impression-guess-extended-pg-53",
+          "text": "A coat-check attendant trying to hide that they issued the same claim ticket to three people"
+        },
+        {
+          "id": "impression-guess-extended-pg-54",
+          "text": "A gift-wrapping booth worker trying to finish a customer's present after taping the tape dispenser inside it"
+        },
+        {
+          "id": "impression-guess-extended-pg-56",
+          "text": "A museum conservator trying to determine whether a display's ‘ancient seal’ is somebody's chewing gum"
+        },
+        {
+          "id": "impression-guess-extended-pg-59",
+          "text": "A topiary gardener trying to pass off a lopsided hedge as an arrow to the exit"
+        },
+        {
+          "id": "impression-guess-extended-pg-60",
+          "text": "A department store window dresser pretending to be part of the display after a shopper mistakes them for a mannequin"
+        },
+        {
+          "id": "impression-guess-extended-pg-61",
+          "text": "A game-night host claiming the sand timer is sideways because this is the ‘invisible countdown’ round"
+        },
+        {
+          "id": "impression-guess-extended-pg-62",
+          "text": "A hiking guide trying to explain why every ‘You Are Here’ sticker is on their jacket instead of on the trail map"
+        },
+        {
+          "id": "impression-guess-extended-pg-63",
+          "text": "A bubble-gum contest entrant arguing that two bubbles stuck together should count as one"
+        },
+        {
+          "id": "impression-guess-extended-pg-64",
+          "text": "A camp talent-show host pretending a confetti spill was the finale, even though the first act hasn't started"
+        },
+        {
+          "id": "impression-guess-extended-pg-45",
+          "text": "A fairground ticket seller treating their own handwritten ‘Knows the ticket seller’ coupon as a special rate"
+        },
+        {
+          "id": "impression-guess-extended-pg-57",
+          "text": "A picnic contest judge determining second place after the winner accidentally ate one of the other entries"
+        },
+        {
+          "id": "impression-guess-extended-pg-55",
+          "text": "A jelly-bean guessing contest official adjusting the count after sampling a handful from the jar before judging"
+        },
+        {
+          "id": "impression-guess-extended-pg-65",
+          "text": "An arcade attendant trying to extend a dance game after a player stays still to preserve their winning pose"
+        },
+        {
+          "id": "impression-guess-extended-pg-66",
+          "text": "A school assembly host redoing a surprise introduction after the guest waves from the audience"
+        },
+        {
+          "id": "impression-guess-extended-pg-68",
+          "text": "A canoe rental attendant fitting two pieces of a borrowed paddle together after a renter says it shrank in the wash"
+        },
+        {
+          "id": "impression-guess-extended-pg-69",
+          "text": "A birthday-party puppeteer pretending a backstage argument was an extra scene because nobody can see behind the curtain"
+        },
+        {
+          "id": "impression-guess-extended-pg-70",
+          "text": "A pet adoption worker trying to pass off a frog's burp as the sound of the doorbell"
+        },
+        {
+          "id": "impression-guess-extended-pg-71",
+          "text": "A royal food taster declaring peas that rolled off the plate a separate course so they can take a second helping"
+        },
+        {
+          "id": "impression-guess-extended-pg-73",
+          "text": "A gift-wrap counter worker stalling after writing the gift's price in huge numbers under the bow"
+        },
+        {
+          "id": "impression-guess-extended-pg-76",
+          "text": "A museum guard trying to hide the cookie crumbs that lead back to their “Do Not Eat” sign"
+        },
+        {
+          "id": "impression-guess-extended-pg-77",
+          "text": "A dry-cleaning clerk returning a jacket with a receipt stuck inside a pocket full of gum"
+        },
+        {
+          "id": "impression-guess-extended-pg-79",
+          "text": "An amusement-park map seller folding away the corner that shows the employee shortcut"
+        },
+        {
+          "id": "impression-guess-extended-pg-80",
+          "text": "A science-fair judge caught using a static electricity display to stick the first-place ribbon to their own shirt"
+        },
+        {
+          "id": "impression-guess-extended-pg-81",
+          "text": "A wedding photographer pretending the flower wagon is a professional camera dolly so nobody asks why they're sitting in it"
+        },
+        {
+          "id": "impression-guess-extended-pg-82",
+          "text": "A party magician caught pulling the instructions for their own trick out of their hat"
+        },
+        {
+          "id": "impression-guess-extended-pg-83",
+          "text": "A gym desk attendant trying to call out a lost pair of smelly socks without making anyone admit they own them"
+        },
+        {
+          "id": "impression-guess-extended-pg-84",
+          "text": "A cooking-show host caught covering a burnt pancake with so many toppings the plate wobbles"
+        },
+        {
+          "id": "impression-guess-extended-pg-87",
+          "text": "A library return-desk volunteer trying to pass off their own very overdue book as an anonymous donation"
+        },
+        {
+          "id": "impression-guess-extended-pg-88",
+          "text": "A costume-rental clerk insisting the front half of a two-person horse is what they always wear to lunch"
+        },
+        {
+          "id": "impression-guess-extended-pg-75",
+          "text": "A parade grand marshal pretending the detour to the public restroom was planned after somebody swapped the route arrows"
         }
       ]
     },
