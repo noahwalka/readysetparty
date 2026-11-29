@@ -11741,11 +11741,11 @@
       "replace": [
         {
           "id": "forbidden-clues-ensemble-pg-67",
-          "text": "False start",
+          "text": "A false start with its own refund desk",
           "forbidden": [
-            "race",
-            "early",
-            "whistle"
+            "whistle",
+            "track",
+            "early"
           ],
           "sourceId": "actedit-4-2-67-a"
         },
@@ -12257,6 +12257,56 @@
             "dirty",
             "finger",
             "ink"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-23",
+          "text": "A bowling alley handing out sympathy cards for gutter balls",
+          "sourceId": "ensemble-pair-pg-23",
+          "forbidden": [
+            "strike",
+            "lane",
+            "pins"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-53",
+          "text": "A shop mannequin requesting a transfer after an embarrassing outfit",
+          "sourceId": "ensemble-pair-pg-53",
+          "forbidden": [
+            "store",
+            "clothes",
+            "pose"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-56",
+          "text": "A lunch tray with a pretend crime-scene outline around mystery meat",
+          "sourceId": "ensemble-pair-pg-56",
+          "forbidden": [
+            "cafeteria",
+            "police",
+            "chalk"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-61",
+          "text": "A board-game box with a truce flag for arguments over house rules",
+          "sourceId": "ensemble-pair-pg-61",
+          "forbidden": [
+            "piece",
+            "cheat",
+            "turn"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-74",
+          "text": "A class photo repairing a blink with a giant sticker",
+          "sourceId": "ensemble-pair-pg-74",
+          "forbidden": [
+            "camera",
+            "student",
+            "eyelashes"
           ]
         }
       ]
@@ -27683,14 +27733,14 @@
       "replace": [
         {
           "id": "odd-word-out-ensemble-pg-23",
-          "text": "False alarm",
-          "alternate": "False start",
+          "text": "A fake all-clear signal that restarts a race before the scorekeeper is ready",
+          "alternate": "A fake curtain call that brings a sleepy stage crew back early",
           "sourceId": "editor-pv-62-pg-23-r1"
         },
         {
           "id": "odd-word-out-ensemble-pg-53",
-          "text": "An acceptance speech",
-          "alternate": "An apology speech",
+          "text": "An acceptance speech for an empty pie tin",
+          "alternate": "An apology speech for entering an empty pie tin",
           "sourceId": "editor-pv-62-pg-53-r2"
         },
         {
@@ -27998,6 +28048,132 @@
           "text": "A birthday card secretly signed with a muddy thumbprint",
           "sourceId": "ensemble-pair-pg-84",
           "alternate": "A place card secretly signed with a muddy pawprint"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-9",
+          "text": "A compliment accidentally whispered to a cardboard cutout",
+          "sourceId": "ensemble-pair-pg-9",
+          "alternate": "An apology accidentally delivered to a store mannequin"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-10",
+          "text": "A karaoke singer checking their watch to cover a missed high note",
+          "sourceId": "ensemble-pair-pg-10",
+          "alternate": "A wedding speaker studying a blank card to cover a forgotten punchline"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-13",
+          "text": "A cupboard ghost faked with a flashlight under a colander",
+          "sourceId": "ensemble-pair-pg-13",
+          "alternate": "A staircase monster faked with a lamp behind a coat"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-16",
+          "text": "A paper scorecard bent to hide the lowest vote from the table",
+          "sourceId": "ensemble-pair-pg-16",
+          "alternate": "A score paddle held upside down to pass off a six as a nine"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-18",
+          "text": "A borrowed pencil returned with a tiny paper cast to cover a snap",
+          "sourceId": "ensemble-pair-pg-18",
+          "alternate": "A borrowed bookmark returned with a homemade sling to hide a tear"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-19",
+          "text": "A nap drool spot on a pillow blamed on a cracked window",
+          "sourceId": "ensemble-pair-pg-19",
+          "alternate": "A sneeze mark on a scarf blamed on a paint leak"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-26",
+          "text": "A surprise party guest asked to dim the lights for their own party",
+          "sourceId": "ensemble-pair-pg-26",
+          "alternate": "A secret conga rehearsal the unsuspecting guest of honor joins at the back"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-32",
+          "text": "A party horn deliberately sounded at a silent auction",
+          "sourceId": "ensemble-pair-pg-32",
+          "alternate": "A slide whistle deliberately played during a quiet chess match"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-37",
+          "text": "Two bright raincoats swapped so the tagger chases the wrong player",
+          "sourceId": "ensemble-pair-pg-37",
+          "alternate": "Two numbered armbands swapped to dodge a silly team penalty"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-38",
+          "text": "A giant necktie worn as a fake pass to the front of the snack line",
+          "sourceId": "ensemble-pair-pg-38",
+          "alternate": "A party sash worn to claim an excuse from cleanup"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-44",
+          "text": "A party popper spraying old sandwich receipts during an awards walk",
+          "sourceId": "ensemble-pair-pg-44",
+          "alternate": "A congratulatory slide showing the winner’s unfinished chore list by mistake"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-47",
+          "text": "A snack sneak gives themself away with cracker crumbs",
+          "sourceId": "ensemble-pair-pg-47",
+          "alternate": "A snack sneak gives themself away with pretzel salt"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-57",
+          "text": "A doughnut dusted with salt by mistake",
+          "sourceId": "ensemble-pair-pg-57",
+          "alternate": "A doughnut dusted with sour candy powder by mistake"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-70",
+          "text": "A toy arcade machine with its coin glued in",
+          "sourceId": "ensemble-pair-pg-70",
+          "alternate": "A toy vending machine with its coin glued in"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-73",
+          "text": "A folding umbrella opening inside a packed coat closet",
+          "sourceId": "ensemble-pair-pg-73",
+          "alternate": "A folding camp chair opening inside a packed coat closet"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-76",
+          "text": "A library book talk interrupted by squeaky shoes",
+          "sourceId": "ensemble-pair-pg-76",
+          "alternate": "A library book talk interrupted by a crunchy snack"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-78",
+          "text": "A toy crab hiding in a hotel ice bucket",
+          "sourceId": "ensemble-pair-pg-78",
+          "alternate": "A toy octopus hiding in a hotel ice bucket"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-79",
+          "text": "A cafeteria menu replaced by a weather forecast",
+          "sourceId": "ensemble-pair-pg-79",
+          "alternate": "A cafeteria menu replaced by a traffic report"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-96",
+          "text": "A paper mask tears right before a group picture",
+          "sourceId": "ensemble-pair-pg-96",
+          "alternate": "A cardboard crown collapses right before a group picture"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-82",
+          "text": "A dollhouse prank leaves fake slime across the tiny kitchen",
+          "sourceId": "ensemble-pair-pg-82",
+          "alternate": "A dollhouse prank leaves fake mud across the tiny kitchen"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-97",
+          "text": "A mascot's victory dance stalls when its tail catches on a chair",
+          "sourceId": "ensemble-pair-pg-97",
+          "alternate": "A mascot's victory dance stalls when its wings catch in a doorway"
         }
       ],
       "remove": [
