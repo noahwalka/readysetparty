@@ -4601,13 +4601,274 @@
       "replace": [
         {
           "id": "draft-your-crew-20",
-          "text": "Open a bakery for people who arrive by hot-air balloon.",
+          "text": "Deliver a painted apology to a pond duck using a floating postcard that needs to turn itself pictures-up before it reaches the reeds.",
           "options": [
-            "Landing guide",
-            "Bread packer",
-            "Wind watcher"
+            "Floating base builder",
+            "Picture waterproofer",
+            "Reed path scout"
           ],
           "sourceId": "pd-8-g-2-v1"
+        },
+        {
+          "id": "draft-your-crew-1",
+          "text": "Get a whole class of coat-wearing penguins home when all their tags were sewn in backward.",
+          "options": [
+            "Tag decoder",
+            "Coat fitter",
+            "Departure caller"
+          ]
+        },
+        {
+          "id": "draft-your-crew-2",
+          "text": "Find the entrance to a courtyard maze whose arrows exist only as shadows at lunchtime.",
+          "options": [
+            "Shadow sketcher",
+            "Route tester",
+            "Sun tracker"
+          ]
+        },
+        {
+          "id": "draft-your-crew-3",
+          "text": "Help a muddy puddle photograph the moon before the street sweeper comes past.",
+          "options": [
+            "Reflection finder",
+            "Ripple blocker",
+            "Camera timer"
+          ]
+        },
+        {
+          "id": "draft-your-crew-4",
+          "text": "Deliver a tray of napping kittens across a shallow stream on a ferry that jingles when it turns.",
+          "options": [
+            "Bell muffler",
+            "Level deck loader",
+            "Shore guide"
+          ]
+        },
+        {
+          "id": "draft-your-crew-5",
+          "text": "Add a rainbow to the ceiling of an imaginary train station using seven narrow mirrors that can each show only one color at a time.",
+          "options": [
+            "Light splitter",
+            "Mirror angle setter",
+            "Ceiling pattern checker"
+          ]
+        },
+        {
+          "id": "draft-your-crew-6",
+          "text": "Help a cloud-shaped paper model get through a classroom door without flattening any of its puffiest folds.",
+          "options": [
+            "Doorway measurer",
+            "Fold protector",
+            "Turn caller"
+          ]
+        },
+        {
+          "id": "draft-your-crew-7",
+          "text": "Return an unsigned thank-you note to the person it was meant for using its drawing of a very unusual lunchbox.",
+          "options": [
+            "Drawing interpreter",
+            "Photo album searcher",
+            "Message deliverer"
+          ]
+        },
+        {
+          "id": "draft-your-crew-8",
+          "text": "Run a wordless guessing booth where all three clues on each answer card must be heard as sounds from the kitchen.",
+          "options": [
+            "Sound maker",
+            "Clue order keeper",
+            "Answer checker"
+          ]
+        },
+        {
+          "id": "draft-your-crew-9",
+          "text": "Prepare a visitor guide to a tiny imaginary town where all the street names have to fit on one matchbox.",
+          "options": [
+            "Map shrinker",
+            "Street symbol maker",
+            "Test reader"
+          ]
+        },
+        {
+          "id": "draft-your-crew-10",
+          "text": "Reconstruct the message printed across a row of borrowed raincoats before their owners hang them up in different rooms.",
+          "options": [
+            "Sleeve letter reader",
+            "Line arranger",
+            "Coat returner"
+          ]
+        },
+        {
+          "id": "draft-your-crew-11",
+          "text": "Build a cardboard ride where children can climb inside a giant calendar and turn themselves from winter to spring.",
+          "options": [
+            "Page hinge builder",
+            "Season picture painter",
+            "Climb tester"
+          ]
+        },
+        {
+          "id": "draft-your-crew-12",
+          "text": "Rescue six borrowed wellies trapped on little islands after the playground chalk challenge flooded.",
+          "options": [
+            "Reach tool maker",
+            "Boot pair matcher",
+            "Dry drop-off picker"
+          ]
+        },
+        {
+          "id": "draft-your-crew-13",
+          "text": "Bring back the giant silk scarves from a playground swing frame after a gust knots them into one long scarf.",
+          "options": [
+            "Knot loosener",
+            "High loop lifter",
+            "Scarf pattern matcher"
+          ]
+        },
+        {
+          "id": "draft-your-crew-14",
+          "text": "Repair a newspaper comic whose speech bubbles went into the printing press in size order instead of story order.",
+          "options": [
+            "Missing dialogue detective",
+            "Bubble shape fitter",
+            "Punchline test reader"
+          ]
+        },
+        {
+          "id": "draft-your-crew-16",
+          "text": "Make a demonstration sock puppet that can switch between whispers and a friendly roar without the puppeteer's hands coming into view.",
+          "options": [
+            "Voice tuner",
+            "Stage screen fitter",
+            "Cue signaler"
+          ]
+        },
+        {
+          "id": "draft-your-crew-17",
+          "text": "Get a painted cardboard carousel ready when the horse with the best view has to stay in one place.",
+          "options": [
+            "Platform builder",
+            "Viewpoint planner",
+            "Rotation caller"
+          ]
+        },
+        {
+          "id": "draft-your-crew-18",
+          "text": "Build a tiny roof for a garden gnome whose hat is already being used as a rain barrel.",
+          "options": [
+            "Roof folder",
+            "Drip path finder",
+            "Garden scale checker"
+          ]
+        },
+        {
+          "id": "draft-your-crew-19",
+          "text": "Send a welcome message across a shallow river when the letters on the sign can be read on only one bank.",
+          "options": [
+            "Mirror letter maker",
+            "Sign holder",
+            "Far-bank reader"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-g-1",
+          "text": "Make a single paper chain long enough to decorate a whole stairwell when the links must alternate stars and circles.",
+          "options": [
+            "Link folder",
+            "Pattern checker",
+            "Stairwell hanger"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-g-3",
+          "text": "Return a potted seedling to its nursery when its traveling box keeps turning every corner and the seedling has to stay upright.",
+          "options": [
+            "Stem brace builder",
+            "Level carrier",
+            "Short route finder"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-g-6",
+          "text": "Make a guest book where every bicycle leaves its own clean tire print without anybody riding through ink.",
+          "options": [
+            "Tread sampler",
+            "Print stamper",
+            "Name matcher"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-g-7",
+          "text": "Show visitors the tiny garden behind a robin's fence without opening the gate or moving any nest.",
+          "options": [
+            "Mirror positioner",
+            "Route marker",
+            "Fence-side host"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-g-8",
+          "text": "Teach a marble museum to lend out one rolling exhibit for the afternoon without letting it disappear under a cabinet.",
+          "options": [
+            "Track edge maker",
+            "Speed tester",
+            "Return station keeper"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-g-9",
+          "text": "Get a vegetable garden's new signs set out when the names belong to the seeds but the drawings show the grown plants.",
+          "options": [
+            "Seed packet reader",
+            "Leaf picture matcher",
+            "Bed marker"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-g-10",
+          "text": "Find a way for three fanciful scarecrows to direct visitors along one nature trail using only the tilt of their hats.",
+          "options": [
+            "Hat angle designer",
+            "Marker setter",
+            "Newcomer tester"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-g-4",
+          "text": "Paint a set for a shadow puppet show where a tall puppet looks too small only when it stands next to a painted mountain.",
+          "options": [
+            "Perspective sketcher",
+            "Puppet position coach",
+            "Lamp adjuster"
+          ]
+        },
+        {
+          "id": "draft-your-crew-15",
+          "text": "Make a weather exhibit you can understand with your eyes closed while its rain stick and thunder sheet are almost the same volume.",
+          "options": [
+            "Sound level mixer",
+            "Tactile sign maker",
+            "Tour sequence guide"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-g-2",
+          "text": "Build a stone trail to guide a pretend robot that can recognize footsteps but can't read signs.",
+          "options": [
+            "Footstep pattern designer",
+            "Stone layer",
+            "Robot route tester"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-g-11",
+          "text": "Film a stop-motion lesson where five felt pancakes have to show a recipe but don't match the snapshots of the previous scene.",
+          "options": [
+            "Continuity checker",
+            "Frame stitcher",
+            "Recipe explainer"
+          ]
         }
       ],
       "remove": [
