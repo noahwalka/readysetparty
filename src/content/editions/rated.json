@@ -10679,11 +10679,11 @@
       "replace": [
         {
           "id": "forbidden-clues-ensemble-g-97",
-          "text": "Echo",
+          "text": "Stairwell echo",
           "forbidden": [
-            "sound",
             "repeat",
-            "cave"
+            "sound",
+            "voice"
           ],
           "sourceId": "actedit-4-1-117-a"
         },
@@ -11475,6 +11475,219 @@
             "instrument",
             "music",
             "bow"
+          ]
+        },
+        {
+          "id": "forbidden-clues-1",
+          "text": "Grocery basket handle",
+          "forbidden": [
+            "carry",
+            "shopping",
+            "cart"
+          ]
+        },
+        {
+          "id": "forbidden-clues-2",
+          "text": "Cookie cooling rack",
+          "forbidden": [
+            "wire",
+            "hot",
+            "oven"
+          ]
+        },
+        {
+          "id": "forbidden-clues-4",
+          "text": "Suction cup hook",
+          "forbidden": [
+            "glass",
+            "mount",
+            "towel"
+          ]
+        },
+        {
+          "id": "forbidden-clues-6",
+          "text": "Waffle cone drip",
+          "forbidden": [
+            "melt",
+            "dessert",
+            "ice"
+          ]
+        },
+        {
+          "id": "forbidden-clues-8",
+          "text": "Blanket fringe",
+          "forbidden": [
+            "tassels",
+            "thread",
+            "edge"
+          ]
+        },
+        {
+          "id": "forbidden-clues-10",
+          "text": "Mail slot clack",
+          "forbidden": [
+            "letter",
+            "door",
+            "loud"
+          ]
+        },
+        {
+          "id": "forbidden-clues-11",
+          "text": "Handprint turkey",
+          "forbidden": [
+            "trace",
+            "thanksgiving",
+            "feathers"
+          ]
+        },
+        {
+          "id": "forbidden-clues-12",
+          "text": "Rice cooker steam",
+          "forbidden": [
+            "water",
+            "boil",
+            "lid"
+          ]
+        },
+        {
+          "id": "forbidden-clues-13",
+          "text": "Measuring cup spout",
+          "forbidden": [
+            "pour",
+            "liquid",
+            "kitchen"
+          ]
+        },
+        {
+          "id": "forbidden-clues-14",
+          "text": "Jacket zipper pull",
+          "forbidden": [
+            "teeth",
+            "slider",
+            "fasten"
+          ]
+        },
+        {
+          "id": "forbidden-clues-15",
+          "text": "Milk jug igloo",
+          "forbidden": [
+            "build",
+            "snow",
+            "plastic"
+          ]
+        },
+        {
+          "id": "forbidden-clues-16",
+          "text": "Folded book corner",
+          "forbidden": [
+            "page",
+            "mark",
+            "dog-ear"
+          ]
+        },
+        {
+          "id": "forbidden-clues-17",
+          "text": "Painter's drop cloth",
+          "forbidden": [
+            "cover",
+            "floor",
+            "carpet"
+          ]
+        },
+        {
+          "id": "forbidden-clues-18",
+          "text": "Swing set squeak",
+          "forbidden": [
+            "playground",
+            "noise",
+            "chain"
+          ]
+        },
+        {
+          "id": "forbidden-clues-19",
+          "text": "Umbrella drip tray",
+          "forbidden": [
+            "rain",
+            "stand",
+            "wet"
+          ]
+        },
+        {
+          "id": "forbidden-clues-20",
+          "text": "Coins in couch cushions",
+          "forbidden": [
+            "money",
+            "pocket",
+            "seat"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-10",
+          "text": "Dust in a sunbeam",
+          "sourceId": "ensemble-pair-g-10",
+          "forbidden": [
+            "window",
+            "particles",
+            "light"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-70",
+          "text": "Crumbs under keyboard keys",
+          "sourceId": "ensemble-pair-g-70",
+          "forbidden": [
+            "laptop",
+            "snack",
+            "clean"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-72",
+          "text": "Leaf under a windshield wiper",
+          "sourceId": "ensemble-pair-g-72",
+          "forbidden": [
+            "car",
+            "glass",
+            "rain"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-95",
+          "text": "Paper plate frisbee",
+          "sourceId": "ensemble-pair-g-95",
+          "forbidden": [
+            "throw",
+            "cardboard",
+            "disk"
+          ]
+        },
+        {
+          "id": "forbidden-clues-3",
+          "text": "Sticker backing",
+          "forbidden": [
+            "peel",
+            "glue",
+            "paper"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-12",
+          "text": "Rubber jar opener",
+          "sourceId": "ensemble-pair-g-12",
+          "forbidden": [
+            "grip",
+            "lid",
+            "twist"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-18",
+          "text": "Hot-water bottle sleeve",
+          "sourceId": "ensemble-pair-g-18",
+          "forbidden": [
+            "bed",
+            "warm",
+            "rubber"
           ]
         }
       ]
@@ -26286,8 +26499,8 @@
       "replace": [
         {
           "id": "odd-word-out-ensemble-g-18",
-          "text": "Geode",
-          "alternate": "Seashell",
+          "text": "A split geode holding a place card",
+          "alternate": "A curled seashell holding a place card",
           "sourceId": "editor-pv-62-g-38-r1"
         },
         {
@@ -26763,6 +26976,196 @@
           "text": "A violin case with a cup holder",
           "sourceId": "ensemble-pair-g-96",
           "alternate": "A saxophone case with a cup holder"
+        },
+        {
+          "id": "pair-1",
+          "text": "Trampoline with an oven timer",
+          "alternate": "Bounce house with an oven timer"
+        },
+        {
+          "id": "pair-2",
+          "text": "Jelly beans in a rain gauge",
+          "alternate": "Jelly beans in a measuring cup"
+        },
+        {
+          "id": "pair-3",
+          "text": "Toy sailboat with a sponge sail",
+          "alternate": "Toy sailboat with a dishcloth sail"
+        },
+        {
+          "id": "pair-4",
+          "text": "A broom closet turned into a reading nook",
+          "alternate": "A broom closet turned into a puppet theater"
+        },
+        {
+          "id": "pair-5",
+          "text": "Chocolate television remote",
+          "alternate": "Chocolate calculator"
+        },
+        {
+          "id": "pair-6",
+          "text": "A raincoat on a snowman",
+          "alternate": "A bathrobe on a snowman"
+        },
+        {
+          "id": "pair-7",
+          "text": "Taco pool float",
+          "alternate": "Sandwich pool float"
+        },
+        {
+          "id": "pair-8",
+          "text": "Hopscotch painted across a drawbridge",
+          "alternate": "Sidewalk maze painted across a drawbridge"
+        },
+        {
+          "id": "pair-9",
+          "text": "Garden bench made from skis",
+          "alternate": "Garden bench made from snowboards"
+        },
+        {
+          "id": "pair-11",
+          "text": "A shower curtain printed with card suits",
+          "alternate": "A shower curtain printed with domino dots"
+        },
+        {
+          "id": "pair-12",
+          "text": "A parade float covered in folding fans",
+          "alternate": "A parade float covered in folding umbrellas"
+        },
+        {
+          "id": "pair-13",
+          "text": "A bath towel folded into a swan",
+          "alternate": "A bath towel folded into a rabbit"
+        },
+        {
+          "id": "pair-14",
+          "text": "A teapot cover knitted like a melon",
+          "alternate": "A teapot cover knitted like a pumpkin"
+        },
+        {
+          "id": "pair-15",
+          "text": "A flag woven from jump ropes",
+          "alternate": "A flag woven from shoelaces"
+        },
+        {
+          "id": "pair-16",
+          "text": "Ferris wheel seat with a patchwork quilt",
+          "alternate": "Roller coaster seat with a patchwork quilt"
+        },
+        {
+          "id": "pair-17",
+          "text": "Crossword grid on a classroom chalkboard",
+          "alternate": "Tic-tac-toe grid on a classroom chalkboard"
+        },
+        {
+          "id": "pair-10",
+          "text": "A stone wall with a door for snails",
+          "alternate": "A stone wall with a door for beetles"
+        },
+        {
+          "id": "pair-18",
+          "text": "A paper flipbook of a rainstorm",
+          "alternate": "A paper flipbook of a snowfall"
+        },
+        {
+          "id": "pair-19",
+          "text": "A dog's first trip through a drive-through",
+          "alternate": "A dog's first ride in a glass elevator"
+        },
+        {
+          "id": "pair-20",
+          "text": "A rainy picnic moved into a garage",
+          "alternate": "A rainy picnic moved onto a covered porch"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-1",
+          "text": "A bowling lane made with empty milk cartons",
+          "sourceId": "ensemble-pair-g-1",
+          "alternate": "A mini-golf hole made with empty milk cartons"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-7",
+          "text": "Watching a balcony sunrise under a blanket",
+          "sourceId": "ensemble-pair-g-7",
+          "alternate": "Watching a balcony sunset under a blanket"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-41",
+          "text": "A parade finale keeping time with handclaps",
+          "sourceId": "ensemble-pair-g-41",
+          "alternate": "A parade finale keeping time with foot stomps"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-55",
+          "text": "Paper streamers across a race finish line",
+          "sourceId": "ensemble-pair-g-55",
+          "alternate": "Paper streamers around a birthday chair"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-58",
+          "text": "An overhead class photo arranged in a zigzag",
+          "sourceId": "ensemble-pair-g-58",
+          "alternate": "An overhead class photo arranged in a spiral"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-59",
+          "text": "A block tower beside a sleeping dog",
+          "sourceId": "ensemble-pair-g-59",
+          "alternate": "A line of dominoes beside a sleeping dog"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-77",
+          "text": "A museum audio tour with the sound off",
+          "sourceId": "ensemble-pair-g-77",
+          "alternate": "A zoo audio tour with the sound off"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-78",
+          "text": "A restaurant menu written in riddles",
+          "sourceId": "ensemble-pair-g-78",
+          "alternate": "A restaurant menu written in tongue twisters"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-81",
+          "text": "A mime behind a frosted window",
+          "sourceId": "ensemble-pair-g-81",
+          "alternate": "A mime behind a shadow-puppet screen"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-82",
+          "text": "A dinosaur skeleton made from coat hangers",
+          "sourceId": "ensemble-pair-g-82",
+          "alternate": "A whale skeleton made from coat hangers"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-88",
+          "text": "A field guide to the residents of one tree stump",
+          "sourceId": "ensemble-pair-g-88",
+          "alternate": "A field guide to the residents of one empty flowerpot"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-89",
+          "text": "A town square flower bed planted like a compass dial",
+          "sourceId": "ensemble-pair-g-89",
+          "alternate": "A town square flower bed planted like a clock face"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-93",
+          "text": "A toy dinosaur entered in a baby-photo contest",
+          "sourceId": "ensemble-pair-g-93",
+          "alternate": "A toy robot entered in a baby-photo contest"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-97",
+          "text": "An art gallery labeling colors with smells",
+          "sourceId": "ensemble-pair-g-97",
+          "alternate": "An art gallery labeling colors with sounds"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-54",
+          "text": "A shop customer trying to return an echo",
+          "sourceId": "ensemble-pair-g-54",
+          "alternate": "A shop customer trying to return a shadow"
         }
       ]
     },
