@@ -2400,6 +2400,134 @@
           "id": "charades-g-edition-20",
           "text": "Reeling in a kite that keeps knocking off your cap",
           "sourceId": "actedit-1-1-55-a"
+        },
+        {
+          "id": "charades-1",
+          "text": "Closing a folding fan one stubborn rib at a time"
+        },
+        {
+          "id": "charades-2",
+          "text": "Tipping a cookie tin until one cookie slides into your hand"
+        },
+        {
+          "id": "charades-3",
+          "text": "Squeezing a lemon while catching the seeds in your free hand"
+        },
+        {
+          "id": "charades-5",
+          "text": "Opening a desk stamp to replace its dry pad, then stamping the back of your own hand"
+        },
+        {
+          "id": "charades-6",
+          "text": "Drawing a boat with a ruler that keeps sliding sideways"
+        },
+        {
+          "id": "charades-7",
+          "text": "Unfolding a paper map and finding one flap longer than your whole arm"
+        },
+        {
+          "id": "charades-9",
+          "text": "Picking up three loose feathers and losing one each time you collect the next"
+        },
+        {
+          "id": "charades-11",
+          "text": "Turning the pages of a book while its bookmark keeps sliding back out"
+        },
+        {
+          "id": "charades-12",
+          "text": "Flattening a cardboard tube, then gently rolling it back into a circle"
+        },
+        {
+          "id": "charades-13",
+          "text": "Lifting dumplings from a steamer and letting the lid fog up your glasses"
+        },
+        {
+          "id": "charades-14",
+          "text": "Unrolling a length of tape that flicks back onto your own sleeve"
+        },
+        {
+          "id": "charades-15",
+          "text": "Tilting a flowerpot so one stubborn pebble rolls out"
+        },
+        {
+          "id": "charades-16",
+          "text": "Fastening both ends of a pretend cape around the back of a chair"
+        },
+        {
+          "id": "charades-17",
+          "text": "Making a long row of tiny dots until the pencil needs sharpening"
+        },
+        {
+          "id": "charades-19",
+          "text": "Loosening a tight jar lid with a pretend rubber band that keeps slipping off"
+        },
+        {
+          "id": "charades-22",
+          "text": "Opening a small music box that lets out a surprise spring"
+        },
+        {
+          "id": "charades-24",
+          "text": "Putting a book cover on backward, then gently reversing it"
+        },
+        {
+          "id": "charades-25",
+          "text": "Trying to slide a long letter through a mail slot while its envelope keeps bending"
+        },
+        {
+          "id": "charades-26",
+          "text": "Lifting a pretend tea tray by one side and catching the sliding saucer"
+        },
+        {
+          "id": "charades-27",
+          "text": "Trying on a crown made of paper and pinching it smaller so it stays in place"
+        },
+        {
+          "id": "charades-29",
+          "text": "Dusting a large picture frame and discovering it can spin on its hook"
+        },
+        {
+          "id": "charades-30",
+          "text": "Tying a ribbon around a pretend parcel with one far-too-long end"
+        },
+        {
+          "id": "charades-32",
+          "text": "Sewing a large button and noticing your imaginary thread has made a loop around two fingers"
+        },
+        {
+          "id": "charades-35",
+          "text": "Portraying a clockmaker who sets three tiny hands and keeps choosing the longest one"
+        },
+        {
+          "id": "charades-37",
+          "text": "Packing a pair of speed skates and fitting the blades blade-to-blade"
+        },
+        {
+          "id": "charades-g-edition-2",
+          "text": "Trying to file a soft-edged photograph in a thick album without covering its corner"
+        },
+        {
+          "id": "charades-g-edition-3",
+          "text": "Drawing a chalk line that stops at a bump and has to go around it"
+        },
+        {
+          "id": "charades-g-edition-5",
+          "text": "Holding a pretend bowl of popcorn and handing out its final enormous piece"
+        },
+        {
+          "id": "charades-g-edition-6",
+          "text": "Trying to line up a small toy train with its track using just your little fingers"
+        },
+        {
+          "id": "charades-31",
+          "text": "Watching a wind-up crab head sideways when you turned it forward"
+        },
+        {
+          "id": "charades-33",
+          "text": "Scooping one perfectly round ball of pretend ice cream and then losing it behind the cone"
+        },
+        {
+          "id": "charades-40",
+          "text": "Placing a loose pot lid on a kitchen shelf and catching it when it rolls toward the edge"
         }
       ]
     },
@@ -33015,6 +33143,166 @@
           "id": "telephone-charades-from-charades-g-edition-58",
           "text": "Pull a boot from thick mud, tip out a frog, and put it back on.",
           "sourceId": "actedit-12-1-111-a"
+        },
+        {
+          "id": "telephone-charades-from-charades-1",
+          "sourceId": "charades-1",
+          "text": "Closing a folding fan one stubborn rib at a time"
+        },
+        {
+          "id": "telephone-charades-from-charades-2",
+          "sourceId": "charades-2",
+          "text": "Tipping a cookie tin until one cookie slides into your hand"
+        },
+        {
+          "id": "telephone-charades-from-charades-3",
+          "sourceId": "charades-3",
+          "text": "Squeezing a lemon while catching the seeds in your free hand"
+        },
+        {
+          "id": "telephone-charades-from-charades-5",
+          "sourceId": "charades-5",
+          "text": "Opening a desk stamp to replace its dry pad, then stamping the back of your own hand"
+        },
+        {
+          "id": "telephone-charades-from-charades-6",
+          "sourceId": "charades-6",
+          "text": "Drawing a boat with a ruler that keeps sliding sideways"
+        },
+        {
+          "id": "telephone-charades-from-charades-7",
+          "sourceId": "charades-7",
+          "text": "Unfolding a paper map and finding one flap longer than your whole arm"
+        },
+        {
+          "id": "telephone-charades-from-charades-9",
+          "sourceId": "charades-9",
+          "text": "Picking up three loose feathers and losing one each time you collect the next"
+        },
+        {
+          "id": "telephone-charades-from-charades-11",
+          "sourceId": "charades-11",
+          "text": "Turning the pages of a book while its bookmark keeps sliding back out"
+        },
+        {
+          "id": "telephone-charades-from-charades-12",
+          "sourceId": "charades-12",
+          "text": "Flattening a cardboard tube, then gently rolling it back into a circle"
+        },
+        {
+          "id": "telephone-charades-from-charades-13",
+          "sourceId": "charades-13",
+          "text": "Lifting dumplings from a steamer and letting the lid fog up your glasses"
+        },
+        {
+          "id": "telephone-charades-from-charades-14",
+          "sourceId": "charades-14",
+          "text": "Unrolling a length of tape that flicks back onto your own sleeve"
+        },
+        {
+          "id": "telephone-charades-from-charades-15",
+          "sourceId": "charades-15",
+          "text": "Tilting a flowerpot so one stubborn pebble rolls out"
+        },
+        {
+          "id": "telephone-charades-from-charades-16",
+          "sourceId": "charades-16",
+          "text": "Fastening both ends of a pretend cape around the back of a chair"
+        },
+        {
+          "id": "telephone-charades-from-charades-17",
+          "sourceId": "charades-17",
+          "text": "Making a long row of tiny dots until the pencil needs sharpening"
+        },
+        {
+          "id": "telephone-charades-from-charades-19",
+          "sourceId": "charades-19",
+          "text": "Loosening a tight jar lid with a pretend rubber band that keeps slipping off"
+        },
+        {
+          "id": "telephone-charades-from-charades-22",
+          "sourceId": "charades-22",
+          "text": "Opening a small music box that lets out a surprise spring"
+        },
+        {
+          "id": "telephone-charades-from-charades-24",
+          "sourceId": "charades-24",
+          "text": "Putting a book cover on backward, then gently reversing it"
+        },
+        {
+          "id": "telephone-charades-from-charades-25",
+          "sourceId": "charades-25",
+          "text": "Trying to slide a long letter through a mail slot while its envelope keeps bending"
+        },
+        {
+          "id": "telephone-charades-from-charades-26",
+          "sourceId": "charades-26",
+          "text": "Lifting a pretend tea tray by one side and catching the sliding saucer"
+        },
+        {
+          "id": "telephone-charades-from-charades-27",
+          "sourceId": "charades-27",
+          "text": "Trying on a crown made of paper and pinching it smaller so it stays in place"
+        },
+        {
+          "id": "telephone-charades-from-charades-29",
+          "sourceId": "charades-29",
+          "text": "Dusting a large picture frame and discovering it can spin on its hook"
+        },
+        {
+          "id": "telephone-charades-from-charades-30",
+          "sourceId": "charades-30",
+          "text": "Tying a ribbon around a pretend parcel with one far-too-long end"
+        },
+        {
+          "id": "telephone-charades-from-charades-32",
+          "sourceId": "charades-32",
+          "text": "Sewing a large button and noticing your imaginary thread has made a loop around two fingers"
+        },
+        {
+          "id": "telephone-charades-from-charades-35",
+          "sourceId": "charades-35",
+          "text": "Portraying a clockmaker who sets three tiny hands and keeps choosing the longest one"
+        },
+        {
+          "id": "telephone-charades-from-charades-37",
+          "sourceId": "charades-37",
+          "text": "Packing a pair of speed skates and fitting the blades blade-to-blade"
+        },
+        {
+          "id": "telephone-charades-from-charades-g-edition-2",
+          "sourceId": "charades-g-edition-2",
+          "text": "Trying to file a soft-edged photograph in a thick album without covering its corner"
+        },
+        {
+          "id": "telephone-charades-from-charades-g-edition-3",
+          "sourceId": "charades-g-edition-3",
+          "text": "Drawing a chalk line that stops at a bump and has to go around it"
+        },
+        {
+          "id": "telephone-charades-from-charades-g-edition-5",
+          "sourceId": "charades-g-edition-5",
+          "text": "Holding a pretend bowl of popcorn and handing out its final enormous piece"
+        },
+        {
+          "id": "telephone-charades-from-charades-g-edition-6",
+          "sourceId": "charades-g-edition-6",
+          "text": "Trying to line up a small toy train with its track using just your little fingers"
+        },
+        {
+          "id": "telephone-charades-from-charades-31",
+          "text": "Watching a wind-up crab head sideways when you turned it forward",
+          "sourceId": "charades-31"
+        },
+        {
+          "id": "telephone-charades-from-charades-33",
+          "text": "Scooping one perfectly round ball of pretend ice cream and then losing it behind the cone",
+          "sourceId": "charades-33"
+        },
+        {
+          "id": "telephone-charades-from-charades-40",
+          "text": "Placing a loose pot lid on a kitchen shelf and catching it when it rolls toward the edge",
+          "sourceId": "charades-40"
         }
       ]
     },
