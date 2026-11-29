@@ -12821,6 +12821,166 @@
             "steps",
             "manual"
           ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-13-1",
+          "text": "An adult’s lingerie gift list ranked by rustle",
+          "sourceId": "ensemble-pair-pg-13-1",
+          "forbidden": [
+            "underwear",
+            "silk",
+            "noise"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-13-23",
+          "text": "An adult’s sultry robe reveal ends at a plaid undershirt",
+          "sourceId": "ensemble-pair-pg-13-23",
+          "forbidden": [
+            "satin",
+            "dress",
+            "surprise"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-13-32",
+          "text": "An adult’s make-out plans obscured by a receipt sized like a poster",
+          "sourceId": "ensemble-pair-pg-13-32",
+          "forbidden": [
+            "kiss",
+            "date",
+            "paper"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-13-48",
+          "text": "A grown-up’s velvet garter mistaken for a telescope strap",
+          "sourceId": "ensemble-pair-pg-13-48",
+          "forbidden": [
+            "lace",
+            "leg",
+            "stars"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-13-57",
+          "text": "An adult slips a room-key number into the playlist for a steamy slow dance",
+          "sourceId": "ensemble-pair-pg-13-57",
+          "forbidden": [
+            "song",
+            "hotel",
+            "music"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-13-66",
+          "text": "A grown-up’s coy “my eyes are up here” sewn onto a scarf hem",
+          "sourceId": "ensemble-pair-pg-13-66",
+          "forbidden": [
+            "look",
+            "neck",
+            "flirt"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-13-91",
+          "text": "An adult’s pillow-talk line carved into a soap sample",
+          "sourceId": "ensemble-pair-pg-13-91",
+          "forbidden": [
+            "bed",
+            "bath",
+            "romantic"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-13-56",
+          "text": "An adult’s bedroom-eye portrait mistaken for a theater mask",
+          "sourceId": "ensemble-pair-pg-13-56",
+          "forbidden": [
+            "wink",
+            "recording",
+            "actor"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-13-13",
+          "text": "An adult’s “Stay and make out” posted on a departures board",
+          "sourceId": "ensemble-pair-pg-13-13",
+          "forbidden": [
+            "airport",
+            "flight",
+            "terminal"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-13-68",
+          "text": "An adult’s pout-for-a-kiss selfie zoomed in on an unplugged charger",
+          "sourceId": "ensemble-pair-pg-13-68",
+          "forbidden": [
+            "photo",
+            "cable",
+            "phone"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-13-84",
+          "text": "An adult’s “Kiss me after midnight” label stuck to a toy mover’s fragile crate",
+          "sourceId": "ensemble-pair-pg-13-84",
+          "forbidden": [
+            "box",
+            "shipping",
+            "truck"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-13-86",
+          "text": "A lingerie stocking flown as the “Meet me in the bedroom” flag",
+          "sourceId": "ensemble-pair-pg-13-86",
+          "forbidden": [
+            "leg",
+            "banner",
+            "silk"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-13-96",
+          "text": "An adult’s “Kiss me now” in windshield fog gets wiped away on “now”",
+          "sourceId": "ensemble-pair-pg-13-96",
+          "forbidden": [
+            "glass",
+            "heart",
+            "condensation"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-13-22",
+          "text": "A grown-up’s “Come closer for a kiss” jammed underneath a “Stand clear” notice",
+          "sourceId": "ensemble-pair-pg-13-22",
+          "forbidden": [
+            "warning",
+            "flirt",
+            "space"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-13-83",
+          "text": "Two salt shakers cast as adults in a make-out rehearsal",
+          "sourceId": "ensemble-pair-pg-13-83",
+          "forbidden": [
+            "pepper",
+            "seasoning",
+            "actors"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-13-98",
+          "text": "An adult’s “Unzip me slowly” printed on a suitcase repair ticket",
+          "sourceId": "ensemble-pair-pg-13-98",
+          "forbidden": [
+            "luggage",
+            "receipt",
+            "tailor"
+          ]
         }
       ]
     }
@@ -28681,8 +28841,8 @@
       "add": [
         {
           "id": "editor-pv-62-pg-13-84-r2",
-          "text": "Public duet",
-          "alternate": "Private serenade"
+          "text": "A two-adult make-out duet gets audience claps on all the wrong beats",
+          "alternate": "A grown-up “kiss my shoulder” serenade gets a toy metronome for backup"
         }
       ],
       "remove": [
@@ -28716,8 +28876,8 @@
       "replace": [
         {
           "id": "odd-word-out-ensemble-pg-13-84",
-          "text": "Unsent voice note",
-          "alternate": "Unopened love letter",
+          "text": "An adult's “kiss my neck” voicemail after an unanswered call ends with IGNORE THAT LAST BIT",
+          "alternate": "An adult's unopened make-out letter has IGNORE THE FIRST LINE scribbled on the flap",
           "sourceId": "editor-pv-62-pg-13-84-r1"
         },
         {
@@ -29001,6 +29161,162 @@
           "text": "A steamy adult make-out guide drawn like flat-pack furniture directions",
           "sourceId": "ensemble-pair-pg-13-81",
           "alternate": "An adult neck-kissing guide illustrated like a laundromat care chart"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-13-10",
+          "text": "A grown-up’s “kiss my neck” request printed as a lemonade ingredient",
+          "sourceId": "ensemble-pair-pg-13-10",
+          "alternate": "An adult’s “unbutton me slowly” invitation printed as a bread recipe step"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-13-16",
+          "text": "A grown-up’s “kiss under my collar” arrow labeled as a freeway exit",
+          "sourceId": "ensemble-pair-pg-13-16",
+          "alternate": "An adult’s “leave a kiss on my collarbone” circle labeled as a missed turn"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-13-37",
+          "text": "A grown-up’s “kiss me under my sweater” request printed as the soup special",
+          "sourceId": "ensemble-pair-pg-13-37",
+          "alternate": "An adult’s “untie my robe and stay” note printed as room-service dessert"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-13-43",
+          "text": "A grown-up’s passport photo instruction says “Pose like you want a neck kiss”",
+          "sourceId": "ensemble-pair-pg-13-43",
+          "alternate": "An adult badge-photo instruction says “Lean in like they’re undoing your buttons”"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-13-49",
+          "text": "An adult’s “make out with me till the credits” displayed as a fast-forward warning",
+          "sourceId": "ensemble-pair-pg-13-49",
+          "alternate": "A grown-up’s “kiss my neck when the lights go down” displayed as a cinema safety card"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-13-62",
+          "text": "An adult’s “meet me to make out in the empty coatroom” note printed on a lost-property sticker",
+          "sourceId": "ensemble-pair-pg-13-62",
+          "alternate": "A grown-up’s “kiss my collarbone behind the stage” note printed on a signed prop return tag"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-13-34",
+          "text": "An adult teases a slow shoulder reveal and their shadow starts buttoning up",
+          "sourceId": "ensemble-pair-pg-13-34",
+          "alternate": "A grown-up's slow top-button tease gets a silhouette that coyly turns its back"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-13-38",
+          "text": "A grown-up flirts at a staring contest and blinks before their neck-kiss invitation is out",
+          "sourceId": "ensemble-pair-pg-13-38",
+          "alternate": "An adult says want to make out at a no-smiling contest and both competitors crack up"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-13-44",
+          "text": "An adult's puppet-delivered make-out invitation gets heckled by its own dummy",
+          "sourceId": "ensemble-pair-pg-13-44",
+          "alternate": "An adult's kiss-my-collarbone offer performed with shadow puppets gets two imaginary head shakes"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-13-54",
+          "text": "A grown-up loses a bedroom-eyes contest to a bobblehead that keeps nodding",
+          "sourceId": "ensemble-pair-pg-13-54",
+          "alternate": "An adult loses a come-hither whisper contest to a toy parrot that repeats the line louder"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-13-60",
+          "text": "An adult leans in and whispers unbutton me but the cave echo says button me",
+          "sourceId": "ensemble-pair-pg-13-60",
+          "alternate": "A grown-up whispers come to bed into a toy echo tube and the reply says go to bed"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-13-61",
+          "text": "An adult whispers kiss my shoulder and the studio laugh track plays a sentimental aww",
+          "sourceId": "ensemble-pair-pg-13-61",
+          "alternate": "An adult whispers leave a kiss under my collar and a pretend studio audience replies with a drumroll"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-13-27",
+          "text": "An adult neck kiss knocks a loose button into a set of lined-up dominoes",
+          "sourceId": "ensemble-pair-pg-13-27",
+          "alternate": "Two adults making out accidentally start a toy train with a dangling scarf fringe"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-13-58",
+          "text": "An adult’s “undo one more button” sends a bewildered arcade clerk hunting inside a claw machine",
+          "sourceId": "ensemble-pair-pg-13-58",
+          "alternate": "A grown-up’s “loosen my bedroom sash” makes an arcade clerk award their robe tie as a skee-ball prize"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-13-63",
+          "text": "Two grown-ups' make-out interrupted by a falling stack of cereal boxes",
+          "sourceId": "ensemble-pair-pg-13-63",
+          "alternate": "Two grown-ups' slow neck kiss interrupted by a falling stack of towels"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-13-64",
+          "text": "A grown-up's clue trail to a neck kiss marked with mismatched socks",
+          "sourceId": "ensemble-pair-pg-13-64",
+          "alternate": "A grown-up's clue trail to a make-out spot marked with backward shoes"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-13-67",
+          "text": "An adult finds “neck kiss later?” in a toy capsule dispenser",
+          "sourceId": "ensemble-pair-pg-13-67",
+          "alternate": "An adult finds “make out later?” on a prize-claw tag"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-13-69",
+          "text": "An adult says “let's make out” and their date hears “make oats”",
+          "sourceId": "ensemble-pair-pg-13-69",
+          "alternate": "A grown-up says “kiss my neck” and their date hears “check my neck”"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-13-70",
+          "text": "An adult's sultry make-out preparation used as a laundry reminder animation",
+          "sourceId": "ensemble-pair-pg-13-70",
+          "alternate": "An adult's bedroom-eyes flirt used as a dishwashing reminder animation"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-13-72",
+          "text": "An adult types “want to make out?” and predictive text adds “a shopping list”",
+          "sourceId": "ensemble-pair-pg-13-72",
+          "alternate": "An adult dictates “kiss my neck” and voice typing adds “after the oil change”"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-13-73",
+          "text": "Two grown-ups attempt bedroom eyes through bulky scuba masks on land",
+          "sourceId": "ensemble-pair-pg-13-73",
+          "alternate": "Two grown-ups line up a slow neck kiss while wearing enormous earmuffs"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-13-76",
+          "text": "An adult's bedroom-eyes pose appears only at the end of a flipbook",
+          "sourceId": "ensemble-pair-pg-13-76",
+          "alternate": "An adult's make-out pucker appears only when you tilt a novelty postcard"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-13-77",
+          "text": "Two adults' make-out booth accidentally marked JOIN THE TOUR",
+          "sourceId": "ensemble-pair-pg-13-77",
+          "alternate": "Two adults' slow neck-kiss booth accidentally marked SAVE A SEAT FOR EVERYONE"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-13-87",
+          "text": "An adult stalls a make-out by counting the bubbles in their seltzer",
+          "sourceId": "ensemble-pair-pg-13-87",
+          "alternate": "An adult stalls a neck kiss by undoing the knots in a headphone cord"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-13-92",
+          "text": "A grown-up reviews a steamy kiss by describing an orange sorbet flavor",
+          "sourceId": "ensemble-pair-pg-13-92",
+          "alternate": "A grown-up reviews a slow neck kiss by describing a floorboard squeak"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-13-94",
+          "text": "A kaleidoscope turns two grown-ups' slow neck kiss into a ring of tiny kisses",
+          "sourceId": "ensemble-pair-pg-13-94",
+          "alternate": "A funhouse mirror stretches two grown-ups' make-out into one tall wobbling scene"
         }
       ]
     }
