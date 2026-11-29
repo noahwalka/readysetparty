@@ -9536,10 +9536,10 @@
       "replace": [
         {
           "id": "minority-wins-from-would-you-rather-pg-13-imaginary-48",
-          "text": "Your band has one song left at the school show. Which would you secretly vote for?",
+          "text": "Two grown-ups who have been flirting through an imaginary pottery class have room for one joint bowl or their two small first attempts in the last kiln firing.",
           "options": [
-            "The breakup song everybody knows is fictional",
-            "The love song everybody wrongly thinks is autobiographical"
+            "Fire their shared bowl and say “I'd like to bring this over for dinner, if making you blush halfway through dinner is still allowed,” losing the individual pieces.",
+            "Save both awkward attempts and say “If you come close enough to learn every crooked edge of mine, I'll tell you why I really came to class with you,” giving up the bowl."
           ],
           "sourceId": "pd-4-pg-13-2-v1"
         },
@@ -9953,6 +9953,201 @@
           "options": [
             "Practice floating and say “I'd rather look at your face when you lean over me than put my head underwater,” missing the chance to finish the lesson",
             "Practice diving and say “I want you to tell me afterwards whether I actually look good when I stand up dripping,” accepting it will use up their talk time"
+          ]
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-13-imaginary-13",
+          "text": "Two consenting adult dates have a fictional interpreter that can clarify just one of the double meanings they heard during an indoor garden tour.",
+          "options": [
+            "Clarify what “I wouldn't mind a bit of heavy breathing with you” meant on the hill, leaving time for the longer walk",
+            "Clarify whether “I had a different reason to want you out of that jacket” was flirtation or a heat warning, and miss the tour to hear the answer"
+          ],
+          "sourceId": "would-you-rather-pg-13-imaginary-13"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-13-imaginary-14",
+          "text": "Two adults in a comedy of friendly ghosts get one afternoon to practice giving themselves away when they flirt. Which test do they pick?",
+          "options": [
+            "Become visible and say “I'm the one who keeps dropping hints because I'd like you to ask me out,” giving up walking through the castle wall",
+            "Stay invisible and say “I’d hold your hand through every wall if I knew you wanted me there,” losing the chance to show their face"
+          ],
+          "sourceId": "would-you-rather-pg-13-imaginary-14"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-13-imaginary-18",
+          "text": "Two adults who have been flirting try a fictional art exhibit whose changing colors are powered by the prompt you answer there. They can pick only one.",
+          "options": [
+            "Pick “What were you hoping I'd do when you said I looked good in that vest?” and let the whole room change hue, keeping the reply private",
+            "Pick “When did you first want to get me alone?” and let only their table light up so the other knows exactly who changed it"
+          ],
+          "sourceId": "would-you-rather-pg-13-imaginary-18"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-13-imaginary-30",
+          "text": "Two grown-up dates are allowed to pick one extra detour in a fictional walking tour about how to lie convincingly. They want to flirt honestly.",
+          "options": [
+            "Take the bluffing demonstration and say “If I say I haven't wanted to get you alone all evening, that's your first practice lie.”",
+            "Skip the demonstration for a quiet route and say “I'll tell you exactly how handsome I think you look when the guide isn't in earshot.”"
+          ],
+          "sourceId": "would-you-rather-pg-13-imaginary-30"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-13-imaginary-31",
+          "text": "Two grown-ups out on a fictional date can make one demand of a polite magic dinner table. Which do they ask for?",
+          "options": [
+            "Rotate away the dessert, saying “I'm rather hoping to get you alone for something besides a second slice,” and end the meal",
+            "Keep their excellent dessert and say “I like looking at you over a fork, but one of these evenings I’d rather not have any furniture in the way.”"
+          ],
+          "sourceId": "would-you-rather-pg-13-imaginary-31"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-13-imaginary-35",
+          "text": "Two grown-up dates in a fictional cooperative game can talk out one move aloud or meet afterward for one unscored minute. Which do they prefer?",
+          "options": [
+            "Take the game break and say “I picked you because that grin is very good at making my knees go weak,” hearing the actual strategy too.",
+            "Give up the game help and use the time after the finish to ask “Will you let me take your hand on the way out even if I'm no use at this?”"
+          ],
+          "sourceId": "would-you-rather-pg-13-imaginary-35"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-13-imaginary-37",
+          "text": "Two adults on a fictional rooftop can borrow one kind of magic wind to keep the rest of their date going.",
+          "options": [
+            "Ask the wind to steady their kite, saying “I'll keep my eyes on it once you stop giving me that smile,” with no help carrying their voices",
+            "Ask it to carry “I'd miss every kite up here for one date with my head on your shoulder,” losing the chance to launch their kite"
+          ],
+          "sourceId": "would-you-rather-pg-13-imaginary-37"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-13-imaginary-42",
+          "text": "Two adults who already like to flirt find a fictional clock that will add time to either one last happy moment or the opening of their next date.",
+          "options": [
+            "Extend the last quiet minute so they can say “I want to have your cheek against mine before we have to say goodnight,” and leave tomorrow running normally.",
+            "Extend the next date's opening, saying “If I get another try, I can actually describe how much I want to take you out instead of stammering today.”"
+          ],
+          "sourceId": "would-you-rather-pg-13-imaginary-42"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-13-imaginary-43",
+          "text": "Two adults at a fictional athletic fair can book one court for a short date before the city closes it. Which kind of game do they pick?",
+          "options": [
+            "Keep score in a singles game and say “I want to see if that very attractive smug smile lasts when I make a point.”",
+            "Practice the pair's teamwork and ask “Want to put your hand over mine when you show me the grip?” skipping the score they both wanted to beat"
+          ],
+          "sourceId": "would-you-rather-pg-13-imaginary-43"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-13-imaginary-46",
+          "text": "Two adult dates try a fictional wishing well that grants one tiny favor if they each share one line they've wanted the other to hear.",
+          "options": [
+            "Ask for good luck getting home and say “I’ve been finding excuses to walk close enough to feel your coat against mine.”",
+            "Ask for luck on a second date and say “I’d like to have you over when we don’t need scarves to give us an excuse for standing close,” giving up the easy trip idea."
+          ],
+          "sourceId": "would-you-rather-pg-13-imaginary-46"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-13-imaginary-47",
+          "text": "Two adults at a fictional park get one trial with a magic ball that can either point out their distractions or hush their awkward mistakes.",
+          "options": [
+            "Keep its honest commentary and say “I would rather find out if my smile made you miss the shot than get another point.”",
+            "Choose quiet and say “I’d like to tell you how good that shirt looks on you without the ball joining in.”"
+          ],
+          "sourceId": "would-you-rather-pg-13-imaginary-47"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-13-imaginary-39",
+          "text": "Two adult partners at a fictional recording booth paid for one interview about an old date when they were attracted to each other and everything else went slowly wrong. Which event gets told?",
+          "options": [
+            "Tell the story about noticing “I wanted you to pin me down about an actual second date,” keeping the teasing wording but leaving the embarrassing trip out",
+            "Tell the story about the lost map and add “I'd still choose getting lost with you if you'd touch my waist like that again,” losing the elegant version"
+          ]
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-13-imaginary-50",
+          "text": "Two fictional adults save up one invitation to something after a darts league. Both want to keep flirting. Which invitation is more appealing?",
+          "options": [
+            "Ask “Would you miss the last throw if it meant hearing how hard I was trying not to stare at you?” and leave before the finale",
+            "Ask “Come tell me after the trophy whether you were looking at me or the board that whole time,” stay for the results and risk catching the last ride separately"
+          ]
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-13-imaginary-33",
+          "text": "Two grown-ups in a fictional date have a short pass into a cave of shadows where they may choose one magical effect.",
+          "options": [
+            "Let their shadows hold hands and admit “I was trying to find out if you wanted me to do that,” giving up the moving shadows",
+            "Let the silhouettes briefly dance around the room and say “I'd take you home even if you moved worse than your shadow,” losing the easy demonstration"
+          ]
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-13-imaginary-41",
+          "text": "Two adults on a fictional trade fair date can spend the last hour helping the cake seller or sneaking away to see their favorite radio host speak.",
+          "options": [
+            "Help together and whisper “I have spent most of this shift looking for an excuse to stand as close to you as the cake,” giving up the talk.",
+            "Take the good seats at the talk and say “I'd love to hear more about what you meant by my coat coming off, if you still want to tell me later,” leaving the pair of aprons behind."
+          ]
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-13-imaginary-29",
+          "text": "In a romantic fairy tale, two grown-ups' disastrous first kiss made a brass commemorative plaque grow crooked. An apprentice can keep the crooked plaque or melt it down for a new one after the couple try again. Which do the adults pick?",
+          "options": [
+            "Keep “HERE THEY TRIED TO KISS” crooked and let the first attempt be the one that goes down in history",
+            "Melt it for “HERE THEY FINALLY KISSED” and keep the joke about how long they took to get good at leaning in"
+          ]
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-13-imaginary-16",
+          "text": "Two real-looking mannequins in a fictional shop window act out a make-out when a pair of adult customers buy matching scarves. The shop offers the couple one way to keep the scarves without bringing this on every time. What do they choose?",
+          "options": [
+            "Exchange one scarf for a less flattering hat that the mannequins mistake for a kiss embargo",
+            "Pay one more coin to keep both beautiful scarves and make the mannequins say “Get a room” to each other while staying three shop aisles apart"
+          ]
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-13-imaginary-44",
+          "text": "In a storybook romance, two adult dates rent a tiny dragon to keep their room warm. It snorts smoke every time it hears “come to bed.” What version should they choose for the second night?",
+          "options": [
+            "Keep their cheap dragon and flirt by asking “Would you like to share my very warm blankets?” whenever they both want to stay in",
+            "Spend their remaining dragon money on one smoke-free evening when they can say “I want you in my bed” as plainly as they like"
+          ]
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-13-imaginary-45",
+          "text": "Two adult dates in a magic comedy can swap just one skill for their next visit. One is brilliant at spoken flirting and the other writes invitations that make people blush. How should the pair set the spell?",
+          "options": [
+            "Borrow the nerve to whisper “Your place or mine?” smoothly for one night, but keep their own terrible spelling in each note",
+            "Borrow the knack for writing “My door stays open if you want to come upstairs” beautifully for a year, and keep stumbling in person"
+          ]
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-13-imaginary-21",
+          "text": "Two consenting adults in a romance can rehearse either the flirty opening or the recovery from a bad kiss with a magician. They only have one practice session. Which gets it?",
+          "options": [
+            "Rehearse how to ask “Want to come up and make out?” without swallowing half the words, and leave the kiss unrehearsed",
+            "Make up a funny reset line for if their teeth clack during the kiss, and let the first invitation come out however it comes out"
+          ]
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-13-imaginary-38",
+          "text": "Two grown-ups on an enchanted date can undo exactly one part of a public riddle contest after both mistook “Show me what you do with your lips” for a real invitation. Which changes in their story?",
+          "options": [
+            "Erase their very funny wrong answer so they can stand up and admit “We both thought that was a request to make out,” while leaving the prize with the other team",
+            "Keep the embarrassing answer in the contest record and use the spell to win a rematch with their own grown-up riddle: “Whose bed did I want to wake up in?”"
+          ]
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-13-imaginary-32",
+          "text": "Two fictional leads find one enchantment left in a low-budget romance. They both just said “I want to stay in your bed tonight.” Which mistake would they fix before the next take?",
+          "options": [
+            "Stop the balsa nightstand from collapsing every time the other lead answers “I was hoping you'd ask,” but keep the wrong carnival tune",
+            "Replace the carnival tune with a proper slow instrumental under “I'd like to wake up beside you,” and let the cardboard furniture collapse on cue"
+          ]
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-13-imaginary-22",
+          "text": "Two adults on a fictional photography date can spend one ticket to develop some photos from an agreed make-out. The enchanted camera skipped every kiss itself. Which photos do they pay for?",
+          "options": [
+            "The three seconds before “Want another kiss?” when they both suddenly took off their glasses in perfect unplanned unison",
+            "The three seconds afterward when their glasses went back onto the wrong faces and they still asked if they could stay over"
           ]
         }
       ]
@@ -19190,6 +19385,223 @@
             "Ask if it's a date"
           ],
           "sourceId": "cv-4-c-079-2-v2"
+        },
+        {
+          "id": "this-or-that-pg-13-1",
+          "text": "A rom-com kiss interrupted by the oven timer",
+          "parts": [
+            "A rom-com kiss interrupted by a robot saying “recalculating”"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-4",
+          "text": "“I dressed up hoping you'd take me home” from an adult date",
+          "parts": [
+            "“That jacket is making it hard to think” from an adult date"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-5",
+          "text": "An adult date wishing the lights made you less distracting",
+          "parts": [
+            "An adult date wishing the booth left less room between you"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-6",
+          "text": "“Kiss me before I lose my nerve” from an adult date",
+          "parts": [
+            "“Can I ask to kiss you again without stammering?” from an adult date"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-7",
+          "text": "A grown-up date's “Come upstairs” answered with a floor plan",
+          "parts": [
+            "A grown-up date's “Come upstairs” answered with “I'll race you”"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-8",
+          "text": "An adult first-kiss permit stamped “Apply in person”",
+          "parts": [
+            "An adult first-kiss permit stamped “Applicant unable to stop blushing”"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-9",
+          "text": "An adult date's “Those lips are distracting” on the scoreboard",
+          "parts": [
+            "An adult date's “Kiss me after the whistle” on the whistle"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-10",
+          "text": "“Want to sleep together?” beside two adult campers’ zipped sleeping bags",
+          "parts": [
+            "“Can I come to bed?” beside an adult dollhouse builder’s model"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-11",
+          "text": "A rom-com kiss hidden behind the restaurant's enormous dessert menu",
+          "parts": [
+            "A rom-com kiss shown only in the waiter’s shiny spoon"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-13",
+          "text": "“I want you” delivered to an adult date's coat rack",
+          "parts": [
+            "“Kiss me” practiced into an adult date's voicemail greeting"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-14",
+          "text": "An adult date recovers from “Marry me” with “I meant dessert”",
+          "parts": [
+            "An adult date recovers from “Kiss me” with “I meant goodnight”"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-15",
+          "text": "“Do you practice sounding that seductive?” to an adult weather reporter",
+          "parts": [
+            "“Is that kiss voice for everyone?” to an adult newscaster"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-16",
+          "text": "“Try me on” inside a jacket borrowed from an adult date",
+          "parts": [
+            "“Hold me closer” on a cushion lent by an adult date"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-17",
+          "text": "An adult romance narrated as “Two grown-ups circling a possible kiss”",
+          "parts": [
+            "An adult romance narrated as “One brave invitation to stay over”"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-19",
+          "text": "“I can explain the lipstick” in an adult kiss farce",
+          "parts": [
+            "“You can keep the lipstick” in an adult kiss farce"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-20",
+          "text": "An adult date's “Can I warm you up?” before a fireside kiss",
+          "parts": [
+            "An adult date's “Cool off” after catching you staring at their mouth"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-21",
+          "text": "A grown-up crush who rehearses “Can I kiss you?” while hiccupping",
+          "parts": [
+            "A grown-up crush who rehearses “Can I kiss you?” in falsetto"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-22",
+          "text": "A fake ad selling “Make-out minutes, unused”",
+          "parts": [
+            "A fake ad selling “One slightly dented bedroom voice”"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-23",
+          "text": "“You left your scarf” with a grown-up’s “stay the night?”",
+          "parts": [
+            "“You left your glove” with a grown-up’s “kiss me next time”"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-24",
+          "text": "An adult rom-com's first-kiss review: “Five stars, no notes”",
+          "parts": [
+            "An adult rom-com's first-kiss review: “Excellent, sequel urgently needed”"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-25",
+          "text": "An adult date's fortune cookie reading “One kiss, ask for details”",
+          "parts": [
+            "An adult date's fortune cookie reading “Stay over, bring breakfast”"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-26",
+          "text": "A grown-up flirt calling a borrowed robe “sleepover formalwear”",
+          "parts": [
+            "A grown-up flirt calling bedroom slippers “the morning-after uniform”"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-27",
+          "text": "An adult date's “Kiss me” accidentally printed as their name tag",
+          "parts": [
+            "An adult date's “Stay over?” accidentally printed as their table number"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-28",
+          "text": "An adult rom-com's “good kisser” trophy made from a bent fork",
+          "parts": [
+            "An adult rom-com's “best bedroom eyes” medal made from a reading lens"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-29",
+          "text": "An adult date's “Kiss me” answered “Are you accepting walk-ins?”",
+          "parts": [
+            "An adult date's “Get closer” answered “Only with a reservation”"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-31",
+          "text": "“Stay the night?” answered with “First, can I kiss you?”",
+          "parts": [
+            "“Can I kiss you?” answered with “First, will you stay?”"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-2",
+          "text": "A mystery-game date admitting “I kissed my only alibi”",
+          "parts": [
+            "A mystery-game date admitting “The detective's jaw was too distracting”"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-3",
+          "text": "An adult flirt's “I want a date” printed under an expiration date",
+          "parts": [
+            "An adult flirt's “I want your number” printed by a checkout total"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-12",
+          "text": "“Take it off” at a grown-up date's hat fitting",
+          "parts": [
+            "“Leave something to the imagination” at a grown-up date's scarf fitting"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-18",
+          "text": "“How far would you go to kiss me?” on an adult cyclist’s odometer",
+          "parts": [
+            "“How deep is your crush?” on an adult diver’s depth gauge"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-30",
+          "text": "An adult date's “I want you” almost drowned by a blender",
+          "parts": [
+            "An adult date's “Kiss me” heard across a mostly empty stadium"
+          ]
         }
       ]
     }
