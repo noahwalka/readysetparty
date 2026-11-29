@@ -8978,10 +8978,10 @@
       "replace": [
         {
           "id": "minority-wins-from-would-you-rather-pg-imaginary-48",
-          "text": "A restaurant hands your table one paper crown. Where would you rather sit?",
+          "text": "A friendly troll lets one fake bogey fall out of its nose on a make-believe movie set. What should the prop crew turn it into?",
           "options": [
-            "Wear the crown and read out the specials",
-            "Sit beside the crown and supply royal sound effects"
+            "A ridiculous clock hand that goes around once behind the troll’s apology",
+            "A gross-shaped speech bubble holding one word the troll wishes they could take back"
           ],
           "sourceId": "pd-4-pg-2-v1"
         },
@@ -9248,6 +9248,257 @@
           "options": [
             "Count how many fake zits the team can quietly balance on a tray",
             "Race to sort the zits by color using big spoons"
+          ]
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-everyday-39",
+          "text": "A pretend cooking show's pudding round can feature one genuinely off-putting prop. Both are clean models.",
+          "options": [
+            "Use the pudding molded like an enormous tongue that separates into neat slices",
+            "Use ordinary-looking pudding that stretches beside the spoon in one long strand"
+          ],
+          "sourceId": "would-you-rather-pg-everyday-39"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-everyday-43",
+          "text": "A friend offers to make a teasing record book after you dropped six pens in the imaginary stationery club. What should the one page show?",
+          "options": [
+            "The bounce record with a proud arrow at the farthest landing spot",
+            "A pompous title awarded to each of the six pens you dropped"
+          ],
+          "sourceId": "would-you-rather-pg-everyday-43"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-everyday-44",
+          "text": "You got tangled trying to unfurl a ridiculously long paper welcome banner at a pretend club. How do you want to display it?",
+          "options": [
+            "Keep the banner twisted as a giant curly streamer and add a small straight sign",
+            "Untangle every loop and post a little note about how it turned you around"
+          ],
+          "sourceId": "would-you-rather-pg-everyday-44"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-everyday-45",
+          "text": "Your imaginary onion-dip club has to label a batch that smells like damp boots. Which description would you print?",
+          "options": [
+            "Rainy Boot Dip, with the actual onion flavor in small letters",
+            "Extra Strong Onion, with a sketch of the boot on the back"
+          ],
+          "sourceId": "would-you-rather-pg-everyday-45"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-everyday-46",
+          "text": "A friend at a pretend craft swap wrapped an ordinary spool as an enormous carrot and told you first. What do you do when your turn comes?",
+          "options": [
+            "Unwrap the carrot in front of everyone and reveal the very ordinary spool",
+            "Keep it wrapped for one more round and offer it as the mystery prop"
+          ],
+          "sourceId": "would-you-rather-pg-everyday-46"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-everyday-49",
+          "text": "A fake stuffed-animal spa can show one slightly disgusting treatment in its window.",
+          "options": [
+            "Pamper a toy in imitation pond slime that dries to a very glossy coat",
+            "Use a comb that lifts fake ear gunk and makes it into little medal shapes"
+          ],
+          "sourceId": "would-you-rather-pg-everyday-49"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-imaginary-2",
+          "text": "At a pretend banquet, an enchanted napkin offers to fix the peas that fell off your plate.",
+          "options": [
+            "Knit the scattered peas into a tiny green crown that everyone can see",
+            "Clear every pea away but put one lumpy souvenir in your pocket"
+          ],
+          "sourceId": "would-you-rather-pg-imaginary-2"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-imaginary-4",
+          "text": "Your pretend show wig shakes off clean paper dandruff whenever you bow. Its wizard can add one trick.",
+          "options": [
+            "Collect all the flakes into a white paper flower at your feet",
+            "Keep all the flakes inside and give your wig an obvious ‘Needs a Service’ tag"
+          ],
+          "sourceId": "would-you-rather-pg-imaginary-4"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-imaginary-10",
+          "text": "A witch lets your school-play prop apron keep one accurate kind of evidence from its messiest scene.",
+          "options": [
+            "Show each fake food stain in order with the number of times it spread",
+            "Make the nastiest stain into a lifted paper portrait of what caused it"
+          ],
+          "sourceId": "would-you-rather-pg-imaginary-10"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-imaginary-17",
+          "text": "A toy monster can eat up the mess on your pretend craft table before friends visit.",
+          "options": [
+            "Fold the old sticky labels into clean fake bugs for the visitors to find",
+            "Leave the table tidy but put every unwanted scrap into one ugly paper monster egg"
+          ],
+          "sourceId": "would-you-rather-pg-imaginary-17"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-imaginary-20",
+          "text": "A make-believe compost bucket wins permission to show tonight’s cooks one harmless message made of old food shapes.",
+          "options": [
+            "Arrange a huge mock frown out of the cleanest-looking peel shapes",
+            "Make tiny flags naming which vegetable gave the biggest fake stink"
+          ],
+          "sourceId": "would-you-rather-pg-imaginary-20"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-imaginary-23",
+          "text": "A wizard can hide the fake toe fluff sticking out of the giant socks in your pretend fashion display.",
+          "options": [
+            "Make all the fluff into little pointers aimed at the holes you were proudest to sew",
+            "Put the fluff behind one opening, where its shape in close-up looks like a tiny toe"
+          ],
+          "sourceId": "would-you-rather-pg-imaginary-23"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-imaginary-25",
+          "text": "A pretend lab gets two fantastic drops of fake slime to use at a fair. Only one demonstration fits.",
+          "options": [
+            "Stretch the clear drop into a whole disgusting fake cobweb",
+            "Let the brighter drop form a perfect replica of one ordinary object it touches"
+          ],
+          "sourceId": "would-you-rather-pg-imaginary-25"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-imaginary-26",
+          "text": "A friendly magician’s pretend apprentice can juggle one of these clean props for the show.",
+          "options": [
+            "A cushion with a fake earwax patch that grows every time it’s caught",
+            "A big paper glove that waves cheerfully to the audience every time it’s dropped"
+          ],
+          "sourceId": "would-you-rather-pg-imaginary-26"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-imaginary-28",
+          "text": "An elf has agreed to get pranked. They ask you to choose one storybook joke for their giant portrait.",
+          "options": [
+            "Give the portrait a false nose the elf can rearrange whenever visitors arrive",
+            "Keep its normal nose and let the painted elf point to the real one when anyone admires it"
+          ],
+          "sourceId": "would-you-rather-pg-imaginary-28"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-imaginary-33",
+          "text": "At a pretend repair bench, a magic screw can tell the group when you put it in the wrong place. How should it tell them?",
+          "options": [
+            "Look like a little fake wart until you move it",
+            "Turn into a huge arrow that points to its proper hole"
+          ],
+          "sourceId": "would-you-rather-pg-imaginary-33"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-imaginary-36",
+          "text": "A magic quilt at a pretend exhibition can erase one burnt-looking mark you accidentally drew on a square. Which mark should visitors see instead?",
+          "options": [
+            "A perfectly serious imaginary entry ticket announcing your ‘Historic Blunder’",
+            "A tiny silly stain held behind a flap visitors can open if they want"
+          ],
+          "sourceId": "would-you-rather-pg-imaginary-36"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-imaginary-43",
+          "text": "An enchanted puppet on a practice stage can do one thing with its very long, sticky-looking paper tongue.",
+          "options": [
+            "Turn it into a pointer that helps its shy partner remember every fake cue",
+            "Turn it into a red carpet that lets the puppet present the wrong character on purpose"
+          ],
+          "sourceId": "would-you-rather-pg-imaginary-43"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-imaginary-46",
+          "text": "Pick the spell for a cardboard box that holds the wrong parcel at a pretend delivery contest.",
+          "options": [
+            "Print a very helpful map of where you should take the package instead",
+            "Wear a smiling sticker that declares you ‘Right on Time, Wrong Again’ every time you carry it"
+          ],
+          "sourceId": "would-you-rather-pg-imaginary-46"
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-everyday-36",
+          "text": "At a pretend swap meet, you realize the spare toy you called ‘extremely rare’ is sitting in at least six other baskets. How should you correct the claim?",
+          "options": [
+            "Put yours beside the others and hold one playful vote on the silliest difference",
+            "Change your sign to ‘Surprisingly Common’ and let the plain toy go for free"
+          ]
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-everyday-38",
+          "text": "You can save one of two clean props from the fake gross-out school play.",
+          "options": [
+            "A rubber heel with a clean fake wad of gum stretching from it",
+            "A paper eye that looks like it’s crying one big drop of dishwater"
+          ]
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-everyday-50",
+          "text": "One corner of your team’s fictional noticeboard accidentally ended up with all the doodles people made while your very earnest announcement was happening. Pick a use.",
+          "options": [
+            "Add a speech balloon showing what you were actually saying",
+            "Write a funny caption that pretends every doodle was a thoughtful audience note"
+          ]
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-imaginary-1",
+          "text": "You get one role in a make-believe waiting-room prank approved by the pretend visitors.",
+          "options": [
+            "Hand out ‘Most Patient’ certificates that have the names of ordinary weeds in the spaces",
+            "Move one clean cardboard dirt clump to a stand where visitors can give it a job title"
+          ]
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-imaginary-8",
+          "text": "You confidently put a shoe repair on the pretend club calendar instead of lunch. Which explanation would help you enjoy the mistake most?",
+          "options": [
+            "Replace it with the actual time and leave a tiny drawing of the shoe beside it",
+            "Keep the shoe repair as a fake opening act for one willing club member who has a funny shoe story"
+          ]
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-imaginary-39",
+          "text": "Two clean props must pose as an old lunch disaster for a fictional science display. Pick the more convincing centerpiece.",
+          "options": [
+            "A rubber packet with a fake banana lump bulging out of one seam",
+            "A plastic little sandwich with shredded-looking paper stuck between every clean layer"
+          ]
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-imaginary-14",
+          "text": "An imaginary hill's visitor book catches the person who called it a mountain. Choose a consequence they can opt into.",
+          "options": [
+            "Get a clean, very lumpy paper peak named after that particular exaggeration",
+            "Give one ten-second tour of a little rock that the book now calls a hill"
+          ]
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-imaginary-15",
+          "text": "A playful fortune cookie will take responsibility for one harmless mistake in a made-up marching band. You conducted the first tune with a wooden spoon.",
+          "options": [
+            "Predict that you’ll conduct next week’s tune with a whole set of kitchen spoons",
+            "Claim you were giving the orchestra their first official soup-stirring lesson"
+          ]
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-imaginary-49",
+          "text": "Your pretend gallery's little magic marble rolled across a clean puddle of fake snot just before visitors entered. Which feature should it develop?",
+          "options": [
+            "Leave one orderly curly track visitors can follow to its hiding place",
+            "Make a bright clean little hop each time it crosses a new mark"
+          ]
+        },
+        {
+          "id": "minority-wins-from-would-you-rather-pg-imaginary-21",
+          "text": "A friend lets you test a fake ‘extra fancy’ dressing on paper dolls. Which way should it go wrong?",
+          "options": [
+            "Give each paper doll a matching, unmistakable little spot of mock sauce",
+            "Give the best-dressed doll one gross-looking spot that forms a perfect replica of its hat"
           ]
         }
       ]
@@ -11270,7 +11521,7 @@
         },
         {
           "id": "never-have-i-ever-g-5",
-          "text": "noticed the moon while the sun was still out and pointed it out to somebody",
+          "text": "emptied an entire bag of small craft supplies onto a tray instead of hunting for one piece by feel",
           "parts": [],
           "sourceId": "cv-2-a-045-2-v2"
         },
@@ -11417,6 +11668,151 @@
         {
           "id": "never-have-i-ever-18",
           "text": "spotted an empty picture hook and asked somebody what used to hang there",
+          "parts": []
+        },
+        {
+          "id": "never-have-i-ever-35",
+          "text": "walked through a doorway sideways just to see if a bag would fit without turning it",
+          "parts": []
+        },
+        {
+          "id": "never-have-i-ever-36",
+          "text": "saved a small amount of a favorite color of paint to make one dot at the end of a picture",
+          "parts": []
+        },
+        {
+          "id": "never-have-i-ever-37",
+          "text": "put a second hat on top of my own to free up a hand",
+          "parts": []
+        },
+        {
+          "id": "never-have-i-ever-38",
+          "text": "noticed an obvious dog face in something made out of metal",
+          "parts": []
+        },
+        {
+          "id": "never-have-i-ever-40",
+          "text": "made the first few notes of a song by striking cups with different amounts of water in them",
+          "parts": []
+        },
+        {
+          "id": "never-have-i-ever-g-1",
+          "text": "pointed what I thought was a remote at the television before recognizing it as a calculator",
+          "parts": []
+        },
+        {
+          "id": "never-have-i-ever-g-2",
+          "text": "stood at the end of a short line before realizing it was simply a group of people looking at the same thing",
+          "parts": []
+        },
+        {
+          "id": "never-have-i-ever-g-3",
+          "text": "forgotten that a vegetable was already cut until I rolled it over and saw the flat side",
+          "parts": []
+        },
+        {
+          "id": "never-have-i-ever-g-7",
+          "text": "brought a bookmark to a place where I ended up reading the noticeboard instead of my book",
+          "parts": []
+        },
+        {
+          "id": "never-have-i-ever-g-9",
+          "text": "left the tiniest apple in a bowl until the end because I liked the way it looked among the others",
+          "parts": []
+        },
+        {
+          "id": "never-have-i-ever-g-10",
+          "text": "taken one surprising extra step after thinking I'd reached the bottom of a short staircase",
+          "parts": []
+        },
+        {
+          "id": "never-have-i-ever-g-11",
+          "text": "asked for a paper bag because I wanted to reuse it as wrapping paper",
+          "parts": []
+        },
+        {
+          "id": "never-have-i-ever-g-14",
+          "text": "cheered in a completely ordinary kitchen when the final bit of cereal poured out without any crumbs",
+          "parts": []
+        },
+        {
+          "id": "never-have-i-ever-g-15",
+          "text": "put a sticker on an empty notebook first so I would know what it would be for",
+          "parts": []
+        },
+        {
+          "id": "never-have-i-ever-g-16",
+          "text": "folded a napkin in the air because every place to set it down was occupied",
+          "parts": []
+        },
+        {
+          "id": "never-have-i-ever-g-17",
+          "text": "left a wrapped gift turned around so the bow would be the last thing somebody noticed",
+          "parts": []
+        },
+        {
+          "id": "never-have-i-ever-g-18",
+          "text": "found a single strand of hair in my brush that was long enough to make me stop and look twice",
+          "parts": []
+        },
+        {
+          "id": "never-have-i-ever-g-19",
+          "text": "made a tiny handle out of tape so I could lift a flat object without getting underneath it",
+          "parts": []
+        },
+        {
+          "id": "never-have-i-ever-g-21",
+          "text": "picked up a favorite card in a game just to look more closely at the drawing",
+          "parts": []
+        },
+        {
+          "id": "never-have-i-ever-g-22",
+          "text": "held a drawer shut for an extra second because I could hear something still rolling inside it",
+          "parts": []
+        },
+        {
+          "id": "never-have-i-ever-g-23",
+          "text": "picked a different place to sit so I would be able to see a crosswalk signal change through the window",
+          "parts": []
+        },
+        {
+          "id": "never-have-i-ever-g-25",
+          "text": "used a spoon as a pretend traffic signal for two toys that would otherwise go at once",
+          "parts": []
+        },
+        {
+          "id": "never-have-i-ever-g-26",
+          "text": "relabeled the outside of a box so it would make sense to my future self",
+          "parts": []
+        },
+        {
+          "id": "never-have-i-ever-g-28",
+          "text": "watched a bubble travel far enough to find out which side of the yard the wind was coming from",
+          "parts": []
+        },
+        {
+          "id": "never-have-i-ever-g-29",
+          "text": "slid both feet out of my slippers slowly to see if they would stay exactly side by side",
+          "parts": []
+        },
+        {
+          "id": "never-have-i-ever-39",
+          "text": "planned to copy one sentence from a book and ended up copying the entire paragraph because the next line was too good",
+          "parts": []
+        },
+        {
+          "id": "never-have-i-ever-g-6",
+          "text": "pulled a folded blanket right up to my chin and only then noticed my feet were still far past the bottom of it",
+          "parts": []
+        },
+        {
+          "id": "never-have-i-ever-g-12",
+          "text": "waited for the last person to pass before trying one small dance step on a floor that felt good to move on",
+          "parts": []
+        },
+        {
+          "id": "never-have-i-ever-g-20",
+          "text": "stopped halfway through sweeping because the pile of lint looked exactly like a little animal that deserved ears",
           "parts": []
         }
       ]
@@ -18356,9 +18752,9 @@
       "add": [
         {
           "id": "cv-3-c-125-1-v2",
-          "text": "What did you pretend to have outgrown and then quietly come back to?",
-          "parts": [],
-          "group": "Truth"
+          "text": "Two adult characters have been flirting at a secondhand display of adding machines and one says, “You can take a number, or you can take me home.” What result from a fictional machine would make you want their date to give a number instead of making a big speech?",
+          "group": "Truth",
+          "parts": []
         }
       ],
       "remove": [
@@ -19310,6 +19706,144 @@
           "text": "A fictional couple of adults have been kissing in the hallway and both know it. One jokingly writes “traffic at the exit” as the reason for their delayed goodbye. Give the other adult a traffic report in one sentence that slyly invites one more goodnight kiss.",
           "parts": [],
           "group": "Dare"
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-78",
+          "text": "In a grown-up romantic comedy, a park designer sees their adult date through a broken slat and says, “I'd sit on a whole new bench if it meant getting to hold your hand.” Which completely impractical redesign would you be most willing to put up with on that date?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-79",
+          "text": "A fictional adult traveling with their grown-up date inserts “You and Me, Behind the Curtain” into the afternoon's puppet-show program. The date suspects they are wanted for a private flirt. What short subtitle would make you think both adults are happily in on it?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-81",
+          "text": "Two adult partners are fixing an imaginary fence sign. One says, “I thought you'd invented this chore as an excuse to see me with my sleeves rolled up.” Would you prefer them to be completely right or to quietly turn that into a new excuse?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-82",
+          "text": "At a fictional contest a grown-up tells their date, “You win first place for distracting me. Your prize is me finding an excuse to see you for the rest of the week.” Which particular little excuse would make you happy to see that flirt as a habit?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-83",
+          "text": "An adult in a fictional clockmakers' workshop tells their grown-up date, “I'd happily lose track of time with you after work if all twelve of your clocks didn't insist on telling me to go home.” Which one would you most enjoy the date deliberately leaving an hour slow?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-84",
+          "text": "Two adult dates in a comedy wait for an imaginary revolving restaurant to swing around again. One says, “If we get a nice corner to ourselves, I might tell you how I'd like the rest of tonight to go.” How long would you let the room keep revolving before wanting the other grown-up to ask them plainly?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-85",
+          "text": "A fictional adult at a gardening expo asks their grown-up crush, “If I offer to help put in the new bedding, can we agree I don't have to mean the flowers?” What ordinary thing would you be happiest to see their crush ask them to explain before saying yes or no?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-87",
+          "text": "Two grown-up partners finish building a very wobbly desk in a rom-com. One says, “We could fix the other leg before I try to lure you upstairs,” and the date answers, “I'll be more impressed if you leave the desk exactly like that.” What would make you most enjoy the abrupt change of priority?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-88",
+          "text": "At a fictional dinner quiz, an adult answers “How well do you flirt?” by pointing at their grown-up date and saying, “Apparently well enough to have company when I got here.” The date is the quiz host. What question would you want the host to ask next to keep their playful exchange going?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-89",
+          "text": "An adult on a fictional skating date says, “I'll keep circling with you until we either call it a date or they open a lane for very slow flirting.” Would you be happier to see their grown-up date slow right down on the crowded rink or ask to get off and continue the flirt on solid ground?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-91",
+          "text": "Two adult dates in a rom-com are trying to use a two-player raffle to win “dinner for two, at either address.” One says, “Hope we win the prize that starts at dinner and doesn't stop there.” What announcement from the fictional raffle host would make you want the couple to lose cheerfully?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-92",
+          "text": "At a fake adventure-story exhibit, a grown-up asks their adult date, “If I guide you through this paper jungle, can we make a ridiculous excuse to get a little closer at the end?” What other reward would make you want the date to keep acting like they're only there for the adventure?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-93",
+          "text": "Two adults in a comedy check into a soundproof rehearsal room. One says, “The sales pitch was ‘room to express yourself,’ but I only rented it to ask you if you'd like to have me over tonight.” Which sound should the room let through if it has exactly one comical flaw?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-94",
+          "text": "An adult comedy sets a date in a long queue to see a miniature waterfall. One grown-up whispers, “I’ll keep making eyes at you until it’s our turn or we go somewhere more private.” What absurd sign would make you want the other grown-up to choose to keep waiting?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-95",
+          "text": "An adult in a short comedy introduces their grown-up date to three houseplants and says, “I've given that fern everything, but you're the one I'm hoping to wake up next to.” Which sort of second plant would make the rivalry even more ridiculous to you?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-96",
+          "text": "An adult in a fictional juggling class tells their grown-up date, “If you want to see what I can do with both hands free, I'll be at the café when the last ball drops.” Would you more enjoy the person dropping everything on purpose or trying one very slow finish?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-98",
+          "text": "In an adult ghost comedy, two grown-up dates decide they would like to be alone. As one puts their arm over the back of the sofa and says, “I've been waiting all evening for this seat to become available,” their own shadow has politely gone to the other room. What would make you enjoy seeing the other shadow leave of its own accord too?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-99",
+          "text": "Two grown-up partners in a mock court comedy offer “one evening of extremely unprofessional behavior” as out-of-office hours. Which ordinary interruption would you prefer to see make them briefly drop the flirt and get scrupulously professional?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-100",
+          "text": "In a dating comedy, two adults leave a fancy racecourse when one says, “If you’re up for more than watching them run around, I’d love to go home with you.” Which part of this awkward almost-date would you be happiest they return to for a genuinely good second date?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-97",
+          "text": "A fictional adult prints a small museum label for the fancy sweater their grown-up date loaned them, ending with “I'd return it, but I'm hoping for more reasons to see you with it off.” Would you put that label on the borrowed sweater itself or on the empty hook where it used to hang, and why?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-86",
+          "text": "In a fake relationship quiz, an adult guesses their grown-up date's private answer from a list of obvious places to make out. If their date thought they were being asked where to leave a secret note, which answer would make you laugh most?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-90",
+          "text": "At a pretend adult evening class, the two dates have taped up “Room reserved for going back to yours later.” The third fictional adult who runs the venue thinks that's the class name. Which harmless topic would you want to be on the first slide if the dates chose to play along for one minute?",
+          "group": "Truth",
+          "parts": []
+        },
+        {
+          "id": "truth-or-dare-pg-13-truth-80",
+          "text": "Two adult characters choose a code for “I’d like you to stay over” that they can use in front of fictional dinner guests. What word from an ordinary shopping list would you want them to decide against because you can imagine someone at the table innocently saying it first?",
+          "group": "Truth",
+          "parts": []
         }
       ]
     }
