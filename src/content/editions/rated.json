@@ -10686,6 +10686,796 @@
             "cave"
           ],
           "sourceId": "actedit-4-1-117-a"
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-2",
+          "text": "Double-handled cocoa mug",
+          "sourceId": "ensemble-pair-g-2",
+          "forbidden": [
+            "drink",
+            "grip",
+            "hot"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-3",
+          "text": "A spotlight that follows sneezes",
+          "sourceId": "ensemble-pair-g-3",
+          "forbidden": [
+            "stage",
+            "beam",
+            "nose"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-4",
+          "text": "A backpack that opens underneath",
+          "sourceId": "ensemble-pair-g-4",
+          "forbidden": [
+            "school",
+            "bottom",
+            "zipper"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-5",
+          "text": "An upside-down doormat",
+          "sourceId": "ensemble-pair-g-5",
+          "forbidden": [
+            "rug",
+            "floor",
+            "welcome"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-6",
+          "text": "A watering can with a showerhead",
+          "sourceId": "ensemble-pair-g-6",
+          "forbidden": [
+            "plant",
+            "spout",
+            "spray"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-8",
+          "text": "A recipe written on wooden spoons",
+          "sourceId": "ensemble-pair-g-8",
+          "forbidden": [
+            "cook",
+            "stir",
+            "ingredients"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-9",
+          "text": "An acorn-shaped library stamp",
+          "sourceId": "ensemble-pair-g-9",
+          "forbidden": [
+            "ink",
+            "return",
+            "date"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-11",
+          "text": "A key made of wax",
+          "sourceId": "ensemble-pair-g-11",
+          "forbidden": [
+            "candle",
+            "lock",
+            "melt"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-13",
+          "text": "Roller skates with cork wheels",
+          "sourceId": "ensemble-pair-g-13",
+          "forbidden": [
+            "floor",
+            "glide",
+            "rink"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-14",
+          "text": "A calendar that counts down to the weekend",
+          "sourceId": "ensemble-pair-g-14",
+          "forbidden": [
+            "Friday",
+            "dates",
+            "hours"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-15",
+          "text": "A sandcastle with a garage",
+          "sourceId": "ensemble-pair-g-15",
+          "forbidden": [
+            "beach",
+            "bucket",
+            "car"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-16",
+          "text": "A deck of cards printed on napkins",
+          "sourceId": "ensemble-pair-g-16",
+          "forbidden": [
+            "shuffle",
+            "suits",
+            "paper"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-17",
+          "text": "A jigsaw with two identical corners",
+          "sourceId": "ensemble-pair-g-17",
+          "forbidden": [
+            "pieces",
+            "match",
+            "box"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-19",
+          "text": "A toothbrush holder shaped like a hand",
+          "sourceId": "ensemble-pair-g-19",
+          "forbidden": [
+            "bathroom",
+            "fingers",
+            "cup"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-20",
+          "text": "A mailbox sculpted from butter",
+          "sourceId": "ensemble-pair-g-20",
+          "forbidden": [
+            "toast",
+            "yellow",
+            "letters"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-22",
+          "text": "A sleeping bag that opens at both ends",
+          "sourceId": "ensemble-pair-g-22",
+          "forbidden": [
+            "zipper",
+            "camping",
+            "blanket"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-23",
+          "text": "A book return at a train platform",
+          "sourceId": "ensemble-pair-g-23",
+          "forbidden": [
+            "borrow",
+            "station",
+            "tracks"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-24",
+          "text": "A crosswalk painted like a piano",
+          "sourceId": "ensemble-pair-g-24",
+          "forbidden": [
+            "street",
+            "keys",
+            "white"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-25",
+          "text": "A lunchbox with a seatbelt",
+          "sourceId": "ensemble-pair-g-25",
+          "forbidden": [
+            "buckle",
+            "car",
+            "sandwich"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-21",
+          "text": "A bicycle basket wearing a medal",
+          "sourceId": "ensemble-pair-g-21",
+          "forbidden": [
+            "race",
+            "handlebars",
+            "trophy"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-26",
+          "text": "A yo-yo with two strings",
+          "sourceId": "ensemble-pair-g-26",
+          "forbidden": [
+            "trick",
+            "spin",
+            "toy"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-27",
+          "text": "A ruler shaped like a boomerang",
+          "sourceId": "ensemble-pair-g-27",
+          "forbidden": [
+            "measure",
+            "straight",
+            "return"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-28",
+          "text": "An ice cube tray that makes tiny staircases",
+          "sourceId": "ensemble-pair-g-28",
+          "forbidden": [
+            "freezer",
+            "water",
+            "steps"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-29",
+          "text": "A parking meter that takes coat buttons",
+          "sourceId": "ensemble-pair-g-29",
+          "forbidden": [
+            "coin",
+            "curb",
+            "time"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-33",
+          "text": "A loaf baked around a pocket of jam",
+          "sourceId": "ensemble-pair-g-33",
+          "forbidden": [
+            "bread",
+            "berry",
+            "slice"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-34",
+          "text": "A rain barrel with a tiny porthole",
+          "sourceId": "ensemble-pair-g-34",
+          "forbidden": [
+            "gutter",
+            "collect",
+            "level"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-35",
+          "text": "A rocking chair with training wheels",
+          "sourceId": "ensemble-pair-g-35",
+          "forbidden": [
+            "porch",
+            "seat",
+            "bicycle"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-36",
+          "text": "A tent roof that opens like a sunroof",
+          "sourceId": "ensemble-pair-g-36",
+          "forbidden": [
+            "camp",
+            "zip",
+            "canvas"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-37",
+          "text": "A postage stamp printed on a cereal flake",
+          "sourceId": "ensemble-pair-g-37",
+          "forbidden": [
+            "mail",
+            "breakfast",
+            "bowl"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-38",
+          "text": "A broken piano key in a family-photo frame",
+          "sourceId": "ensemble-pair-g-38",
+          "forbidden": [
+            "instrument",
+            "note",
+            "portrait"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-39",
+          "text": "A coat rack shaped like a question mark",
+          "sourceId": "ensemble-pair-g-39",
+          "forbidden": [
+            "jacket",
+            "hook",
+            "punctuation"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-40",
+          "text": "A park map that doubles as a checkerboard",
+          "sourceId": "ensemble-pair-g-40",
+          "forbidden": [
+            "square",
+            "route",
+            "chart"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-42",
+          "text": "A puppet with a switch for its expression",
+          "sourceId": "ensemble-pair-g-42",
+          "forbidden": [
+            "mouth",
+            "string",
+            "hand"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-43",
+          "text": "An umbrella that casts star-shaped shadows",
+          "sourceId": "ensemble-pair-g-43",
+          "forbidden": [
+            "rain",
+            "handle",
+            "light"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-44",
+          "text": "A playground slide fitted with a lap tray",
+          "sourceId": "ensemble-pair-g-44",
+          "forbidden": [
+            "ladder",
+            "play",
+            "seat"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-45",
+          "text": "A pillow stitched with its own lullaby",
+          "sourceId": "ensemble-pair-g-45",
+          "forbidden": [
+            "sleep",
+            "music",
+            "thread"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-46",
+          "text": "A scarecrow with watering-can shoes",
+          "sourceId": "ensemble-pair-g-46",
+          "forbidden": [
+            "field",
+            "bird",
+            "straw"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-32",
+          "text": "A blackboard with a corner polished into a mirror",
+          "sourceId": "ensemble-pair-g-32",
+          "forbidden": [
+            "chalk",
+            "reflection",
+            "classroom"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-30",
+          "text": "A greenhouse built around one giant carrot",
+          "sourceId": "ensemble-pair-g-30",
+          "forbidden": [
+            "glass",
+            "grow",
+            "orange"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-31",
+          "text": "A snail shell covered in parcel barcodes",
+          "sourceId": "ensemble-pair-g-31",
+          "forbidden": [
+            "slow",
+            "spiral",
+            "package"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-47",
+          "text": "A bird feeder shaped like a bus",
+          "sourceId": "ensemble-pair-g-47",
+          "forbidden": [
+            "yard",
+            "seed",
+            "beak"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-48",
+          "text": "Shoelaces braided from old maps",
+          "sourceId": "ensemble-pair-g-48",
+          "forbidden": [
+            "paper",
+            "knot",
+            "road"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-49",
+          "text": "A teabag shaped like a fallen leaf",
+          "sourceId": "ensemble-pair-g-49",
+          "forbidden": [
+            "brew",
+            "cup",
+            "autumn"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-50",
+          "text": "An elevator button that lights up in stripes",
+          "sourceId": "ensemble-pair-g-50",
+          "forbidden": [
+            "floor",
+            "panel",
+            "press"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-51",
+          "text": "A movie ticket folded into a tiny crown",
+          "sourceId": "ensemble-pair-g-51",
+          "forbidden": [
+            "cinema",
+            "paper",
+            "admit"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-52",
+          "text": "A paint roller that leaves tiny paw prints",
+          "sourceId": "ensemble-pair-g-52",
+          "forbidden": [
+            "wall",
+            "brush",
+            "dog"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-53",
+          "text": "A snow globe filled with paper stars",
+          "sourceId": "ensemble-pair-g-53",
+          "forbidden": [
+            "shake",
+            "winter",
+            "glass"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-56",
+          "text": "A step stool with a secret drawer",
+          "sourceId": "ensemble-pair-g-56",
+          "forbidden": [
+            "reach",
+            "shelf",
+            "storage"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-57",
+          "text": "A book lamp made from a soup ladle",
+          "sourceId": "ensemble-pair-g-57",
+          "forbidden": [
+            "light",
+            "read",
+            "bowl"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-60",
+          "text": "A measuring spoon shaped like a little shovel",
+          "sourceId": "ensemble-pair-g-60",
+          "forbidden": [
+            "recipe",
+            "teaspoon",
+            "kitchen"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-61",
+          "text": "A xylophone made from flowerpots",
+          "sourceId": "ensemble-pair-g-61",
+          "forbidden": [
+            "mallet",
+            "music",
+            "garden"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-62",
+          "text": "A hopscotch path made from bath mats",
+          "sourceId": "ensemble-pair-g-62",
+          "forbidden": [
+            "chalk",
+            "feet",
+            "numbers"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-63",
+          "text": "A photo frame with a little curtain",
+          "sourceId": "ensemble-pair-g-63",
+          "forbidden": [
+            "portrait",
+            "unveil",
+            "wall"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-64",
+          "text": "A sandwich cutter shaped like a dinosaur footprint",
+          "sourceId": "ensemble-pair-g-64",
+          "forbidden": [
+            "crust",
+            "fossil",
+            "imprint"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-65",
+          "text": "A crayon with a tiny compass cap",
+          "sourceId": "ensemble-pair-g-65",
+          "forbidden": [
+            "draw",
+            "north",
+            "direction"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-66",
+          "text": "An hourglass holding one grain of rice",
+          "sourceId": "ensemble-pair-g-66",
+          "forbidden": [
+            "sand",
+            "flip",
+            "clock"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-67",
+          "text": "An umbrella stand that counts umbrellas by dropping marbles",
+          "sourceId": "ensemble-pair-g-67",
+          "forbidden": [
+            "rain",
+            "doorway",
+            "tally"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-68",
+          "text": "A phone stand shaped like a deckchair",
+          "sourceId": "ensemble-pair-g-68",
+          "forbidden": [
+            "screen",
+            "prop",
+            "beach"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-69",
+          "text": "A suitcase that unfolds into a marble run",
+          "sourceId": "ensemble-pair-g-69",
+          "forbidden": [
+            "drop",
+            "track",
+            "travel"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-71",
+          "text": "A mitten with its own finger puppet",
+          "sourceId": "ensemble-pair-g-71",
+          "forbidden": [
+            "hand",
+            "glove",
+            "thumb"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-73",
+          "text": "A cat collar with a necktie",
+          "sourceId": "ensemble-pair-g-73",
+          "forbidden": [
+            "formal",
+            "pet",
+            "bell"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-74",
+          "text": "A window curtain made of postcards",
+          "sourceId": "ensemble-pair-g-74",
+          "forbidden": [
+            "paper",
+            "mail",
+            "hang"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-75",
+          "text": "A hole punch that sprays confetti",
+          "sourceId": "ensemble-pair-g-75",
+          "forbidden": [
+            "office",
+            "circles",
+            "birthday"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-76",
+          "text": "A crab in one oven mitt",
+          "sourceId": "ensemble-pair-g-76",
+          "forbidden": [
+            "claw",
+            "kitchen",
+            "bake"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-80",
+          "text": "A pancake with a waffle-print scarf",
+          "sourceId": "ensemble-pair-g-80",
+          "forbidden": [
+            "breakfast",
+            "syrup",
+            "griddle"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-83",
+          "text": "A teapot with a tiny chimney sweep",
+          "sourceId": "ensemble-pair-g-83",
+          "forbidden": [
+            "steam",
+            "spout",
+            "lid"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-84",
+          "text": "A pencil eraser shaped like an igloo",
+          "sourceId": "ensemble-pair-g-84",
+          "forbidden": [
+            "rubber",
+            "snow",
+            "mistake"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-87",
+          "text": "A goldfish tank with a tiny turnstile",
+          "sourceId": "ensemble-pair-g-87",
+          "forbidden": [
+            "swim",
+            "bowl",
+            "water"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-90",
+          "text": "A picnic blanket printed with bowling lanes",
+          "sourceId": "ensemble-pair-g-90",
+          "forbidden": [
+            "outdoor",
+            "grass",
+            "pins"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-92",
+          "text": "A flashlight wearing a tiny visor",
+          "sourceId": "ensemble-pair-g-92",
+          "forbidden": [
+            "dark",
+            "beam",
+            "cap"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-98",
+          "text": "A cereal bowl with a spoon hammock",
+          "sourceId": "ensemble-pair-g-98",
+          "forbidden": [
+            "milk",
+            "breakfast",
+            "hang"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-99",
+          "text": "A stack of sticky notes with a bookmark",
+          "sourceId": "ensemble-pair-g-99",
+          "forbidden": [
+            "yellow",
+            "paper",
+            "reminder"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-100",
+          "text": "A toy submarine with one hiking boot",
+          "sourceId": "ensemble-pair-g-100",
+          "forbidden": [
+            "ocean",
+            "foot",
+            "ship"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-79",
+          "text": "A paper umbrella on a bird feeder",
+          "sourceId": "ensemble-pair-g-79",
+          "forbidden": [
+            "rain",
+            "shade",
+            "canopy"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-85",
+          "text": "A bus stop with a baked potato warmer",
+          "sourceId": "ensemble-pair-g-85",
+          "forbidden": [
+            "wait",
+            "bench",
+            "shelter"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-86",
+          "text": "A coat hanger shaped like eyeglasses",
+          "sourceId": "ensemble-pair-g-86",
+          "forbidden": [
+            "closet",
+            "wire",
+            "clothes"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-91",
+          "text": "A harmonica with a tiny parking meter",
+          "sourceId": "ensemble-pair-g-91",
+          "forbidden": [
+            "mouth",
+            "music",
+            "coin"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-94",
+          "text": "A flashlight that turns on when it smells toast",
+          "sourceId": "ensemble-pair-g-94",
+          "forbidden": [
+            "dark",
+            "bread",
+            "beam"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-g-96",
+          "text": "A violin case with a cup holder",
+          "sourceId": "ensemble-pair-g-96",
+          "forbidden": [
+            "instrument",
+            "music",
+            "bow"
+          ]
         }
       ]
     },
@@ -25499,6 +26289,480 @@
           "text": "Geode",
           "alternate": "Seashell",
           "sourceId": "editor-pv-62-g-38-r1"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-2",
+          "text": "Double-handled cocoa mug",
+          "sourceId": "ensemble-pair-g-2",
+          "alternate": "Teacup with two saucers"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-3",
+          "text": "A spotlight that follows sneezes",
+          "sourceId": "ensemble-pair-g-3",
+          "alternate": "A spotlight that follows applause"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-4",
+          "text": "A backpack that opens underneath",
+          "sourceId": "ensemble-pair-g-4",
+          "alternate": "A lunchbox that opens underneath"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-5",
+          "text": "An upside-down doormat",
+          "sourceId": "ensemble-pair-g-5",
+          "alternate": "A backward welcome sign"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-6",
+          "text": "A watering can with a showerhead",
+          "sourceId": "ensemble-pair-g-6",
+          "alternate": "A garden hose with a tea strainer"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-8",
+          "text": "A recipe written on wooden spoons",
+          "sourceId": "ensemble-pair-g-8",
+          "alternate": "A recipe embroidered on an apron"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-9",
+          "text": "An acorn-shaped library stamp",
+          "sourceId": "ensemble-pair-g-9",
+          "alternate": "A leaf-shaped library bookmark"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-11",
+          "text": "A key made of wax",
+          "sourceId": "ensemble-pair-g-11",
+          "alternate": "A key made of soap"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-13",
+          "text": "Roller skates with cork wheels",
+          "sourceId": "ensemble-pair-g-13",
+          "alternate": "Tap shoes with felt soles"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-14",
+          "text": "A calendar that counts down to the weekend",
+          "sourceId": "ensemble-pair-g-14",
+          "alternate": "A clock that counts down to lunch"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-15",
+          "text": "A sandcastle with a garage",
+          "sourceId": "ensemble-pair-g-15",
+          "alternate": "A snow fort with a porch"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-16",
+          "text": "A deck of cards printed on napkins",
+          "sourceId": "ensemble-pair-g-16",
+          "alternate": "Marshmallow dice"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-17",
+          "text": "A jigsaw with two identical corners",
+          "sourceId": "ensemble-pair-g-17",
+          "alternate": "A jigsaw with no edges"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-19",
+          "text": "A toothbrush holder shaped like a hand",
+          "sourceId": "ensemble-pair-g-19",
+          "alternate": "A soap dish shaped like a foot"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-20",
+          "text": "A mailbox sculpted from butter",
+          "sourceId": "ensemble-pair-g-20",
+          "alternate": "A birdhouse built from sugar cubes"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-22",
+          "text": "A sleeping bag that opens at both ends",
+          "sourceId": "ensemble-pair-g-22",
+          "alternate": "A pillowcase that opens at both ends"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-23",
+          "text": "A book return at a train platform",
+          "sourceId": "ensemble-pair-g-23",
+          "alternate": "A little library at a bus stop"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-24",
+          "text": "A crosswalk painted like a piano",
+          "sourceId": "ensemble-pair-g-24",
+          "alternate": "A staircase painted like a piano"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-25",
+          "text": "A lunchbox with a seatbelt",
+          "sourceId": "ensemble-pair-g-25",
+          "alternate": "A picnic basket wearing a helmet"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-21",
+          "text": "A bicycle basket wearing a medal",
+          "sourceId": "ensemble-pair-g-21",
+          "alternate": "A push scooter with a winner’s ribbon"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-26",
+          "text": "A yo-yo with two strings",
+          "sourceId": "ensemble-pair-g-26",
+          "alternate": "A spinning top with two handles"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-27",
+          "text": "A ruler shaped like a boomerang",
+          "sourceId": "ensemble-pair-g-27",
+          "alternate": "A tape measure curled like a noodle"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-28",
+          "text": "An ice cube tray that makes tiny staircases",
+          "sourceId": "ensemble-pair-g-28",
+          "alternate": "A jelly mold that makes tiny ladders"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-29",
+          "text": "A parking meter that takes coat buttons",
+          "sourceId": "ensemble-pair-g-29",
+          "alternate": "A jukebox that takes bottle caps"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-33",
+          "text": "A loaf baked around a pocket of jam",
+          "sourceId": "ensemble-pair-g-33",
+          "alternate": "A muffin baked around a pocket of applesauce"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-34",
+          "text": "A rain barrel with a tiny porthole",
+          "sourceId": "ensemble-pair-g-34",
+          "alternate": "A compost bin with a tiny skylight"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-35",
+          "text": "A rocking chair with training wheels",
+          "sourceId": "ensemble-pair-g-35",
+          "alternate": "A pogo stick with a parking brake"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-36",
+          "text": "A tent roof that opens like a sunroof",
+          "sourceId": "ensemble-pair-g-36",
+          "alternate": "A blanket fort with a ceiling hatch"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-37",
+          "text": "A postage stamp printed on a cereal flake",
+          "sourceId": "ensemble-pair-g-37",
+          "alternate": "A subway ticket printed on a cracker"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-38",
+          "text": "A broken piano key in a family-photo frame",
+          "sourceId": "ensemble-pair-g-38",
+          "alternate": "A snapped drumstick mounted like a trophy"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-39",
+          "text": "A coat rack shaped like a question mark",
+          "sourceId": "ensemble-pair-g-39",
+          "alternate": "A towel rail shaped like an exclamation point"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-40",
+          "text": "A park map that doubles as a checkerboard",
+          "sourceId": "ensemble-pair-g-40",
+          "alternate": "A cafe menu that doubles as a bingo card"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-42",
+          "text": "A puppet with a switch for its expression",
+          "sourceId": "ensemble-pair-g-42",
+          "alternate": "A doll with pajamas that flip into party clothes"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-43",
+          "text": "An umbrella that casts star-shaped shadows",
+          "sourceId": "ensemble-pair-g-43",
+          "alternate": "A window blind that casts moon-shaped shadows"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-44",
+          "text": "A playground slide fitted with a lap tray",
+          "sourceId": "ensemble-pair-g-44",
+          "alternate": "A porch swing fitted with a writing desk"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-45",
+          "text": "A pillow stitched with its own lullaby",
+          "sourceId": "ensemble-pair-g-45",
+          "alternate": "A blanket printed with a bedtime story"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-46",
+          "text": "A scarecrow with watering-can shoes",
+          "sourceId": "ensemble-pair-g-46",
+          "alternate": "A garden statue wearing flowerpot boots"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-32",
+          "text": "A blackboard with a corner polished into a mirror",
+          "sourceId": "ensemble-pair-g-32",
+          "alternate": "A noticeboard with a panel that magnifies the notices"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-30",
+          "text": "A greenhouse built around one giant carrot",
+          "sourceId": "ensemble-pair-g-30",
+          "alternate": "An aquarium built around one giant seashell"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-31",
+          "text": "A snail shell covered in parcel barcodes",
+          "sourceId": "ensemble-pair-g-31",
+          "alternate": "A turtle shell covered in museum exhibit numbers"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-47",
+          "text": "A bird feeder shaped like a bus",
+          "sourceId": "ensemble-pair-g-47",
+          "alternate": "A birdbath shaped like a teacup"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-48",
+          "text": "Shoelaces braided from old maps",
+          "sourceId": "ensemble-pair-g-48",
+          "alternate": "Shoelaces printed with driving directions"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-49",
+          "text": "A teabag shaped like a fallen leaf",
+          "sourceId": "ensemble-pair-g-49",
+          "alternate": "A coffee filter shaped like a flower"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-50",
+          "text": "An elevator button that lights up in stripes",
+          "sourceId": "ensemble-pair-g-50",
+          "alternate": "A doorbell button that lights up in spots"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-51",
+          "text": "A movie ticket folded into a tiny crown",
+          "sourceId": "ensemble-pair-g-51",
+          "alternate": "A train ticket folded into a tiny sailboat"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-52",
+          "text": "A paint roller that leaves tiny paw prints",
+          "sourceId": "ensemble-pair-g-52",
+          "alternate": "A rubber stamp that leaves tiny shoe prints"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-53",
+          "text": "A snow globe filled with paper stars",
+          "sourceId": "ensemble-pair-g-53",
+          "alternate": "A snow globe filled with flower petals"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-56",
+          "text": "A step stool with a secret drawer",
+          "sourceId": "ensemble-pair-g-56",
+          "alternate": "A footrest with a lift-up lid"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-57",
+          "text": "A book lamp made from a soup ladle",
+          "sourceId": "ensemble-pair-g-57",
+          "alternate": "A desk lamp made from an upside-down cup"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-60",
+          "text": "A measuring spoon shaped like a little shovel",
+          "sourceId": "ensemble-pair-g-60",
+          "alternate": "A measuring cup shaped like a little bucket"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-61",
+          "text": "A xylophone made from flowerpots",
+          "sourceId": "ensemble-pair-g-61",
+          "alternate": "A drum kit made from rain buckets"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-62",
+          "text": "A hopscotch path made from bath mats",
+          "sourceId": "ensemble-pair-g-62",
+          "alternate": "A hopscotch path made from couch cushions"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-63",
+          "text": "A photo frame with a little curtain",
+          "sourceId": "ensemble-pair-g-63",
+          "alternate": "A photo album with a little lock"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-64",
+          "text": "A sandwich cutter shaped like a dinosaur footprint",
+          "sourceId": "ensemble-pair-g-64",
+          "alternate": "A biscuit cutter shaped like a handprint"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-65",
+          "text": "A crayon with a tiny compass cap",
+          "sourceId": "ensemble-pair-g-65",
+          "alternate": "A marker with a tiny magnifying lens cap"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-66",
+          "text": "An hourglass holding one grain of rice",
+          "sourceId": "ensemble-pair-g-66",
+          "alternate": "An hourglass filled with tiny beads"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-67",
+          "text": "An umbrella stand that counts umbrellas by dropping marbles",
+          "sourceId": "ensemble-pair-g-67",
+          "alternate": "A shoe rack that counts shoes by dropping wooden blocks"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-68",
+          "text": "A phone stand shaped like a deckchair",
+          "sourceId": "ensemble-pair-g-68",
+          "alternate": "A tablet stand shaped like a park bench"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-69",
+          "text": "A suitcase that unfolds into a marble run",
+          "sourceId": "ensemble-pair-g-69",
+          "alternate": "A suitcase that unfolds into a domino course"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-71",
+          "text": "A mitten with its own finger puppet",
+          "sourceId": "ensemble-pair-g-71",
+          "alternate": "A sock with its own toe puppet"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-73",
+          "text": "A cat collar with a necktie",
+          "sourceId": "ensemble-pair-g-73",
+          "alternate": "A dog collar with a bow"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-74",
+          "text": "A window curtain made of postcards",
+          "sourceId": "ensemble-pair-g-74",
+          "alternate": "A window curtain made of grocery receipts"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-75",
+          "text": "A hole punch that sprays confetti",
+          "sourceId": "ensemble-pair-g-75",
+          "alternate": "A paper shredder that spits confetti"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-76",
+          "text": "A crab in one oven mitt",
+          "sourceId": "ensemble-pair-g-76",
+          "alternate": "A crab in one gardening glove"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-80",
+          "text": "A pancake with a waffle-print scarf",
+          "sourceId": "ensemble-pair-g-80",
+          "alternate": "A pancake with a toast-shaped hat"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-83",
+          "text": "A teapot with a tiny chimney sweep",
+          "sourceId": "ensemble-pair-g-83",
+          "alternate": "A teapot with a tiny umbrella stand"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-84",
+          "text": "A pencil eraser shaped like an igloo",
+          "sourceId": "ensemble-pair-g-84",
+          "alternate": "A pencil eraser shaped like a yurt"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-87",
+          "text": "A goldfish tank with a tiny turnstile",
+          "sourceId": "ensemble-pair-g-87",
+          "alternate": "A goldfish tank with a tiny revolving door"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-90",
+          "text": "A picnic blanket printed with bowling lanes",
+          "sourceId": "ensemble-pair-g-90",
+          "alternate": "A picnic blanket printed with running lanes"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-92",
+          "text": "A flashlight wearing a tiny visor",
+          "sourceId": "ensemble-pair-g-92",
+          "alternate": "A flashlight wearing a tiny sunhat"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-98",
+          "text": "A cereal bowl with a spoon hammock",
+          "sourceId": "ensemble-pair-g-98",
+          "alternate": "A cereal bowl with a spoon bridge"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-99",
+          "text": "A stack of sticky notes with a bookmark",
+          "sourceId": "ensemble-pair-g-99",
+          "alternate": "A stack of sticky notes with a paperclip"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-100",
+          "text": "A toy submarine with one hiking boot",
+          "sourceId": "ensemble-pair-g-100",
+          "alternate": "A toy submarine with one flipper"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-79",
+          "text": "A paper umbrella on a bird feeder",
+          "sourceId": "ensemble-pair-g-79",
+          "alternate": "A paper umbrella on a garden gnome"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-85",
+          "text": "A bus stop with a baked potato warmer",
+          "sourceId": "ensemble-pair-g-85",
+          "alternate": "A bus stop with a soft pretzel warmer"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-86",
+          "text": "A coat hanger shaped like eyeglasses",
+          "sourceId": "ensemble-pair-g-86",
+          "alternate": "A coat hanger shaped like a magnifying glass"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-91",
+          "text": "A harmonica with a tiny parking meter",
+          "sourceId": "ensemble-pair-g-91",
+          "alternate": "An accordion with a tiny parking meter"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-94",
+          "text": "A flashlight that turns on when it smells toast",
+          "sourceId": "ensemble-pair-g-94",
+          "alternate": "A toy train that starts moving when it smells pancakes"
+        },
+        {
+          "id": "odd-word-out-ensemble-g-96",
+          "text": "A violin case with a cup holder",
+          "sourceId": "ensemble-pair-g-96",
+          "alternate": "A saxophone case with a cup holder"
         }
       ]
     },
