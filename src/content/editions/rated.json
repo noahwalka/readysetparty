@@ -6530,11 +6530,11 @@
       "replace": [
         {
           "id": "draft-your-crew-event-pg-13-55",
-          "text": "Help a fictional singer debut an intensely personal breakup song without letting the audience guess a real name.",
+          "text": "Operate a fictional model railroad where two willing grown-ups made six flirt cards about what clothes to leave off at their next quiet stop. The tiny mail carriage has enough room for the dice or the notes, and only one actual stop left.",
           "options": [
-            "Lyric editor",
-            "Stage designer",
-            "Interview coach"
+            "Mail Car Capacity Tester",
+            "Six-Sided Card Sorter",
+            "Final Station Whistle Clerk"
           ],
           "sourceId": "pd-8-pg-13-2-v1"
         },
@@ -6752,6 +6752,213 @@
             "Bid ledger steward",
             "Paper prize designer",
             "Adult auction pacing referee"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-13-36",
+          "text": "Run a fictional courtroom where one grown-up's “I’m distracted by imagining where you usually wear that little bit of lace” makes a single stray eyelash insist on testifying as an eyewitness.",
+          "options": [
+            "Cross-Examiner of Tiny Things",
+            "Lace Exhibit Librarian",
+            "Mistrial Bell Operator"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-13-37",
+          "text": "Open a pretend oyster bar where two grown-ups agreeing “Save the aphrodisiacs for when we aren’t wearing aprons” sends an imaginary oyster looking for its own turn at the bar.",
+          "options": [
+            "Shell Seating Host",
+            "Apron Chute Installer",
+            "Specials Chalk Artist"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-13-38",
+          "text": "Imagine a pair of adult paragliders hearing “I like the harness, but I’d rather get tangled with you on the ground.” Their suspended luggage scale wants to weigh every flirt by its seriousness.",
+          "options": [
+            "Harness Sketch Inspector",
+            "Landing Zone Poet",
+            "Scale Calibration Lead"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-13-40",
+          "text": "Run a fictional diner after closing. A grown-up wants to surprise their consenting date with pancakes in bed, wearing just the chef’s hat. One tiny breakfast order is convinced it has been promoted to head chef.",
+          "options": [
+            "Syrup Spill Forecaster",
+            "Griddle Shift Coordinator",
+            "Pancake Hat Fitter"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-13-42",
+          "text": "Design a pretend city bike share where two grown-ups say “Can we get a second kiss that lasts until one of us forgets where we parked?” The rack starts charging by the second.",
+          "options": [
+            "Bike Rack Rate Auditor",
+            "Street Corner Cartographer",
+            "Kiss Scene Continuity Lead"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-13-45",
+          "text": "Set a two-character spy mission at a fictional fruit stand. The adults use “I want to leave through the back with you and lose the disguises, starting with the shirts” as their plan, but a strawberry has intercepted their route.",
+          "options": [
+            "Berry Informant Liaison",
+            "Crate Passage Architect",
+            "Disguise Return Custodian"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-13-47",
+          "text": "Staff a fake cosmetic counter where a grown-up flirt says “Prove it’s smudgeproof once we have nobody watching.” The mannequin's face-shaped swatch holds onto every imaginary price sticker.",
+          "options": [
+            "Sticky Swatch Designer",
+            "Return Policy Diplomat",
+            "Vanity Light Technician"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-13-54",
+          "text": "Staff a fake spa where two grown-ups agree “If you wear that towel again, I’ll be hoping you forget all about it later.” The imaginary foot bath is desperate to be promoted to hot tub.",
+          "options": [
+            "Foot Basin Credentialer",
+            "Towel Shelf Architect",
+            "Bubble Noise Regulator"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-13-57",
+          "text": "Tutor an imaginary late-night adult class. One grown-up answers a diagram by writing “The place I’m most interested in drawing you is under the covers” and the chalk compass now wants to teach a class about drawing.",
+          "options": [
+            "Chalk Compass Negotiator",
+            "Geometry Proof Checker",
+            "Adult Class Seat Clerk"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-13-58",
+          "text": "Rescue a fictional houseboat date. Two grown-ups say “Let's put ‘You can take more than my big coat off’ on a tiny flag just for us.” Their boat's alarm believes a romantic pirate has come aboard.",
+          "options": [
+            "Private Flag Folder",
+            "Boarding Alarm Electrician",
+            "Cabin Mooring Director"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-13-60",
+          "text": "Set an imaginary shop where two grown-ups ask for paper that can hold “Last time we kissed, I forgot which end of the belt came loose first.” A pencil case starts trying to sell them a honeymoon package.",
+          "options": [
+            "Romance Paper Stockkeeper",
+            "Pencil Suitcase Whisperer",
+            "Notebook Page Guide"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-13-63",
+          "text": "Mind a fictional farm souvenir stall where two consenting grown-ups joke “I’d like the horseshoe to keep you lucky after I see your clothes on the rail.” An overly protective toy horse tries to check them both into the barn.",
+          "options": [
+            "Toy Horse Appeal Clerk",
+            "Lucky Nail Pattern Maker",
+            "Barn Rail Route Mapper"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-13-34",
+          "text": "Lead an imaginary orchestra for two adult dates. Every time one thinks about unbuttoning the other’s collar with their teeth, the red stage light flushes brighter and a brass player takes the color as their entrance.",
+          "options": [
+            "Lighting Cue Surgeon",
+            "Brass Entry Coach",
+            "Conductor Baton Clerk"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-13-65",
+          "text": "Repair a fictional comedy set about two willing grown-ups who both want to try kissing through an undershirt. Their pretend physics kit treats shirt cotton as a strong magnet and every drawn spoon points to the wrong actor.",
+          "options": [
+            "Cotton Magnet Researcher",
+            "Cutlery Compass Keeper",
+            "Physics Sketch Captioner"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-13-43",
+          "text": "Plan a fictional holiday museum's scavenger hunt. A cedar door first opens into a poster that asks two consenting grown-ups how they’d kiss without spilling the mistletoe hidden inside somebody’s shirt. The only usable clue is on a reindeer's underside.",
+          "options": [
+            "Cedar Door Track Sweeper",
+            "Mistletoe Pocket Planner",
+            "Reindeer Riddle Decoder"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-13-46",
+          "text": "Build an imaginary street map where two fictional grown-ups want to take a longer walk because they keep making out when their fake weather alert predicts heavy fog. Their city map only lists streets they have never kissed on.",
+          "options": [
+            "Untrodden Route Surveyor",
+            "Fog Alert Composer",
+            "Lamppost Direction Printer"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-13-48",
+          "text": "Curate a fictional voice museum where two adult actors want a way to practice whispering “What if we arrive at breakfast wearing the same dressing gown?” A mail slot admits ordinary letters only if somebody says the line in bass.",
+          "options": [
+            "Speaking Slot Sound Tech",
+            "Dressing Gown Sketch Artist",
+            "Misfiled Letter Courier"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-13-51",
+          "text": "Mount a fictional fencing romance. Two grown-ups keep leaving gaps in their pretend match to privately invent better things to do with their mouths. One paper practice sword asks whether it can take over for both leads.",
+          "options": [
+            "Foil Costume Sketcher",
+            "Fencing Score Witness",
+            "Understudy Script Editor"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-13-52",
+          "text": "Design a fictional exterior paint job for a beach inn. Two adult partners describe a bold red using the way the other looks in a damp shirt. The inn’s huge swatch refuses to dry unless someone names the color correctly.",
+          "options": [
+            "Outdoor Swatch Surgeon",
+            "Damp-Air Test Engineer",
+            "Color Name Registrar"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-13-56",
+          "text": "Make a fictional snow sculpture about two adults flirting over who should take off their scarf and everything they can see it hiding. A sled wants to be warm enough to attend the reveal itself.",
+          "options": [
+            "Sled Invitation Drafter",
+            "Scarf Model Retoucher",
+            "Snow Ramp Route Checker"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-13-59",
+          "text": "Manage a fictional floating obstacle course. Two adults say their upside-down race flags should spell “I’d like the other view of those shorts later.” A floating prop keeps rearranging the letters into official course directions.",
+          "options": [
+            "Buoy Route Corrector",
+            "Flag Typeface Tinkerer",
+            "Finish Float Observer"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-13-62",
+          "text": "Host a fictional paper-folding class. Two willing grown-ups want to make an adult romance with peel-away origami armor so one can say “I only need the layers we’ll take off later.” The paper breastplate keeps insisting on a castle gate.",
+          "options": [
+            "Armor Fold Architect",
+            "Castle Gate Line Reader",
+            "Layer Order Historian"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-13-64",
+          "text": "Restore a fictional portrait of two consenting adults. They’re flirting over the suggestive sketch of their clothes draped over bedroom furniture on the back. The gilded frame has forgotten which side to protect.",
+          "options": [
+            "False Frame Hinge Designer",
+            "Painting Face Inspector",
+            "Bedroom Sketch Conservator"
           ]
         }
       ]
