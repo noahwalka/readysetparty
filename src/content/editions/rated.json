@@ -12710,7 +12710,7 @@
       "replace": [
         {
           "id": "guess-the-group-split-from-never-have-i-ever-pg-47",
-          "text": "Your name gets called at a pretend awards show by mistake. Would you still walk up and give a speech?",
+          "text": "If a pretend inspector passed a fogged-up window, would you leave “OFFICIAL” written backward on it just to see whether they read it?",
           "sourceId": "pd-10-pg-1-v1"
         },
         {
@@ -12837,6 +12837,131 @@
           "id": "guess-the-group-split-from-never-have-i-ever-pg-25",
           "sourceId": "never-have-i-ever-pg-25",
           "text": "Would you hold an obviously empty birthday-card envelope to your ear if its giver whispered that it contained a very quiet greeting?"
+        },
+        {
+          "id": "guess-the-group-split-from-never-have-i-ever-pg-33",
+          "sourceId": "never-have-i-ever-pg-33",
+          "text": "If you started welcoming people who were actually leaving your party room, would you finish the welcome as a goodbye joke?"
+        },
+        {
+          "id": "guess-the-group-split-from-never-have-i-ever-pg-34",
+          "sourceId": "never-have-i-ever-pg-34",
+          "text": "Would you pretend you meant to hold an elevator door open for the mirror once you realized the other person was only fixing their hat?"
+        },
+        {
+          "id": "guess-the-group-split-from-never-have-i-ever-pg-35",
+          "sourceId": "never-have-i-ever-pg-35",
+          "text": "Would you keep using a washed mug with a gray patch in the exact shape of its old price sticker?"
+        },
+        {
+          "id": "guess-the-group-split-from-never-have-i-ever-pg-36",
+          "sourceId": "never-have-i-ever-pg-36",
+          "text": "If a dry-looking sponge leaked gray dishwater, would you give it one more squeeze out of curiosity?"
+        },
+        {
+          "id": "guess-the-group-split-from-never-have-i-ever-pg-38",
+          "sourceId": "never-have-i-ever-pg-38",
+          "text": "Would you listen all the way back to your own message after realizing you managed to say goodbye three times?"
+        },
+        {
+          "id": "guess-the-group-split-from-never-have-i-ever-pg-39",
+          "sourceId": "never-have-i-ever-pg-39",
+          "text": "Would you give a lunch order number a grand introduction after reading the whole order when the other person only asked for its number?"
+        },
+        {
+          "id": "guess-the-group-split-from-never-have-i-ever-pg-40",
+          "sourceId": "never-have-i-ever-pg-40",
+          "text": "Would you show somebody a sock standing up on its own after peeling it off the drying rack in one stiff sheet?"
+        },
+        {
+          "id": "guess-the-group-split-from-never-have-i-ever-pg-42",
+          "sourceId": "never-have-i-ever-pg-42",
+          "text": "Would you leave an “Out of Service” sign in your empty shoe just to see which fictional guest noticed it first?"
+        },
+        {
+          "id": "guess-the-group-split-from-never-have-i-ever-pg-43",
+          "sourceId": "never-have-i-ever-pg-43",
+          "text": "Would you add a U-turn symbol to your own backward arrow after it sent a visitor straight to a bare wall?"
+        },
+        {
+          "id": "guess-the-group-split-from-never-have-i-ever-pg-45",
+          "sourceId": "never-have-i-ever-pg-45",
+          "text": "Would you call it an invisible exhibit after confidently pointing out your favorite picture on a completely empty wall?"
+        },
+        {
+          "id": "guess-the-group-split-from-never-have-i-ever-pg-46",
+          "sourceId": "never-have-i-ever-pg-46",
+          "text": "Would you still open a snack if you found a cold smear of its icing on the outside of its wrapper?"
+        },
+        {
+          "id": "guess-the-group-split-from-never-have-i-ever-pg-48",
+          "sourceId": "never-have-i-ever-pg-48",
+          "text": "Would you turn a glove all the way inside out if one cleaning-glove fingertip felt as if it had swallowed a sticky crumb?"
+        },
+        {
+          "id": "guess-the-group-split-from-never-have-i-ever-pg-49",
+          "sourceId": "never-have-i-ever-pg-49",
+          "text": "Would you call a plant's dangling lump of slimy roots its “outdoor hairstyle” after looking underneath the pot?"
+        },
+        {
+          "id": "guess-the-group-split-from-never-have-i-ever-pg-50",
+          "sourceId": "never-have-i-ever-pg-50",
+          "text": "Would you keep lifting a placemat once you saw old syrup stretching in threads underneath it?"
+        },
+        {
+          "id": "guess-the-group-split-from-never-have-i-ever-pg-54",
+          "sourceId": "never-have-i-ever-pg-54",
+          "text": "Would you ask a pretend workshop to try their first doodle on the cardboard backing you accidentally gave them instead of paper?"
+        },
+        {
+          "id": "guess-the-group-split-from-never-have-i-ever-pg-55",
+          "sourceId": "never-have-i-ever-pg-55",
+          "text": "Would you pretend you’d forgotten your own name after someone caught you introducing yourself to them twice?"
+        },
+        {
+          "id": "guess-the-group-split-from-never-have-i-ever-pg-56",
+          "sourceId": "never-have-i-ever-pg-56",
+          "text": "Would you count the first penalty against yourself if you said the word you had just banned in a pretend game?"
+        },
+        {
+          "id": "guess-the-group-split-from-never-have-i-ever-pg-57",
+          "sourceId": "never-have-i-ever-pg-57",
+          "text": "Would you try to lift an old strip of carrot out of a sink strainer in one piece instead of letting it tear?"
+        },
+        {
+          "id": "guess-the-group-split-from-never-have-i-ever-pg-58",
+          "sourceId": "never-have-i-ever-pg-58",
+          "text": "Would you call the wrong schedule a sneak preview after confidently reading tomorrow’s plans instead of today’s?"
+        },
+        {
+          "id": "guess-the-group-split-from-never-have-i-ever-pg-62",
+          "sourceId": "never-have-i-ever-pg-62",
+          "text": "Would you keep the first word of your story as its entire title after accidentally writing it in the title box?"
+        },
+        {
+          "id": "guess-the-group-split-from-never-have-i-ever-pg-51",
+          "sourceId": "never-have-i-ever-pg-51",
+          "text": "After you sat in the chair somebody wanted moved, would you call it “comfort testing” before offering to carry it?"
+        },
+        {
+          "id": "guess-the-group-split-from-never-have-i-ever-pg-53",
+          "sourceId": "never-have-i-ever-pg-53",
+          "text": "Would you describe the brittle first squeeze of toothpaste as “the tube's crust” to a willing person in the room?"
+        },
+        {
+          "id": "guess-the-group-split-from-never-have-i-ever-pg-61",
+          "sourceId": "never-have-i-ever-pg-61",
+          "text": "Would you add “letter one” to a pretend glossary after reading a capital I out loud as a numeral by mistake?"
+        },
+        {
+          "id": "guess-the-group-split-from-never-have-i-ever-pg-63",
+          "sourceId": "never-have-i-ever-pg-63",
+          "text": "Would you give the little mark on a hand mirror a fake signature after trying unsuccessfully to wipe it off your own face?"
+        },
+        {
+          "id": "guess-the-group-split-from-never-have-i-ever-pg-66",
+          "sourceId": "never-have-i-ever-pg-66",
+          "text": "Would you offer an encore of your disappearing-shadow trick even though you already showed the audience it was just a light switch?"
         }
       ]
     },
