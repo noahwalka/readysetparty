@@ -11748,6 +11748,516 @@
             "whistle"
           ],
           "sourceId": "actedit-4-2-67-a"
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-1",
+          "text": "A grocery scale that gives snacks report cards",
+          "sourceId": "ensemble-pair-pg-1",
+          "forbidden": [
+            "weigh",
+            "grade",
+            "produce"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-2",
+          "text": "A lemonade stand with a prize for the sourest face",
+          "sourceId": "ensemble-pair-pg-2",
+          "forbidden": [
+            "lemon",
+            "pucker",
+            "trophy"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-4",
+          "text": "A remote in timeout for changing channels",
+          "sourceId": "ensemble-pair-pg-4",
+          "forbidden": [
+            "television",
+            "couch",
+            "battery"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-6",
+          "text": "A soup sign with quotation marks around fresh",
+          "sourceId": "ensemble-pair-pg-6",
+          "forbidden": [
+            "ladle",
+            "cafeteria",
+            "stale"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-7",
+          "text": "A dinner napkin with trick spaghetti splatters",
+          "sourceId": "ensemble-pair-pg-7",
+          "forbidden": [
+            "wipe",
+            "stain",
+            "sauce"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-8",
+          "text": "A cafeteria museum displaying the oldest unclaimed pudding cup",
+          "sourceId": "ensemble-pair-pg-8",
+          "forbidden": [
+            "expired",
+            "glass",
+            "dessert"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-11",
+          "text": "A hallway monitor writes a permission slip for their echo",
+          "sourceId": "ensemble-pair-pg-11",
+          "forbidden": [
+            "voice",
+            "walls",
+            "repeat"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-12",
+          "text": "A school bell that sighs when you ask for another minute",
+          "sourceId": "ensemble-pair-pg-12",
+          "forbidden": [
+            "class",
+            "ring",
+            "tired"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-17",
+          "text": "A barber shop holding a lineup for a haircut nobody wants to claim",
+          "sourceId": "ensemble-pair-pg-17",
+          "forbidden": [
+            "suspect",
+            "scissors",
+            "mirror"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-20",
+          "text": "An interview for someone claiming the wrong hat at lost and found",
+          "sourceId": "ensemble-pair-pg-20",
+          "forbidden": [
+            "counter",
+            "owner",
+            "questions"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-22",
+          "text": "A cap with a warning tag for dramatic hat hair",
+          "sourceId": "ensemble-pair-pg-22",
+          "forbidden": [
+            "comb",
+            "label",
+            "mess"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-24",
+          "text": "A marching band fined for walking too slowly",
+          "sourceId": "ensemble-pair-pg-24",
+          "forbidden": [
+            "uniform",
+            "parade",
+            "police"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-25",
+          "text": "A cake with a fake vegetable sticker to fool frosting thieves",
+          "sourceId": "ensemble-pair-pg-25",
+          "forbidden": [
+            "dessert",
+            "icing",
+            "steal"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-5",
+          "text": "A grocery receipt that says the onions got away with something",
+          "sourceId": "ensemble-pair-pg-5",
+          "forbidden": [
+            "vegetable",
+            "checkout",
+            "crime"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-14",
+          "text": "A museum headset describing a fancy portrait in a squeaky toy voice",
+          "sourceId": "ensemble-pair-pg-14",
+          "forbidden": [
+            "painting",
+            "headphones",
+            "artist"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-15",
+          "text": "A sing-along screen flashing NICE TRY after invented lyrics",
+          "sourceId": "ensemble-pair-pg-15",
+          "forbidden": [
+            "microphone",
+            "karaoke",
+            "song"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-21",
+          "text": "A box of crackers saying the crunch got sent to the hallway for interrupting",
+          "sourceId": "ensemble-pair-pg-21",
+          "forbidden": [
+            "crispy",
+            "snack",
+            "school"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-29",
+          "text": "A used tissue hidden behind a visitor badge",
+          "sourceId": "ensemble-pair-pg-29",
+          "forbidden": [
+            "nose",
+            "pocket",
+            "wipe"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-31",
+          "text": "An old gym sock handed to the grocery cashier as a produce bag",
+          "sourceId": "ensemble-pair-pg-31",
+          "forbidden": [
+            "foot",
+            "shopping",
+            "reusable"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-33",
+          "text": "A fake snack inspection to claim the last doughnut",
+          "sourceId": "ensemble-pair-pg-33",
+          "forbidden": [
+            "quality",
+            "taster",
+            "pastry"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-36",
+          "text": "A scarf worn as a sash to hide a coat button mix-up",
+          "sourceId": "ensemble-pair-pg-36",
+          "forbidden": [
+            "neck",
+            "jacket",
+            "fasten"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-39",
+          "text": "A fake museum tour explaining every sneeze instead of the exhibits",
+          "sourceId": "ensemble-pair-pg-39",
+          "forbidden": [
+            "bless",
+            "guide",
+            "noise"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-41",
+          "text": "A prank dentist booking for a chewed gummy bear",
+          "sourceId": "ensemble-pair-pg-41",
+          "forbidden": [
+            "appointment",
+            "teeth",
+            "candy"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-42",
+          "text": "A group photo yawn disguised as a fake yodel",
+          "sourceId": "ensemble-pair-pg-42",
+          "forbidden": [
+            "camera",
+            "mouth",
+            "tired"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-43",
+          "text": "A beanbag secretly nudged into the winning square with a broom",
+          "sourceId": "ensemble-pair-pg-43",
+          "forbidden": [
+            "throw",
+            "sweep",
+            "cheat"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-46",
+          "text": "A board-game winner hiding extra coins under a paper crown",
+          "sourceId": "ensemble-pair-pg-46",
+          "forbidden": [
+            "money",
+            "king",
+            "cheat"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-48",
+          "text": "A science fair poster declaring a glue spill an experiment",
+          "sourceId": "ensemble-pair-pg-48",
+          "forbidden": [
+            "sticky",
+            "school",
+            "accident"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-52",
+          "text": "A prank birthday parcel with three layers and no present",
+          "sourceId": "ensemble-pair-pg-52",
+          "forbidden": [
+            "gift",
+            "unwrap",
+            "empty"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-54",
+          "text": "A vending machine snag disguised as a pretend product demonstration",
+          "sourceId": "ensemble-pair-pg-54",
+          "forbidden": [
+            "stuck",
+            "coins",
+            "sales"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-55",
+          "text": "A fake microphone check to stall a quiz host reading the answer",
+          "sourceId": "ensemble-pair-pg-55",
+          "forbidden": [
+            "sound",
+            "delay",
+            "test"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-58",
+          "text": "A borrowed brownie divided into two fake equal portions",
+          "sourceId": "ensemble-pair-pg-58",
+          "forbidden": [
+            "half",
+            "share",
+            "chocolate"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-59",
+          "text": "A wet paint smudge worn as face paint after ignoring a warning sign",
+          "sourceId": "ensemble-pair-pg-59",
+          "forbidden": [
+            "wall",
+            "fresh",
+            "cheek"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-60",
+          "text": "A wet bus ticket flattened with a toy steamroller to cover up dropping it",
+          "sourceId": "ensemble-pair-pg-60",
+          "forbidden": [
+            "show",
+            "damp",
+            "crease"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-62",
+          "text": "An office trophy for hiding the squeaky drawer",
+          "sourceId": "ensemble-pair-pg-62",
+          "forbidden": [
+            "award",
+            "noise",
+            "workplace"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-64",
+          "text": "A fake sneeze from a desk drawer",
+          "sourceId": "ensemble-pair-pg-64",
+          "forbidden": [
+            "tissue",
+            "office",
+            "prank"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-68",
+          "text": "A parking ticket for crooked sneakers",
+          "sourceId": "ensemble-pair-pg-68",
+          "forbidden": [
+            "fine",
+            "shoes",
+            "car"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-71",
+          "text": "A broccoli floret wearing a dental retainer",
+          "sourceId": "ensemble-pair-pg-71",
+          "forbidden": [
+            "teeth",
+            "green",
+            "dentist"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-72",
+          "text": "A grocery divider that says “Mine”",
+          "sourceId": "ensemble-pair-pg-72",
+          "forbidden": [
+            "checkout",
+            "shopping",
+            "bar"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-75",
+          "text": "A bathroom mirror covered in apology stickers",
+          "sourceId": "ensemble-pair-pg-75",
+          "forbidden": [
+            "reflection",
+            "sorry",
+            "bath"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-80",
+          "text": "A wet towel in the trophy cabinet",
+          "sourceId": "ensemble-pair-pg-80",
+          "forbidden": [
+            "sports",
+            "shelf",
+            "win"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-81",
+          "text": "A lunchbox that leaks pickle juice through the handle",
+          "sourceId": "ensemble-pair-pg-81",
+          "forbidden": [
+            "cucumber",
+            "vinegar",
+            "drip"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-85",
+          "text": "A shampoo bottle holding a single spaghetti strand",
+          "sourceId": "ensemble-pair-pg-85",
+          "forbidden": [
+            "shower",
+            "hair",
+            "pasta"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-88",
+          "text": "A sticky note stuck to a playground swing seat",
+          "sourceId": "ensemble-pair-pg-88",
+          "forbidden": [
+            "paper",
+            "chair",
+            "peel"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-90",
+          "text": "A pirate hat with chew marks from a rabbit",
+          "sourceId": "ensemble-pair-pg-90",
+          "forbidden": [
+            "costume",
+            "ears",
+            "bite"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-92",
+          "text": "A bus pass laminated to a melted cheese slice",
+          "sourceId": "ensemble-pair-pg-92",
+          "forbidden": [
+            "ticket",
+            "sandwich",
+            "plastic"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-93",
+          "text": "A tape dispenser that honks when it runs out",
+          "sourceId": "ensemble-pair-pg-93",
+          "forbidden": [
+            "roll",
+            "sticky",
+            "noise"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-94",
+          "text": "A rake that sweeps a fake cobweb onto a fancy wreath",
+          "sourceId": "ensemble-pair-pg-94",
+          "forbidden": [
+            "leaves",
+            "spider",
+            "yard"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-100",
+          "text": "A cold lunch pizza slice used as a doorstop",
+          "sourceId": "ensemble-pair-pg-100",
+          "forbidden": [
+            "cheese",
+            "wedge",
+            "hold"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-83",
+          "text": "A folding chair labeled “First Class” at the bus stop",
+          "sourceId": "ensemble-pair-pg-83",
+          "forbidden": [
+            "seat",
+            "travel",
+            "fancy"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-69",
+          "text": "A “free pencil” cup full of snapped pencils",
+          "sourceId": "ensemble-pair-pg-69",
+          "forbidden": [
+            "write",
+            "sharpen",
+            "graphite"
+          ]
+        },
+        {
+          "id": "forbidden-clues-ensemble-pg-84",
+          "text": "A birthday card secretly signed with a muddy thumbprint",
+          "sourceId": "ensemble-pair-pg-84",
+          "forbidden": [
+            "dirty",
+            "finger",
+            "ink"
+          ]
         }
       ]
     },
@@ -27182,6 +27692,312 @@
           "text": "An acceptance speech",
           "alternate": "An apology speech",
           "sourceId": "editor-pv-62-pg-53-r2"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-1",
+          "text": "A grocery scale that gives snacks report cards",
+          "sourceId": "ensemble-pair-pg-1",
+          "alternate": "A library book return that grades late excuses"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-2",
+          "text": "A lemonade stand with a prize for the sourest face",
+          "sourceId": "ensemble-pair-pg-2",
+          "alternate": "A cracker tasting with a prize for the loudest crunch"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-4",
+          "text": "A remote in timeout for changing channels",
+          "sourceId": "ensemble-pair-pg-4",
+          "alternate": "A mute button in detention for silencing the news"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-6",
+          "text": "A soup sign with quotation marks around fresh",
+          "sourceId": "ensemble-pair-pg-6",
+          "alternate": "A fruit snack packet with quotation marks around real"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-7",
+          "text": "A dinner napkin with trick spaghetti splatters",
+          "sourceId": "ensemble-pair-pg-7",
+          "alternate": "A breakfast place mat with a pretend milk puddle"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-8",
+          "text": "A cafeteria museum displaying the oldest unclaimed pudding cup",
+          "sourceId": "ensemble-pair-pg-8",
+          "alternate": "A kitchen museum displaying a fossilized banana peel"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-11",
+          "text": "A hallway monitor writes a permission slip for their echo",
+          "sourceId": "ensemble-pair-pg-11",
+          "alternate": "A movie usher issues a second ticket for their ringtone"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-12",
+          "text": "A school bell that sighs when you ask for another minute",
+          "sourceId": "ensemble-pair-pg-12",
+          "alternate": "A street crossing signal that groans when you ask it to change again"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-17",
+          "text": "A barber shop holding a lineup for a haircut nobody wants to claim",
+          "sourceId": "ensemble-pair-pg-17",
+          "alternate": "A shoe store staging a lineup for the squeakiest sneaker"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-20",
+          "text": "An interview for someone claiming the wrong hat at lost and found",
+          "sourceId": "ensemble-pair-pg-20",
+          "alternate": "A quiz for someone collecting the wrong coat at coat check"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-22",
+          "text": "A cap with a warning tag for dramatic hat hair",
+          "sourceId": "ensemble-pair-pg-22",
+          "alternate": "A sweater with a warning tag for dramatic static cling"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-24",
+          "text": "A marching band fined for walking too slowly",
+          "sourceId": "ensemble-pair-pg-24",
+          "alternate": "A conga line fined for going too fast"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-25",
+          "text": "A cake with a fake vegetable sticker to fool frosting thieves",
+          "sourceId": "ensemble-pair-pg-25",
+          "alternate": "A cookie tin labeled spare screws to fool snack thieves"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-5",
+          "text": "A grocery receipt that says the onions got away with something",
+          "sourceId": "ensemble-pair-pg-5",
+          "alternate": "A bakery tag that gives a loaf a fake alibi"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-14",
+          "text": "A museum headset describing a fancy portrait in a squeaky toy voice",
+          "sourceId": "ensemble-pair-pg-14",
+          "alternate": "A library recording reading a royal speech in a made-up monster accent"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-15",
+          "text": "A sing-along screen flashing NICE TRY after invented lyrics",
+          "sourceId": "ensemble-pair-pg-15",
+          "alternate": "A dance game display saying NONE OF THE ABOVE after a surprise move"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-21",
+          "text": "A box of crackers saying the crunch got sent to the hallway for interrupting",
+          "sourceId": "ensemble-pair-pg-21",
+          "alternate": "A jar of jam saying the fruit quit because it hated being squished"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-29",
+          "text": "A used tissue hidden behind a visitor badge",
+          "sourceId": "ensemble-pair-pg-29",
+          "alternate": "A sticky wad of gum hidden behind a coat-check ticket"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-31",
+          "text": "An old gym sock handed to the grocery cashier as a produce bag",
+          "sourceId": "ensemble-pair-pg-31",
+          "alternate": "A sweaty baseball cap handed to the bakery clerk as a bread bag"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-33",
+          "text": "A fake snack inspection to claim the last doughnut",
+          "sourceId": "ensemble-pair-pg-33",
+          "alternate": "A fake equipment inspection to keep the best seat"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-36",
+          "text": "A scarf worn as a sash to hide a coat button mix-up",
+          "sourceId": "ensemble-pair-pg-36",
+          "alternate": "A tape measure worn as a belt to hide a popped clasp"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-39",
+          "text": "A fake museum tour explaining every sneeze instead of the exhibits",
+          "sourceId": "ensemble-pair-pg-39",
+          "alternate": "A fake aquarium tour explaining every stomach growl instead of the fish"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-41",
+          "text": "A prank dentist booking for a chewed gummy bear",
+          "sourceId": "ensemble-pair-pg-41",
+          "alternate": "A prank haircut booking for a frayed mop head"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-42",
+          "text": "A group photo yawn disguised as a fake yodel",
+          "sourceId": "ensemble-pair-pg-42",
+          "alternate": "A graduation photo nose scratch disguised as a salute"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-43",
+          "text": "A beanbag secretly nudged into the winning square with a broom",
+          "sourceId": "ensemble-pair-pg-43",
+          "alternate": "A beanbag tossed from two steps too close and scored before anyone notices"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-46",
+          "text": "A board-game winner hiding extra coins under a paper crown",
+          "sourceId": "ensemble-pair-pg-46",
+          "alternate": "A card-game winner hiding a bonus wild card in their sleeve"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-48",
+          "text": "A science fair poster declaring a glue spill an experiment",
+          "sourceId": "ensemble-pair-pg-48",
+          "alternate": "A puppet-show program declaring a torn curtain a plot twist"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-52",
+          "text": "A prank birthday parcel with three layers and no present",
+          "sourceId": "ensemble-pair-pg-52",
+          "alternate": "A bubble-wrap parcel containing only a note that thanks you for waiting"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-54",
+          "text": "A vending machine snag disguised as a pretend product demonstration",
+          "sourceId": "ensemble-pair-pg-54",
+          "alternate": "A hand dryer stuck on and treated as a pretend fitness class"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-55",
+          "text": "A fake microphone check to stall a quiz host reading the answer",
+          "sourceId": "ensemble-pair-pg-55",
+          "alternate": "A fake scoreboard reset to stall a spelling bee judge naming the winner"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-58",
+          "text": "A borrowed brownie divided into two fake equal portions",
+          "sourceId": "ensemble-pair-pg-58",
+          "alternate": "A cookie wrapped twice to disguise the tiny serving inside"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-59",
+          "text": "A wet paint smudge worn as face paint after ignoring a warning sign",
+          "sourceId": "ensemble-pair-pg-59",
+          "alternate": "A chalk streak passed off as a makeup doodle after bumping a blackboard"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-60",
+          "text": "A wet bus ticket flattened with a toy steamroller to cover up dropping it",
+          "sourceId": "ensemble-pair-pg-60",
+          "alternate": "A crumpled concert ticket flattened under a cafeteria tray to cover up sitting on it"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-62",
+          "text": "An office trophy for hiding the squeaky drawer",
+          "sourceId": "ensemble-pair-pg-62",
+          "alternate": "A hallway ribbon for making a squeaky stool louder"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-64",
+          "text": "A fake sneeze from a desk drawer",
+          "sourceId": "ensemble-pair-pg-64",
+          "alternate": "A fake cough from a locker"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-68",
+          "text": "A parking ticket for crooked sneakers",
+          "sourceId": "ensemble-pair-pg-68",
+          "alternate": "A parking ticket for a backpack in the wrong chair"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-71",
+          "text": "A broccoli floret wearing a dental retainer",
+          "sourceId": "ensemble-pair-pg-71",
+          "alternate": "A popcorn husk wearing a dental night guard"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-72",
+          "text": "A grocery divider that says “Mine”",
+          "sourceId": "ensemble-pair-pg-72",
+          "alternate": "A refrigerator shelf marked “Hands off”"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-75",
+          "text": "A bathroom mirror covered in apology stickers",
+          "sourceId": "ensemble-pair-pg-75",
+          "alternate": "A microwave door covered in apology stickers"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-80",
+          "text": "A wet towel in the trophy cabinet",
+          "sourceId": "ensemble-pair-pg-80",
+          "alternate": "A muddy gym sock in the medal display"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-81",
+          "text": "A lunchbox that leaks pickle juice through the handle",
+          "sourceId": "ensemble-pair-pg-81",
+          "alternate": "A picnic cooler that leaks olive brine through a wheel"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-85",
+          "text": "A shampoo bottle holding a single spaghetti strand",
+          "sourceId": "ensemble-pair-pg-85",
+          "alternate": "A hand-soap pump holding a single noodle bow"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-88",
+          "text": "A sticky note stuck to a playground swing seat",
+          "sourceId": "ensemble-pair-pg-88",
+          "alternate": "A price tag stuck to a slide's bottom"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-90",
+          "text": "A pirate hat with chew marks from a rabbit",
+          "sourceId": "ensemble-pair-pg-90",
+          "alternate": "A magician's hat with chew marks from a guinea pig"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-92",
+          "text": "A bus pass laminated to a melted cheese slice",
+          "sourceId": "ensemble-pair-pg-92",
+          "alternate": "A library card laminated to a sticky taffy wrapper"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-93",
+          "text": "A tape dispenser that honks when it runs out",
+          "sourceId": "ensemble-pair-pg-93",
+          "alternate": "A stapler that squeaks when it runs out"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-94",
+          "text": "A rake that sweeps a fake cobweb onto a fancy wreath",
+          "sourceId": "ensemble-pair-pg-94",
+          "alternate": "A broom that sweeps a fake cobweb onto a doorbell"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-100",
+          "text": "A cold lunch pizza slice used as a doorstop",
+          "sourceId": "ensemble-pair-pg-100",
+          "alternate": "A cold grilled cheese used as a bookend"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-83",
+          "text": "A folding chair labeled “First Class” at the bus stop",
+          "sourceId": "ensemble-pair-pg-83",
+          "alternate": "A step stool labeled “Reserved” in the elevator"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-69",
+          "text": "A “free pencil” cup full of snapped pencils",
+          "sourceId": "ensemble-pair-pg-69",
+          "alternate": "A “free eraser” tray full of chewed erasers"
+        },
+        {
+          "id": "odd-word-out-ensemble-pg-84",
+          "text": "A birthday card secretly signed with a muddy thumbprint",
+          "sourceId": "ensemble-pair-pg-84",
+          "alternate": "A place card secretly signed with a muddy pawprint"
         }
       ],
       "remove": [
