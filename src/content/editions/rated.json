@@ -7214,13 +7214,13 @@
       "replace": [
         {
           "id": "hot-seat-g-25",
-          "text": "What did someone teach you by moving your hands into the right place?",
+          "text": "What is the easiest thing to spot in a room that has just been freshly painted?",
           "parts": [],
           "sourceId": "cv-5-a-045-1-v2"
         },
         {
           "id": "hot-seat-g-58",
-          "text": "What have you fixed that you still stop to admire?",
+          "text": "How can you tell a story ended at just the right moment?",
           "parts": [],
           "sourceId": "cv-5-a-078-1-v2"
         },
@@ -7377,6 +7377,286 @@
         {
           "id": "hot-seat-g-8",
           "text": "What ordinary thing takes up more house space than you believe it deserves?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-12",
+          "text": "What's the smallest thing that can make an empty hall look as if someone just stepped out?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-13",
+          "text": "What sport or game would be most fun to learn by watching the players' feet?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-16",
+          "text": "Imagine an art gallery that moves along a river. Where would you want to step off at the end of the visit?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-17",
+          "text": "A comic ends with a character finding their missing mitten. What could the very next picture show to make you laugh?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-18",
+          "text": "How would you draw an arrow that looks a little sorry about asking you to turn around?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-19",
+          "text": "What everyday request feels friendlier when you start by offering part of the solution?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-20",
+          "text": "What small job gets your very best work even when nobody will see the result?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-21",
+          "text": "What's a word that sounds as though it should be the name of a place on a map?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-22",
+          "text": "In a village where people trade favors instead of coins, what would you offer for a bag of apples?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-23",
+          "text": "Which part of a familiar game would still be fun if that were the whole game?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-27",
+          "text": "What do you put on an empty seat to let somebody know you saved it especially for them?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-30",
+          "text": "In an invented town, one street is just for people taking their time. What belongs at the end of it?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-31",
+          "text": "What would you draw to make it obvious that the wind has just changed direction?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-33",
+          "text": "What part of a place do you remember by how it feels under your hand?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-34",
+          "text": "What simple move suddenly felt easier when somebody described it in an unexpected way?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-35",
+          "text": "What could an exhibit leave out on purpose to show the most interesting step in making something?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-36",
+          "text": "What would you save if a costume shop gave you all the material from a giant's worn-out coat?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-37",
+          "text": "Which shape should a toast shop serve so you can tell whose breakfast is whose at a glance?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-38",
+          "text": "When would you rather have one thoughtful suggestion than a long list of choices?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-39",
+          "text": "What little thing helps when you join a game after everybody else has learned the rules?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-41",
+          "text": "Which chalk drawing would make people take the longest way around it?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-42",
+          "text": "Which scene in a picture book would you most want to see on a page that unfolds three times?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-44",
+          "text": "What’s an inexpensive way to make a plain room feel ready for a celebration?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-45",
+          "text": "What harmless everyday scene would still tell a story if the picture only showed the people from the knees down?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-29",
+          "text": "What job at a picnic would you happily do so somebody else got to play for five more minutes?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-43",
+          "text": "What picture would you draw to show a character had changed their mind without writing any words?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-24",
+          "text": "What rule from a board game could make a crowded hallway friendlier?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-26",
+          "text": "What’s the most helpful thing to leave visible when you stop a project that someone else will finish tomorrow?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-46",
+          "text": "At what point does a sandwich stop being something you can eat on the move?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-47",
+          "text": "Which everyday thing do you like better with the scratches left on it?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-48",
+          "text": "What's the nicest thing someone can do right after losing a game they really wanted to win?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-49",
+          "text": "What familiar moment feels better if nobody rushes through it?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-50",
+          "text": "What would you put on a desk to make a pretend judge look wise without needing a single word?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-51",
+          "text": "What's the first little clue that a quiet group is about to get chatty?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-54",
+          "text": "What food tastes a little better when you tear it with your hands?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-56",
+          "text": "If a kite were answering yes from far away, what would it look like?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-57",
+          "text": "What skill are you glad you learned the slow way before somebody showed you the shortcut?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-59",
+          "text": "What everyday favor deserves a thank-you note officially stamped and filed?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-60",
+          "text": "What shadow tells you the sun is doing something especially nice outside?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-61",
+          "text": "What little detail makes a group photo look like the people managed to forget about the camera?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-62",
+          "text": "How can a table make it clear the last biscuit is up for grabs without anybody having to ask?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-63",
+          "text": "If you could spray one harmless smell over a field to help lost balloons find the picnic, what smell should they follow?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-66",
+          "text": "What sound does a good impersonation of a zipper need at the very end?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-67",
+          "text": "What would turn a walk through an empty school or office into a quiet little celebration?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-68",
+          "text": "What belongs on a doorstep where you have to put something down before you can find your keys?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-69",
+          "text": "What's something you recognize sooner from the way it moves than from what it looks like?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-70",
+          "text": "What shape would you fold into the corner of a cookbook page to mean “make this for company”?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-72",
+          "text": "What voice would you give the one doorbell in a town where all the others sound the same?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-74",
+          "text": "Where would you put found puzzle pieces so nobody accidentally starts with all the easiest ones?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-77",
+          "text": "What is the first thing you move when a table becomes a place to play?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-79",
+          "text": "What small feature would make you choose one spot over another to wait out a drizzle?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-73",
+          "text": "What would you put on the menu at a cafe where every dish has to be served on a saucer?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-76",
+          "text": "Which everyday object would make an unusually good staircase in a fairy tale?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-78",
+          "text": "When do you stop trying to fold something neatly and just put it where it belongs?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-71",
+          "text": "What would be a pleasing second job for a jar lid whose jar is long gone?",
+          "parts": []
+        },
+        {
+          "id": "hot-seat-g-80",
+          "text": "What would a sports announcer call the tense-looking moment just before a soap bubble floats free?",
           "parts": []
         }
       ]
@@ -19527,9 +19807,9 @@
       "replace": [
         {
           "id": "this-or-that-pg-13-46",
-          "text": "Asked to prom quietly",
+          "text": "“I wish we were alone” written on an adult date's crowded seating chart",
           "parts": [
-            "Asked with a big sign"
+            "“Stop making eyes at me” written beside an adult date's assigned seat"
           ],
           "sourceId": "cv-4-c-046-1-v2"
         },
@@ -19756,6 +20036,216 @@
           "text": "An adult date's “I want you” almost drowned by a blender",
           "parts": [
             "An adult date's “Kiss me” heard across a mostly empty stadium"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-32",
+          "text": "An adult date stammering “You're absolutely irresistible”",
+          "parts": [
+            "An adult date blurting “Inconveniently attractive” instead of your name"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-33",
+          "text": "“Nice cleavage” about a rock on an adult museum date",
+          "parts": [
+            "“Gorgeous specimen” while watching an adult date instead of the rock"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-35",
+          "text": "A grown-up flirt praising your “delicious proportions” while measuring pasta",
+          "parts": [
+            "A grown-up flirt asking “How saucy are you?” while tasting pasta"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-36",
+          "text": "“I could go all night” before an adult date climbs two stairs",
+          "parts": [
+            "“I can bend any way you like” before an adult date’s limbo turn"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-38",
+          "text": "“Keep staring” from an adult date who matches your gaze",
+          "parts": [
+            "“Could you look less distracting?” from an adult who keeps staring"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-39",
+          "text": "An adult date ranking the smell of your neck above fresh bread",
+          "parts": [
+            "An adult date admitting “I baked this to get you upstairs”"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-41",
+          "text": "An adult date's seductive stroll too slow for the automatic door",
+          "parts": [
+            "An adult date's seductive lean that knocks the armchair flat"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-44",
+          "text": "An adult date's “You've got me blushing” blamed on their beet salad",
+          "parts": [
+            "An adult date's “You've got me breathless” blamed on their extra-hot mustard"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-49",
+          "text": "“Would you like it dirty?” from an adult date mixing a martini",
+          "parts": [
+            "“I can take it all off” from an adult date peeling a lime"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-50",
+          "text": "An adult flirt saying “I dreamed about you” to the wrong twin",
+          "parts": [
+            "An adult flirt saying “You're gorgeous” to the dinner host by mistake"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-51",
+          "text": "An adult date's “Keep that up” after a welcome shoulder rub",
+          "parts": [
+            "An adult date's “Do my shoulders distract you?” after a welcome shoulder rub"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-52",
+          "text": "“Would you sit on my lap?” underneath an adult's bench plan",
+          "parts": [
+            "“Want a very close second date?” underneath an adult's tandem-bike plan"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-53",
+          "text": "An adult date's sensual perfume making their own nose itch",
+          "parts": [
+            "An adult date’s “Dessert will seduce you” over a collapsed soufflé"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-54",
+          "text": "“You make me weak” on a grown-up date's climbing chalk bag",
+          "parts": [
+            "“You're bad for my balance” on a grown-up date's skate guards"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-55",
+          "text": "A romance's adult lead admitting “I rehearsed admiring your hands”",
+          "parts": [
+            "A romance's adult lead admitting “I rehearsed ignoring your shoulders”"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-56",
+          "text": "A grown-up pottery date saying “Your shoulders make it hard to center this”",
+          "parts": [
+            "A grown-up gardening date saying “Are we still talking about the bed?”"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-57",
+          "text": "A grown-up date’s “You can make it up to me by flirting again”",
+          "parts": [
+            "A grown-up date’s “Please flirt worse so I can recover”"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-64",
+          "text": "A game-show adult declaring “I'm attracted to my opponent” before the rules",
+          "parts": [
+            "A game-show adult listing “my opponent's waist” as a lifeline"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-65",
+          "text": "“I don't usually stare at lips this long” from an adult portrait date",
+          "parts": [
+            "“I'm charging extra for looking that good” from an adult portrait date"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-59",
+          "text": "An adult date's “I want seconds” mistaken for dessert after a kiss",
+          "parts": [
+            "An adult date's “I find you irresistible” misread as “irresponsible”"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-34",
+          "text": "An adult date's “I could drink you in” punctuated by a squeaky straw",
+          "parts": [
+            "“My eyes are up here” from an adult wearing a cocktail umbrella"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-45",
+          "text": "An adult date's pretend job interview derailed by “I want you available tonight”",
+          "parts": [
+            "An adult date's pretend job interview derailed by “My greatest weakness is you”"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-60",
+          "text": "“I'm very good at oral” said by an adult exam candidate",
+          "parts": [
+            "“I'm much better with my tongue” said by an adult language tutor"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-62",
+          "text": "An adult date's “You should definitely watch me stretch” on a fogged mirror",
+          "parts": [
+            "An adult date's “I'm trying to watch respectfully” on a towel label"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-47",
+          "text": "An adult date calling their erotic audiobook voice “surprisingly employable”",
+          "parts": [
+            "An adult date putting “makes people blush at twenty paces” on a résumé"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-37",
+          "text": "A romance's adult lead giving a seductive nod under a wobbling crown",
+          "parts": [
+            "A romance's adult lead saying “Come closer” from inside rattling armor"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-58",
+          "text": "An adult date caught admiring your backside in a shop mirror",
+          "parts": [
+            "An adult date admitting “I was hoping you'd check me out too”"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-40",
+          "text": "An adult date blurring their blush on “Come home with me” footage",
+          "parts": [
+            "An adult date slowing their disastrous kissy-face wink down for dramatic effect"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-63",
+          "text": "A grown-up flirt caught praising your “lovely neck” to the tailor",
+          "parts": [
+            "A grown-up flirt caught calling your ankles “a public distraction”"
+          ]
+        },
+        {
+          "id": "this-or-that-pg-13-43",
+          "text": "An adult flirting coach saying “Don't give the wink a countdown”",
+          "parts": [
+            "An adult flirting coach saying “Nobody rehearses a seductive yawn”"
           ]
         }
       ]
