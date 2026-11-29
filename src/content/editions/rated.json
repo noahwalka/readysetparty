@@ -16131,7 +16131,7 @@
       "replace": [
         {
           "id": "guess-the-word-pg-13-edition-63",
-          "text": "Chaperone",
+          "text": "Chaperone gives flirt notes",
           "sourceId": "actedit-3-3-63-b"
         },
         {
@@ -16417,6 +16417,22 @@
         {
           "id": "guess-the-word-pg-13-edition-94",
           "text": "Confetti spelling a come-on"
+        },
+        {
+          "id": "guess-the-word-pg-13-edition-48",
+          "text": "Lingerie over a snowsuit"
+        },
+        {
+          "id": "guess-the-word-pg-13-edition-60",
+          "text": "Saucy fold-out apology"
+        },
+        {
+          "id": "guess-the-word-pg-13-edition-78",
+          "text": "Flirty fridge magnets"
+        },
+        {
+          "id": "guess-the-word-pg-13-edition-92",
+          "text": "Flirtatious rubber duck ad"
         }
       ]
     }
