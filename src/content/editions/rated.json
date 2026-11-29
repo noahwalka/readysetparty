@@ -12580,6 +12580,96 @@
           "id": "forehead-guess-from-guess-the-word-pg-edition-21",
           "text": "Chewed pen cap",
           "sourceId": "guess-the-word-pg-edition-21"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-edition-34",
+          "sourceId": "guess-the-word-pg-edition-34",
+          "text": "Price tag on pants"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-edition-36",
+          "sourceId": "guess-the-word-pg-edition-36",
+          "text": "Melted pocket candy"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-edition-41",
+          "sourceId": "guess-the-word-pg-edition-41",
+          "text": "Overflowing dishwasher"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-edition-43",
+          "sourceId": "guess-the-word-pg-edition-43",
+          "text": "Ding-dong ditch"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-edition-56",
+          "sourceId": "guess-the-word-pg-edition-56",
+          "text": "Red sock in white wash"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-edition-76",
+          "sourceId": "guess-the-word-pg-edition-76",
+          "text": "Lost in a mirror maze"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-edition-82",
+          "sourceId": "guess-the-word-pg-edition-82",
+          "text": "Cereal with orange juice"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-edition-87",
+          "sourceId": "guess-the-word-pg-edition-87",
+          "text": "Jelly bean roulette"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-edition-99",
+          "sourceId": "guess-the-word-pg-edition-99",
+          "text": "Vampire teeth lisp"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-edition-100",
+          "sourceId": "guess-the-word-pg-edition-100",
+          "text": "Wrong-day costume"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-edition-31",
+          "text": "Earwax",
+          "sourceId": "guess-the-word-pg-edition-31"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-edition-33",
+          "text": "Food stuck in braces",
+          "sourceId": "guess-the-word-pg-edition-33"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-edition-38",
+          "text": "Locker jam",
+          "sourceId": "guess-the-word-pg-edition-38"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-edition-61",
+          "text": "Asking a mannequin for help",
+          "sourceId": "guess-the-word-pg-edition-61"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-edition-62",
+          "text": "Soda burp",
+          "sourceId": "guess-the-word-pg-edition-62"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-edition-66",
+          "text": "Fridge full of balloons",
+          "sourceId": "guess-the-word-pg-edition-66"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-edition-80",
+          "text": "TV remote in a lunchbox",
+          "sourceId": "guess-the-word-pg-edition-80"
+        },
+        {
+          "id": "forehead-guess-from-guess-the-word-pg-edition-39",
+          "text": "Candles in soup",
+          "sourceId": "guess-the-word-pg-edition-39"
         }
       ]
     },
@@ -15579,6 +15669,78 @@
         {
           "id": "guess-the-word-pg-edition-21",
           "text": "Chewed pen cap"
+        },
+        {
+          "id": "guess-the-word-pg-edition-34",
+          "text": "Price tag on pants"
+        },
+        {
+          "id": "guess-the-word-pg-edition-36",
+          "text": "Melted pocket candy"
+        },
+        {
+          "id": "guess-the-word-pg-edition-41",
+          "text": "Overflowing dishwasher"
+        },
+        {
+          "id": "guess-the-word-pg-edition-43",
+          "text": "Ding-dong ditch"
+        },
+        {
+          "id": "guess-the-word-pg-edition-56",
+          "text": "Red sock in white wash"
+        },
+        {
+          "id": "guess-the-word-pg-edition-76",
+          "text": "Lost in a mirror maze"
+        },
+        {
+          "id": "guess-the-word-pg-edition-82",
+          "text": "Cereal with orange juice"
+        },
+        {
+          "id": "guess-the-word-pg-edition-87",
+          "text": "Jelly bean roulette"
+        },
+        {
+          "id": "guess-the-word-pg-edition-99",
+          "text": "Vampire teeth lisp"
+        },
+        {
+          "id": "guess-the-word-pg-edition-100",
+          "text": "Wrong-day costume"
+        },
+        {
+          "id": "guess-the-word-pg-edition-31",
+          "text": "Earwax"
+        },
+        {
+          "id": "guess-the-word-pg-edition-33",
+          "text": "Food stuck in braces"
+        },
+        {
+          "id": "guess-the-word-pg-edition-38",
+          "text": "Locker jam"
+        },
+        {
+          "id": "guess-the-word-pg-edition-61",
+          "text": "Asking a mannequin for help"
+        },
+        {
+          "id": "guess-the-word-pg-edition-62",
+          "text": "Soda burp"
+        },
+        {
+          "id": "guess-the-word-pg-edition-66",
+          "text": "Fridge full of balloons"
+        },
+        {
+          "id": "guess-the-word-pg-edition-80",
+          "text": "TV remote in a lunchbox"
+        },
+        {
+          "id": "guess-the-word-pg-edition-39",
+          "text": "Candles in soup"
         }
       ]
     },
