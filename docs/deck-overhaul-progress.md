@@ -211,7 +211,7 @@ The 60-card calibration ran through the batch checker as an offline reference. P
 - **Overrated or Underrated · PG-13.** “Telling someone you like them on the last day of term” became an adult romance filing “I keep thinking about your mouth” under “good conversations.” Plausible verdicts reward either an understated shared joke or a clearer record of the flirt.
 - **Unpopular Opinions · R.** A first-date payment rule became a staged dispute about rewarding a private sexual mishap with a six-second kazoo solo at the curtain call. The original slot and its curated source ID are preserved.
 
-- **One Has to Go · G.** The opening group replaces four broad favorites with four ways to finish a room, each with a different practical or sentimental sacrifice.
+- **One Has to Go · G.** Bookmarks, book jackets, chapter titles and footnotes became four everyday finish signals. Players can give up a lid’s final click, a walk signal’s chirp, the chatter of a closed zipper or a message chime, each with a different small reassurance at stake.
 
 ## Delivery
 
