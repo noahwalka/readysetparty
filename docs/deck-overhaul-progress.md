@@ -12,7 +12,7 @@ npx tsx scripts/deck-overhaul-progress.ts
 npm run validate
 ```
 
-Next work through the remaining 49 Truth and 26 Dare slots in PG-13 and the 47 Truth and 60 Dare slots in After Dark. Keep the partitions separate. Continue the remaining 30 Minority Wins PG ballots. Use the live catalog projection for overlap and shared-source comparisons and take the exact remaining IDs from the slot ledger. Read each game’s skill guide and inspect its source and destination decks. Keep the separate writer, gameplay, and audience review packets in the private editorial workspace. Run the batch checker before integration and update the ledger and count table after validation. [Content-writing skill](../.agents/skills/party-game-content/SKILL.md)
+Next work through the remaining 24 PG-13 Truths and the 24 Truth and 40 Dare slots in After Dark. Keep the partitions separate. Continue the remaining 30 Minority Wins PG ballots and 60 Never Have I Ever G prompts. Use the live catalog projection for overlap and shared-source comparisons and take the exact remaining IDs from the slot ledger. Read each game’s skill guide and inspect its source and destination decks. Keep the separate writer, gameplay, and audience review packets in the private editorial workspace. Run the batch checker before integration and update the ledger and count table after validation. [Content-writing skill](../.agents/skills/party-game-content/SKILL.md)
 
 A playable mapping is one card in one game and audience. A source ID is the explicit `sourceId` or the card's stable ID when it has no explicit shared source. The baseline has 13,247 distinct active source IDs and 16,071 normalized complete card structures. The catalog snapshots count the same shared source separately in each game where it is played.
 
@@ -101,13 +101,16 @@ A playable mapping is one card in one game and audience. A source ID is the expl
 | Second 24 PG-13 Truths | 24 | 24 | 4 | 13 |
 | Final Minority Wins G ballots and final PG Truths | 55 | 55 | 20 | 13 |
 | Second PG-13 Dares, After Dark Truths and Dares, and first Minority Wins PG ballots | 99 | 99 | 22 | 59 |
-| **Total** | **4,013** | **4,007** | **631** | **2,096** |
+| Third PG-13 Truths | 25 | 25 | 1 | 17 |
+| Second After Dark Dares, final PG-13 Dares and first Never Have I Ever G | 75 | 75 | 20 | 33 |
+| Third After Dark Truths | 23 | 23 | 4 | 13 |
+| **Total** | **4,136** | **4,130** | **656** | **2,159** |
 
 The two question-form corrections reapproved existing Truth or Dare G slots truth-or-dare-g-truth-8 and truth-or-dare-g-truth-17. The Replaced column counts each stable slot once.
 
-The branch has 77 fully replaced decks, including all 20 original authored banks. Count to 20 remains procedural. All four tiers are complete for Would You Rather, Bad Answers Only, Think Alike, Excuse Me, No “Um” Allowed, Don’t Say Yes or No, Draw and Guess, One-Word Clues, Forbidden Letter, Name Five, Categories and Word Bomb. Most Likely To is complete in all four tiers. Majority Wins PG and Hot Seat PG are complete. Truth or Dare G is complete across 80 Truths and 74 Dares. Truth or Dare PG is complete across 73 Truths and 61 Dares. PG-13 has 103 approvals, and After Dark has 72. All 87 Minority Wins G ballots and the first 30 PG ballots are complete.
+The branch has 77 fully replaced decks, including all 20 original authored banks. Count to 20 remains procedural. All four tiers are complete for Would You Rather, Bad Answers Only, Think Alike, Excuse Me, No “Um” Allowed, Don’t Say Yes or No, Draw and Guess, One-Word Clues, Forbidden Letter, Name Five, Categories and Word Bomb. Most Likely To is complete in all four tiers. Majority Wins PG and Hot Seat PG are complete. Truth or Dare G is complete across 80 Truths and 74 Dares. Truth or Dare PG is complete across 73 Truths and 61 Dares. PG-13 has 154 approvals and its entire Dare bank is complete. After Dark has 115 approvals. All 87 Minority Wins G ballots, the first 30 PG ballots and the first 29 Never Have I Ever G prompts are complete.
 
-No playable slots were added or removed. The 4,007 replacements use their original slot IDs and introduce new premises. The total remains 17,709 entries, including 13,702 original slots still to rewrite. There are 6,824 unfilled slots against the existing editorial targets. The complete bank now contains 14,251 distinct active source IDs and 16,768 normalized structures. Source counts increase where newly written destination cards replace a shared source premise.
+No playable slots were added or removed. The 4,130 replacements use their original slot IDs and introduce new premises. The total remains 17,709 entries, including 13,579 original slots still to rewrite. There are 6,824 unfilled slots against the existing editorial targets. The complete bank now contains 14,251 distinct active source IDs and 16,768 normalized structures. Source counts increase where newly written destination cards replace a shared source premise.
 
 ## Editorial decisions
 
@@ -138,8 +141,8 @@ The existing feature branch tracks the remote branch of the same name. The cloud
 
 ## Verification
 
-- The repository's batch checker passed for the calibration and each of the 73 production batches.
-- The catalog validator and inventory generation reported zero issues for the current batch. Reconciliation and the slot-ledger verifier found exactly 4,007 approved changes in the assembled runtime catalog. Game and tier counts, all partitions, and every slot ID reconcile to the baseline.
+- The repository's batch checker passed for the calibration and each of the 76 production batches.
+- The catalog validator and inventory generation reported zero issues for the current batch. Reconciliation and the slot-ledger verifier found exactly 4,130 approved changes in the assembled runtime catalog. Game and tier counts, all partitions, and every slot ID reconcile to the baseline.
 - The production Webpack build, route type generation, TypeScript check, lint and all 46 unit tests passed. The public-asset audit scanned 531 browser assets and prerendered responses for fingerprints from all 4,304 After Dark cards.
 - A direct HTTP check against the production build compared all 257 anonymous deck responses to their runtime sources, including all 17,709 cards. It checked game and tier metadata, supported card fields, IDs, within-game duplicate signatures, cache headers and four invalid requests.
 - All 184 Playwright tests passed in Chromium against the production server. Coverage included anonymous rating selection and delivery, direct entry to all 80 games, advancing and replaying sessions, and responsive layouts.
@@ -166,3 +169,4 @@ The existing feature branch tracks the remote branch of the same name. The cloud
 - At the 3,805-slot checkpoint, content review, catalog validation and inventory, lint, type checking, the production build, the public-asset audit, 46 unit tests and 44 targeted Playwright tests passed. All 257 anonymous API responses matched the runtime catalog. A separate Chromium exercise made 491 Truth or Dare draws across PG, PG-13 and R. It exhausted each Truth and Dare partition independently, kept the same player on Skip, and verified that reshuffling one partition left the other exhausted.
 - At the 3,908-slot checkpoint, content review, catalog validation and inventory, lint, type checking, the production build, the public-asset audit, all 46 unit tests and 44 targeted Playwright tests passed. All 257 anonymous API responses matched the runtime catalog. A separate Chromium exercise verified all 399 draws across Truth or Dare PG and PG-13 and the completed Minority Wins G deck. It verified independent Truth and Dare exhaustion and reshuffle, both choices on every ballot, both minority outcomes and zero points for unanimity.
 - At the 4,007-slot checkpoint, catalog validation and inventory, lint, type checking, the production build, the public-asset audit, all 46 unit tests and all 184 Playwright tests passed. All 257 anonymous API responses matched the runtime catalog. A separate Chromium exercise checked 417 draws across Truth or Dare PG-13 and R and Minority Wins PG. It exhausted and reshuffled each Truth and Dare partition separately, verified that Skip kept the current player, matched both choices on all 60 Minority Wins PG ballots, and checked both minority outcomes and unanimous scoring.
+- At the 4,130-slot checkpoint, content review, catalog validation and inventory, lint, type checking, the production build, the public-asset audit, all 46 unit tests and 44 targeted Playwright tests passed. All 257 anonymous API responses matched the runtime catalog. Chromium verified 446 draws across Truth or Dare PG-13 and R and Never Have I Ever G. It matched all 89 rendered Never Have I Ever sentences including the app's opening and punctuation, checked Next and Skip, and verified deliberate reshuffling.
