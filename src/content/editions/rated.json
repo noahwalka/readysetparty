@@ -9816,12 +9816,426 @@
       "replace": [
         {
           "id": "majority-wins-from-this-or-that-pg-13-7",
-          "text": "A mutual friend suspects a first date went well. Which detail would convince you?",
+          "text": "A fictional resort wants to commemorate two grown-ups who began flirting during its very long fire drill. What should the resort put in their spot?",
           "options": [
-            "They both missed their bus on purpose",
-            "One ordered another lemonade after paying"
+            "Two arrows labeled “The safe distance requested” and “the distance they'd much rather stand.”",
+            "A rain shelter labeled “Waiting for the all-clear. Then I was going to ask if I could kiss you.”"
           ],
           "sourceId": "pd-3-pg-13-1-v1"
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-13-1",
+          "sourceId": "this-or-that-pg-13-1",
+          "text": "Two adult dates make a stamp for their bakery orders. Which line has more nerve?",
+          "options": [
+            "“Stay until breakfast. I'll let you butter my toast.”",
+            "“My room number is on the back. My pastry order can wait.”"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-13-2",
+          "sourceId": "this-or-that-pg-13-2",
+          "text": "Which reply works better when a fictional adult hears “Help me out of this coat” as a bigger invitation?",
+          "options": [
+            "“Buttons I can do. You'll need to ask about anything under them.”",
+            "“I do want you to stay tonight. This coat can stay on for now.”"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-13-8",
+          "sourceId": "this-or-that-pg-13-8",
+          "text": "When two fictional grown-ups want a kiss that outlasts dessert, which invitation would you rather get?",
+          "options": [
+            "“Let's see how long you can make me wait. Don't come before the last spoon drops.”",
+            "“Kiss me if you want to. I've asked everyone to save the chair by mine.”"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-13-10",
+          "sourceId": "this-or-that-pg-13-10",
+          "text": "A flirty adult tour guide says “I'll show you where I spend most of my nights.” Which flustered clarification would you pick?",
+          "options": [
+            "“It's the fold-out sofa. I gave my bed to two cats with the same birthday.”",
+            "“I meant the planetarium. The seats go all the way back if you want the real tour.”"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-13-13",
+          "sourceId": "this-or-that-pg-13-13",
+          "text": "A fictional adult pair want to make out on the porch after a summer party. What upgrade would earn its keep?",
+          "options": [
+            "A wide shade that lets both stop blaming the heat for staring at each other's mouths.",
+            "A spotless second step that saves them from fetching towels between kisses."
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-13-14",
+          "sourceId": "this-or-that-pg-13-14",
+          "text": "An adult's watch can hold one moment in a farce. When should they use it to get the flirting right?",
+          "options": [
+            "Before asking “Want to kiss sometime before this dance is over?” when the music is about to stop.",
+            "Right after saying “You're welcome to sleep here” when they haven't explained there are two rooms."
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-13-15",
+          "sourceId": "this-or-that-pg-13-15",
+          "text": "A grown-up asks their fictional date “Would you kiss me more often if we could fix this terrible lamp?” Which repair wins?",
+          "options": [
+            "Dim the glare so both can meet each other's eyes while they decide.",
+            "Fix the switch and let the shy adult choose the moment to turn off the main light."
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-13-16",
+          "sourceId": "this-or-that-pg-13-16",
+          "text": "A fictional arcade wants to give two adult dates a prize for beating its very suggestive two-player game. Which prize fits better?",
+          "options": [
+            "A high-score card that prints “We both came for the extended play.”",
+            "A voucher for “Continue? Yes or no. Ask the actual other player.”"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-13-19",
+          "sourceId": "this-or-that-pg-13-19",
+          "text": "Two adults in a farce can keep one framed drawing of their date. Which expression would you have the artist capture?",
+          "options": [
+            "The look after “Stop looking that tempting in my sweatshirt. You'll make me offer to let you stay.”",
+            "The look when the artist interrupts “I was hoping you'd ask me to kiss you” to fix their grin."
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-13-20",
+          "sourceId": "this-or-that-pg-13-20",
+          "text": "An adult shows off in front of a giant-shadow lantern and asks their date for a kiss. Which response would you give the other adult?",
+          "options": [
+            "“I only came to see you go red up close,” once they've stepped out of the light.",
+            "“You've nearly talked your shadow into making out with mine,” as the two silhouettes lean in."
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-13-25",
+          "sourceId": "this-or-that-pg-13-25",
+          "text": "A grown-up's romance has to flag a scene where two dates wanted a kiss but got interrupted. Which bookmark belongs there?",
+          "options": [
+            "A ticket that says “Interrupted by my own decision to make a dramatic entrance.”",
+            "A detached tassel labeled “Only thing that made it all the way across that sofa.”"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-13-27",
+          "sourceId": "this-or-that-pg-13-27",
+          "text": "Two adult dates admit they both took “You scrub up nicely” as a flirt. What's the better correction?",
+          "options": [
+            "“I was complimenting the shirt. Don't ask what I wanted to say before you put it on.”",
+            "“I was trying to ask you out. I'd still ask if you came in those awful paint trousers.”"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-13-33",
+          "sourceId": "this-or-that-pg-13-33",
+          "text": "Two grown-ups are trying to hang a painting in a romance. One whispers “Is this high enough or do you just like me reaching?” What's the better reply?",
+          "options": [
+            "“I like you looking down at me. The picture can come down in the morning.”",
+            "“I like you reaching. The spare hook was an excuse to ask you over a second time.”"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-13-35",
+          "sourceId": "this-or-that-pg-13-35",
+          "text": "Two adult dates in a farce put “More room to make out” in a fictional furniture store's suggestion box. Which reply should the store post?",
+          "options": [
+            "“Please enjoy the double recliners. Our normal refund conditions apply.”",
+            "“Ask at the desk to rent a loveseat for one evening. You can leave your reasons at home.”"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-13-45",
+          "sourceId": "this-or-that-pg-13-45",
+          "text": "An adult decides to leave a fictional dance when a date mouths “Come home with me.” Which answer works better for the comic last panel?",
+          "options": [
+            "“I thought you said ‘Put your coat on me.’ I'm perfectly happy with this misunderstanding.”",
+            "“I can't read lips across a dance floor. I'm getting a lot better from here.”"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-13-6",
+          "text": "A glasses shop wants an ad that hints its frames are good for flirting. Which pitch should the adult actors use?",
+          "options": [
+            "“Stay the night. I'll make sure you find these in the morning.”",
+            "“Strong hinges. Ideal if your dates keep asking you to take them off.”"
+          ],
+          "sourceId": "this-or-that-pg-13-6"
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-13-31",
+          "text": "A fictional date at an adult ceramics class admits they've been watching the instructor's lips all evening. What should the instructor write on a take-home tag?",
+          "options": [
+            "“If you're still looking at my mouth after we wash up, you could ask.”",
+            "“Your bowl's ready next Thursday. Your pickup line could be ready sooner.”"
+          ],
+          "sourceId": "this-or-that-pg-13-31"
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-13-4",
+          "text": "What would you rather hear two adult dates agree on before an imaginary elevator spends an hour mechanically mistaking flirting for a floor request?",
+          "options": [
+            "That “Going up together?” means the rooftop unless somebody actually asks for a kiss.",
+            "That “Going down? It depends who's coming” means the basement and at least a small flirt."
+          ],
+          "sourceId": "this-or-that-pg-13-4"
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-13-38",
+          "text": "Two adult actors in a farce are late for a rehearsal because they stayed to make out. What excuse should the other characters hear first?",
+          "options": [
+            "“We learned the duet backward. It begins with a long pause for kissing.”",
+            "“We had matching ideas for the exit sign. None involved leaving yet.”"
+          ],
+          "sourceId": "this-or-that-pg-13-38"
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-13-5",
+          "text": "An adult date in a comedy admits “I could kiss you until the last bus goes.” Which reply would you rather hear?",
+          "options": [
+            "“Let's find out, and decide if we're still waiting for something in ten minutes.”",
+            "“Ride back with me if you want. We can practice slow goodbyes on a warmer street.”"
+          ],
+          "sourceId": "this-or-that-pg-13-5"
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-13-17",
+          "text": "A resort comedy has an innkeeper hold exactly one line of dialogue after two adult dates inquire about their adjoining rooms. Which would you choose?",
+          "options": [
+            "“The connecting door isn't an invitation. I can fetch you a pencil if you need to write one.”",
+            "“They call it a shared wall. That means the rest of us don't want to hear all of your flirting through it.”"
+          ],
+          "sourceId": "this-or-that-pg-13-17"
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-13-44",
+          "text": "An imaginary calendar can help two adult dates land “Want to come back to mine?” without blurting it out. Which trick should they set?",
+          "options": [
+            "Put the line in invisible ink that shows only after both press “free tonight.”",
+            "Write it on the fold before “must wake up early” where it looks like a tiny correction."
+          ],
+          "sourceId": "this-or-that-pg-13-44"
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-13-21",
+          "text": "Two adult detectives in a farce hear “I'd like to know what gets you out of uniform.” What should the reply reveal first?",
+          "options": [
+            "“An overdue shift change. If you're actually asking me for a date, Saturday.”",
+            "“A very promising date. I'll finish the inventory before I tell you where.”"
+          ],
+          "sourceId": "this-or-that-pg-13-21"
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-13-47",
+          "sourceId": "this-or-that-pg-13-47",
+          "text": "A fictional adult wedding planner tells their partner, “I booked two rooms, but I only keep picturing you in mine.” What makes a better reply?",
+          "options": [
+            "“Good. I booked the table where we can talk about it first.”",
+            "“Good. I was hoping you'd ask me what to do with the other key.”"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-13-52",
+          "sourceId": "this-or-that-pg-13-52",
+          "text": "Two adult superheroes in a cartoon keep almost kissing in the wrong costume. What would make their first explicit invitation more fun?",
+          "options": [
+            "Use each other's ordinary names for the first time.",
+            "Use full superhero titles as if declaring a state of emergency."
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-13-53",
+          "sourceId": "this-or-that-pg-13-53",
+          "text": "Two fictional adult kayakers find a painted sign “Danger: You may end up in each other’s beds.” What should the grown-up who wrote it admit?",
+          "options": [
+            "“I’m too nervous to ask about staying over without a sign.”",
+            "“It was supposed to be the name of our new boat.”"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-13-55",
+          "sourceId": "this-or-that-pg-13-55",
+          "text": "A scent maker in a rom-com hears their adult date say, “Whatever perfume you're wearing is making me think about your bed.” What should the maker finally admit?",
+          "options": [
+            "The scent is their cheap apricot shampoo.",
+            "Their date tested that exact perfume last week and said it smelled like a bad idea."
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-13-59",
+          "sourceId": "this-or-that-pg-13-59",
+          "text": "An adult in a fairy tale hears “I’d clear my whole week to wake up in your bed.” What should their approving date ask the calendar to do?",
+          "options": [
+            "Leave their next morning totally blank.",
+            "Mark one regular morning “Optional breakfast that can become a date.”"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-13-62",
+          "sourceId": "this-or-that-pg-13-62",
+          "text": "Two grown-up dates privately hope to make out in a rom-com about an empty bowling alley. Which malfunction should interrupt their first attempt to ask?",
+          "options": [
+            "Gutter bumpers pop up as if both adults still need help.",
+            "A trophy dispenser starts handing them prizes for nothing."
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-13-65",
+          "sourceId": "this-or-that-pg-13-65",
+          "text": "Two adults in a fictional lift are about to ask if they’d like to kiss. The clerk announces every stop. Which change would make it funnier?",
+          "options": [
+            "The clerk makes a point of announcing every floor except theirs.",
+            "The clerk politely narrates the luggage as if it deserved all the privacy."
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-13-67",
+          "sourceId": "this-or-that-pg-13-67",
+          "text": "A fictional planetarium rents seats to two grown-up dates who hope to make out later. Which new feature would you give their public show?",
+          "options": [
+            "Earphones that make a whispered invitation sound grand to exactly one person.",
+            "A switch that silences the host’s romantic voice-over without muting the show."
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-13-74",
+          "sourceId": "this-or-that-pg-13-74",
+          "text": "Two grown-ups invent a doorbell that says “Want to make out when nobody’s at the door?” Which name fits the fictional product?",
+          "options": [
+            "Private Affairs.",
+            "The Very Good Reason To Stay Home."
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-13-77",
+          "sourceId": "this-or-that-pg-13-77",
+          "text": "A made-up adult polo player tells the referee, “My date is making me picture our clothes crumpled in the hall.” What should trigger the scene's actual break?",
+          "options": [
+            "Their date quietly signals a regular snack break from the sideline.",
+            "The player formally calls a timeout to straighten a noticeably crooked collar."
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-13-78",
+          "sourceId": "this-or-that-pg-13-78",
+          "text": "An adult in a rom-com sighs “I came here to count birds, but I keep thinking about kissing you.” What should their interested date set down first?",
+          "options": [
+            "The guidebook with increasingly desperate notes in the margins.",
+            "The clipboard they use to keep competitive tallies."
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-13-81",
+          "sourceId": "this-or-that-pg-13-81",
+          "text": "In a comedy, a grown-up dresses as their own wingperson to ask “Would you want to go home with me?” Which part should get a laugh?",
+          "options": [
+            "Their date spotting the disguise and still taking the invitation at face value.",
+            "Their own sidekick voice getting so pompous that it blows the whole secret."
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-13-84",
+          "sourceId": "this-or-that-pg-13-84",
+          "text": "A fictional adult puts “I wish I could replay the part where you invited me into your bed” on an old home movie. Which feature belongs on the tape?",
+          "options": [
+            "A menu that offers to skip right over every long, nervous silence.",
+            "A manual rewind that goes too far and shows the awkward hello."
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-13-88",
+          "sourceId": "this-or-that-pg-13-88",
+          "text": "Two grown-ups in a space comedy keep calling a hidden moon “the place we almost made out.” By the end of the story what should make the name stick?",
+          "options": [
+            "The one navigation system they forgot to rename the moon on.",
+            "A later offer to kiss made so plainly that the old name suddenly sounds coy."
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-13-89",
+          "sourceId": "this-or-that-pg-13-89",
+          "text": "A fictional adult writes “Even your handwriting makes me want to take you home.” What should their grown-up date choose to reply?",
+          "options": [
+            "Get the spelling wrong on purpose and ask whether that's still true.",
+            "Ask whether the offer would sound any different in their best handwriting."
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-13-90",
+          "sourceId": "this-or-that-pg-13-90",
+          "text": "An adult driving instructor in a rom-com says “I’d find the brake faster if I weren’t thinking about kissing you.” How should their crush react once parked?",
+          "options": [
+            "Turn the lesson into a fake quiz about the inside mirror.",
+            "Ask if they’d like to give the gear lever its dignity back and talk outside."
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-13-91",
+          "sourceId": "this-or-that-pg-13-91",
+          "text": "Two adults in a novel discover that a flower seller told each “They’re working up the nerve to ask you to stay in their bed.” How should they handle it?",
+          "options": [
+            "Compare notes and decide the seller improvised two matching rumors.",
+            "Keep talking about flowers and let the person who wants to ask do it later."
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-13-56",
+          "text": "An adult artist claims “My best work follows a night in your bed.” Their fictional date thinks it’s funny. What should an exhibit invite viewers to judge?",
+          "options": [
+            "“Which frame makes the artist look like they really mean it?”",
+            "“Which picture makes the artist's very bold theory sound least plausible?”"
+          ],
+          "sourceId": "this-or-that-pg-13-56"
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-13-58",
+          "text": "Two grown-ups buy peaches after one admits, “I asked you here because I hoped we’d make out afterward.” Which fruit would make a better comedy prop?",
+          "options": [
+            "The one peach so perfect they both want to save it.",
+            "A paper sack of fruit so ripe someone needs to make jam now."
+          ],
+          "sourceId": "this-or-that-pg-13-58"
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-13-69",
+          "text": "A grown-up tuba player has one musical response to an adult date saying “I’ve been imagining you in my pajamas. Awake.” What should they play?",
+          "options": [
+            "A tiny quiet pair of notes that still sounds a lot like a giggle.",
+            "Their grandest fanfare, badly muffled by a wool scarf."
+          ],
+          "sourceId": "this-or-that-pg-13-69"
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-13-73",
+          "text": "A fictional adult says “I don’t want to share a bank account. I just want to make out.” What is a funny halfway step for the pair?",
+          "options": [
+            "Two completely separate jars for the same regrettable arcade hobby.",
+            "One tiny coin purse labeled “Emergency hot date snacks.”"
+          ],
+          "sourceId": "this-or-that-pg-13-73"
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-13-85",
+          "text": "Two grown-up rivals in a cartoon noticed that “I'm hoping those lips are good for more than heckling” got them to stop arguing. What should they keep from the event?",
+          "options": [
+            "The foam finger they each made mistakenly big enough for two people.",
+            "The blank time-out card the referee handed them when the flirting started."
+          ],
+          "sourceId": "this-or-that-pg-13-85"
+        },
+        {
+          "id": "majority-wins-from-this-or-that-pg-13-94",
+          "text": "Two adult dates bought matching mistletoe and both hoped for “a much longer kiss than that.” In a farce, how should they use the extra plant?",
+          "options": [
+            "Set it out for sale and use the money on a date later.",
+            "Make an enormous arch and use it as an invitation to ask."
+          ],
+          "sourceId": "this-or-that-pg-13-94"
         }
       ]
     }
@@ -17925,9 +18339,169 @@
       "replace": [
         {
           "id": "overrated-or-underrated-pg-13-choice-20",
-          "text": "Telling someone you like them on the last day of term",
+          "text": "Filing “I keep thinking about your mouth” under “good conversations” in an adult romance's scrapbook",
           "parts": [],
           "sourceId": "editor-pv-7-pg-13-20-r2"
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-1",
+          "text": "A fictional hotel sign that says “Do not knock, we're still deciding whether to make out”",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-3",
+          "text": "A fictional adult saving the exact moment their date said “Let's try that kiss again” as the only sound in a home movie",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-4",
+          "text": "An adult romance advertised with “We spent the whole night together” over shots of two rival bakers waiting for dough to rise",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-5",
+          "text": "The fake library slip an adult gives their date marked “Please return for another kiss”",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-6",
+          "text": "A grown-up at a fictional race calling “I'd rather see those legs next to mine” just after announcing the winner",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-7",
+          "text": "In an adult farce, keeping the silk robe on after “Want to see what I wear when nobody's calling?” unexpectedly turns into a work call",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-8",
+          "text": "An invented adult pool match with “Loser gets to ask the winner out for a proper kiss” on the scoreboard",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-10",
+          "text": "The pretend customs stamp “One kiss, slightly smudged” on an adult romance's passport prop",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-11",
+          "text": "An imaginary adult date calling a second make-out break “a follow-up meeting” in a very serious voice",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-13",
+          "text": "A grown-up in a rom-com practicing “I could make you forget about that shirt” in an old garden apron",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-14",
+          "text": "An adult dance rehearsal where “Could we end a bit closer together?” keeps getting written into a routine that ends with a kiss",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-15",
+          "text": "An adult couple in a romance reenacting who asked to spend the night, when each remembers being the one who asked",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-16",
+          "text": "Giving an adult rom-com flirt “I'd wear less if I were you” a perfectly innocent second meaning through an overheating laundromat",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-18",
+          "text": "A fictional outdoor cinema date asking “Do you want me to move closer, or to kiss you?” just as the screen goes silent",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-19",
+          "text": "A made-up travel brochure pitching late checkout to two adult dates as “more time to be badly behaved in bed”",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-21",
+          "text": "The phrase “I'll award extra credit if you ask to kiss me” between two adult contestants in a made-up trivia final",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-24",
+          "text": "An adult flirt showing their crush a compass and saying “This thing says we should make out facing west”",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-25",
+          "text": "A fictional adult magician asking their date “Staying long enough to see what else I can take off?” after making a glove vanish",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-28",
+          "text": "A fictional adult's hot-water bottle with “Think of it as a portable cuddle until we're in the same bed” on the cover",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-30",
+          "text": "The made-up key tag “Probably for the bedroom” an adult gives their adult crush with keys to a garden shed",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-33",
+          "text": "A fake fairground tent advertising “A grown-up kissing lesson if you're both interested” beside its beginner juggling lesson",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-34",
+          "text": "A grown-up in a fictional mystery saying “Thanks for showing me a little more leg” when their date lifts the tablecloth to look for a spoon",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-2",
+          "text": "A fake flipbook that alternates a grown-up brushing lint off their date with the words “Can I kiss you instead?”",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-9",
+          "text": "An adult romance poster with “I'd kiss you till the weather changes” beneath a picture of the couple in a room with no windows",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-12",
+          "text": "A grown-up flirt in a radio comedy asking to “listen to your heartbeat from inside that bathrobe” while returning one earbud",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-29",
+          "text": "Calling a round of miniature golf “practice for a better kind of hole in one” in a fictional date between two adults",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-17",
+          "text": "An adult play's chandelier dimming by one bulb each time somebody says “I'd rather you stay the night”",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-31",
+          "text": "A grown-up fictional couple marking their last cherry tart “Reserved for whoever says they'd rather be kissed”",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-32",
+          "text": "An adult romance's busker slipping “Throw in a coin if you promise to think about me in bed” into a fictional song for one date",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-22",
+          "text": "The imaginary mix tape called “Songs I can't sing while you're kissing me” in an adult romance",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-23",
+          "text": "An adult wedding farce announcing “Practice kiss, for spacing only” as the two adults line up for a photo",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-pg-13-choice-26",
+          "text": "A grown-up character drawing a box on an imaginary lease marked “Definitely not asking you to move in, just to stay in my bed”",
+          "parts": []
         }
       ],
       "remove": [
@@ -21326,6 +21900,209 @@
           "text": "A favorite board or toy can survive being dropped without ever breaking again.",
           "parts": [
             "It becomes too heavy to comfortably carry outside the room where you first used the protection."
+          ]
+        },
+        {
+          "id": "take-the-deal-g-choice-51",
+          "text": "You get a year's supply of perfectly crisp apples of your favorite kind.",
+          "parts": [
+            "They all ripen on the same Saturday and lose their crunch by Monday."
+          ]
+        },
+        {
+          "id": "take-the-deal-g-choice-52",
+          "text": "You may take home any float from the town parade.",
+          "parts": [
+            "It has to be cut in half lengthwise, and you get just one side."
+          ]
+        },
+        {
+          "id": "take-the-deal-g-choice-53",
+          "text": "The library will paint your design on the biggest wall in town.",
+          "parts": [
+            "Three paint colors get drawn from a hat, with no redraws or substitutes."
+          ]
+        },
+        {
+          "id": "take-the-deal-g-choice-54",
+          "text": "You get a cake decorated with any entire scene you can describe.",
+          "parts": [
+            "The first slice makes the decoration vanish, even from photos you already took."
+          ]
+        },
+        {
+          "id": "take-the-deal-g-choice-57",
+          "text": "The best checkers player in the world teaches you to spot the strongest move for either side.",
+          "parts": [
+            "From then on, you can never be surprised by a good move in a game of checkers."
+          ]
+        },
+        {
+          "id": "take-the-deal-g-choice-58",
+          "text": "On a camping weekend, you get eight extra hours of completely clear night sky.",
+          "parts": [
+            "Those eight hours come out of the daylight that weekend."
+          ]
+        },
+        {
+          "id": "take-the-deal-g-choice-59",
+          "text": "Your favorite book character will read any story aloud to you.",
+          "parts": [
+            "They read the ending first, even when you've never heard the story before."
+          ]
+        },
+        {
+          "id": "take-the-deal-g-choice-60",
+          "text": "You can make a perfect copy of any interesting stone and leave the original where you found it.",
+          "parts": [
+            "Every copy, even of a pebble, weighs as much as a packed suitcase."
+          ]
+        },
+        {
+          "id": "take-the-deal-g-choice-62",
+          "text": "You get a jigsaw made from any photo you want.",
+          "parts": [
+            "Until the last piece is in, every piece looks plain white."
+          ]
+        },
+        {
+          "id": "take-the-deal-g-choice-64",
+          "text": "You get a night train through the mountains, and the glass roof makes the scenery look as bright as noon.",
+          "parts": [
+            "From the time you board until the train arrives in the morning, you stay wide awake."
+          ]
+        },
+        {
+          "id": "take-the-deal-g-choice-65",
+          "text": "You never have to sit through the planning for a family outing.",
+          "parts": [
+            "You give up your say in where everybody goes, even for an outing on your birthday."
+          ]
+        },
+        {
+          "id": "take-the-deal-g-choice-67",
+          "text": "You can get back one toy you loved and lost.",
+          "parts": [
+            "In return, you permanently give up a different toy you kept from the same time."
+          ]
+        },
+        {
+          "id": "take-the-deal-g-choice-68",
+          "text": "A board game maker puts a character you invent in every copy of its next game.",
+          "parts": [
+            "Everyone who plays as your character loses it first whenever a piece comes off the board."
+          ]
+        },
+        {
+          "id": "take-the-deal-g-choice-70",
+          "text": "The town will build a long ice slide that opens all winter.",
+          "parts": [
+            "To make space for it, the town permanently removes its only splash pad."
+          ]
+        },
+        {
+          "id": "take-the-deal-g-choice-72",
+          "text": "You can see exactly what one fossil looked like when it was alive.",
+          "parts": [
+            "The fossil turns to sand as soon as you see the living creature."
+          ]
+        },
+        {
+          "id": "take-the-deal-g-choice-73",
+          "text": "Your building blocks can turn into any design as soon as you describe it.",
+          "parts": [
+            "Every new design takes the pieces from the last masterpiece you wanted to keep, even if unused blocks are available."
+          ]
+        },
+        {
+          "id": "take-the-deal-g-choice-74",
+          "text": "You get gloves that catch any harmless object that slips out of your hands.",
+          "parts": [
+            "For one full minute after a catch, both gloves stay closed around the object and you can't use your hands for anything else."
+          ]
+        },
+        {
+          "id": "take-the-deal-g-choice-76",
+          "text": "You get a perfect recording of any live performance you attend, from the first sound to the last.",
+          "parts": [
+            "The recording can never include applause or any other reaction from the audience, even during the pauses."
+          ]
+        },
+        {
+          "id": "take-the-deal-g-choice-77",
+          "text": "You can call down enough fresh snow for a good snow day whenever you like.",
+          "parts": [
+            "The snow never sticks together, so it won't make even a small snowball or a snow person."
+          ]
+        },
+        {
+          "id": "take-the-deal-g-choice-78",
+          "text": "Any flower you press keeps all its color for years.",
+          "parts": [
+            "Doing it removes the flower's scent from every blossom on the same plant for the rest of the season."
+          ]
+        },
+        {
+          "id": "take-the-deal-g-choice-79",
+          "text": "Any sandcastle you sketch rises out of the beach exactly as you imagined it.",
+          "parts": [
+            "It collapses as soon as you back up far enough to see the whole thing at once."
+          ]
+        },
+        {
+          "id": "take-the-deal-g-choice-55",
+          "text": "Your favorite museum will keep the exhibits open for you and your friends after it closes.",
+          "parts": [
+            "Close-up time after hours comes with a permanent rule that you can't go to the same museum during opening hours again."
+          ]
+        },
+        {
+          "id": "take-the-deal-g-choice-56",
+          "text": "A cafe will invent a new sandwich just to suit your tastes every time you ask.",
+          "parts": [
+            "The cafe can never make the same sandwich twice, even if you go back and ask for it."
+          ]
+        },
+        {
+          "id": "take-the-deal-g-choice-61",
+          "text": "A pot can make a family recipe taste exactly as it did the first time you tried it.",
+          "parts": [
+            "After that meal, the same recipe always comes out completely different, even if you follow every step exactly."
+          ]
+        },
+        {
+          "id": "take-the-deal-g-choice-63",
+          "text": "A friendly turtle comes to spend a month in the pond closest to your home.",
+          "parts": [
+            "The ducks leave for that entire month and will only come back once the turtle is gone."
+          ]
+        },
+        {
+          "id": "take-the-deal-g-choice-66",
+          "text": "You get a picnic bag that can make everything inside it weigh nothing while you carry it.",
+          "parts": [
+            "The weight goes away only while you hold the bag directly over your head with both hands."
+          ]
+        },
+        {
+          "id": "take-the-deal-g-choice-71",
+          "text": "You can ride any seesaw with or without a partner.",
+          "parts": [
+            "Either way, the seats can never move more than half as fast as they normally would."
+          ]
+        },
+        {
+          "id": "take-the-deal-g-choice-75",
+          "text": "Your washing machine always pairs every sock as soon as it dries.",
+          "parts": [
+            "It pairs by thickness, even when the colors and the sizes are different, and paired socks stay joined until the next wash."
+          ]
+        },
+        {
+          "id": "take-the-deal-g-choice-80",
+          "text": "During a game of hide-and-seek, you can tell which half of the playground everyone is hiding in.",
+          "parts": [
+            "For every later round, everyone gets told which half of the playground you chose as soon as you hide."
           ]
         }
       ],
@@ -28071,13 +28848,13 @@
       "replace": [
         {
           "id": "unpopular-opinions-pg-13-78",
-          "text": "A group-chat apology only counts if the argument happened there too.",
+          "text": "If one adult tells another “I want that laugh in my bedroom,” the listener in a comedy should be allowed to ask whether their serious voice is invited too.",
           "parts": [],
           "sourceId": "cv-6-c-078-1-v2"
         },
         {
           "id": "unpopular-opinions-pg-13-86",
-          "text": "A first date with an exit time on the calendar is easier to enjoy.",
+          "text": "A fictional grown-up interrupted by a dying battery after saying “All I can think about is getting you under the covers” should use the last moment to give their date a time to call back.",
           "parts": [],
           "sourceId": "cv-6-c-086-1-v2"
         },
@@ -28389,6 +29166,146 @@
         {
           "id": "unpopular-opinions-pg-13-59",
           "text": "A made-up museum of disastrous adult dates should put “I'm better in bed when I've had enough sleep” on a souvenir neck pillow.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-13-70",
+          "text": "A fictional adult who gets “I'd have trouble behaving around you in that suit” should ask their date to define behaving before committing to the suit.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-13-71",
+          "text": "An adult antiques dealer in a romance should appraise the cheap key ring after telling their date “I like the thought of you bringing my keys back the morning after.”",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-13-73",
+          "text": "An adult whose date says “I never needed help with the shelves, I just wanted you in my bedroom” owes them one shelf before giving their answer.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-13-74",
+          "text": "In a romance, the adult who admits “I wanted to get you alone then and I still do” should suggest the terrible restaurant they first visited.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-13-75",
+          "text": "An adult dance-hall regular in a romance should be allowed to spend two tickets to ask for “the same dance, but somewhere we can stop counting the space between us.”",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-13-76",
+          "text": "“I wish there was evidence you slept here” should be the fictional adult's reason for giving their date an empty drawer, even if the date keeps it empty.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-13-82",
+          "text": "In a fictional adult couple's moving sale, the card that says “free if you stay the night” belongs on the ugly chair they both want to keep.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-13-83",
+          "text": "In a romance, the adult who writes “I was saving this entire corner for the things I wanted to say after we kiss” ought to leave that bit of the letter blank.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-13-84",
+          "text": "If a fictional adult answers “Want to find out how warm my bed is?” with “After this round,” the game should be finished even if their date immediately offers to concede.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-13-85",
+          "text": "A fictional grown-up should leave “I know twelve ways to get you alone, and this is my favorite” at the top of the dance invitation without listing the other eleven.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-13-87",
+          "text": "“I'd rather keep you up in my bed than close on time” is a better flirt from a fictional adult café owner if their invitation is for after work tomorrow.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-13-89",
+          "text": "A fictional adult who signs up as “needs practice asking you to come home with me” should let their date invent a worse fake name first.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-13-90",
+          "text": "The better reply to a fictional grown-up's “Make that dinner so late I have to stay” is a choice of two honest times.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-13-91",
+          "text": "An adult in a fantasy romance should choose a less impressive monument for the stroll once they announce “I'm bringing you somewhere I can concentrate on your lips.”",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-13-92",
+          "text": "The fictional adult who loses a flower-arranging contest and says “Would my prize have been a kiss behind the stall?” should get their date's honest guess at the winning margin.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-13-94",
+          "text": "After a coatroom clerk in a romance sees two adults pretend to share a lost ticket, “We left the ticket in the only corner where no one could see us kiss” deserves a small fine paid in exact change.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-13-97",
+          "text": "An adult in a romantic story should decline “Let's get away and stop sleeping separately” until the other adult names a day they can both actually take off.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-13-99",
+          "text": "A grown-up in a rom-com should pay the exact amount when their date writes “Forget the tip, give me another night alone with you” on a pretend receipt.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-13-100",
+          "text": "The best adult answer in a fictional romance to “Those jokes would go over much better in bed” is to retire the joke and keep the invitation.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-13-72",
+          "text": "If an adult at a pretend cinema says “I bought a second ticket so I'd have an excuse to spend two hours trying to look at anything but your lips,” their date should suggest a film they've both seen.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-13-77",
+          "text": "An adult in a romance who says “I can't look at your mouth like this and care about the wallpaper” should choose the ugliest guesthouse for their weekend invitation.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-13-79",
+          "text": "The adult who gets “That voice makes it hard to remember why we sleep in separate rooms” in a fictional flirt-off should be able to concede without coming up with a line of their own.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-13-96",
+          "text": "In a romance, “I like the way you look when nobody's allowed in” should work as the adults' password for a private evening exactly once.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-13-98",
+          "text": "The fictional adult who picks a silk sheet and says “Only because I can picture you in it” should include a plain, useful thing in the box as a second gift.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-13-80",
+          "text": "If an adult glances at their fictional date and says “My bed has room for either you or all these books,” the best response is a tiny coaster labeled “reserved.”",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-13-81",
+          "text": "A playlist called “songs I mistake for an invitation to your bed” is a better flirt from a fictional adult if it opens with the least seductive song they know.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-13-93",
+          "text": "An adult singer whose date says “That bass note makes me wonder what you'd sound like in my bedroom” should continue the rehearsal at the same pitch.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-13-95",
+          "text": "A fictional adult in a card game who says “I'd forget how to bluff if you kept watching my mouth” should have to reveal their next draw before their date replies.",
           "parts": []
         }
       ]
