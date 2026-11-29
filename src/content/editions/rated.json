@@ -14093,8 +14093,113 @@
       "replace": [
         {
           "id": "guess-the-group-split-from-never-have-i-ever-pg-13-31",
-          "text": "Would you go to a school dance wearing a friend's handmade jacket if the back said “Ask me to dance”?",
+          "text": "At a fictional adults-only alumni dance in the school gym, would you wear your friend's handmade jacket reading “Ask me to dance. If we click, ask how many buttons I'd leave done”?",
           "sourceId": "pd-10-pg-13-2-v1"
+        },
+        {
+          "id": "guess-the-group-split-from-never-have-i-ever-pg-13-5",
+          "sourceId": "never-have-i-ever-pg-13-5",
+          "text": "Would you keep the outtake where an adult says “I'm available” from the next room just as a fictional grown-up invites their date to cuddle in bed?"
+        },
+        {
+          "id": "guess-the-group-split-from-never-have-i-ever-pg-13-7",
+          "sourceId": "never-have-i-ever-pg-13-7",
+          "text": "Would you have someone in a fictional grown-up romance call a love bite “the zipper's lowest blow,” in front of the date who knows what happened?"
+        },
+        {
+          "id": "guess-the-group-split-from-never-have-i-ever-pg-13-8",
+          "sourceId": "never-have-i-ever-pg-13-8",
+          "text": "Would you keep the line “Your shirt looks great. I’d give it the night off if you asked” in a fictional adult date's attempt at a compliment?"
+        },
+        {
+          "id": "guess-the-group-split-from-never-have-i-ever-pg-13-9",
+          "sourceId": "never-have-i-ever-pg-13-9",
+          "text": "In a fictional hotel, would you have the adult put away the Do Not Disturb sign while they're waiting for their date to answer about sharing a bed?"
+        },
+        {
+          "id": "guess-the-group-split-from-never-have-i-ever-pg-13-11",
+          "sourceId": "never-have-i-ever-pg-13-11",
+          "text": "A fictional grown-up makes “Look underneath” sound like an undressing request while tapping a covered dish. Would you reveal the casserole and end the scene immediately?"
+        },
+        {
+          "id": "guess-the-group-split-from-never-have-i-ever-pg-13-14",
+          "sourceId": "never-have-i-ever-pg-13-14",
+          "text": "Would you have one grown-up say “Out of the party first” after their fictional date makes “Help me out of this” sound like it's about their clothes?"
+        },
+        {
+          "id": "guess-the-group-split-from-never-have-i-ever-pg-13-15",
+          "sourceId": "never-have-i-ever-pg-13-15",
+          "text": "Would you keep the flirty “There’s a spark” speech when static makes the sleeves of two imaginary adults stick together just before they ask about making out?"
+        },
+        {
+          "id": "guess-the-group-split-from-never-have-i-ever-pg-13-16",
+          "sourceId": "never-have-i-ever-pg-13-16",
+          "text": "Would you give an obstructive pet an “Intimacy Coordinator” credit in a fictional adult romance after it takes the only seat between two people trying to kiss?"
+        },
+        {
+          "id": "guess-the-group-split-from-never-have-i-ever-pg-13-19",
+          "sourceId": "never-have-i-ever-pg-13-19",
+          "text": "Would you leave the grown-up narrator saying “Heavy breathing” as a rom-com cuts from the idea of making out to two dates at the top of the stairs?"
+        },
+        {
+          "id": "guess-the-group-split-from-never-have-i-ever-pg-13-20",
+          "sourceId": "never-have-i-ever-pg-13-20",
+          "text": "Would you have a fictional grown-up recover from blurting “My bedroom” by saying “I skipped asking if you'd even like to go out”?"
+        },
+        {
+          "id": "guess-the-group-split-from-never-have-i-ever-pg-13-21",
+          "sourceId": "never-have-i-ever-pg-13-21",
+          "text": "Would you keep a grown-up's “What are you wearing” text if their fictional follow-up earnestly asks how many buttons the party dress code expects to stay done?"
+        },
+        {
+          "id": "guess-the-group-split-from-never-have-i-ever-pg-13-22",
+          "sourceId": "never-have-i-ever-pg-13-22",
+          "text": "Would you give a fictional adult “I've been practicing in bed” as the introduction to their entirely sincere rehearsal of a school committee speech?"
+        },
+        {
+          "id": "guess-the-group-split-from-never-have-i-ever-pg-13-23",
+          "sourceId": "never-have-i-ever-pg-13-23",
+          "text": "Would you leave in the adult rom-com scene where “My place or yours” is answered with an entirely sincere comparison of extension cords?"
+        },
+        {
+          "id": "guess-the-group-split-from-never-have-i-ever-pg-13-24",
+          "sourceId": "never-have-i-ever-pg-13-24",
+          "text": "Would you direct a fictional grown-up to almost whisper “I want you in my bed tonight” while the rest of their scene is at an ordinary speaking volume?"
+        },
+        {
+          "id": "guess-the-group-split-from-never-have-i-ever-pg-13-25",
+          "sourceId": "never-have-i-ever-pg-13-25",
+          "text": "After a grown-up comments twice on how quiet it is, would you have them finally say “Could it get quiet enough for me to ask about making out”?"
+        },
+        {
+          "id": "guess-the-group-split-from-never-have-i-ever-pg-13-29",
+          "sourceId": "never-have-i-ever-pg-13-29",
+          "text": "Would you keep an adult romance's “Next time I may not bother to bring a shirt” when the character hasn't asked if their date wants a next time?"
+        },
+        {
+          "id": "guess-the-group-split-from-never-have-i-ever-pg-13-30",
+          "sourceId": "never-have-i-ever-pg-13-30",
+          "text": "Would you have a fictional grown-up pocket the charm and say “I was hoping for a less portable meaning of get lucky” before their adult date can explain?"
+        },
+        {
+          "id": "guess-the-group-split-from-never-have-i-ever-pg-13-10",
+          "sourceId": "never-have-i-ever-pg-13-10",
+          "text": "Two grown-ups are leaning in for a long kiss when one mutters “It's getting too hot to wait” and lifts the melting dessert. Would you keep that line?"
+        },
+        {
+          "id": "guess-the-group-split-from-never-have-i-ever-pg-13-17",
+          "sourceId": "never-have-i-ever-pg-13-17",
+          "text": "Would you let a fictional adult date add “More kissing, less paperwork” as a write-in answer to a form about whether they want another date?"
+        },
+        {
+          "id": "guess-the-group-split-from-never-have-i-ever-pg-13-2",
+          "sourceId": "never-have-i-ever-pg-13-2",
+          "text": "Would you give the fictional grown-up who bragged about their kissing stamina a fresh first date after they ruin the goodnight by offering a handshake?"
+        },
+        {
+          "id": "guess-the-group-split-from-never-have-i-ever-pg-13-4",
+          "sourceId": "never-have-i-ever-pg-13-4",
+          "text": "Would you keep the line “I volunteered to walk you out because I hoped we'd work our way back to the bedroom” in an adult rom-com's doorway scene?"
         }
       ]
     }
