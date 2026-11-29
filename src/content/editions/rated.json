@@ -27085,13 +27085,233 @@
       "replace": [
         {
           "id": "predict-my-ranking-from-rank-it-pg-choice-55",
-          "text": "Your alarm plays through the speakers during a quiet toast. Rank the sounds you would most like people to hear.",
+          "text": "You brought leftovers to a pretend picnic, and the host announced them as auction prizes. Rank the ways you'd reclaim your lunch.",
           "options": [
-            "A flock of geese taking off",
-            "One voice saying “rise, champion”",
-            "Thirty seconds of elevator jazz"
+            "Bid one very official pretend crumb",
+            "Read the leftovers a note addressed “To Whom It Feeds”",
+            "Wave your matching empty plate as a lost-and-found claim"
           ],
           "sourceId": "pd-6-pg-1-v1"
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-choice-1",
+          "sourceId": "rank-it-pg-choice-1",
+          "text": "Rank the bake-sale mix-ups you'd most like to see in a pretend blooper reel.",
+          "options": [
+            "A bake-sale host advertising one cookie dropped on its own name card",
+            "The judge asking whether the lopsided cake bows on purpose",
+            "A tasting postponed while someone gets the pudding's paper collar out of their pocket"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-choice-5",
+          "sourceId": "rank-it-pg-choice-5",
+          "text": "Rank the scare signs you'd most enjoy seeing outside actual-looking businesses on an imaginary shopping street.",
+          "options": [
+            "A cartoon bakery's fake sign saying “Our buns will report you for loitering”",
+            "A pretend laundromat advertising “Every third load comes with one sock insult”",
+            "A fictional florist's notice saying “Plants may gossip about your watering schedule”"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-choice-8",
+          "sourceId": "rank-it-pg-choice-8",
+          "text": "Rank the mixed signals you'd most enjoy making a pretend show host explain to the whole room.",
+          "options": [
+            "An eager thumbs-up intended for the wrong baking team",
+            "A fake serious judge whose eyebrow twitches at every blunder",
+            "A volunteer's high sign that only makes the stage crew sit down"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-choice-12",
+          "sourceId": "rank-it-pg-choice-12",
+          "text": "Rank the apologies you'd most like somebody to deliver on your behalf after a tiny pretend party blunder.",
+          "options": [
+            "A tiny handwritten apology for spoiling the end of a one-line riddle",
+            "A huge paper banner apologizing for a single crumb",
+            "A toy megaphone saying “Excuse the unexpected shoe” to an empty hall"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-choice-16",
+          "sourceId": "rank-it-pg-choice-16",
+          "text": "A pretend help desk hears your request a little too creatively. Rank the unlikely deliveries you'd most enjoy receiving.",
+          "options": [
+            "An order for “two loud spoons” arriving with rubber earplugs",
+            "A request for a “soft exit” bringing a pillow to the door",
+            "An order for plain paper arriving with an actual paper plain full of model cows"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-choice-18",
+          "sourceId": "rank-it-pg-choice-18",
+          "text": "Rank the made-up rules you'd most enjoy seeing someone discover halfway through doing the exact thing the sign describes.",
+          "options": [
+            "A public “Soup may not be fanned with this napkin” sign",
+            "A café label reading “Please do not applaud the tip jar”",
+            "A tiny garden card saying “Anyone waving at the hedge takes a turn watering”"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-choice-20",
+          "sourceId": "rank-it-pg-choice-20",
+          "text": "Rank the imaginary events you'd most want to attend with the strange invitation left exactly as printed.",
+          "options": [
+            "A fictional book-club reminder reading “bring the casserole you want to discuss”",
+            "A costume-night schedule announcing “dress as the previous committee”",
+            "A notice about a quiet concert saying “whistle loudly to find your seat”"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-choice-24",
+          "sourceId": "rank-it-pg-choice-24",
+          "text": "Rank the excuses you'd most enjoy helping a friend defend after these harmless disasters at a pretend gathering.",
+          "options": [
+            "The wrong-way walker asking their friend whether the detour now counts as research",
+            "The party guest calling a lone misshapen bun “evidence from the original table”",
+            "The garden judge suggesting the sagging paper rosette “demonstrates humility”"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-choice-25",
+          "sourceId": "rank-it-pg-choice-25",
+          "text": "Rank the opening mishaps you'd most like an imaginary street festival to keep as the official start.",
+          "options": [
+            "A gardening host spotting the wrong team already wearing their prize rosettes",
+            "A music coach saluting the audience before discovering they're in a coat queue",
+            "A helpful neighbor calling the meeting “the parade” on the photocopied welcome sheet"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-choice-27",
+          "sourceId": "rank-it-pg-choice-27",
+          "text": "Rank the pretend referees whose very odd calls you'd most enjoy having to live with.",
+          "options": [
+            "The scorekeeper sorting toy-car winners by how politely they stopped",
+            "A marble referee handing out red cards to the floorboard",
+            "A pretend canoe marshal rewarding the team that splashed only itself"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-choice-28",
+          "sourceId": "rank-it-pg-choice-28",
+          "text": "Rank the sights you'd most enjoy watching a pretend curator defend in an exhibit titled “Please Don’t Lick It.”",
+          "options": [
+            "A wet leaf that sticks to a shoe like a fake tongue",
+            "A rubber duck with one eyebrow made of dried soap",
+            "A dish sponge apparently saving the strangest gray bubble for tomorrow"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-choice-31",
+          "sourceId": "rank-it-pg-choice-31",
+          "text": "Rank the decorating mistakes you'd most like a pretend party host to insist were entirely deliberate.",
+          "options": [
+            "A picture frame that only hangs straight if the audience tilts its head",
+            "A birthday decoration hung down so low the host has to duck to read it",
+            "A lamp shade wearing the wrong room's homemade “out of order” sign"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-choice-32",
+          "sourceId": "rank-it-pg-choice-32",
+          "text": "Rank the rogue sounds you'd most enjoy hearing while everybody is still trying to look solemn at an imaginary event.",
+          "options": [
+            "A microphone broadcasting only the crinkle of the announcer's empty snack bag",
+            "A door chime keeping a perfect beat with somebody's nervous toe taps",
+            "A kettle whistling from the stage right after the final bow"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-choice-35",
+          "sourceId": "rank-it-pg-choice-35",
+          "text": "Rank the claims to credit you'd most enjoy hearing an imaginary awards host politely question.",
+          "options": [
+            "Two friends each presenting the very same found button as proof they finished first",
+            "A group pretending a wrong bend on a short path was a guided tour of spare benches",
+            "A craft partner taking credit for the time the glue briefly held their elbows together"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-choice-38",
+          "sourceId": "rank-it-pg-choice-38",
+          "text": "Rank the poorly timed encouragement you'd most want a too-cheerful host to choose at an imaginary sports award night.",
+          "options": [
+            "A made-up audience encouraging the toy boat that was put on the shelf after the race",
+            "A host applauding a helper who only managed to carry in an empty basket",
+            "A living-room judge offering a small pep talk to the contestant already holding the prize"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-choice-39",
+          "sourceId": "rank-it-pg-choice-39",
+          "text": "Rank the odd welcomes you'd most enjoy seeing offered to a latecomer at a pretend club with very formal hospitality.",
+          "options": [
+            "A visitor offered the welcome cushion that belongs to the house broom",
+            "A host recommending the crunchy snack by pointing at a creaky chair",
+            "A real seat reserved for whichever guest arrived with the good cover story"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-choice-42",
+          "sourceId": "rank-it-pg-choice-42",
+          "text": "Rank the welcoming gestures you'd most enjoy a pretend guest graciously behaving as if they understood.",
+          "options": [
+            "An enthusiastic “welcome back” to a person who only came for an umbrella",
+            "A thank-you for a cup the host immediately takes back to rinse",
+            "A parade of applause for a tea towel arriving after the spill has dried"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-choice-44",
+          "sourceId": "rank-it-pg-choice-44",
+          "text": "Rank the messy clues you'd most enjoy having a pretend detective show a very squeamish witness.",
+          "options": [
+            "A portable jam spot that moves to the clean side of the serving board",
+            "A bowl with one noodle hanging over the edge like a grumpy eyebrow",
+            "A paper drink coaster that retains a very wet ghost in one corner"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-choice-45",
+          "sourceId": "rank-it-pg-choice-45",
+          "text": "Rank the minor stage mix-ups you'd most enjoy a pretend host acknowledging instead of hoping nobody saw.",
+          "options": [
+            "A stage helper bowing to the cardboard back of the award stand",
+            "A book-club host pretending their upside-down notes are a reading puzzle",
+            "A storyteller applauding the guest who quietly passed back a lost shoe"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-choice-53",
+          "sourceId": "rank-it-pg-choice-53",
+          "text": "A pretend neighborhood archive collects paperwork that gave away a silly mistake. Rank the exhibits you'd most want it to keep.",
+          "options": [
+            "A pretend fan club marking the whole crowd present when they can only see their own reflections",
+            "A birthday host using their practice grocery list for a very confident welcome speech",
+            "A comic parent discovering a school form has one extra box for “favorite excuse so far”"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-choice-34",
+          "sourceId": "rank-it-pg-choice-34",
+          "text": "At a pretend museum, a tour guide has to quote three ridiculous excuses submitted for little public mistakes. Rank the ones you’d most enjoy hearing in a straight voice.",
+          "options": [
+            "A note blaming the crooked paper garland on an unfamiliar law of gravity",
+            "A make-believe musician claiming their missed starting note was waiting for a bus",
+            "A cartoon shopkeeper explaining an empty jar as a particularly careful painting of air"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-choice-47",
+          "sourceId": "rank-it-pg-choice-47",
+          "text": "A pretend printer puts the hosts’ private practice thank-yous into the official awards program. Rank the ones you’d most enjoy reading before the hosts spot the mix-up.",
+          "options": [
+            "A fictional gardener thanking the person who put one false leaf in the right scrapbook",
+            "A flustered library volunteer congratulating a reader for catching a backward bookmark",
+            "A race announcer crediting a spare shoelace for showing where the start actually was"
+          ]
         }
       ]
     },
