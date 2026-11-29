@@ -73,8 +73,8 @@ test("numeric guesses reject invalid input, award ties, and can be corrected bef
   const answer = Number(
     banks["closest-guess-wins"].find((c) => c.text === text)!.value,
   );
-  await page.getByLabel("Player 1 guess").fill(String(answer - 1));
-  await page.getByLabel("Player 2 guess").fill(String(answer + 1));
+  await page.getByLabel("Player 1 guess").fill((answer - 1).toFixed(3));
+  await page.getByLabel("Player 2 guess").fill((answer + 1).toFixed(3));
   await button(page, "Check guesses").click();
   await expect(page.getByText(/\+1 point$/)).toHaveCount(2);
   await button(page, "Edit guesses").click();
