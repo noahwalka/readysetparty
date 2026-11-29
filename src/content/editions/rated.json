@@ -5452,6 +5452,267 @@
             "Backstage distraction crew"
           ],
           "sourceId": "pd-8-pg-1-v1"
+        },
+        {
+          "id": "draft-your-crew-event-pg-1",
+          "text": "Restart a pretend awards lunch after the host thanks the entire room for the mustard stain on the Mayor's napkin, thinking it's a fancy signature.",
+          "options": [
+            "Napkin mark translator",
+            "Speech save writer",
+            "Fresh place-setting runner"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-3",
+          "text": "Get the grand opening of a pretend grocery store back on track when the ribbon comes loose and decorates the wrong automatic door.",
+          "options": [
+            "Ribbon recovery lead",
+            "Shop entrance shepherd",
+            "Ceremony restart cue"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-4",
+          "text": "Give all the visitors their pretend passport stamps after the stamp printer substitutes “Will return to apologize” for the town's name.",
+          "options": [
+            "Stamp pardon editor",
+            "Passport queue listener",
+            "Bad-print replacement clerk"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-5",
+          "text": "Break up a pretend sock-only surprise meeting after somebody's normally quiet slippers squeak out their hiding spot from underneath the curtain.",
+          "options": [
+            "Slipper noise doctor",
+            "Curtain lookout",
+            "Sneak-route escort"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-7",
+          "text": "Finish a fake weather segment when a collapsing layer cake starts sending the studio its own rolling hail made of chocolate buttons.",
+          "options": [
+            "Button hail collector",
+            "Cake tilt spotter",
+            "Forecast fill-in reporter"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-8",
+          "text": "Help a fictional library preserve a carefully planned silent minute when a row of patrons keeps mistaking a puppet's exaggerated elbow stretch for a wave to speak.",
+          "options": [
+            "Elbow signal interpreter",
+            "Quiet seat rearranger",
+            "Silence restart usher"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-9",
+          "text": "Settle a pretend soda stand's trick refund when a drawer of paper money has been swapped with invitations that only look like banknotes when folded.",
+          "options": [
+            "Fake tender sorter",
+            "Refund balance clerk",
+            "Party invitation retriever"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-10",
+          "text": "Prepare a toy honor guard for a dignified procession after the first saluting glove opens up and drops lint on the entire pretend court.",
+          "options": [
+            "Glove seam spotter",
+            "Royal lint lifter",
+            "March restart caller"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-14",
+          "text": "Correct a pretend crossword competition after a backwards pencil mark turns “Fine” into “Mine” and the announcer awards the entire table to the champion.",
+          "options": [
+            "Lead-letter fixer",
+            "Table claim negotiator",
+            "Corrected result caller"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-15",
+          "text": "Get a pretend banquet ready after someone hands the decorator the washable labels meant to warn about very sticky chair legs.",
+          "options": [
+            "Sticky-chair tester",
+            "Decor label translator",
+            "Guest seat redirector"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-16",
+          "text": "Save an imaginary printing demonstration from embarrassment when the first page off the press is an apology for the demonstration starting too late.",
+          "options": [
+            "Actual demo page finder",
+            "Early apology emcee",
+            "Print order setter"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-17",
+          "text": "Bring a pretend parcel marked “Nothing fragile” past the host after the box releases a very loud squelch every time somebody asks whether it can easily break.",
+          "options": [
+            "Squelch source scout",
+            "Dry carry tray maker",
+            "Parcel cover-story coach"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-18",
+          "text": "Clean up a model town's opening ceremony after the new fountain sprays a guest's face with paper confetti instead of water.",
+          "options": [
+            "Confetti feed stopper",
+            "Dry-paper rescuer",
+            "Fountain tour guide"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-20",
+          "text": "Help a pretend palace deliver the right honors after five long bows go to a coat stand everybody mistakes for the visiting ambassador.",
+          "options": [
+            "Fancy rack disguise spotter",
+            "Ambassador greeting broker",
+            "Bow sequence rescuer"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-21",
+          "text": "Return an imaginary rain parade to its original plan after someone shakes out a giant cloth dog and everyone thinks the rain finally started.",
+          "options": [
+            "Spray distance scout",
+            "Cloth-dog dry keeper",
+            "Rain story repair host"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-22",
+          "text": "Fix a pretend box office after a “Free for people wearing nice smiles” sign is accidentally switched with the sign over the coatroom.",
+          "options": [
+            "Sign location detective",
+            "Coat queue disentangler",
+            "Friendly admission announcer"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-28",
+          "text": "Open a make-believe swap meet after a volunteer has playfully gift-wrapped the checkout bell and nobody can tell whether they've already been served.",
+          "options": [
+            "Wrapped bell tracker",
+            "Beside-the-line signaler",
+            "Sale count reconciler"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-29",
+          "text": "Finish a pretend room tour after a guide praises a folded ironing board as an extremely minimalist chair and an eager guest goes to sit on it.",
+          "options": [
+            "Chair-swapping runner",
+            "Board placement fixer",
+            "Polite tour recovery lead"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-30",
+          "text": "Give a pretend craft fair an orderly welcome after the entrance's peel-off arrows mark everybody's elbows instead of the route through the booths.",
+          "options": [
+            "Arrow stack untangler",
+            "Correct route relabeler",
+            "Elbow note returner"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-31",
+          "text": "Set a fake relay back on course after the clue “Pass the baton” is printed as “Pass the bacon” and the snack crew starts running with the first runner.",
+          "options": [
+            "Relay cue copy fixer",
+            "Breakfast parcel recoverer",
+            "Restart line arranger"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-33",
+          "text": "Protect an imaginary art sale from cocoa footprints after the decorator accidentally lays the guests' floor mat on top of the snack table.",
+          "options": [
+            "Dry entrance spotter",
+            "Cocoa mark wiper",
+            "Mat move coordinator"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-35",
+          "text": "Bring back the guests at a fictional community play after a very loud fabric tear from behind the curtain gets mistaken for an interval bell.",
+          "options": [
+            "Tear repair steward",
+            "Intermission correction caller",
+            "Audience return organizer"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-36",
+          "text": "Settle a pretend picnic committee's disagreement after a dropped bread roll is labeled the judge's “extra crunchy sample” before anyone can confess what happened.",
+          "options": [
+            "Sample tray memory keeper",
+            "Bread switch sponsor",
+            "Friendly judging timekeeper"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-37",
+          "text": "Help the tour of a fictional sculpture show continue after a host bows and shakes a toy bird out of their hat during the strict no-interruptions introduction.",
+          "options": [
+            "Hat pocket inspector",
+            "Toy bird pick-up guide",
+            "Gallery talk salvager"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-38",
+          "text": "Get a fictional scent booth ready for its quiet opening after “Spring Meadow” comes out smelling strongly of old cabbage and the host still claims those flowers are very rare.",
+          "options": [
+            "Bottle aroma identifier",
+            "Booth air-out planner",
+            "Host demonstration saver"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-6",
+          "text": "Correct a fictional bakery's cookie order after “For your inspection” comes out as “For your indigestion” on every display biscuit.",
+          "options": [
+            "Word stencil repairer",
+            "Correct biscuit tray sorter",
+            "Odd-order receiver"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-12",
+          "text": "Keep a pretend museum's grand opening friendly after its most prized stone gets mistaken for a plum and served on a dessert spoon.",
+          "options": [
+            "Exhibit stone identifier",
+            "Dessert spoon clean swapper",
+            "Presenter's gentle excuse writer"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-13",
+          "text": "Settle a fictional comedy club's billing after a stagehand records the warm-up clown saying “Don't laugh until I'm gone” and plays it during every later performer's first joke.",
+          "options": [
+            "Stray recording finder",
+            "Performer reset escort",
+            "House timing announcer"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-34",
+          "text": "Rescue a pretend lunch service after a host prints the instructions for folding fancy napkins where the menu was supposed to list the soup.",
+          "options": [
+            "Napkin shape explainer",
+            "Soup list replacement writer",
+            "Hungry table pacifier"
+          ]
         }
       ]
     },
@@ -7417,6 +7678,122 @@
         {
           "id": "find-common-ground-g-edition-13",
           "text": "In an imaginary town you can nominate a harmless sound to mean that a neighbor is ready to say hello. Which sounds would everybody welcome?"
+        },
+        {
+          "id": "find-common-ground-g-edition-18",
+          "text": "Which ways back into a make-believe game would you all consider fair after a piece is caught?"
+        },
+        {
+          "id": "find-common-ground-g-edition-19",
+          "text": "A fictional river splits a small town. What would you all enjoy organizing together from opposite banks?"
+        },
+        {
+          "id": "find-common-ground-g-edition-20",
+          "text": "In an imaginary public square, which places would you all leave clear even during a make-believe festival?"
+        },
+        {
+          "id": "find-common-ground-g-edition-21",
+          "text": "A fast hare and a patient snail are on the same pretend team. Which jobs would you all let them divide?"
+        },
+        {
+          "id": "find-common-ground-g-edition-22",
+          "text": "A made-up group tune is a bit too fast. What changes would everyone try before choosing a new tune?"
+        },
+        {
+          "id": "find-common-ground-g-edition-23",
+          "text": "What useful things would you all put in a free lending cupboard in an invented neighborhood?"
+        },
+        {
+          "id": "find-common-ground-g-edition-25",
+          "text": "A pretend stone arch is coming apart. What uses for the recovered stones would you all be happy with?"
+        },
+        {
+          "id": "find-common-ground-g-edition-26",
+          "text": "When would you all make an exception to a pretend reading room's rule against talking?"
+        },
+        {
+          "id": "find-common-ground-g-edition-28",
+          "text": "An imaginary neighborhood has one barrel of saved rainwater. What uses for it would everyone agree make sense?"
+        },
+        {
+          "id": "find-common-ground-g-edition-29",
+          "text": "A tiny animal crossing blocks a pretend lane for a while. What would you all like the waiting travelers to do?"
+        },
+        {
+          "id": "find-common-ground-g-edition-30",
+          "text": "An imaginary contest has no cameras. What would you all accept as a fair way to prove a silly record was broken?"
+        },
+        {
+          "id": "find-common-ground-g-edition-31",
+          "text": "When would everyone in a pretend team contest let the player in front trade places with another player?"
+        },
+        {
+          "id": "find-common-ground-g-edition-32",
+          "text": "Which places in an invented playground would you all keep shady even if the rest could be sunny?"
+        },
+        {
+          "id": "find-common-ground-g-edition-33",
+          "text": "What would everyone change if a pretend contest is meant to measure steadiness and the floor keeps tilting?"
+        },
+        {
+          "id": "find-common-ground-g-edition-34",
+          "text": "A make-believe river ferry can keep only a small part of its deck dry. What would you all put in that space?"
+        },
+        {
+          "id": "find-common-ground-g-edition-35",
+          "text": "A pretend sporting event has to move into a small room. Which parts would you all keep?"
+        },
+        {
+          "id": "find-common-ground-g-edition-36",
+          "text": "In an invented town, one magic word makes a stuck thing open. What would you all want it to be able to open?"
+        },
+        {
+          "id": "find-common-ground-g-edition-37",
+          "text": "What deliveries would everybody let an invented courier take the long way on, so the journey can actually help?"
+        },
+        {
+          "id": "find-common-ground-g-edition-38",
+          "text": "An imaginary workshop has beginners of different ages. What tasks would you all let a learner choose to show what they can do?"
+        },
+        {
+          "id": "find-common-ground-g-edition-39",
+          "text": "You all get to pick a shape for an imaginary flag without using stars, hearts or letters. Which shapes would everyone accept?"
+        },
+        {
+          "id": "find-common-ground-g-edition-40",
+          "text": "A fictional dye shop can produce just two colors at a time. What jobs would everybody give it?"
+        },
+        {
+          "id": "find-common-ground-g-edition-42",
+          "text": "An invented parade starts at both ends of a long street. What moments should both sides get to enjoy?"
+        },
+        {
+          "id": "find-common-ground-g-edition-43",
+          "text": "What places would everybody give an imaginary treasure hunter to search if the prize has to remain visible?"
+        },
+        {
+          "id": "find-common-ground-g-edition-44",
+          "text": "An invented hall repeats the last three words people say. Which ways of using that echo would you all find helpful or fun?"
+        },
+        {
+          "id": "find-common-ground-g-edition-45",
+          "text": "A make-believe festival wants one spare umbrella station. What rules about borrowing and returning would everybody agree on?"
+        },
+        {
+          "id": "find-common-ground-g-edition-46",
+          "text": "A pretend town keeps its carnival running when one attraction fails. Which changes would everyone enjoy instead of closing the whole day?"
+        },
+        {
+          "id": "find-common-ground-g-edition-47",
+          "text": "What would you all keep in the rules of a make-believe game if they had to fit in only three lines?"
+        },
+        {
+          "id": "find-common-ground-g-edition-48",
+          "text": "When would everybody agree to use different signals for “I'm ready for my turn” and “I'm ready to help”?"
+        },
+        {
+          "id": "find-common-ground-g-edition-49",
+          "text": "A pretend games day can combine two events to make one round. Which pairings would you all enjoy watching?"
         }
       ]
     },
@@ -9462,7 +9839,7 @@
       "replace": [
         {
           "id": "group-awards-pg-edition-98",
-          "text": "The Wrong Number Award, for turning a stranger's accidental hello into a cheerful thirty-second conversation.",
+          "text": "The Generous Superscript Ribbon, for noticing a made-up club's strict motto prohibits “any crabby faces” and allowing one member to draw a happy crab underneath",
           "sourceId": "pd-7-pg-3-v1"
         },
         {
@@ -9652,6 +10029,74 @@
         {
           "id": "group-awards-pg-edition-68",
           "text": "The Wrong Costume Right Hat Award, for suggesting the pretend pirate who borrowed a bee costume change their opening line to “Stand and deliver the pollen”"
+        },
+        {
+          "id": "group-awards-pg-edition-72",
+          "text": "The Most Helpful Double Agent Award, for giving both sides of a pretend pillow fort argument the same secret tip: “One of you should hold the roof up”"
+        },
+        {
+          "id": "group-awards-pg-edition-77",
+          "text": "The Honest Handicap Medal, for giving a guessing game player a point for accurately warning everyone that the clue they're about to give is terrible"
+        },
+        {
+          "id": "group-awards-pg-edition-78",
+          "text": "The Whispered Bailout Award, for offering a mock spelling bee contestant a fresh start after they try to spell “silence” by shushing the judges"
+        },
+        {
+          "id": "group-awards-pg-edition-79",
+          "text": "The Emergency Compliment Clause, for inventing a ceasefire when one person in a pretend insult duel slips up and says “That's actually a very good point”"
+        },
+        {
+          "id": "group-awards-pg-edition-80",
+          "text": "The Hiccup Holiday Ribbon, for suggesting a pretend speaker save the rest of their remarks after a hiccup comes out exactly where their speech says “One last thing”"
+        },
+        {
+          "id": "group-awards-pg-edition-82",
+          "text": "The Safe Landing Award, for accepting a fake fine for parking an imaginary flying carpet two inches off the ground and asking how much lower it has to go"
+        },
+        {
+          "id": "group-awards-pg-edition-84",
+          "text": "The Right to Celebrate Ribbon, for asking a pretend referee where the line is on excessive celebration after they lead the longest victory dance"
+        },
+        {
+          "id": "group-awards-pg-edition-88",
+          "text": "The Part-Time Lookout Medal, for letting a pretend secret agent keep their lookout job after they use the entire stakeout to teach a suspicious pigeon one dance step"
+        },
+        {
+          "id": "group-awards-pg-edition-89",
+          "text": "The Full-Service Apology Award, for suggesting a pretend knight sent to say sorry bring their own broom after the knight's horse scatters the welcome flowers"
+        },
+        {
+          "id": "group-awards-pg-edition-90",
+          "text": "The Role Reversal Ribbon, for handing the pretend school inspector a sheet of blank paper after they ask to see how firmly everybody writes “I won't doodle”"
+        },
+        {
+          "id": "group-awards-pg-edition-91",
+          "text": "The Pajamas by Appointment Award, for giving the pretend committee member who took “something to sleep on” literally the honor of calling the debate's first nap break"
+        },
+        {
+          "id": "group-awards-pg-edition-95",
+          "text": "The One Honest Hint Award, for suggesting an imaginary maze designer add their own initials to the false escape route they keep accidentally taking on demonstrations"
+        },
+        {
+          "id": "group-awards-pg-edition-96",
+          "text": "The Early Retirement Ribbon, for inviting a pretend fortune teller to retire mid-sentence after they predict their own retirement party starts in two minutes"
+        },
+        {
+          "id": "group-awards-pg-edition-100",
+          "text": "The Mud Recess Ribbon, for pausing an imaginary garden tour after a guide introduces a mud puddle as an exhibit and its first visitor announces “I'll take it”"
+        },
+        {
+          "id": "group-awards-pg-edition-83",
+          "text": "The Time to Think Medal, for offering a pretend debate moderator one free pause when they cheerfully declare they've already forgotten which side they're on"
+        },
+        {
+          "id": "group-awards-pg-edition-86",
+          "text": "The Personal Snow Day Award, for letting a pretend skater who dramatically announces they have no brakes sit down and commentate their own very slow finish"
+        },
+        {
+          "id": "group-awards-pg-edition-92",
+          "text": "The Unclaimed Slogan Cup, for offering both sides in a pretend school election a tie after their rival speeches accidentally end in “More recess for everybody”"
         }
       ]
     },
@@ -39121,6 +39566,98 @@
         {
           "id": "who-knows-me-best-pg-13-edition-55",
           "text": "My grown-up date keeps a pair of opera gloves on through our whole speech rehearsal and says, “You haven't asked if I wanted those taken off with the usual method or with your teeth.” Would I ask what the usual method is or say I'd like that line written down first?"
+        },
+        {
+          "id": "who-knows-me-best-pg-13-edition-71",
+          "text": "My fictional grown-up date says “You have five seconds to seduce me using only a spoon.” Which boast would I use, that it can stir up trouble or that it holds exactly one serving of irresistible charm?"
+        },
+        {
+          "id": "who-knows-me-best-pg-13-edition-73",
+          "text": "In a rom-com about adults, my date holds up a crossword and says “Four letters for what happens when you say my name that close to my neck.” Would I try “Melt” or deliberately write “Oops”?"
+        },
+        {
+          "id": "who-knows-me-best-pg-13-edition-74",
+          "text": "In a fictional adult heist comedy, my would-be sweetheart sends “Your fingerprints are all over my alibi” after I flirted with them using police jargon. Would I file a mock confession or ask which compliments are admissible as evidence?"
+        },
+        {
+          "id": "who-knows-me-best-pg-13-edition-76",
+          "text": "My invented adult date labels the jar of exceptionally hot mustard “Only for people who can handle a little heat” and gives the label a very pointed look. Would I answer the flirt or pretend to ask for the mild version?"
+        },
+        {
+          "id": "who-knows-me-best-pg-13-edition-77",
+          "text": "In a fictional romance between adults, my character's date calls a half-finished jigsaw “the closest we'll get to finishing anything if you keep flirting like that.” Would I offer to name a missing piece after them or ask what else I'm distracting them from?"
+        },
+        {
+          "id": "who-knows-me-best-pg-13-edition-78",
+          "text": "In a made-up adult cooking show, my date privately awards me “surprisingly good chemistry” after I hand them the wrong ingredient with a wink. Which would I rather defend, the wink or the recipe?"
+        },
+        {
+          "id": "who-knows-me-best-pg-13-edition-83",
+          "text": "A fictional adult flirt offers my character two library stamps for our romance, “Due back eventually” and “Too good to return on time.” Which label would I rather take as a compliment?"
+        },
+        {
+          "id": "who-knows-me-best-pg-13-edition-85",
+          "text": "An adult playing my date in a fictional shoe-shop comedy says “I'll believe you're here for the laces when you stop trying to tie me down with compliments.” Would I offer one last compliment or invent a harmless excuse about the knot I can't tie?"
+        },
+        {
+          "id": "who-knows-me-best-pg-13-edition-91",
+          "text": "In an invented adult game-show parody, my date asks if our conspicuously flirty banter should be scored for timing or for “the ability to make me lose my place.” Which scoring rule would I choose?"
+        },
+        {
+          "id": "who-knows-me-best-pg-13-edition-94",
+          "text": "Two adults in a fictional romance are making an imaginary thermostat with only two settings. My date labels them “Perfectly normal” and “You know exactly why it's warmer.” Which setting would I leave selected after they catch me blushing?"
+        },
+        {
+          "id": "who-knows-me-best-pg-13-edition-95",
+          "text": "My character and an adult date in a fictional pottery show have to name the piece that tilted when they winked at me. Would I call it “Distracted for a Reason” or “Still Technically Upright”?"
+        },
+        {
+          "id": "who-knows-me-best-pg-13-edition-96",
+          "text": "In an adult romance farce, my date offers to return a borrowed pen if I stop describing their handwriting as “inappropriately attractive.” Would I rather have my pen back or ask for a second signed receipt?"
+        },
+        {
+          "id": "who-knows-me-best-pg-13-edition-97",
+          "text": "My fictional adult date asks whether a redacted report of our flirt should hide “I was trying to impress you” or “That look made me forget my own name.” Which line would I leave visible?"
+        },
+        {
+          "id": "who-knows-me-best-pg-13-edition-70",
+          "text": "Two adults in a fictional romance try to straighten a crooked picture together. My date says “I can look up for only so long before I start looking at you.” Would I ask them to check the frame or admit I had already stopped looking up?"
+        },
+        {
+          "id": "who-knows-me-best-pg-13-edition-79",
+          "text": "In a comedy with two fictional adults, my date gives their scrabble-like game the imaginary tile “SMOLDER,” worth fifty points only if said about a person. Would I spend it on them or invite them to demonstrate what it means?"
+        },
+        {
+          "id": "who-knows-me-best-pg-13-edition-80",
+          "text": "In an adult rom-com, my date puts a postcard-shaped “Do not disturb” sign on a model train carriage. “It really means you've distracted me enough for the rest of the ride.” Would I turn it around or write “fully understood” on the back?"
+        },
+        {
+          "id": "who-knows-me-best-pg-13-edition-81",
+          "text": "My grown-up date in a fictional romance chooses the sound of a bowling ball settling on wood to describe how convincingly my flirt made them stop in their tracks. Would I offer the word “struck” for our imaginary report or ask what sound would count as flirting back?"
+        },
+        {
+          "id": "who-knows-me-best-pg-13-edition-82",
+          "text": "My grown-up character in a fictional romance offers to hide the extra clue in a treasure hunt. My date says “If you want me to come looking for you, you could just ask.” Would I invent a riddle or write out the invitation plainly?"
+        },
+        {
+          "id": "who-knows-me-best-pg-13-edition-88",
+          "text": "In a fictional farce with two grown-ups, my date says “I can fit either one lamp or the way you look at me into the definition of ‘soft lighting.’” Would I nominate the lamp or ask them to put their definition in a glossary?"
+        },
+        {
+          "id": "who-knows-me-best-pg-13-edition-89",
+          "text": "My fictional adult date puts an “A little too revealing” sticker on the model theater just as its trapdoor opens and I admit how attractive I find them. Would I shut the tiny hatch or offer to stand by what I said?"
+        },
+        {
+          "id": "who-knows-me-best-pg-13-edition-93",
+          "text": "My fictional adult date insists the invitation to our pretend midnight art show should say either “Look with your eyes” or “Ask the artist what else they had in mind.” Which wording would I leave on the door after they call both a delicious tease?"
+        },
+        {
+          "id": "who-knows-me-best-pg-13-edition-98",
+          "text": "In a fictional adult romance, my date prints “Not liable for sudden loss of poise” on our make-believe skating tickets. Would I keep that small warning or ask for the version that admits I wanted their steadying arm all along?"
+        },
+        {
+          "id": "who-knows-me-best-pg-13-edition-99",
+          "text": "In a grown-up rom-com, my date watches me oil a cutting board. “I was about to make you a much less respectable offer involving massage oil,” they say. “Should I ask the board for a referral?” Would I blame the board for showing off or ask about the offer?"
         }
       ]
     }
