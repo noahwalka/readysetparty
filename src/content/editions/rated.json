@@ -17055,7 +17055,7 @@
       "replace": [
         {
           "id": "overrated-or-underrated-g-choice-55",
-          "text": "The seat right behind the bus driver",
+          "text": "A race with the finish hidden around a corner",
           "parts": [],
           "sourceId": "editor-pv-7-g-75-r1"
         },
@@ -17212,6 +17212,316 @@
         {
           "id": "overrated-or-underrated-g-choice-11",
           "text": "Keyboards that make one audible click per letter",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-13",
+          "text": "Starting a series with the middle book",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-14",
+          "text": "A cartoon that opens on the same view every episode",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-15",
+          "text": "Family stories with two versions of the ending",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-16",
+          "text": "A cloudy afternoon at the beach",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-18",
+          "text": "A street performer who changes the act for whoever stops",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-20",
+          "text": "Clapping before a concert’s final note has faded",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-21",
+          "text": "Watching a pianist’s hands instead of their face",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-22",
+          "text": "A relay where each runner follows a different route",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-23",
+          "text": "Naming the routes on a climbing wall",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-24",
+          "text": "A complete lap of a fair before picking an activity",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-26",
+          "text": "Stopping a practice session after one good catch",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-27",
+          "text": "Switching to a softer ball halfway through a friendly game",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-28",
+          "text": "A magic show that explains one trick at the end",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-29",
+          "text": "Leaving an easy-looking riddle unanswered until tomorrow",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-31",
+          "text": "A final bow for the crew who worked behind the stage",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-32",
+          "text": "Listening to a sports broadcast while attending the match",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-34",
+          "text": "A painting made with a single color and its shades",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-35",
+          "text": "Watching a short film twice in a row",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-36",
+          "text": "Seeing rain reach a sidewalk chalk picture",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-37",
+          "text": "A two-person thank-you speech",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-38",
+          "text": "Giving exactly one letter in your handwriting a special style",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-39",
+          "text": "Reading a newspaper’s corrections before any of the articles",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-40",
+          "text": "Sketching a face without lifting the pencil",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-41",
+          "text": "Drying your hair outdoors instead of using a hair dryer",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-44",
+          "text": "Trying the other hand for the first attempt at a new craft",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-45",
+          "text": "Writing down just one word a book taught you",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-46",
+          "text": "Floating a paper boat in a shallow puddle",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-47",
+          "text": "Leaving a few fallen petals beneath a flowering tree",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-48",
+          "text": "A light display you can visit before the sky goes dark",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-33",
+          "text": "A rematch right after a short friendly competition",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-43",
+          "text": "A short radio play with no narrator",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-49",
+          "text": "Pet shows that give a prize for calm behavior",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-50",
+          "text": "Walking across fallen leaves for the sound they make",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-51",
+          "text": "A parade with people walking and no floats",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-52",
+          "text": "Learning somebody else’s old playground chant",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-53",
+          "text": "Balancing a seesaw without either end touching down",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-54",
+          "text": "Drawing names from a hat to decide who goes first",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-56",
+          "text": "Drawing a word in the shape of what it names",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-57",
+          "text": "Making welcome signs for the class that will use a room next year",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-58",
+          "text": "An event where first-time visitors get their own welcome announcement",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-59",
+          "text": "A scavenger hunt where you collect stories instead of objects",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-60",
+          "text": "Introducing two people through something they just noticed together",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-61",
+          "text": "Bringing an old friend to a group where you're both new",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-62",
+          "text": "Saying “nice to meet you” when you’re leaving",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-63",
+          "text": "A community festival that opens with one activity for everyone",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-64",
+          "text": "Dressing up just for one silly photo",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-65",
+          "text": "Wearing another team’s colors at your own practice",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-66",
+          "text": "Hearing a story in the place where it happened",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-67",
+          "text": "A family concert that lets the audience pick its opening song",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-69",
+          "text": "A foggy morning with just the nearest trees visible",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-70",
+          "text": "Being the first person to leave footprints in fresh snow",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-71",
+          "text": "Getting to meet a real person after hearing a story about them",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-72",
+          "text": "Opening a window just far enough to hear the rain",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-73",
+          "text": "A tour of a historic house people still use",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-74",
+          "text": "A shared diary with a different writer each day",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-75",
+          "text": "Watching an artist set out the tools before they make anything",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-76",
+          "text": "Handing back a borrowed book with one small question written on a slip",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-77",
+          "text": "Doing the last part of a public garden visit in light rain",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-78",
+          "text": "Paying for a short lesson and spending most of it asking questions",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-79",
+          "text": "Giving out the same small ribbon to participants and helpers",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-80",
+          "text": "A banner you leave up until the color starts to fade",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-68",
+          "text": "Printing a poem’s title below its final line",
           "parts": []
         }
       ]
@@ -18500,12 +18810,258 @@
       "replace": [
         {
           "id": "rank-it-13",
-          "text": "A key to every door in a castle",
+          "text": "Rain running downhill through the empty gutters",
           "parts": [
-            "A map of the castle's secret passages",
-            "A letter from the person who built it"
+            "Wind bringing a nearby festival closer for a minute",
+            "The single thump of snow falling off the roof"
           ],
           "sourceId": "editor-pv-8-g-13-r1"
+        },
+        {
+          "id": "rank-it-1",
+          "text": "The accidental joke that worked",
+          "parts": [
+            "The problem you fixed on the second try",
+            "The surprise someone planned well"
+          ]
+        },
+        {
+          "id": "rank-it-2",
+          "text": "A big storm approaching a tiny town",
+          "parts": [
+            "A room seen through a watering can",
+            "A row of sleeping pets",
+            "A crowd caught cheering at once"
+          ]
+        },
+        {
+          "id": "rank-it-3",
+          "text": "A five-minute maze made of chalk",
+          "parts": [
+            "A game of catch with a cloth ball",
+            "A slow scavenger hunt around the room"
+          ]
+        },
+        {
+          "id": "rank-it-4",
+          "text": "A pie shop inside an enormous oven-shaped building",
+          "parts": [
+            "A post office built around a clock that runs backward",
+            "A shop renting binoculars to watch clouds"
+          ]
+        },
+        {
+          "id": "rank-it-5",
+          "text": "Look at your half-finished project from the doorway",
+          "parts": [
+            "Ask somebody what they think it's becoming",
+            "Make one drawing of what you hope it'll look like"
+          ]
+        },
+        {
+          "id": "rank-it-6",
+          "text": "A tortoise carrying the returns basket",
+          "parts": [
+            "A cat selecting mystery books",
+            "A pigeon noticing pages left behind",
+            "A bear gently shushing itself"
+          ]
+        },
+        {
+          "id": "rank-it-7",
+          "text": "A sleeve that can turn into a reusable bag",
+          "parts": [
+            "Paint that shows where the wall is still damp",
+            "A battery for any old toy",
+            "A lamp that switches to a soft red night light"
+          ]
+        },
+        {
+          "id": "rank-it-8",
+          "text": "A fountain frozen halfway through a splash",
+          "parts": [
+            "A teacup turning itself to face the door",
+            "A wardrobe that greets someone by a wrong name"
+          ]
+        },
+        {
+          "id": "rank-it-9",
+          "text": "A small paper flag you can bring home",
+          "parts": [
+            "A photograph of the moment nobody posed for",
+            "A chance to choose the next game's name",
+            "A one-line announcement read in a whisper"
+          ]
+        },
+        {
+          "id": "rank-it-10",
+          "text": "A row of lit front doors as it gets dark",
+          "parts": [
+            "The same laundrette from three different bus routes",
+            "A flock turning sharply halfway across a field"
+          ]
+        },
+        {
+          "id": "rank-it-11",
+          "text": "A chalk eraser dropped on a wooden floor",
+          "parts": [
+            "The rush when two doors to the outside open",
+            "The last pebble rolling to a stop inside a jar"
+          ]
+        },
+        {
+          "id": "rank-it-12",
+          "text": "The clean last inch above a row of books",
+          "parts": [
+            "The place a large mixing bowl fits exactly",
+            "The gap that will hold something you haven't bought"
+          ]
+        },
+        {
+          "id": "rank-it-14",
+          "text": "A brightly painted umbrella with a worn wooden handle",
+          "parts": [
+            "A scarf someone folded into a perfect triangle",
+            "One enormous pencil nobody is quite sure how to hold"
+          ]
+        },
+        {
+          "id": "rank-it-15",
+          "text": "A garden table with a view of birds arriving",
+          "parts": [
+            "A wide bakery counter by the window",
+            "A folding table home to a half-finished puzzle",
+            "A library table where afternoon sun gradually moves"
+          ]
+        },
+        {
+          "id": "rank-it-16",
+          "text": "One window that can show the ocean",
+          "parts": [
+            "One floorboard that keeps spare buttons",
+            "One doorbell with a different tune for each weekday",
+            "One wall that shows pictures people remember"
+          ]
+        },
+        {
+          "id": "rank-it-17",
+          "text": "Lemon peel rubbed against a napkin",
+          "parts": [
+            "A freshly split cucumber",
+            "Rosemary brushed by a doorway"
+          ]
+        },
+        {
+          "id": "rank-it-18",
+          "text": "Fold a paper kite that can fit in a coat pocket",
+          "parts": [
+            "Draw a surprisingly accurate picture of your shoes",
+            "Invent a short tune with your favorite rhythm"
+          ]
+        },
+        {
+          "id": "rank-it-19",
+          "text": "A progress bar that wraps exactly around a circle",
+          "parts": [
+            "A calendar icon that changes to today's date",
+            "A downloaded file that has the name you wanted"
+          ]
+        },
+        {
+          "id": "rank-it-20",
+          "text": "The page-size scraps at a fabric shop",
+          "parts": [
+            "The very last row of postcards at a station shop",
+            "The cracked sample tiles in a builder's showroom"
+          ]
+        },
+        {
+          "id": "rank-it-g-choice-1",
+          "text": "A coat rack next to the exit",
+          "parts": [
+            "A front step with a place to sit and say goodbye",
+            "A tea urn that opens by the front door for one last cup"
+          ]
+        },
+        {
+          "id": "rank-it-g-choice-2",
+          "text": "A single friendly check-in before the weather",
+          "parts": [
+            "A tune made from household sounds",
+            "A short story whose last word every listener knows"
+          ]
+        },
+        {
+          "id": "rank-it-g-choice-4",
+          "text": "Old sidewalk chalk recipes from schoolchildren",
+          "parts": [
+            "The paper shapes that proved a coat would fit",
+            "Sketches that families made of their front steps"
+          ]
+        },
+        {
+          "id": "rank-it-g-choice-5",
+          "text": "A warm loaf tucked into a paper sleeve",
+          "parts": [
+            "A tiny seed envelope with no picture on it",
+            "A strip of ribbon one of the volunteers tied around your wrist"
+          ]
+        },
+        {
+          "id": "rank-it-g-choice-6",
+          "text": "Clean sunlight falling halfway across a rug",
+          "parts": [
+            "A hook exactly where your umbrella hand reaches",
+            "Three tiny prints hanging level across the door"
+          ]
+        },
+        {
+          "id": "rank-it-g-choice-8",
+          "text": "Everyone hears someone tap a piece of wood",
+          "parts": [
+            "The first group enters wearing the same silly socks",
+            "A host tells everyone a quick story about the stage"
+          ]
+        },
+        {
+          "id": "rank-it-g-choice-11",
+          "text": "Deliver a note without letting its paper crease",
+          "parts": [
+            "Follow a whole invisible route indicated by colored cords",
+            "Identify the package from its single rattling object"
+          ]
+        },
+        {
+          "id": "rank-it-g-choice-9",
+          "text": "The bag's strap turns into a clothesline",
+          "parts": [
+            "The lid locks into place as a tiny table",
+            "The handles meet to form a proper rain hood"
+          ]
+        },
+        {
+          "id": "rank-it-g-choice-3",
+          "text": "Clouds reflected across the hood of a parked white car",
+          "parts": [
+            "A rainbow so short it ends before it reaches the roof",
+            "Steam rising from a dark bench when the rain stops"
+          ]
+        },
+        {
+          "id": "rank-it-g-choice-7",
+          "text": "A ticket book for compliments you can spend later",
+          "parts": [
+            "A tiny stapler that gives every staple a different shape",
+            "A serious-looking eraser with an extremely silly portrait"
+          ]
+        },
+        {
+          "id": "rank-it-g-choice-10",
+          "text": "A little cargo ship where every box opens",
+          "parts": [
+            "A clean miniature street corner with a separate light in each window",
+            "A model of a workshop with working minuscule doors"
+          ]
         }
       ],
       "remove": [
@@ -25421,51 +25977,239 @@
       "replace": [
         {
           "id": "unpopular-opinions-pg-1",
-          "text": "If you sing the wrong name at a birthday party, you're responsible for starting the song again.",
+          "text": "Whoever leaves a wet ring on the table should have to draw a tiny pond around it before wiping it up.",
           "parts": [],
           "sourceId": "cv-6-b-001-1-v2"
         },
         {
           "id": "unpopular-opinions-pg-26",
-          "text": "Second place at a costume contest deserves the bigger prize. First place got to wear the best costume.",
-          "parts": [],
-          "sourceId": "cv-6-b-026-2-v2"
+          "text": "A person whose grocery bag splits should get to name that spot on the pavement if they can catch all the rolls.",
+          "parts": []
         },
         {
           "id": "unpopular-opinions-pg-32",
-          "text": "If you can't pronounce a dish, pointing proudly is braver than whispering the wrong name.",
+          "text": "In a pretend marching band, the best rehearsal is the one where everyone keeps playing solemnly while a runaway tambourine rolls past.",
           "parts": [],
           "sourceId": "cv-6-b-032-1-v2"
         },
         {
           "id": "unpopular-opinions-pg-39",
-          "text": "You should get credit in karaoke for the notes you meant to hit.",
+          "text": "In a mystery, the actor whose shoes squeak is a better suspect if the squeaks suddenly stop as soon as somebody hears them.",
           "parts": [],
           "sourceId": "cv-6-b-039-2-v2"
         },
         {
           "id": "unpopular-opinions-pg-41",
-          "text": "Being the second person at a party is harder than being the first.",
-          "parts": [],
-          "sourceId": "cv-6-b-041-1-v2"
+          "text": "If a guest's shirt is inside out at a gathering, it is kinder to mention it just as they're about to leave.",
+          "parts": []
         },
         {
           "id": "unpopular-opinions-pg-5",
-          "text": "A victory lap is fair after losing if you made the winner work hard enough.",
+          "text": "An apology note for mistakenly taking someone else's lunch deserves one very official stamp before it gets delivered.",
           "parts": [],
           "sourceId": "cv-6-b-005-1-v2"
         },
         {
           "id": "unpopular-opinions-pg-64",
-          "text": "Taking the last chip is more polite than making everybody stare at it.",
+          "text": "Two grown-ups should count walking straight past their destination as the first sightseeing stop if both were too busy pretending to be expert guides.",
           "parts": [],
           "sourceId": "cv-6-b-064-1-v2"
         },
         {
           "id": "unpopular-opinions-pg-78",
-          "text": "If nobody notices a board-game mistake for a whole round, it becomes the rule.",
+          "text": "The person who calls a friend by the dog's name should use the correct name in their very next sentence, even if they could get a bigger laugh by committing to it.",
           "parts": [],
           "sourceId": "cv-6-b-078-1-v2"
+        },
+        {
+          "id": "unpopular-opinions-pg-2",
+          "text": "When a chair makes a suspicious noise, the first person to apologize should get to stay seated.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-3",
+          "text": "A lost-and-found should let the owner of a damp umbrella choose a nickname for its smell before taking it home.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-4",
+          "text": "A bad joke told during a power cut deserves an applause that would be embarrassing with the lights on.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-7",
+          "text": "A sandwich with a soggy corner should get a tiny paper flag on the soggy side before it is handed over.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-8",
+          "text": "The person who was mistaken for a staff member should be allowed to hand a fake business card back to the confused customer.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-9",
+          "text": "If a room applauds the delivery driver thinking the show has started, the actual performers should enter without applause.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-14",
+          "text": "A kitchen sponge deserves a bright ribbon the day everyone agrees it has become too disgusting to touch.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-15",
+          "text": "If someone drops a single sour candy into an otherwise sweet bowl by mistake, they should give the bowl a warning title and leave it in.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-17",
+          "text": "A helping of lumpy mashed potatoes is more entertaining if the host calls it a treasure hunt.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-18",
+          "text": "If the wrong person walks under the paper arch at a party, they should get one spare ribbon before the actual guest arrives.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-20",
+          "text": "A group should hang a beach towel as a make-believe curtain when a family talent-show act goes completely off the rails.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-21",
+          "text": "A guest who puts a banana peel in the wrong bin should get to decorate that bin's label as their only consequence.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-22",
+          "text": "The person who forgets to bring the napkins should be promoted to the entirely pointless job of announcing when the meal is messy.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-28",
+          "text": "A guest whose phone unexpectedly plays a duck sound should choose the party's next quiet moment.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-30",
+          "text": "The only appropriate apology for serving someone soup in a chipped cup is to turn the cup's chip into a tiny drawn mouth on the menu.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-31",
+          "text": "If the banquet microphone squeals during a thanks, the rest of the audience should answer with an unbelievably tiny clap.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-13",
+          "text": "If the wrong name makes it onto every place setting, the host should save one wrong card as a party souvenir.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-23",
+          "text": "In a pretend play about being polite, the loudest sneeze should get credited as an unplanned understudy.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-29",
+          "text": "A friend who sneezes halfway through a compliment should start the compliment again from the loudest word.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-24",
+          "text": "Accidentally waving at a cardboard cutout earns the waver the privilege of giving it one piece of harmless advice.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-34",
+          "text": "A pretend haunted house is funnier when the ghost has to step around a conspicuously sticky puddle like everybody else.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-38",
+          "text": "A person who dresses up for a casual picnic should make their fancy introduction before going home to change.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-40",
+          "text": "Someone who walks confidently to the wrong end of a museum queue should be allowed to walk the whole length back as slowly as they like.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-45",
+          "text": "An author reading their own story aloud should leave in the wrong animal noise if replacing it halfway makes them laugh.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-48",
+          "text": "A comic character throwing a surprise party from inside a tent should let their brightest socks show even when their friends are starting to work it out.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-55",
+          "text": "A team that accidentally practices the wrong celebration should keep it even after they finally remember what they trained for.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-67",
+          "text": "A jigsaw piece somebody accidentally took home should be returned face down so the whole group can share one last reveal.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-76",
+          "text": "A pretend bus should give its most embarrassed little hiss when it realizes it has opened the luggage compartment instead of its passenger door.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-94",
+          "text": "A school sports commentator who loses track of whose turn it is should describe only the view from the smallest ball for a few lines.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-99",
+          "text": "A make-believe lawn game should let each team hide one useless extra flag where the other team could find it.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-100",
+          "text": "A cartoon detective who boasts about never leaving fingerprints should finish the reveal with mashed banana on both hands.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-35",
+          "text": "A pretend invisible animal should accidentally reveal where it is by making the whole room smell like wet socks.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-49",
+          "text": "A popcorn machine powered by compliments should jam when its greedy fictional operator starts praising themself to make a whole bucket.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-51",
+          "text": "If a friend spends five minutes speaking to the wrong person from underneath an enormous borrowed sunhat, their friend should admit they also wanted to see how long it could go on.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-60",
+          "text": "If you accidentally knock over all the practice pins before the ball rolls, an elaborate bow earns more honest laughter than a perfect redo.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-83",
+          "text": "A party magician who drops an ordinary coin should explain it as part of the grand finale only if that explanation is quicker than picking it up.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-91",
+          "text": "In a farce, the person who finds a mushy bit of fruit stuck to their cuff should describe it as an unusual fabric treatment before reaching for a cloth.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-pg-92",
+          "text": "A puppet opera is funnier when two visibly bored dogs request one final song while every person pretends to have paid attention.",
+          "parts": []
         }
       ],
       "remove": [
