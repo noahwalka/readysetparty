@@ -36013,7 +36013,7 @@
       "replace": [
         {
           "id": "what-would-you-do-pg-13-choice-80",
-          "text": "Your friend gives you two wristbands for the school show. The second already has your crush's name on it, and neither of you asked for this. What's your move?",
+          "text": "In an adult fairy tale, your reflection wishes to be held at the waist. Your date’s wants to see your face at “come straight to bed.” Their mirror can show one wish large, or both so small neither face is readable. How do you set it?",
           "parts": [],
           "sourceId": "editor-pv-12-pg-13-80-r1"
         },
@@ -36326,6 +36326,156 @@
           "id": "what-would-you-do-pg-13-choice-41",
           "text": "You and your adult date are holding opposite sides of a very tall card castle. They say “I’d rather feel your hands under my shirt than on another useless tower.” The castle will slowly fold into a bridge if you both let go. An empty card box fits underneath. What do you do?",
           "parts": []
+        },
+        {
+          "id": "what-would-you-do-pg-13-choice-71",
+          "text": "You and an adult date in a comedy are choosing a scent for an immaculately clean guest room. They tap the unscented candle and say “I’d rather the bed smell like the two of us in the morning.” The room is yours for an hour. What do you arrange?",
+          "parts": []
+        },
+        {
+          "id": "what-would-you-do-pg-13-choice-72",
+          "text": "A fictional street musician offers adult dates a custom encore. Your date says “Make it about asking me to say your name in the voice I’d like to hear from your bed.” The musician will compose from one word and asks for it. What word do you give them?",
+          "parts": []
+        },
+        {
+          "id": "what-would-you-do-pg-13-choice-74",
+          "text": "Two adults in a fantasy can ticket one sound for the official chorus. Your date chooses the breath you let out on hearing “Tell me where you want my hands.” If you place that ticket on the score, the chorus will use your breath for the first note. What do you choose?",
+          "parts": []
+        },
+        {
+          "id": "what-would-you-do-pg-13-choice-76",
+          "text": "In a fairy story, you and a grown-up date agree on an imaginary house with a private room reserved for whatever both adults ask for explicitly. They call out “I want a bed close enough to hear you sigh,” but the house builds a very small reading nook. What do you do?",
+          "parts": []
+        },
+        {
+          "id": "what-would-you-do-pg-13-choice-77",
+          "text": "Your adult date in a romance lets you choose the finish for a borrowed wooden box and says “I’d prefer whatever looks good beside the bed you’re always so pleased to have me in.” The owner only asked you to make the box fit their sunny porch. What do you pick?",
+          "parts": []
+        },
+        {
+          "id": "what-would-you-do-pg-13-choice-78",
+          "text": "Two grown-ups are choosing how a fake advertising poster should show the moon. In the sketch your date gives it exactly the face you made when they said “I wanted your hands at my hips before either of us bothered about sleep.” How do you finish the imaginary poster?",
+          "parts": []
+        },
+        {
+          "id": "what-would-you-do-pg-13-choice-79",
+          "text": "You and an adult date have two hours to choreograph a crowded room in a made-up opera. They suggest the entire crowd briefly disappear when their character says “I thought I’d be hearing you say my name much closer to my pillow.” The chorus has the funniest line. How do you stage it?",
+          "parts": []
+        },
+        {
+          "id": "what-would-you-do-pg-13-choice-82",
+          "text": "In a grown-up print shop, your date names a tile sample “What I hope your bedroom voice looks like.” The owner must print one name on invoices, but can print a second on the private sample card. What do you write?",
+          "parts": []
+        },
+        {
+          "id": "what-would-you-do-pg-13-choice-83",
+          "text": "In a grown-up fable, a river boat can cross only after each adult chooses something to stop pretending. Your date offers “I don’t want the view from your room. I want to hear you ask me to come to bed.” You both still want to get across. What do you say?",
+          "parts": []
+        },
+        {
+          "id": "what-would-you-do-pg-13-choice-84",
+          "text": "An adult date in a romance is offered a detachable page from a shared miniature atlas. They point to a dark-blue coat rack they drew and say “I’d use that to hang the robe if I knew what you wanted to see underneath.” You drew the only map of the kitchen on the reverse. What do you do?",
+          "parts": []
+        },
+        {
+          "id": "what-would-you-do-pg-13-choice-86",
+          "text": "An adult date in a farce says “I lost the thread the minute you said you were imagining your fingertips tracing my bare back.” You’re judging competing blankets made by the two of you. Their blanket has an actual dropped stitch. What do you do about judging?",
+          "parts": []
+        },
+        {
+          "id": "what-would-you-do-pg-13-choice-87",
+          "text": "You are drawing a map of a fictional library’s quiet corners with an adult date. They say “I’d rather put my head in your lap and see how long you can keep your place on the page.” Both of you need to mark a spot where readers can stretch out. What goes on the map?",
+          "parts": []
+        },
+        {
+          "id": "what-would-you-do-pg-13-choice-88",
+          "text": "Two grown-ups are about to try a homemade shadow show. Your adult date says “You left the one lamp on the bed side because you like watching my silhouette lean over you.” The tallest puppet only works beside that lamp. How do you stage the show?",
+          "parts": []
+        },
+        {
+          "id": "what-would-you-do-pg-13-choice-94",
+          "text": "At a grown-up ceramics sale, your date says “I want your hands at my waist for as long as you've held that bowl.” To get a serving dish, you can exchange the bowl, the plate, or let the artist copy the bowl's markings. What do you offer?",
+          "parts": []
+        },
+        {
+          "id": "what-would-you-do-pg-13-choice-95",
+          "text": "In a rom-com, you and a grown-up date have a shared box of peppermint sweets. They say “I wanted to know if you like the mint better on my tongue or in the tin.” It’s the only flavor you can include in a snack exhibit you promised to make. Where do the sweets go?",
+          "parts": []
+        },
+        {
+          "id": "what-would-you-do-pg-13-choice-97",
+          "text": "In an adult adventure comedy, a local echo repeats the first two words spoken in a cabin. Your date says “Lie here” before adding “I wanted your head close enough that I wouldn't have to use my normal voice.” The echo stops at the door. How do you use the room?",
+          "parts": []
+        },
+        {
+          "id": "what-would-you-do-pg-13-choice-98",
+          "text": "You and an adult date in a fantasy can create a private souvenir by each describing one possible feeling. They suggest “the warm line your finger would make at the small of my back.” Yours was the cool feeling of leaning against a stone wall. How do you make the keepsake?",
+          "parts": []
+        },
+        {
+          "id": "what-would-you-do-pg-13-choice-99",
+          "text": "Two consenting adults in a comic rehearsal are choosing a pair of notes for a fictional door chime. Your adult date says “I need one low enough to sound like the voice I use when I ask you to keep your hand on my thigh.” The downstairs shop also needs to hear it. What do you compose?",
+          "parts": []
+        },
+        {
+          "id": "what-would-you-do-pg-13-choice-100",
+          "text": "Your adult date says “Ask how warm I got when you ran your fingers down my bare back in bed.” One paper strip changes color against warm skin. You promised to use it to pick a shade for a shared garden bench. What do you do?",
+          "parts": []
+        },
+        {
+          "id": "what-would-you-do-pg-13-choice-81",
+          "text": "Your adult date asks “Will you hold me against you the way you do when neither of us is planning to sleep?” You’re deciding how to fit two actors and a fallen paper bridge into the last picture of a made-up comedy. The bridge still has to appear. How do you frame it?",
+          "parts": []
+        },
+        {
+          "id": "what-would-you-do-pg-13-choice-68",
+          "text": "In a fictional studio, an adult date asks you to keep the sound of their breath catching at “I want your hands a little lower.” Your recording can either loop that sound or put a beat under the other person's reply. You may also start the music over. What do you choose?",
+          "parts": []
+        },
+        {
+          "id": "what-would-you-do-pg-13-choice-85",
+          "text": "An adult date in a gentle farce peels a clementine and says “I’d rather you knew that smell from being up against me, but it’s the only bit of orange we could use in the punch.” The punch will taste good even without it. How do you serve the two things?",
+          "parts": []
+        },
+        {
+          "id": "what-would-you-do-pg-13-choice-92",
+          "text": "In an adult story, a costume room has one pair of trousers with a pocket for a secret note. Your adult date chooses the note “I'd love to be close enough to feel you breathe slowly in bed.” You both still need a pocket for the door key. How do you handle it?",
+          "parts": []
+        },
+        {
+          "id": "what-would-you-do-pg-13-choice-89",
+          "text": "Your adult date says “Hold my waist like you did when the door stuck, only longer.” You’re finishing a latch report. The drawing can show the brace, the sound, or both with no room for words. How do you file it?",
+          "parts": []
+        },
+        {
+          "id": "what-would-you-do-pg-13-choice-69",
+          "text": "An adult date in a fantasy touch museum asks how you'd describe the feeling of “your hand on the back of my neck when I want you closer.” You have one plate of clay and can press a texture into it. The museum asked you for something strangers can understand without the story. What do you make?",
+          "parts": []
+        },
+        {
+          "id": "what-would-you-do-pg-13-choice-70",
+          "text": "In a grown-up comedy, your adult date has been practicing three distinctly different laughs for a tiny play. After you say “I want to hear the one you use in bed when you lean right into me,” they do the laugh you need for the villain. How do you cast it?",
+          "parts": []
+        },
+        {
+          "id": "what-would-you-do-pg-13-choice-73",
+          "text": "Your adult date and you are drawing an invented furniture manual. They add “Pull here to bring me close enough to feel my breathing,” with an arrow aimed at the last working handle on a favorite dresser. The manual has space for one diagram and a warning. What do you put on the page?",
+          "parts": []
+        },
+        {
+          "id": "what-would-you-do-pg-13-choice-75",
+          "text": "At a fictional adult lantern festival, you can float one message or leave your lantern on its hook to light the walkway. Your date suggests “I hope you'll ask where I wanted your hand when we watched the lights go out.” Other anonymous lanterns have already floated away. How do you use yours?",
+          "parts": []
+        },
+        {
+          "id": "what-would-you-do-pg-13-choice-90",
+          "text": "You and an adult date are introducing a farce. They write “You said that rather differently when you asked me to put my hand at your waist and back you against the wall.” That wall also hides the funniest character’s exit. How do you present the show?",
+          "parts": []
+        },
+        {
+          "id": "what-would-you-do-pg-13-choice-91",
+          "text": "Your adult date says “That ice sounds like the laugh I try to hide when you whisper what you want to do in bed.” A cartoon sound effects sheet needs one clip. You have the ice and a very dull wooden rattle. What do you use?",
+          "parts": []
         }
       ]
     }
@@ -36368,8 +36518,144 @@
       "replace": [
         {
           "id": "who-knows-me-best-20",
-          "text": "A cake box is sliding across the picnic table. Would I grab the box, save the cups, or shout for help?",
+          "text": "At an imaginary guessing game with one extra place at the table, what little object would I put on the empty seat so somebody immediately knows they are invited?",
           "sourceId": "pd-2-g-1-v1"
+        },
+        {
+          "id": "who-knows-me-best-2",
+          "text": "If I borrowed a toy shop window for one afternoon, which kind of small object would I line up from shortest to tallest?"
+        },
+        {
+          "id": "who-knows-me-best-3",
+          "text": "Which part of a long paper chain would I choose to make: the first link, the last link, or the one completely different from the rest?"
+        },
+        {
+          "id": "who-knows-me-best-4",
+          "text": "After a cartoon dragon learns to blow just one small bubble, what would I suggest it practice doing with that bubble first?"
+        },
+        {
+          "id": "who-knows-me-best-5",
+          "text": "Which little detail would I look for first in a picture of a very well-used kitchen?"
+        },
+        {
+          "id": "who-knows-me-best-8",
+          "text": "If I got to seat the tiny passengers for a model railway photo, which single figure would I put next to the driver?"
+        },
+        {
+          "id": "who-knows-me-best-10",
+          "text": "What would I most like to see through a shop's small window after the main display lights have gone out?"
+        },
+        {
+          "id": "who-knows-me-best-11",
+          "text": "Which tiny habit would I give a cartoon turtle who always arrives two minutes ahead of everyone else?"
+        },
+        {
+          "id": "who-knows-me-best-12",
+          "text": "If my side of an imaginary café were painted only with very simple maps, what small place would I want to be able to spot from my seat?"
+        },
+        {
+          "id": "who-knows-me-best-13",
+          "text": "What would I most want to be left visible from an old wall calendar long after someone changed all the dates?"
+        },
+        {
+          "id": "who-knows-me-best-14",
+          "text": "Which harmless noise would I pick to tell me a cartoon clothesline is full enough to stop hanging things?"
+        },
+        {
+          "id": "who-knows-me-best-15",
+          "text": "If I could decide how a book of harmless secrets unlocks, what would I ask the reader to do once before opening it?"
+        },
+        {
+          "id": "who-knows-me-best-19",
+          "text": "If I could slow down exactly one part of a short cartoon about a dog, which moment would I slow down?"
+        },
+        {
+          "id": "who-knows-me-best-g-edition-1",
+          "text": "Which easily recognized shape would I ask a chalk artist to leave in the middle clear enough for people to add to it?"
+        },
+        {
+          "id": "who-knows-me-best-g-edition-5",
+          "text": "What part of a fictional holiday card would I insist still arrive by hand if nearly all the rest were delivered by an extremely organized robot?"
+        },
+        {
+          "id": "who-knows-me-best-g-edition-6",
+          "text": "If one animal could quietly help me turn pages in a huge picture book, which animal would I point to?"
+        },
+        {
+          "id": "who-knows-me-best-g-edition-9",
+          "text": "Which first stage sound would I choose for a tiny play about going for a walk at night?"
+        },
+        {
+          "id": "who-knows-me-best-g-edition-10",
+          "text": "What would I ask the first visitor to add to an imaginary museum of things people actually carry around in coat pockets?"
+        },
+        {
+          "id": "who-knows-me-best-g-edition-11",
+          "text": "Which kind of make-believe shop would I open for five minutes if I only had a desk, a tiny drawer and one empty basket?"
+        },
+        {
+          "id": "who-knows-me-best-g-edition-15",
+          "text": "When I lose my place telling a story, what single clue would I prefer the listener to offer?"
+        },
+        {
+          "id": "who-knows-me-best-g-edition-16",
+          "text": "What little change would I try first on an imaginary set of dominoes to make stacking them more satisfying?"
+        },
+        {
+          "id": "who-knows-me-best-g-edition-17",
+          "text": "Which everyday printing mistake would I keep as decoration on a completely ordinary pencil box?"
+        },
+        {
+          "id": "who-knows-me-best-g-edition-21",
+          "text": "If I could choose one funny small move for an imaginary character who realizes they left the house in different socks, what would I pick?"
+        },
+        {
+          "id": "who-knows-me-best-g-edition-23",
+          "text": "Which kind of tiny music cue would I choose to end a friend's pretend radio advice segment?"
+        },
+        {
+          "id": "who-knows-me-best-g-edition-26",
+          "text": "What would I pick to put beside a friend's homemade cake so the first person knows they are welcome to choose the shape of their slice?"
+        },
+        {
+          "id": "who-knows-me-best-g-edition-27",
+          "text": "If I could walk through a tiny cardboard town on a living-room rug, where would I spend its final five minutes?"
+        },
+        {
+          "id": "who-knows-me-best-g-edition-28",
+          "text": "Which modest prize would I most like to win for giving somebody else the last turn in a fictional game?"
+        },
+        {
+          "id": "who-knows-me-best-g-edition-30",
+          "text": "If an artist drew my ordinary route to a sunny chair as a short map, which extra stop would I want marked?"
+        },
+        {
+          "id": "who-knows-me-best-g-edition-25",
+          "text": "Which slightly odd detail would I want at the entrance to a children's theater to make me want to look around before the play starts?"
+        },
+        {
+          "id": "who-knows-me-best-g-edition-12",
+          "text": "What completely ordinary object would I most like to see someone turn into an imaginary animal using just two pencil lines?"
+        },
+        {
+          "id": "who-knows-me-best-g-edition-14",
+          "text": "Which part of a real-looking imaginary suitcase would I give the silly job of welcoming people as soon as they arrive?"
+        },
+        {
+          "id": "who-knows-me-best-g-edition-18",
+          "text": "What would I want someone to notice first about a picture of me drawn without looking at my face?"
+        },
+        {
+          "id": "who-knows-me-best-17",
+          "text": "Which job would I pick for the one quiet hour when the pretend board-game shop lends me its entirely empty test table?"
+        },
+        {
+          "id": "who-knows-me-best-7",
+          "text": "What would I do with the first completely new page in a notebook that came with a tiny already-drawn maze in one corner?"
+        },
+        {
+          "id": "who-knows-me-best-g-edition-20",
+          "text": "If a friend gives me a harmless imaginary machine that always folds a page at exactly one word, what kind of word would I want it to find?"
         }
       ]
     },
