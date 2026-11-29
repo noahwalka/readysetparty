@@ -8642,10 +8642,10 @@
       "replace": [
         {
           "id": "majority-wins-from-this-or-that-g-44",
-          "text": "Which seat would you choose on a glass-bottom boat?",
+          "text": "A made-up king apologizes for borrowing your group's good scissors. Which response would you give?",
           "options": [
-            "Up front to spot the next fish",
-            "At the back to watch where the fish go"
+            "Ask him what his household needed to cut",
+            "Accept if he will show the group his best paper snowflake"
           ],
           "sourceId": "pd-3-g-2-v1"
         },
@@ -8908,6 +8908,564 @@
             "Make it squeak only on the first opening of the day",
             "Fix it and put the famous squeak on a listening button"
           ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-17",
+          "sourceId": "this-or-that-17",
+          "text": "A town celebrates the day ducks wandered into a concert. Which part would you reenact?",
+          "options": [
+            "The musicians trying to stay in tune",
+            "The ducks claiming the best bit of shade"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-18",
+          "sourceId": "this-or-that-18",
+          "text": "When visiting a place where you don't speak the language, which sentence would you learn first?",
+          "options": [
+            "One that asks what tastes good",
+            "One that thanks someone very sincerely"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-19",
+          "sourceId": "this-or-that-19",
+          "text": "Two imaginary villages have only ever waved across a river. What should their first shared celebration be?",
+          "options": [
+            "A meal made from the best dish of each village",
+            "A competition in a game neither village has played"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-20",
+          "sourceId": "this-or-that-20",
+          "text": "Which would you rather be good at when you have a last-minute gift to give?",
+          "options": [
+            "Choosing a book they'll actually finish",
+            "Making something useful from what you already own"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-1",
+          "sourceId": "this-or-that-g-1",
+          "text": "A group driving home knows only part of a song. How should they finish it together?",
+          "options": [
+            "Sing the verse they know twice as loudly",
+            "Keep the tune and make up a new verse"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-2",
+          "sourceId": "this-or-that-g-2",
+          "text": "Two friends both want a turn flying the same kite. Which exchange would you prefer?",
+          "options": [
+            "Take turns after each person lands it safely",
+            "Give one person the flight and one the landing, then swap roles"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-3",
+          "sourceId": "this-or-that-g-3",
+          "text": "In a cartoon, a shopkeeper sells their last turnip before lunch. What should they offer their next customer?",
+          "options": [
+            "A short loan of the empty vegetable basket",
+            "A one-minute ode to the departed turnip"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-5",
+          "sourceId": "this-or-that-g-5",
+          "text": "A box of old holiday postcards is ready to go. Which would you most want to save?",
+          "options": [
+            "The one with the funniest misspelling",
+            "The one with a next-day change of mind"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-6",
+          "sourceId": "this-or-that-g-6",
+          "text": "At an informal piano lesson, what would you like to play before everyone leaves?",
+          "options": [
+            "A short tune people could recognize right away",
+            "A sound people might mistake for a squeaky gate"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-7",
+          "sourceId": "this-or-that-g-7",
+          "text": "Which part of a very wet walk would you rather be unexpectedly good at?",
+          "options": [
+            "Collecting everyone else's worst weather jokes",
+            "Finding a dry route no one thought to use"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-8",
+          "sourceId": "this-or-that-g-8",
+          "text": "At a picnic with exactly one dessert to share, which presentation would you choose?",
+          "options": [
+            "One giant biscuit everyone can break a piece from",
+            "A collection of tiny biscuits, each shaped by a different person"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-10",
+          "sourceId": "this-or-that-g-10",
+          "text": "A fictional island has two new names to choose from. Which sort should it use?",
+          "options": [
+            "The name outsiders already use for its wildflowers",
+            "The name locals once used for its squeaky sand"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-11",
+          "sourceId": "this-or-that-g-11",
+          "text": "How would you want to describe a new fruit to someone who hasn't tasted it?",
+          "options": [
+            "Compare it with a food they already like",
+            "Give it a completely new word and explain that word"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-12",
+          "sourceId": "this-or-that-g-12",
+          "text": "Which part of a domino display would you rather take responsibility for?",
+          "options": [
+            "Steadily laying the very first stretch",
+            "Choosing the final shape to fall"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-13",
+          "sourceId": "this-or-that-g-13",
+          "text": "It takes a week to make a pretend parade float shaped like a moose. Which task would you volunteer for?",
+          "options": [
+            "Paint a face that can be seen from the back",
+            "Choose which gentle sound the moose makes"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-14",
+          "sourceId": "this-or-that-g-14",
+          "text": "On a family treasure hunt, which discovery tends to feel better?",
+          "options": [
+            "A hidden find you recognized from the clue",
+            "A surprising find nobody meant to leave"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-16",
+          "sourceId": "this-or-that-g-16",
+          "text": "At a stall giving out the last tastes of a new jam, what would you do?",
+          "options": [
+            "Offer an extra taste to anyone unsure",
+            "Give remaining tastes to people who haven't had any"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-17",
+          "sourceId": "this-or-that-g-17",
+          "text": "A cartoon garden can grow one impossible vegetable. Which would you bring to its picnic?",
+          "options": [
+            "Carrots you can peel into one continuous ribbon",
+            "Corn with kernels arranged in a crisp checkerboard"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-19",
+          "sourceId": "this-or-that-g-19",
+          "text": "When friends disagree about who first called their canoe “The Teaspoon,” how should they settle its history?",
+          "options": [
+            "Print everyone's memory together with their names",
+            "Let the new owner write its next chapter"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-20",
+          "sourceId": "this-or-that-g-20",
+          "text": "At a make-believe carnival, which prize would you trade your tickets for?",
+          "options": [
+            "Pick the harmless stunt the attendant does next",
+            "Let a small toy choose its own ridiculous prize ribbon"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-21",
+          "sourceId": "this-or-that-g-21",
+          "text": "You're bringing one comfort to a neighbor who's had a long day. Which would you carry?",
+          "options": [
+            "A just-warm piece of cornbread wrapped in cloth",
+            "A puzzle they can finish in four satisfying moves"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-22",
+          "sourceId": "this-or-that-g-22",
+          "text": "At a children's book festival, which small memento should adult volunteers make for themselves?",
+          "options": [
+            "A carelessly drawn map of where they kept getting lost",
+            "A set of tiny sketches of the things children noticed"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-23",
+          "sourceId": "this-or-that-g-23",
+          "text": "A talent show has room for one more act. Which belongs on the program?",
+          "options": [
+            "A table of grown-ups taking turns folding superb paper hats",
+            "Two friends taking turns announcing the same pretend sporting event"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-26",
+          "sourceId": "this-or-that-g-26",
+          "text": "When watching a group of beginners perform, which would you rather notice?",
+          "options": [
+            "The second they all find the same pace",
+            "The clever way one person helps everyone recover"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-27",
+          "sourceId": "this-or-that-g-27",
+          "text": "When friends finish a very long walk, which reward should everybody get?",
+          "options": [
+            "One picture of the last place they all reached",
+            "One story about the moment each wanted to keep going"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-28",
+          "sourceId": "this-or-that-g-28",
+          "text": "Someone who's agreed to one surprise at a familiar gathering gets to choose. What would you keep secret for them?",
+          "options": [
+            "Who was able to come",
+            "Which of their favorite foods everyone helped make"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-29",
+          "sourceId": "this-or-that-g-29",
+          "text": "At a picnic, two children spot exactly the same imaginary animal in the grass. Which detail would you ask them for first?",
+          "options": [
+            "What the animal did as soon as it saw them",
+            "Which hidden part they each noticed first"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-30",
+          "sourceId": "this-or-that-g-30",
+          "text": "A group learns that the winner of their yearly relay has been declared from the wrong finish line. Which result would you record?",
+          "options": [
+            "Find the actual winner in the old spectator footage",
+            "Crown the group that raced farthest past the intended line"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-32",
+          "sourceId": "this-or-that-g-32",
+          "text": "You're judging a homemade pear cake at a fair. What should you care about more?",
+          "options": [
+            "Whether a blind taste actually reminds you of pears",
+            "Whether the cook can make the texture worth a second bite"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-9",
+          "text": "At a neighborhood crafts morning, which paper boat would you do more work on?",
+          "options": [
+            "One made to carry the largest pebble without sinking",
+            "One made to fit under the lowest model bridge"
+          ],
+          "sourceId": "this-or-that-g-9"
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-24",
+          "text": "A child in an imaginary town writes a story about a hat that talks. How should readers meet the hat?",
+          "options": [
+            "It interrupts a polite conversation with embarrassing questions",
+            "It asks other hats what they think people are like"
+          ],
+          "sourceId": "this-or-that-g-24"
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-34",
+          "sourceId": "this-or-that-g-34",
+          "text": "A neighborhood has an evening to celebrate a much-loved crossing guard. What would you plan?",
+          "options": [
+            "Ask everyone to bring a drawing of a familiar morning",
+            "Give everyone a chance to watch the guard choose the music"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-35",
+          "sourceId": "this-or-that-g-35",
+          "text": "A storm washes up a message and a shoe big enough to sit in. Which would you look at before reporting both?",
+          "options": [
+            "Read the message where it landed",
+            "Walk around the enormous shoe for a closer look"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-37",
+          "sourceId": "this-or-that-g-37",
+          "text": "Your imaginary job at a toy repair shop can change for a day. Which role would you pick?",
+          "options": [
+            "Test the repaired pull-along animals",
+            "Match a lost piece to its original box"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-40",
+          "sourceId": "this-or-that-g-40",
+          "text": "Which would make you happier when you cook potatoes for a group?",
+          "options": [
+            "Get everybody's favorite crispness with one big batch",
+            "Get one bit of topping they all ask to make again"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-41",
+          "sourceId": "this-or-that-g-41",
+          "text": "A cartoon seal has borrowed somebody's hat and refuses to return it. Who should try asking?",
+          "options": [
+            "The person whose hat it actually is",
+            "A little bird wearing exactly the same hat"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-43",
+          "sourceId": "this-or-that-g-43",
+          "text": "At a pretend family reunion mystery, which innocent clue would make you join the search?",
+          "options": [
+            "Somebody's left shoe is full of tiny pine cones",
+            "Every slice of loaf cake has the same bite-shaped corner"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-45",
+          "sourceId": "this-or-that-g-45",
+          "text": "On an imaginary island, visitors can join either of two unplanned adventures. Which would you choose?",
+          "options": [
+            "Help a sailor retrace the voyage in the wrong diary",
+            "Help a chef taste test the wrong batch of preserves"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-47",
+          "sourceId": "this-or-that-g-47",
+          "text": "A kid makes a clay model of a superhero who repairs socks. Which detail would you encourage them to add?",
+          "options": [
+            "Pockets full of carefully sorted colors of yarn",
+            "A heroic stance with one enormous oddly patched sock"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-48",
+          "sourceId": "this-or-that-g-48",
+          "text": "A group of friends will let one person choose a last stop on a day out. What would you suggest?",
+          "options": [
+            "A view for the person who came farthest to visit",
+            "A shop for the person who spent all day carrying the bags"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-50",
+          "sourceId": "this-or-that-g-50",
+          "text": "A radio station can let one visitor make an announcement. Who would you invite?",
+          "options": [
+            "The shy person who brought the snacks every week",
+            "The bus driver who can tell what street they're on by smell"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-51",
+          "sourceId": "this-or-that-g-51",
+          "text": "A pen pal accidentally sends two identical puzzle books. What would you do with them?",
+          "options": [
+            "Race yourself through a puzzle, then send them your time",
+            "Send one back with a puzzle marked for solving together"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-52",
+          "sourceId": "this-or-that-g-52",
+          "text": "Someone drops the bookmark out of a book they love. Which fallback do you like?",
+          "options": [
+            "Read one chapter back and enjoy what they forgot",
+            "Skip one chapter ahead and work out what happened"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-53",
+          "sourceId": "this-or-that-g-53",
+          "text": "A mostly empty sidewalk becomes a favorite place to play after school. Which sound would you miss when it gets dark?",
+          "options": [
+            "The scrape of jump ropes just before they hit the pavement",
+            "The rattle of the first bicycle coasting out of sight"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-54",
+          "sourceId": "this-or-that-g-54",
+          "text": "Which way of marking a new year seems more appealing?",
+          "options": [
+            "Save a fresh jar for all the tiny things you'll find",
+            "Empty one small box of things you no longer need"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-55",
+          "sourceId": "this-or-that-g-55",
+          "text": "A pretend chef has accidentally served breakfast for dinner all week. Which proper apology would they make?",
+          "options": [
+            "Offer an extra piece of breakfast for dessert",
+            "Cook a tiny dinner and serve it at breakfast"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-57",
+          "sourceId": "this-or-that-g-57",
+          "text": "A friend comes second in a friendly puzzle match. What celebration would you offer?",
+          "options": [
+            "Praise the part they solved almost unbelievably fast",
+            "Give them first choice of the puzzle you will play next"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-59",
+          "sourceId": "this-or-that-g-59",
+          "text": "An artist paints an awkward landing as a public mural. Which angle makes you want to look longer?",
+          "options": [
+            "See what the jumper was hoping to clear",
+            "See the friend who tried to catch their lunchbox"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-61",
+          "sourceId": "this-or-that-g-61",
+          "text": "In a story, a very careful squirrel is about to carry an enormous nut home. What caution would you give it?",
+          "options": [
+            "Find out whether the front door opens wide enough",
+            "Check for somewhere quiet to stop and eat half of it"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-66",
+          "sourceId": "this-or-that-g-66",
+          "text": "On the first breezy day of autumn, what would you rather do with a friend?",
+          "options": [
+            "Watch the leaves pile up against one particular wall",
+            "Visit a familiar field to feel how much windier it's become"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-67",
+          "sourceId": "this-or-that-g-67",
+          "text": "What would you most like to learn when an imaginary traveling magician comes to tea?",
+          "options": [
+            "Which of their tricks worked as a mistake the first time",
+            "Which simple household thing made them want to be a magician"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-70",
+          "sourceId": "this-or-that-g-70",
+          "text": "If a postcard could show you as an explorer, where would you want the person drawing it to put you?",
+          "options": [
+            "Stacking stones to remember which route you took",
+            "Lying down to see whether the ground has tiny footprints"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-72",
+          "sourceId": "this-or-that-g-72",
+          "text": "An old-fashioned shop door won't shut because something lovely is blocking it. Which would you want to find?",
+          "options": [
+            "A wooden toy whose steering wheel can still turn",
+            "A folded strip of cloth embroidered with someone's nickname"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-73",
+          "sourceId": "this-or-that-g-73",
+          "text": "A friend has five minutes to tell an imaginary story about a wildly crooked path. What angle would you suggest?",
+          "options": [
+            "The wrong turns slowly lead to everybody's favorite place",
+            "The builder works hard to keep the path that way"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-75",
+          "sourceId": "this-or-that-g-75",
+          "text": "If you could join a friendly juggling club for one day, which accomplishment would you choose?",
+          "options": [
+            "Keep two balls up long enough for everyone to count",
+            "Learn to catch one ball someone throws at an unexpected angle"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-76",
+          "sourceId": "this-or-that-g-76",
+          "text": "Two families in a made-up town both bring food to a park. What tiny ritual should start the meal?",
+          "options": [
+            "Let each cook trade one bite with another cook",
+            "Have the person who brought no dish start eating first"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-77",
+          "sourceId": "this-or-that-g-77",
+          "text": "When someone gets home from a long fictional holiday, which question would you ask first?",
+          "options": [
+            "What ordinary thing about home did you miss most?",
+            "What new habit would you like to keep here?"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-78",
+          "sourceId": "this-or-that-g-78",
+          "text": "In a wordless drawing contest, which tiny detail would make you choose a picture of “patience”?",
+          "options": [
+            "Somebody on a long wait makes a friend beside them",
+            "Somebody stays cheerful even after a very slow snail passes them"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-79",
+          "sourceId": "this-or-that-g-79",
+          "text": "A village is getting a package too large for its letter box. Which carrier would you cast?",
+          "options": [
+            "A parrot who's sure it can teach the package to fly",
+            "A turtle determined to make it there with all the corners intact"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-80",
+          "sourceId": "this-or-that-g-80",
+          "text": "Which moment would most convince you a ghost's made-up account of a day at sea is real?",
+          "options": [
+            "They remember how slowly the floor tipped while they ate",
+            "They accurately imitate the bell the crew rang for relief"
+          ]
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-60",
+          "text": "At a pretend party, a guest is actually a stuffed crocodile. How would you let a visitor find out?",
+          "options": [
+            "The guest makes a tiny squeak when their chair shifts",
+            "A child talks with them until the visitor notices they never reply"
+          ],
+          "sourceId": "this-or-that-g-60"
+        },
+        {
+          "id": "majority-wins-from-this-or-that-g-46",
+          "text": "In a comic, a very shy giant starts learning to dance. What lesson would you show first?",
+          "options": [
+            "How to make the tiniest step still show the rhythm",
+            "How to laugh after their first accidental grand entrance"
+          ],
+          "sourceId": "this-or-that-g-46"
         }
       ]
     },
@@ -16500,6 +17058,161 @@
           "text": "The seat right behind the bus driver",
           "parts": [],
           "sourceId": "editor-pv-7-g-75-r1"
+        },
+        {
+          "id": "overrated-or-underrated-1",
+          "text": "Shoelaces sold in more than one length",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-2",
+          "text": "Forks with handles long enough to reach the bottom of a jar",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-3",
+          "text": "Looking at a book’s table of contents before deciding to read it",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-4",
+          "text": "Doormats that remember a muddy footprint until the next rain",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-5",
+          "text": "Soup mugs with a handle on each side",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-6",
+          "text": "Apartment doors painted different shades of the same color",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-7",
+          "text": "The picture on the back of a bus seat",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-8",
+          "text": "The patch of road where a puddle can be stepped over in one stride",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-9",
+          "text": "Packing apple slices with their peels facing up",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-10",
+          "text": "Having a minute of music between two spoken announcements",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-11",
+          "text": "Watching drops fall off the underside of an umbrella",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-12",
+          "text": "The name written on a drink coaster",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-13",
+          "text": "A painting event with one shared palette per table",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-14",
+          "text": "Clay pots that change color when the soil is wet",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-16",
+          "text": "The bench immediately outside a swimming pool's shower room",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-17",
+          "text": "The illustrated warning labels on umbrellas",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-18",
+          "text": "Removable chalk marks showing how tall a row of houseplants has grown",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-19",
+          "text": "A lunchbox that opens exactly like a tiny book",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-20",
+          "text": "The shop window that includes one object nobody can actually buy",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-1",
+          "text": "A trail map that shows where the ground changes texture",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-3",
+          "text": "Peeling an orange all at once before eating any of it",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-4",
+          "text": "Saving one poster from a school play after everyone has signed it",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-6",
+          "text": "A dedicated birdbath in a shared apartment courtyard",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-7",
+          "text": "Walks you take without your phone in your hand",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-8",
+          "text": "The curl of roasted cheese at the edge of the pan",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-9",
+          "text": "The tiny window on an oven door",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-10",
+          "text": "A game prize you can use up by the end of the day",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-12",
+          "text": "The two extra pockets inside a reusable shopping bag",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-5",
+          "text": "Leaving one empty box in a hand-drawn comic strip",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-2",
+          "text": "Chair legs with little felt caps",
+          "parts": []
+        },
+        {
+          "id": "overrated-or-underrated-g-choice-11",
+          "text": "Keyboards that make one audible click per letter",
+          "parts": []
         }
       ]
     },
@@ -24248,7 +24961,7 @@
       "replace": [
         {
           "id": "unpopular-opinions-g-44",
-          "text": "A book with a map ought to let you unfold it while you're reading.",
+          "text": "An informal team should hand the choice of a team name to the person who cares least about the score.",
           "parts": [],
           "sourceId": "cv-6-a-064-2-v2"
         },
@@ -24405,6 +25118,301 @@
         {
           "id": "unpopular-opinions-g-3",
           "text": "New pencils should be sold already dull enough to mark gently rather than with their sharpest tip.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-12",
+          "text": "The best way to decide whether to read a novel is to open it at a random page.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-13",
+          "text": "An art class should spend its first minute drawing the worst possible version of the subject.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-14",
+          "text": "If a whole group is singing the wrong words, the person who knows the words should wait until the song ends to say anything.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-15",
+          "text": "An invitation to a gathering is friendlier when it tells you the time it will end.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-16",
+          "text": "The best place for a tool’s instructions is right next to the part you use.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-17",
+          "text": "A visitor’s name badge should mention something they’d enjoy helping with before it mentions their job.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-18",
+          "text": "A dance lesson should teach the last move first.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-19",
+          "text": "A handwritten note is nicer to receive when you can see one word the writer crossed out.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-20",
+          "text": "A nature documentary is at its best when it leaves the camera on an animal that’s doing nothing.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-21",
+          "text": "A group project should get its title only after the group has made it.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-22",
+          "text": "A crowd should applaud a great save even if it keeps their own team from winning.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-23",
+          "text": "An empty picture frame is a better present than a frame with the picture chosen for you.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-26",
+          "text": "When you’re learning to juggle, scarves make a more satisfying first object than balls.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-27",
+          "text": "An indoor art show should display a few pictures facing outward so you can see them from the street.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-28",
+          "text": "The best teacher for the first five minutes of a new craft is somebody who learned it yesterday.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-29",
+          "text": "Every elevator button ought to be able to tell you whether the elevator has started coming toward you.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-30",
+          "text": "A coat is more fun to choose by its lining than by its outside color.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-32",
+          "text": "A neighborhood newsletter is more fun when it prints two neighbors’ honest accounts of the same small event.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-33",
+          "text": "An illustrated animal guide should show the back of every animal as well as its face.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-34",
+          "text": "A single short voice message is nicer to receive than three separate messages in writing.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-35",
+          "text": "Music is a better part of a shared work session when it starts only after everybody has begun.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-36",
+          "text": "A notebook with identical-looking pages is nicer to write in than one that gives each page a different border.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-37",
+          "text": "A present wrapped in a clean square of cloth is more fun to open than one wrapped in paper.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-39",
+          "text": "A park visit is more fun when you only take one photo on it.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-40",
+          "text": "A group’s least confident singer should be offered the first pick of the song.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-41",
+          "text": "A short speech is at its best when it begins with a very small detail instead of telling you why the topic matters.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-42",
+          "text": "It’s worth rehearsing a presentation in the room where you’ll give it, even once you know all the words.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-43",
+          "text": "A camera on a tripod should blink once to let a group know when to look up.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-45",
+          "text": "A sign for a quiet room is better when there are no words on it at all.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-46",
+          "text": "On a shared car ride, picking a stretch of road for a quiet break is better than finding another song.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-47",
+          "text": "A coloring book page is more fun when one entire object is left for you to draw from scratch.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-48",
+          "text": "The sound of a microwave finishing should be different from the sound of any other appliance in the kitchen.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-49",
+          "text": "A muffin is more enjoyable when you turn it upside down before the first bite.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-50",
+          "text": "A bus should print what to do if you miss your stop right beside the route map.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-51",
+          "text": "A comedy is funnier when there's a full second of silence after its best line.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-52",
+          "text": "A dog leash is better with stripes showing roughly how much of it has unrolled.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-53",
+          "text": "A pottery sale should let buyers choose a name for each handmade bowl before paying.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-54",
+          "text": "A borrowed cookbook is nicer when the previous cook has written the time their dish actually took.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-55",
+          "text": "An unsolved jigsaw puzzle is prettier with a few pieces placed nearby than with the picture on the box beside it.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-56",
+          "text": "A congratulations card is nicer when it arrives on an ordinary weekday after the event.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-57",
+          "text": "A botanical garden should show one attractive plant at ground level before showing you its tallest tree.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-60",
+          "text": "A bookshop shelf organized by how long the sentences are would be useful for picking something to read aloud.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-61",
+          "text": "An empty space on a spice rack should have a small label with the spice that used to live there.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-62",
+          "text": "A slice of cake makes a better afternoon snack cold than it does fresh from the oven.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-64",
+          "text": "A riddle is worth keeping in a book even when almost anybody can guess it on the first reading.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-65",
+          "text": "A ferry ride is more relaxing when you can see the dock the whole way out.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-66",
+          "text": "A street musician's best spot is somewhere people can hear them before seeing them.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-67",
+          "text": "A toy shop should let you hear how loudly the toys roll before you put them in the box to take home.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-68",
+          "text": "The most satisfying turn in tabletop bowling is the one where you decide to aim for one pin at the edge.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-70",
+          "text": "A blanket with one colored stripe is easier to live with than a blanket that is reversible.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-71",
+          "text": "A tasting of a farmer's new apple varieties should start with two slices that look nearly identical.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-72",
+          "text": "A shopping list ought to group the things you only buy once a month at the very bottom.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-74",
+          "text": "A train station should mark which waiting seats get any afternoon sun.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-76",
+          "text": "An outdoor sculpture is more fun to look at when one important part sits below your knees.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-77",
+          "text": "A community mural looks more inviting when one section is expected to be painted over every year.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-78",
+          "text": "A behind-the-scenes tour is better when the staff show one failed attempt before they show what normally works.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-80",
+          "text": "The best travel memento to share is ten seconds of street sound with no picture.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-63",
+          "text": "A friendly game should give somebody who arrives halfway through a turn as a helper before asking them to join a side.",
+          "parts": []
+        },
+        {
+          "id": "unpopular-opinions-g-69",
+          "text": "A building-block workshop is more fun when everybody starts with exactly the same six pieces.",
           "parts": []
         }
       ]
