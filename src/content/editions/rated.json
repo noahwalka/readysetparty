@@ -30425,6 +30425,236 @@
             "“Turn up the light until I can see which side of the bed you just offered me,” from a grown-up",
             "“Blow out the candle if you want to ask me about taking my shirt off. The front window has opinions,” from an adult date"
           ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-13-choice-67",
+          "sourceId": "rank-it-pg-13-choice-67",
+          "text": "Rank the small ground rules you'd let a character suggest to make grown-up flirting easier in public.",
+          "options": [
+            "“Anything about my bedroom is fair game. Use my regular name if we're in public,” from an adult date",
+            "“You can ask what I'd wear to bed. Don't guess before I've had a chance to answer,” from a grown-up date",
+            "“Tell me one more thing you like about my lips after I put down this extraordinarily crumbly pastry,” from an adult"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-13-choice-69",
+          "sourceId": "rank-it-pg-13-choice-69",
+          "text": "A fictional romance can leave two readings of an adult invitation in the same scene. Rank the replies that make you most want to see what happens next.",
+          "options": [
+            "An adult date clarifying “I meant share the blanket, but I am listening if you meant share the bed”",
+            "A grown-up date replying “If that's an invitation to see what I'm wearing underneath, I'm not wearing anything interesting”",
+            "An adult answering “My bedroom is bigger” with “We can look at both rooms before we decide where to flirt”"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-13-choice-70",
+          "sourceId": "rank-it-pg-13-choice-70",
+          "text": "Rank the practical follow-up questions you'd keep when one fictional adult refuses to match the other date's dramatic flirting.",
+          "options": [
+            "An adult replying to “Kiss me as if the ferry is leaving” with “Would you like to sit down first?”",
+            "A grown-up answering “Come upstairs and don't ask why” with “Is the why your bed, or that shelf you can't reach?”",
+            "An adult date answering “I'll never be able to look at you in a shirt again” with “Which shirt should go back first?”"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-13-choice-72",
+          "sourceId": "rank-it-pg-13-choice-72",
+          "text": "Fictional adults on a group outing keep the details of their make-out private. Rank the little cover stories you'd most enjoy hearing them settle on.",
+          "options": [
+            "An adult saying “Tell them the trivia round moved rooms. We can keep why we made out in the stairwell private.”",
+            "Two grown-ups agreeing to say the cake took ages and privately counting how long they were actually making out",
+            "An adult date saying “We kissed for ages, but we are never mentioning why we took our shoes off.”"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-13-choice-73",
+          "sourceId": "rank-it-pg-13-choice-73",
+          "text": "Rank the double meanings you'd give a fictional adult who's trying to flirt while taking a hobby much too seriously.",
+          "options": [
+            "A grown-up climber telling their date “The best position depends on whether we're on the ropes or waiting till later”",
+            "An adult dance rival replying “You still haven't said which of us gets to lead when there isn't any music”",
+            "A grown-up bread judge asking their date “Do you get this warm around everybody's buns?” before opening the oven"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-13-choice-74",
+          "sourceId": "rank-it-pg-13-choice-74",
+          "text": "Two adult dates want one conversation to be heard by exactly two people. Rank the workarounds you'd most enjoy seeing them improvise.",
+          "options": [
+            "An adult date silently pointing to their lips, then sending “For looking at while I ask about making out” from the next chair",
+            "An adult date stepping out of a rowdy kitchen to ask “Want to make out somewhere we can actually hear each other?”",
+            "Two adult dates alternating one earbud until each has a chance to whisper what they'd do with a weekend in bed"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-13-choice-76",
+          "sourceId": "rank-it-pg-13-choice-76",
+          "text": "A game night in a grown-up rom-com is being derailed by people who would rather flirt. Rank the games you'd have the characters try to finish anyway.",
+          "options": [
+            "Two adult dates finishing a jigsaw facedown because neither wanted to stop saying “I'd rather be in your bed”",
+            "A grown-up shelving the word “UNDRESS” in a letter game by saying “I'm saving that request for after dinner”",
+            "Two adults playing cards, unsure whether “Show me what's underneath” was about the spare deck or the date's open jacket"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-13-choice-77",
+          "sourceId": "rank-it-pg-13-choice-77",
+          "text": "Rank the lines you'd keep in a fictional flirt's explanation of what their nerves actually made them say.",
+          "options": [
+            "An adult saying “I meant to ask you into my bed. I started warning you about loose floorboards instead.”",
+            "A grown-up saying “You asked if I wanted to make out. I asked whether there was a dress code.”",
+            "An adult date admitting “I meant ‘I can't think around those lips.’ I said ‘That's a good place for a face.’”"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-13-choice-78",
+          "sourceId": "rank-it-pg-13-choice-78",
+          "text": "Rank the mistakes you'd give a grown-up lead trying to finish an ordinary task while their date has their full attention.",
+          "options": [
+            "An adult date admitting “When you said ‘let's see what's under that coat,’ I forgot which bus we were waiting for.”",
+            "A grown-up telling their date “I wrote ‘bedroom’ under ‘Print name’ when you asked if I'd like to stay in yours.”",
+            "An adult saying “Your idea of making out in the stockroom is why I gave you change for a coin you never handed me.”"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-13-choice-80",
+          "sourceId": "rank-it-pg-13-choice-80",
+          "text": "Rank the lines you'd give a grown-up who catches their own hint and says the less innocent version out loud.",
+          "options": [
+            "“That armchair is nice. My lap is available too, if you were about to ask for a kiss.” from an adult date",
+            "“Have you noticed I keep saying ‘your mouth’ instead of ‘the way you talk’?” from an adult",
+            "“When I said you're overdressed for this I meant in my room, not at this party,” from a grown-up date"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-13-choice-83",
+          "sourceId": "rank-it-pg-13-choice-83",
+          "text": "Rank the ways you'd let a third adult give two fictional dates some room to decide whether they want a private moment.",
+          "options": [
+            "An adult friend offering to guard a half-finished board game while two grown-up dates talk about whose bed they mean",
+            "An adult friend saying “Leave the sofa if you'd rather both be alone for that make-out question,” then moving the cake dishes",
+            "A grown-up friend offering to ask the adults on a date whether they want everyone to leave before the make-out question"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-13-choice-91",
+          "sourceId": "rank-it-pg-13-choice-91",
+          "text": "At an imaginary cinema, an adult flirt discovers that having an audience is an entirely different problem offscreen. Rank the requests you'd give them.",
+          "options": [
+            "“Can we make out where I can see whether you're laughing with me?” from an adult date in a cinema lobby",
+            "“I'd ask if I could kiss your neck like I said, but this line can hear me clearing my throat,” from an adult",
+            "“Could we make out somewhere the usher with the sarcastic slow clap won't expect a curtain call?” from a grown-up"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-13-choice-92",
+          "sourceId": "rank-it-pg-13-choice-92",
+          "text": "Rank the explanations you'd most enjoy hearing when a fictional character admits what made them hesitate at a promising moment.",
+          "options": [
+            "An adult saying “I wanted to keep kissing you. I was trying to hide a temporary tattoo peeling at the edge.”",
+            "A grown-up saying “I liked the question about taking off my shirt. I had just put my name on the café waitlist.”",
+            "An adult date saying “I thought you'd say ‘stay’ before asking about your bed. I wasn't ready to be the one who asked first.”"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-13-choice-93",
+          "sourceId": "rank-it-pg-13-choice-93",
+          "text": "Rank the closing lines you'd give an adult romance that leaves a possible return visit on the table without setting a date.",
+          "options": [
+            "An adult saying “Forget about tonight. I would like another chance to ask if you'd join me in my bed.”",
+            "Two adults folding away the line “Can we make out the next time there's nowhere else we need to go?”",
+            "A grown-up saying “Treat another make-out like a library book. Nothing's overdue if you want to think until Sunday.”"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-13-choice-94",
+          "sourceId": "rank-it-pg-13-choice-94",
+          "text": "A fictional film can show only one piece of a grown-up flirtation. Rank the places in the story where you'd most want to cut in.",
+          "options": [
+            "An adult romance beginning with “What were you going to say about my bed before the train doors closed?”",
+            "A fictional date comedy never showing anything after “Will you help me out of this jacket and make it look accidental?”",
+            "An adult romance showing only the morning after both people agreed to “stay in bed until the next time it rains”"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-13-choice-96",
+          "sourceId": "rank-it-pg-13-choice-96",
+          "text": "Rank the follow-up questions you'd keep when an adult date turns very grand praise into one small, answerable conversation.",
+          "options": [
+            "An adult replying to “Your bed has spoiled me for all other beds” with “Please give the mattress one honest criticism”",
+            "A grown-up responding to “I'll be thinking about those lips for decades” with “Could you say what you want to do this week first?”",
+            "An adult date answering “If you wore that every night I'd never sleep” with “Do you want any actual input on the pajamas?”"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-13-choice-97",
+          "sourceId": "rank-it-pg-13-choice-97",
+          "text": "Rank the mundane unfinished tasks you'd most enjoy watching an adult date clear away before returning to a flirt they were enjoying.",
+          "options": [
+            "An adult asking “Can I switch off the phone while we make out? I keep answering the weather.”",
+            "Two adult dates pulling farther from a café door because “After three kisses, I'm still looking over your shoulder for our order”",
+            "An adult admitting “You can ask to make out again once we finish looking for the bus pass I dropped earlier.”"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-13-choice-79",
+          "sourceId": "rank-it-pg-13-choice-79",
+          "text": "Rank the full explanations you'd want an adult character to give if their date asks which part of an everyday moment was the flirt.",
+          "options": [
+            "“The shirt coming off was about spilled tea. My asking your opinion of it was about flirting,” from an adult",
+            "“I want to ask if we should make out before we pretend the sofa is making us do it,” from an adult date",
+            "“I can offer you my bed and a cup of tea. Those offers have entirely different expiration dates,” from a grown-up"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-13-choice-82",
+          "sourceId": "rank-it-pg-13-choice-82",
+          "text": "A fictional grown-up is about to retire a very weak excuse for wanting another kiss. Rank the admissions you'd want them to make.",
+          "options": [
+            "A grown-up telling their date “The sunset was boring. That's a terrible excuse for wanting to make out again.”",
+            "An adult date saying “I know I said I kissed you because I won. We weren't keeping score and I knew it.”",
+            "Two grown-up dates agreeing “We were both supposed to be looking for the last bus, not each other's mouths”"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-13-choice-88",
+          "sourceId": "rank-it-pg-13-choice-88",
+          "text": "The adult lead gets an invitation they like before they're ready to answer it. Rank the ways you'd let them make a little space for their reply.",
+          "options": [
+            "A grown-up date saying “Please give me something easy to answer first. You can ask about sheets, but only if you mean laundry.”",
+            "An adult date saying “I want you in my bed too. Please let's have a minute to laugh at how loudly you said it.”",
+            "An adult answering “That's an unusually good idea. I have absolutely no answer better than ‘give me time to blush.’”"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-13-choice-89",
+          "sourceId": "rank-it-pg-13-choice-89",
+          "text": "A crowded adult comedy has only one useful line left before the date leaves. Rank the causes of sudden romantic clarity you'd like seeing on screen.",
+          "options": [
+            "An adult at a packed dance hall asking for water as one long warm-up to “Would you like to make out?”",
+            "An adult flirting “I want your bed, not our table,” as soon as their date calls an unplanned last order",
+            "A grown-up date deciding what they want after hearing “Can you say the bedroom part again where I can actually hear it?”"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-13-choice-86",
+          "sourceId": "rank-it-pg-13-choice-86",
+          "text": "In a made-up romance, even the furniture is a little too interested in whether the grown-ups want to share a bed. Rank the nosy third parties you'd have the adults dismiss first.",
+          "options": [
+            "An adult date continuing to flirt about taking off coats while a talkative coat rack keeps offering to help",
+            "Two grown-ups making their own decision about sharing a bed when their chirpy horoscope promises they both sleep diagonally",
+            "An adult date asking “Can you ask about making out again after this telepathic hotel bellboy gets off shift?”"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-13-choice-87",
+          "sourceId": "rank-it-pg-13-choice-87",
+          "text": "A fictional director needs a line that turns an ordinary goodbye into an invitation to linger. Put these grown-up endings in the order you'd most enjoy seeing them.",
+          "options": [
+            "An adult romance putting “Come back to bed. The rest of the sky can wait” ahead of its dawn postcard",
+            "An adult travel comedy keeping “I hope our return tickets include one last chance to make out” just before the airport map",
+            "A grown-up fairy tale saving “Would you take off the crown, the robe, or absolutely none of it?” for the farewell gift exchange"
+          ]
         }
       ]
     }
