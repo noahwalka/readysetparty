@@ -29968,13 +29968,233 @@
       "replace": [
         {
           "id": "predict-my-ranking-from-rank-it-pg-13-choice-15",
-          "text": "Your first date's bus leaves in five minutes. Rank your favorite goodbyes.",
+          "text": "A fictional adult's first-date bus leaves in five minutes. Rank the flirty goodbyes you'd put in their last scene.",
           "options": [
-            "Make plans for next time right there",
-            "Trade the funniest photos from today",
-            "Walk quietly together to the stop"
+            "Offering to set a five-minute timer for a goodbye kiss, if the date wants one",
+            "Handing over a ticket with “Next stop, your bed?” penciled on the back",
+            "Asking to keep a borrowed jacket for “the sequel, where we wear less”"
           ],
           "sourceId": "pd-6-pg-13-2-v1"
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-13-choice-3",
+          "sourceId": "rank-it-pg-13-choice-3",
+          "text": "Rank the lines you'd give a flustered date trying to get back on equal footing.",
+          "options": [
+            "An adult date asking “Am I slightly underdressed, or are you actually glad I lost the jacket?”",
+            "A grown-up telling a date “If you're trying to make me blush, you can stop trying now”",
+            "An adult saying “We're standing close enough to find out what you meant about kissing me”"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-13-choice-4",
+          "sourceId": "rank-it-pg-13-choice-4",
+          "text": "Rank the excuses you'd most enjoy seeing two adult dates use to let a charged moment last longer.",
+          "options": [
+            "A grown-up restarting the drawbridge clock because “When it opens, I'd like to ask for another kiss”",
+            "An adult date pausing at the last piano key until their date asks what the bedroom song is called",
+            "Two adult dates letting their ice melt after one asks “Want to work up to taking off that jacket?”"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-13-choice-7",
+          "sourceId": "rank-it-pg-13-choice-7",
+          "text": "Rank the gift tags you'd most want a cautious character to choose when a flirtatious question is easier in writing.",
+          "options": [
+            "An adult date giving a wide-brimmed hat card reading “Keeps the rain off while I ask about making out”",
+            "An adult giving a hotel-quality pillowcase tagged “Guest side of my bed, if interested”",
+            "A grown-up giving their date a cardigan with the claim “Works equally well on or off”"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-13-choice-9",
+          "sourceId": "rank-it-pg-13-choice-9",
+          "text": "Rank the moments you'd most want to keep in a cabaret comedy where a performer lets a private flirt slip into the act.",
+          "options": [
+            "An adult magician asking “What else should I remove?” while a scarf emerging from their sleeve just keeps coming",
+            "An adult puppeteer promising their date “The suggestive part is below the curtain” when it sticks at shoulder height",
+            "An adult singer dedicating the “moaning section” to a date before clearing their throat for a perfect note"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-13-choice-13",
+          "sourceId": "rank-it-pg-13-choice-13",
+          "text": "Rank the errors you'd put in a comedy about a gadget being far too eager to put the moves on someone's date.",
+          "options": [
+            "An adult's subtitles turning “Hold that pose” into “Hold me close” every time their date adjusts a portrait",
+            "A fictional grown-up's spellcheck changing “please bring a sweater” to “please lose the sweater” on a date's draft",
+            "An adult director accidentally leaving “I want you in bed” on their own fake teleprompter during a house tour"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-13-choice-14",
+          "sourceId": "rank-it-pg-13-choice-14",
+          "text": "Rank the interruptions you'd give a comedy character just as they try to sound seductive.",
+          "options": [
+            "An adult date's “Want to see what's underneath?” ending with their jacket spilling forty coins",
+            "An adult flirt asking “Want to try this in the dark?” right before the projector starts to whine",
+            "One grown-up date whispering “Take it off slowly” while their date's peeling name sticker makes a tearing noise"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-13-choice-17",
+          "sourceId": "rank-it-pg-13-choice-17",
+          "text": "Rank the plots you'd pick for a costume drama that makes two adult characters work ridiculously hard to flirt.",
+          "options": [
+            "An adult knight asking “Want to take this off together?” while undoing the seventh dull strap on their armor",
+            "A grown-up detective saying “Check my inner pocket” because their jacket is full of discarded invitations to bed",
+            "An adult astronaut writing “I planned for us to make out. I forgot the helmet latches.”"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-13-choice-22",
+          "sourceId": "rank-it-pg-13-choice-22",
+          "text": "Rank the offers you'd most want to read in a make-believe town that caters a little too well to grown-ups on dates.",
+          "options": [
+            "A grown-up's diner special called “Two straws if you'd rather practice looking at each other's mouths”",
+            "A fake adults' matinee pairing blankets with “Optional whisper about what you'd take off first”",
+            "A fictional cab fare labeled “Drive slow while we decide which grown-up wants to invite the other inside”"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-13-choice-23",
+          "sourceId": "rank-it-pg-13-choice-23",
+          "text": "Rank the lines you'd give a thoughtful flirt who wants to be bold and still leave room for an easy answer.",
+          "options": [
+            "An adult film character softening “I want you in my bed” by adding “but I can flirt from this chair”",
+            "An adult date unfolding “I'd like another kiss if you would” with “Not an obligation” squeezed in the margin",
+            "A grown-up answering “Take me home” with “To the front step or with the extended invitation?”"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-13-choice-24",
+          "sourceId": "rank-it-pg-13-choice-24",
+          "text": "Rank the recovery beats you'd keep in a rom-com where the adults have just noticed what their flirting sounded like.",
+          "options": [
+            "A grown-up putting two glasses on the table after their date admits “I accidentally called this a bedroom audition”",
+            "An adult date holding up their own scribbled script after “I wrote a practice line for asking to make out”",
+            "Two adult dates both retrieving their coats after accidentally agreeing “Let's undress” when they only meant leaving the picnic"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-13-choice-25",
+          "sourceId": "rank-it-pg-13-choice-25",
+          "text": "Rank the approaches you'd choose for an imaginary news crew covering a very drawn-out almost-kiss.",
+          "options": [
+            "Two grown-ups admitting “We were about to make out” through a pretend flood advisory for their dry sofa",
+            "A fake traffic notice for two grown-ups who've held the same positions for a kiss through three traffic lights",
+            "A fictional astronomy alert telling two adult dates that their mouths are approaching at a dangerously slow rate"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-13-choice-26",
+          "sourceId": "rank-it-pg-13-choice-26",
+          "text": "Rank the ways you'd most enjoy a fictional date clearing up what sounded like an invitation to do something else.",
+          "options": [
+            "An adult's “Come upstairs” text followed by “To see the broken fan. Unless you were interpreting that more interestingly.”",
+            "An adult softening “Hands where I can see them” to “Mine shake whenever you mention that kiss”",
+            "An adult date's “Sleep here” made clearer by “It was an offer, not a critique of how much you're yawning”"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-13-choice-28",
+          "sourceId": "rank-it-pg-13-choice-28",
+          "text": "Rank the endings you'd pick for a flirtation scene that has pleasantly gone on much longer than the characters noticed.",
+          "options": [
+            "An adult date hearing “Let's talk about your goodnight kiss again” while the diner serves them its first breakfast of the day",
+            "Two grown-ups realizing “We can come up for air between kisses” applies literally when the fog clears around their bench",
+            "An adult usher offering two grown-up dates the coatroom key after realizing their long conversation about an overnight visit is mutual"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-13-choice-31",
+          "sourceId": "rank-it-pg-13-choice-31",
+          "text": "Rank the scenes you'd put in a film about actors confusing a kissing rehearsal with a first date.",
+          "options": [
+            "Two grown-up scene partners asking for “one more kissing take” before learning there was never a camera",
+            "An adult auditioning with “I was told to stare at the mouth of the person opposite me” just before meeting a date",
+            "Two adults hoping to practice a kiss whose spare script only says “Look convincingly busy until invited”"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-13-choice-33",
+          "sourceId": "rank-it-pg-13-choice-33",
+          "text": "Rank the constellations you'd let two flirting adults christen on a fictional lookout date.",
+          "options": [
+            "Two adult dates calling three stars “The room key I kept trying to mention”",
+            "A grown-up mapping “your mouth when you heard me ask you upstairs” into a crooked line of stars",
+            "Two adult dates naming a blank patch of sky “Exactly the right amount of lighting for making out”"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-13-choice-1",
+          "sourceId": "rank-it-pg-13-choice-1",
+          "text": "A reader in a grown-up romance is beginning to suspect it isn't the novel their date likes. Put these possible hints in your preferred order.",
+          "options": [
+            "A grown-up date saying “That reading voice belongs at the other end of my pillow”",
+            "An adult date asking “Can I hear you say my name at that volume again?”",
+            "A date telling another adult “Read the boring part. I want to see if it's still doing that to me.”"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-13-choice-5",
+          "sourceId": "rank-it-pg-13-choice-5",
+          "text": "An adult character is flirting through clothes and pretending it is all about tailoring. Rank the comebacks you'd most want in the scene.",
+          "options": [
+            "A grown-up date responding to “I can't think straight around that shirt” by adding a cardigan",
+            "An adult date replying to “Stop making that suit look like an invitation” with “I also own it in green”",
+            "A grown-up replying to “I like how little work that robe would take” by adding one unnecessary bow"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-13-choice-6",
+          "sourceId": "rank-it-pg-13-choice-6",
+          "text": "In a grown-up romance, the goodbye has already happened when the invitation turns up. Order the reveals you'd happily wait out a scene to see.",
+          "options": [
+            "An adult date finding the “stay in my bed” note at the bottom of the bowl they took home",
+            "A grown-up retrieving an overnight invite only after peeling the price sticker off the borrowed bathrobe",
+            "An adult reading “I hoped you'd stay the night” on the receipt after both insisted on keeping separate copies"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-13-choice-10",
+          "sourceId": "rank-it-pg-13-choice-10",
+          "text": "A prop designer gets a note that the room has to help two adult actors flirt. Order the set changes you'd approve first.",
+          "options": [
+            "Two adult dates lowering a tall sofa arm so it stops poking the person who asks to make out",
+            "Two adult dates installing a dimmer they can reach without breaking their very deliberate “almost kissed” pose",
+            "Two adults christening the only seat wide enough to ask “Your side of the bed or mine?”"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-13-choice-16",
+          "sourceId": "rank-it-pg-13-choice-16",
+          "text": "A romance's adult lead worked up the nerve for a line by practicing it somewhere silly. Put the rehearsals you'd most like to discover first at the top.",
+          "options": [
+            "A grown-up practicing “Take off anything that isn't keeping you warm” on a mannequin wearing five scarves",
+            "An adult date accidentally saying “I'd rather be in your bed” to their own reflection while checking their teeth",
+            "A fictional adult reading “That kiss left me speechless” off a very detailed notecard in front of their date"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-13-choice-32",
+          "sourceId": "rank-it-pg-13-choice-32",
+          "text": "A fictional film wants a borrowed object to carry the grown-up flirtation into the next scene. Rank the objects you'd keep in the shot.",
+          "options": [
+            "An adult borrowing a decorative pillow with “I want to return it to your bed personally”",
+            "A grown-up holding over a spare key like “a tiny reason to be at your place tonight”",
+            "An adult date asking to keep a dressing gown “until future negotiations about taking it off”"
+          ]
+        },
+        {
+          "id": "predict-my-ranking-from-rank-it-pg-13-choice-34",
+          "sourceId": "rank-it-pg-13-choice-34",
+          "text": "The sound department is grading rooms for voluntary make-out scenes. Rank the fixes you'd most enjoy seeing these fictional adults improvise.",
+          "options": [
+            "Two adult dates moving a loud floorboard so their “Want to make out?” sofa approach can actually be quiet",
+            "Two grown-ups muffling an alarm that loudly says “Prepare to get into bed” before one asks to share",
+            "An adult date laying a cloth over the ice bucket before they try “Would you kiss me again?”"
+          ]
         }
       ]
     }
