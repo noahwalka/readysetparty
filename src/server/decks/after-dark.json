@@ -16084,142 +16084,142 @@
     "forbidden-clues": [
       {
         "id": "forbidden-clues-ensemble-r-1",
-        "text": "Prenup",
+        "text": "Phone sex that gets put in a queue for booking a conference room",
         "sourceId": "ensemble-pair-r-1",
         "forbidden": [
-          "marriage",
-          "contract",
-          "assets"
+          "talk",
+          "hold",
+          "operator"
         ]
       },
       {
         "id": "forbidden-clues-ensemble-r-2",
-        "text": "Divorce",
+        "text": "A dildo returned from the paint shop in landlord beige",
         "sourceId": "ensemble-pair-r-2",
         "forbidden": [
-          "marriage",
-          "lawyer",
-          "split"
+          "toy",
+          "color",
+          "brush"
         ]
       },
       {
         "id": "forbidden-clues-ensemble-r-3",
-        "text": "Affair",
+        "text": "An orgy registration counts a pile of napkins as three guests",
         "sourceId": "ensemble-pair-r-3",
         "forbidden": [
-          "secret",
-          "cheating",
-          "partner"
+          "group",
+          "party",
+          "headcount"
         ]
       },
       {
         "id": "forbidden-clues-ensemble-r-4",
-        "text": "Alimony",
+        "text": "A condom packet that comes with a greeting card saying Sorry in advance",
         "sourceId": "ensemble-pair-r-4",
         "forbidden": [
-          "divorce",
-          "pay",
-          "spouse"
+          "latex",
+          "rubber",
+          "protection"
         ]
       },
       {
         "id": "forbidden-clues-ensemble-r-5",
-        "text": "Couples therapy",
+        "text": "Pegging postponed by a vibrating strap-on reporting one percent battery",
         "sourceId": "ensemble-pair-r-5",
         "forbidden": [
-          "counselor",
-          "relationship",
-          "session"
+          "dead",
+          "power",
+          "charger"
         ]
       },
       {
         "id": "forbidden-clues-ensemble-r-6",
-        "text": "Rebound",
+        "text": "A handjob with a calendar invite lasting six business days",
         "sourceId": "ensemble-pair-r-6",
         "forbidden": [
-          "breakup",
-          "new",
-          "date"
+          "manual",
+          "meeting",
+          "schedule"
         ]
       },
       {
         "id": "forbidden-clues-ensemble-r-7",
-        "text": "Cohabitation",
+        "text": "A clit toy release trailer promising three plot twists and only one setting",
         "sourceId": "ensemble-pair-r-7",
         "forbidden": [
-          "live",
-          "together",
-          "move"
+          "vibrate",
+          "movie",
+          "advertise"
         ]
       },
       {
         "id": "forbidden-clues-ensemble-r-8",
-        "text": "In-laws",
+        "text": "A sex swing promoted to backstage luggage carousel",
         "sourceId": "ensemble-pair-r-8",
         "forbidden": [
-          "marriage",
-          "parents",
-          "family"
+          "hang",
+          "ceiling",
+          "harness"
         ]
       },
       {
         "id": "forbidden-clues-ensemble-r-9",
-        "text": "Burnout",
+        "text": "A vibrator's dirty-talk mode starts reading its entire privacy policy",
         "sourceId": "ensemble-pair-r-9",
         "forbidden": [
-          "exhausted",
-          "work",
-          "stress"
+          "legal",
+          "terms",
+          "app"
         ]
       },
       {
         "id": "forbidden-clues-ensemble-r-11",
-        "text": "Speed dating",
+        "text": "A porn parody's blowjob in 3D, except only the catering trolley pops out",
         "sourceId": "ensemble-pair-r-11",
         "forbidden": [
-          "quick",
-          "singles",
-          "bell"
+          "glasses",
+          "animation",
+          "screen"
         ]
       },
       {
         "id": "forbidden-clues-ensemble-r-13",
-        "text": "Dealbreaker",
+        "text": "Sex lube with a paywall just before the pump",
         "sourceId": "ensemble-pair-r-13",
         "forbidden": [
-          "limit",
-          "relationship",
-          "condition"
+          "subscription",
+          "lubricant",
+          "squeeze"
         ]
       },
       {
         "id": "forbidden-clues-ensemble-r-14",
-        "text": "Open relationship",
+        "text": "A fake orgasm's two-second audio clip fills a hard drive",
         "sourceId": "ensemble-pair-r-14",
         "forbidden": [
-          "partners",
-          "consent",
-          "exclusive"
+          "record",
+          "computer",
+          "gigabyte"
         ]
       },
       {
         "id": "forbidden-clues-ensemble-r-15",
-        "text": "Work spouse",
+        "text": "A consensual bondage sex scene that gives its safe word neon credits after pausing",
         "sourceId": "ensemble-pair-r-15",
         "forbidden": [
-          "colleague",
-          "job",
-          "partner"
+          "consent",
+          "stop",
+          "signal"
         ]
       },
       {
         "id": "forbidden-clues-ensemble-r-16",
-        "text": "Empty nest",
+        "text": "Nipple clamps accidentally pin the gift receipt instead",
         "sourceId": "ensemble-pair-r-16",
         "forbidden": [
-          "children",
-          "home",
-          "leave"
+          "pinch",
+          "chest",
+          "paper"
         ]
       },
       {
@@ -16234,52 +16234,52 @@
       },
       {
         "id": "forbidden-clues-ensemble-r-18",
-        "text": "Joint account",
+        "text": "A sex lube bottle in a suspect lineup slides away on its own spill",
         "sourceId": "ensemble-pair-r-18",
         "forbidden": [
-          "bank",
-          "money",
-          "together"
+          "arrest",
+          "slippery",
+          "witness"
         ]
       },
       {
         "id": "forbidden-clues-ensemble-r-19",
-        "text": "Ex's toothbrush",
+        "text": "A blow-up sex doll's ribbon-cutting collapses before a ribbon is cut",
         "sourceId": "ensemble-pair-r-19",
         "forbidden": [
-          "bathroom",
-          "bristles",
-          "former"
+          "air",
+          "scissors",
+          "ceremony"
         ]
       },
       {
         "id": "forbidden-clues-ensemble-r-20",
-        "text": "Settlement",
+        "text": "A butt plug with assembly instructions for an elaborate velvet pedestal",
         "sourceId": "ensemble-pair-r-20",
         "forbidden": [
-          "lawyer",
-          "agreement",
-          "money"
+          "anal",
+          "display",
+          "manual"
         ]
       },
       {
         "id": "forbidden-clues-ensemble-r-21",
-        "text": "Wedding objection",
+        "text": "A condom vending machine that dispenses a trophy for reading the size chart",
         "sourceId": "ensemble-pair-r-21",
         "forbidden": [
-          "ceremony",
-          "stop",
-          "marriage"
+          "latex",
+          "coin",
+          "fit"
         ]
       },
       {
         "id": "forbidden-clues-ensemble-r-22",
-        "text": "Elopement",
+        "text": "A vibrator delivering its pledge of silence in six loud buzzes",
         "sourceId": "ensemble-pair-r-22",
         "forbidden": [
-          "run",
-          "marry",
-          "secret"
+          "quiet",
+          "motor",
+          "noise"
         ]
       },
       {
@@ -16294,12 +16294,12 @@
       },
       {
         "id": "forbidden-clues-ensemble-r-26",
-        "text": "Matchmaker",
+        "text": "A dildo engraved with “Mild regret” instead of a serial number",
         "sourceId": "ensemble-pair-r-26",
         "forbidden": [
-          "couple",
-          "introduce",
-          "romance"
+          "stamp",
+          "manufacturer",
+          "toy"
         ]
       },
       {
@@ -16314,12 +16314,12 @@
       },
       {
         "id": "forbidden-clues-ensemble-r-28",
-        "text": "Civil union",
+        "text": "A consensual pegging film fails a one-ottoman zoning inspection",
         "sourceId": "ensemble-pair-r-28",
         "forbidden": [
-          "legal",
-          "partnership",
-          "ceremony"
+          "strap-on",
+          "furniture",
+          "permit"
         ]
       },
       {
@@ -16334,72 +16334,72 @@
       },
       {
         "id": "forbidden-clues-ensemble-r-30",
-        "text": "Vow renewal",
+        "text": "A blowjob narrator paid for every unnecessary adverb",
         "sourceId": "ensemble-pair-r-30",
         "forbidden": [
-          "promise",
-          "wedding",
-          "again"
+          "oral",
+          "describe",
+          "word"
         ]
       },
       {
         "id": "forbidden-clues-ensemble-r-31",
-        "text": "Salary negotiation",
+        "text": "A sex swing gets a license plate that says “Stationary”",
         "sourceId": "ensemble-pair-r-31",
         "forbidden": [
-          "pay",
-          "raise",
-          "manager"
+          "vehicle",
+          "harness",
+          "suspension"
         ]
       },
       {
         "id": "forbidden-clues-ensemble-r-32",
-        "text": "Exit interview",
+        "text": "A penis pump coaches a fireplace bellows through stage fright and it sucks the ash back in",
         "sourceId": "ensemble-pair-r-32",
         "forbidden": [
-          "quit",
-          "job",
-          "leaving"
+          "vacuum",
+          "erection",
+          "fire"
         ]
       },
       {
         "id": "forbidden-clues-ensemble-r-33",
-        "text": "Wedding debt",
+        "text": "A consenting adults’ orgy has an exit sign that leads back through its entrance",
         "sourceId": "ensemble-pair-r-33",
         "forbidden": [
-          "money",
-          "ceremony",
-          "owe"
+          "group",
+          "door",
+          "leave"
         ]
       },
       {
         "id": "forbidden-clues-ensemble-r-34",
-        "text": "Unpaid invoice",
+        "text": "A threesome’s apology approved by only two thirds",
         "sourceId": "ensemble-pair-r-34",
         "forbidden": [
-          "bill",
-          "money",
-          "due"
+          "three",
+          "sorry",
+          "vote"
         ]
       },
       {
         "id": "forbidden-clues-ensemble-r-35",
-        "text": "Inheritance",
+        "text": "Cunnilingus warranty void on a public holiday",
         "sourceId": "ensemble-pair-r-35",
         "forbidden": [
-          "will",
-          "money",
-          "family"
+          "oral",
+          "woman",
+          "guarantee"
         ]
       },
       {
         "id": "forbidden-clues-ensemble-r-36",
-        "text": "Midlife makeover",
+        "text": "A clit toy has its bad review translated into Morse vibrations",
         "sourceId": "ensemble-pair-r-36",
         "forbidden": [
-          "change",
-          "age",
-          "appearance"
+          "stimulator",
+          "dots",
+          "code"
         ]
       },
       {
@@ -16424,102 +16424,102 @@
       },
       {
         "id": "forbidden-clues-ensemble-r-39",
-        "text": "Honeymoon suite",
+        "text": "Fisting in a farce labeled “Hand luggage only”",
         "sourceId": "ensemble-pair-r-39",
         "forbidden": [
-          "hotel",
-          "wedding",
-          "room"
+          "carry-on",
+          "fist",
+          "flight"
         ]
       },
       {
         "id": "forbidden-clues-ensemble-r-40",
-        "text": "Relationship break",
+        "text": "A phone-sex script misread at an elevator speaker test",
         "sourceId": "ensemble-pair-r-40",
         "forbidden": [
-          "space",
-          "couple",
-          "pause"
+          "call",
+          "voice",
+          "broadcast"
         ]
       },
       {
         "id": "forbidden-clues-ensemble-r-41",
-        "text": "Bullshit detector",
+        "text": "A condom opened by a desk letter cutter with a fake royal seal",
         "sourceId": "ensemble-pair-r-41",
         "forbidden": [
-          "truth",
-          "fake",
-          "dishonest"
+          "foil",
+          "safe sex",
+          "blade"
         ]
       },
       {
         "id": "forbidden-clues-ensemble-r-45",
-        "text": "Adulting",
+        "text": "A dildo skips the lost-and-found queue by becoming a queue stanchion",
         "sourceId": "ensemble-pair-r-45",
         "forbidden": [
-          "grown",
-          "bills",
-          "responsibility"
+          "line",
+          "toy",
+          "post"
         ]
       },
       {
         "id": "forbidden-clues-ensemble-r-46",
-        "text": "Therapy homework",
+        "text": "A nipple clamp with a tiny badge that reads “Do not pet”",
         "sourceId": "ensemble-pair-r-46",
         "forbidden": [
-          "counselor",
-          "session",
-          "exercise"
+          "pinch",
+          "breast",
+          "animal"
         ]
       },
       {
         "id": "forbidden-clues-ensemble-r-47",
-        "text": "Engagement ring appraisal",
+        "text": "A fake orgasm becomes the starting bell at a bowling tournament",
         "sourceId": "ensemble-pair-r-47",
         "forbidden": [
-          "diamond",
-          "value",
-          "wedding"
+          "climax",
+          "pins",
+          "speaker"
         ]
       },
       {
         "id": "forbidden-clues-ensemble-r-48",
-        "text": "Power couple",
+        "text": "A butt plug stacked on three boxes marked “Do not stack”",
         "sourceId": "ensemble-pair-r-48",
         "forbidden": [
-          "influence",
-          "partners",
-          "successful"
+          "rear",
+          "label",
+          "toy"
         ]
       },
       {
         "id": "forbidden-clues-ensemble-r-49",
-        "text": "Bachelor party",
+        "text": "A penis pump’s weather report interrupted by its own low-pressure alert",
         "sourceId": "ensemble-pair-r-49",
         "forbidden": [
-          "groom",
-          "celebration",
-          "wedding"
+          "vacuum",
+          "erection",
+          "storm"
         ]
       },
       {
         "id": "forbidden-clues-ensemble-r-51",
-        "text": "Paternity test",
+        "text": "Masturbation gets a luxury upgrade to the same empty room",
         "sourceId": "ensemble-pair-r-51",
         "forbidden": [
-          "father",
-          "DNA",
-          "result"
+          "solo",
+          "hotel",
+          "premium"
         ]
       },
       {
         "id": "forbidden-clues-ensemble-r-52",
-        "text": "Bachelorette party",
+        "text": "An anal-sex film delayed by one snowflake on the miniature set",
         "sourceId": "ensemble-pair-r-52",
         "forbidden": [
-          "bride",
-          "friends",
-          "night"
+          "forecast",
+          "schedule",
+          "rear"
         ]
       },
       {
@@ -16534,32 +16534,32 @@
       },
       {
         "id": "forbidden-clues-ensemble-r-54",
-        "text": "Revenge spending",
+        "text": "A sex doll's pillow menu offers a second sex doll as the firm option",
         "sourceId": "ensemble-pair-r-54",
         "forbidden": [
-          "money",
-          "anger",
-          "buy"
+          "hotel",
+          "foam",
+          "bed"
         ]
       },
       {
         "id": "forbidden-clues-ensemble-r-55",
-        "text": "Emotional affair",
+        "text": "A cock ring volunteers as the pool's smallest life preserver",
         "sourceId": "ensemble-pair-r-55",
         "forbidden": [
-          "feelings",
-          "secret",
-          "partner"
+          "swim",
+          "rubber",
+          "rescue"
         ]
       },
       {
         "id": "forbidden-clues-ensemble-r-57",
-        "text": "Noncompete clause",
+        "text": "A condom gets a garment bag cut like a three-piece suit",
         "sourceId": "ensemble-pair-r-57",
         "forbidden": [
-          "job",
-          "contract",
-          "competitor"
+          "latex",
+          "clothing",
+          "dry cleaner"
         ]
       },
       {
@@ -16584,32 +16584,32 @@
       },
       {
         "id": "forbidden-clues-ensemble-r-62",
-        "text": "In-law suite",
+        "text": "A vibrator's signed publicity photo shows only its huge battery pack",
         "sourceId": "ensemble-pair-r-62",
         "forbidden": [
-          "family",
-          "home",
-          "separate"
+          "picture",
+          "camera",
+          "power"
         ]
       },
       {
         "id": "forbidden-clues-ensemble-r-64",
-        "text": "Breakup makeover",
+        "text": "A dirty-talk snow globe shakes out the phrase “Fuck me” and leaves only the flakes",
         "sourceId": "ensemble-pair-r-64",
         "forbidden": [
-          "appearance",
-          "ex",
-          "change"
+          "ornament",
+          "speech",
+          "snowfall"
         ]
       },
       {
         "id": "forbidden-clues-ensemble-r-65",
-        "text": "Marriage certificate",
+        "text": "A double-ended dildo visits a salon and comes out with two mullets",
         "sourceId": "ensemble-pair-r-65",
         "forbidden": [
-          "legal",
-          "wedding",
-          "paper"
+          "barber",
+          "wig",
+          "hair"
         ]
       },
       {
@@ -16624,12 +16624,12 @@
       },
       {
         "id": "forbidden-clues-ensemble-r-67",
-        "text": "Secret second phone",
+        "text": "A sex swing arrives with a miniature shoehorn for squeezing its empty seat through a narrow display door",
         "sourceId": "ensemble-pair-r-67",
         "forbidden": [
-          "hidden",
-          "call",
-          "device"
+          "hanging",
+          "frame",
+          "fit"
         ]
       },
       {
@@ -16644,12 +16644,12 @@
       },
       {
         "id": "forbidden-clues-ensemble-r-69",
-        "text": "Bar tab",
+        "text": "A bondage blindfold printed with a map of the room it hides",
         "sourceId": "ensemble-pair-r-69",
         "forbidden": [
-          "pay",
-          "drinks",
-          "bill"
+          "eyes",
+          "kink",
+          "diagram"
         ]
       },
       {
@@ -16664,42 +16664,42 @@
       },
       {
         "id": "forbidden-clues-ensemble-r-72",
-        "text": "Last will",
+        "text": "A grown-up's “Fuck me silly” sext goes to a clown audition board",
         "sourceId": "ensemble-pair-r-72",
         "forbidden": [
-          "death",
-          "inheritance",
-          "lawyer"
+          "text",
+          "phone",
+          "circus"
         ]
       },
       {
         "id": "forbidden-clues-ensemble-r-73",
-        "text": "Side hustle",
+        "text": "A golden-shower farce locks its only dry towel in a glass museum case",
         "sourceId": "ensemble-pair-r-73",
         "forbidden": [
-          "income",
-          "work",
-          "extra"
+          "urine",
+          "bath",
+          "wet"
         ]
       },
       {
         "id": "forbidden-clues-ensemble-r-75",
-        "text": "Credit score",
+        "text": "A consensual pegging farce sends its strap-on fitting instructions through a sock sorter",
         "sourceId": "ensemble-pair-r-75",
         "forbidden": [
-          "loan",
-          "rating",
-          "bank"
+          "harness",
+          "size",
+          "laundry"
         ]
       },
       {
         "id": "forbidden-clues-ensemble-r-76",
-        "text": "Estate dispute",
+        "text": "An adult's clit toy comes with a tiny windscreen wiper for its status light",
         "sourceId": "ensemble-pair-r-76",
         "forbidden": [
-          "will",
-          "family",
-          "inheritance"
+          "button",
+          "rain",
+          "car"
         ]
       },
       {
@@ -16714,42 +16714,42 @@
       },
       {
         "id": "forbidden-clues-ensemble-r-78",
-        "text": "Anniversary getaway",
+        "text": "A consensual handjob credited with “One mitten, no supporting cast”",
         "sourceId": "ensemble-pair-r-78",
         "forbidden": [
-          "trip",
-          "couple",
-          "celebrate"
+          "credits",
+          "glove",
+          "actor"
         ]
       },
       {
         "id": "forbidden-clues-ensemble-r-79",
-        "text": "Ring tan line",
+        "text": "A vibrating dildo gathers the adult shop's price tags into a paper cape",
         "sourceId": "ensemble-pair-r-79",
         "forbidden": [
-          "finger",
-          "sun",
-          "band"
+          "buzz",
+          "label",
+          "superhero"
         ]
       },
       {
         "id": "forbidden-clues-ensemble-r-82",
-        "text": "Unpaid overtime",
+        "text": "A thrusting dildo's warranty makes the receipt crawl across the entire desk",
         "sourceId": "ensemble-pair-r-82",
         "forbidden": [
-          "work",
-          "hours",
-          "salary"
+          "guarantee",
+          "motion",
+          "paper"
         ]
       },
       {
         "id": "forbidden-clues-ensemble-r-83",
-        "text": "Overdraft warning",
+        "text": "A consensual adult orgy's guest book keeps asking everyone to sign on the same line",
         "sourceId": "ensemble-pair-r-83",
         "forbidden": [
-          "bank",
-          "balance",
-          "money"
+          "group",
+          "names",
+          "pen"
         ]
       },
       {
@@ -16774,12 +16774,12 @@
       },
       {
         "id": "forbidden-clues-ensemble-r-88",
-        "text": "Joint tax return",
+        "text": "A consenting adult’s “Fuck me senseless” sext autocorrects into a checklist for switching off motion sensors",
         "sourceId": "ensemble-pair-r-88",
         "forbidden": [
-          "file",
-          "income",
-          "government"
+          "text",
+          "smartphone",
+          "spellcheck"
         ]
       },
       {
@@ -16804,22 +16804,22 @@
       },
       {
         "id": "forbidden-clues-ensemble-r-97",
-        "text": "Quiet firing",
+        "text": "A consensual anal-sex comedy's “rear entrance” arrow points at its own tiny toy loading dock",
         "sourceId": "ensemble-pair-r-97",
         "forbidden": [
-          "job",
-          "manager",
-          "leave"
+          "door",
+          "back",
+          "sign"
         ]
       },
       {
         "id": "forbidden-clues-ensemble-r-99",
-        "text": "Courthouse ceremony",
+        "text": "A penis chastity cage gets landmark protection and the museum can't open its gate",
         "sourceId": "ensemble-pair-r-99",
         "forbidden": [
-          "marriage",
-          "judge",
-          "wedding"
+          "lock",
+          "building",
+          "fence"
         ]
       },
       {
@@ -16836,117 +16836,117 @@
     "odd-word-out": [
       {
         "id": "odd-word-out-ensemble-r-1",
-        "text": "Prenup",
+        "text": "Phone sex that gets put in a queue for booking a conference room",
         "sourceId": "ensemble-pair-r-1",
-        "alternate": "Postnup"
+        "alternate": "A vibrator support line that puts a fake orgasm on hold with a number"
       },
       {
         "id": "odd-word-out-ensemble-r-2",
-        "text": "Divorce",
+        "text": "A dildo returned from the paint shop in landlord beige",
         "sourceId": "ensemble-pair-r-2",
-        "alternate": "Annulment"
+        "alternate": "Anal beads recolored to match the office carpet"
       },
       {
         "id": "odd-word-out-ensemble-r-3",
-        "text": "Affair",
+        "text": "An orgy registration counts a pile of napkins as three guests",
         "sourceId": "ensemble-pair-r-3",
-        "alternate": "Fling"
+        "alternate": "A threesome reservation counts its dessert menu as a fourth adult"
       },
       {
         "id": "odd-word-out-ensemble-r-4",
-        "text": "Alimony",
+        "text": "A condom packet that comes with a greeting card saying Sorry in advance",
         "sourceId": "ensemble-pair-r-4",
-        "alternate": "Child support"
+        "alternate": "Sex lube with a congratulations card for the awkward silence"
       },
       {
         "id": "odd-word-out-ensemble-r-5",
-        "text": "Couples therapy",
+        "text": "Pegging postponed by a vibrating strap-on reporting one percent battery",
         "sourceId": "ensemble-pair-r-5",
-        "alternate": "Mediation"
+        "alternate": "A vibrator derails masturbation with a Preparing Update message"
       },
       {
         "id": "odd-word-out-ensemble-r-6",
-        "text": "Rebound",
+        "text": "A handjob with a calendar invite lasting six business days",
         "sourceId": "ensemble-pair-r-6",
-        "alternate": "Holiday romance"
+        "alternate": "A blowjob scheduled into the last hours of its vacation allowance"
       },
       {
         "id": "odd-word-out-ensemble-r-7",
-        "text": "Cohabitation",
+        "text": "A clit toy release trailer promising three plot twists and only one setting",
         "sourceId": "ensemble-pair-r-7",
-        "alternate": "Marriage"
+        "alternate": "A butt plug ad promising a sequel before its prototype exists"
       },
       {
         "id": "odd-word-out-ensemble-r-8",
-        "text": "In-laws",
+        "text": "A sex swing promoted to backstage luggage carousel",
         "sourceId": "ensemble-pair-r-8",
-        "alternate": "Ex-in-laws"
+        "alternate": "A bondage sling reassigned to a costume crew's coat rack"
       },
       {
         "id": "odd-word-out-ensemble-r-9",
-        "text": "Burnout",
+        "text": "A vibrator's dirty-talk mode starts reading its entire privacy policy",
         "sourceId": "ensemble-pair-r-9",
-        "alternate": "Quiet quitting"
+        "alternate": "A sex swing's dirty-talk mode starts reciting its return instructions"
       },
       {
         "id": "odd-word-out-ensemble-r-11",
-        "text": "Speed dating",
+        "text": "A porn parody's blowjob in 3D, except only the catering trolley pops out",
         "sourceId": "ensemble-pair-r-11",
-        "alternate": "Dating mixer"
+        "alternate": "A porn parody's pegging in slow motion, except only the curtains slow down"
       },
       {
         "id": "odd-word-out-ensemble-r-13",
-        "text": "Dealbreaker",
+        "text": "Sex lube with a paywall just before the pump",
         "sourceId": "ensemble-pair-r-13",
-        "alternate": "Ultimatum"
+        "alternate": "A vibrator whose bonus purchase just unlocks a tour of the instruction manual"
       },
       {
         "id": "odd-word-out-ensemble-r-14",
-        "text": "Open relationship",
+        "text": "A fake orgasm's two-second audio clip fills a hard drive",
         "sourceId": "ensemble-pair-r-14",
-        "alternate": "Polyamory"
+        "alternate": "A porn handjob compressed into a file of nothing but a jacket zipper"
       },
       {
         "id": "odd-word-out-ensemble-r-15",
-        "text": "Work spouse",
+        "text": "A consensual bondage sex scene that gives its safe word neon credits after pausing",
         "sourceId": "ensemble-pair-r-15",
-        "alternate": "Office romance"
+        "alternate": "A consensual pegging scene that awards its safe word a gold service medal after pausing"
       },
       {
         "id": "odd-word-out-ensemble-r-16",
-        "text": "Empty nest",
+        "text": "Nipple clamps accidentally pin the gift receipt instead",
         "sourceId": "ensemble-pair-r-16",
-        "alternate": "Midlife crisis"
+        "alternate": "A cock ring used as the clasp on a sex shop refund envelope"
       },
       {
         "id": "odd-word-out-ensemble-r-18",
-        "text": "Joint account",
+        "text": "A sex lube bottle in a suspect lineup slides away on its own spill",
         "sourceId": "ensemble-pair-r-18",
-        "alternate": "Shared lease"
+        "alternate": "A condom wrapper in a suspect lineup gives itself away by crinkling at its alibi"
       },
       {
         "id": "odd-word-out-ensemble-r-19",
-        "text": "Ex's toothbrush",
+        "text": "A blow-up sex doll's ribbon-cutting collapses before a ribbon is cut",
         "sourceId": "ensemble-pair-r-19",
-        "alternate": "Ex's spare key"
+        "alternate": "A product unveiling for an inflatable dildo sags during its photo"
       },
       {
         "id": "odd-word-out-ensemble-r-20",
-        "text": "Settlement",
+        "text": "A butt plug with assembly instructions for an elaborate velvet pedestal",
         "sourceId": "ensemble-pair-r-20",
-        "alternate": "Severance"
+        "alternate": "Nipple clamps with a manual for erecting a miniature velvet rope around them"
       },
       {
         "id": "odd-word-out-ensemble-r-21",
-        "text": "Wedding objection",
+        "text": "A condom vending machine that dispenses a trophy for reading the size chart",
         "sourceId": "ensemble-pair-r-21",
-        "alternate": "Cold feet"
+        "alternate": "A cock ring display that hands out a ribbon for reading the sizing chart twice"
       },
       {
         "id": "odd-word-out-ensemble-r-22",
-        "text": "Elopement",
+        "text": "A vibrator delivering its pledge of silence in six loud buzzes",
         "sourceId": "ensemble-pair-r-22",
-        "alternate": "Courthouse wedding"
+        "alternate": "A penis pump explaining its quiet mode through an obnoxious alarm"
       },
       {
         "id": "odd-word-out-ensemble-r-23",
@@ -16956,75 +16956,75 @@
       },
       {
         "id": "odd-word-out-ensemble-r-26",
-        "text": "Matchmaker",
+        "text": "A dildo engraved with “Mild regret” instead of a serial number",
         "sourceId": "ensemble-pair-r-26",
-        "alternate": "Dating coach"
+        "alternate": "A vibrator engraved with “Still pretending to be an electric toothbrush”"
       },
       {
         "id": "odd-word-out-ensemble-r-28",
-        "text": "Civil union",
+        "text": "A consensual pegging film fails a one-ottoman zoning inspection",
         "sourceId": "ensemble-pair-r-28",
-        "alternate": "Marriage license"
+        "alternate": "A consensual anal-sex film violates a three-cushion limit"
       },
       {
         "id": "odd-word-out-ensemble-r-30",
-        "text": "Vow renewal",
+        "text": "A blowjob narrator paid for every unnecessary adverb",
         "sourceId": "ensemble-pair-r-30",
-        "alternate": "Second honeymoon"
+        "alternate": "A handjob narrator paid for each dramatic pause"
       },
       {
         "id": "odd-word-out-ensemble-r-31",
-        "text": "Salary negotiation",
+        "text": "A sex swing gets a license plate that says “Stationary”",
         "sourceId": "ensemble-pair-r-31",
-        "alternate": "Bonus review"
+        "alternate": "A sex bench gets a parking meter that only takes bedroom keys"
       },
       {
         "id": "odd-word-out-ensemble-r-32",
-        "text": "Exit interview",
+        "text": "A penis pump coaches a fireplace bellows through stage fright and it sucks the ash back in",
         "sourceId": "ensemble-pair-r-32",
-        "alternate": "Resignation letter"
+        "alternate": "A wand vibrator coaches a milk frother through stage fright and the foam rises out of the cup first"
       },
       {
         "id": "odd-word-out-ensemble-r-33",
-        "text": "Wedding debt",
+        "text": "A consenting adults’ orgy has an exit sign that leads back through its entrance",
         "sourceId": "ensemble-pair-r-33",
-        "alternate": "Honeymoon loan"
+        "alternate": "A consenting adults’ threesome gets the closing curtain at its first cue"
       },
       {
         "id": "odd-word-out-ensemble-r-34",
-        "text": "Unpaid invoice",
+        "text": "A threesome’s apology approved by only two thirds",
         "sourceId": "ensemble-pair-r-34",
-        "alternate": "Overdraft"
+        "alternate": "An orgy’s thank-you note stalled on unanimous approval"
       },
       {
         "id": "odd-word-out-ensemble-r-35",
-        "text": "Inheritance",
+        "text": "Cunnilingus warranty void on a public holiday",
         "sourceId": "ensemble-pair-r-35",
-        "alternate": "Trust fund"
+        "alternate": "Fellatio receipt only valid printed in large type"
       },
       {
         "id": "odd-word-out-ensemble-r-36",
-        "text": "Midlife makeover",
+        "text": "A clit toy has its bad review translated into Morse vibrations",
         "sourceId": "ensemble-pair-r-36",
-        "alternate": "Revenge haircut"
+        "alternate": "A butt plug gets its angry review engraved backward"
       },
       {
         "id": "odd-word-out-ensemble-r-39",
-        "text": "Honeymoon suite",
+        "text": "Fisting in a farce labeled “Hand luggage only”",
         "sourceId": "ensemble-pair-r-39",
-        "alternate": "Bridal suite"
+        "alternate": "A handjob in a farce labeled “Handle with both hands”"
       },
       {
         "id": "odd-word-out-ensemble-r-40",
-        "text": "Relationship break",
+        "text": "A phone-sex script misread at an elevator speaker test",
         "sourceId": "ensemble-pair-r-40",
-        "alternate": "Trial separation"
+        "alternate": "A dirty-talk script misread at a hotel clock-radio test"
       },
       {
         "id": "odd-word-out-ensemble-r-41",
-        "text": "Bullshit detector",
+        "text": "A condom opened by a desk letter cutter with a fake royal seal",
         "sourceId": "ensemble-pair-r-41",
-        "alternate": "Lie detector"
+        "alternate": "A lubricant packet unwrapped by a ceremonial ribbon-cutting crew"
       },
       {
         "id": "odd-word-out-ensemble-r-42",
@@ -17046,63 +17046,63 @@
       },
       {
         "id": "odd-word-out-ensemble-r-45",
-        "text": "Adulting",
+        "text": "A dildo skips the lost-and-found queue by becoming a queue stanchion",
         "sourceId": "ensemble-pair-r-45",
-        "alternate": "Quarter-life crisis"
+        "alternate": "A sex swing skips the rental-return queue by becoming a waiting-room chair"
       },
       {
         "id": "odd-word-out-ensemble-r-46",
-        "text": "Therapy homework",
+        "text": "A nipple clamp with a tiny badge that reads “Do not pet”",
         "sourceId": "ensemble-pair-r-46",
-        "alternate": "Journal prompt"
+        "alternate": "A ball gag with a tiny badge that reads “Do not feed”"
       },
       {
         "id": "odd-word-out-ensemble-r-47",
-        "text": "Engagement ring appraisal",
+        "text": "A fake orgasm becomes the starting bell at a bowling tournament",
         "sourceId": "ensemble-pair-r-47",
-        "alternate": "Jewelry insurance"
+        "alternate": "A phone-sex come-on becomes the starting beep at a speed-crochet heat"
       },
       {
         "id": "odd-word-out-ensemble-r-48",
-        "text": "Power couple",
+        "text": "A butt plug stacked on three boxes marked “Do not stack”",
         "sourceId": "ensemble-pair-r-48",
-        "alternate": "Celebrity couple"
+        "alternate": "A penis pump shipped upright in a box marked “This side down”"
       },
       {
         "id": "odd-word-out-ensemble-r-49",
-        "text": "Bachelor party",
+        "text": "A penis pump’s weather report interrupted by its own low-pressure alert",
         "sourceId": "ensemble-pair-r-49",
-        "alternate": "Divorce party"
+        "alternate": "A sex sling’s traffic report interrupted by its own weight-limit alert"
       },
       {
         "id": "odd-word-out-ensemble-r-51",
-        "text": "Paternity test",
+        "text": "Masturbation gets a luxury upgrade to the same empty room",
         "sourceId": "ensemble-pair-r-51",
-        "alternate": "Ancestry test"
+        "alternate": "A consenting adult orgasm’s suite upgrade makes the ceiling fan run slightly faster"
       },
       {
         "id": "odd-word-out-ensemble-r-52",
-        "text": "Bachelorette party",
+        "text": "An anal-sex film delayed by one snowflake on the miniature set",
         "sourceId": "ensemble-pair-r-52",
-        "alternate": "Bridal shower"
+        "alternate": "A mutual-masturbation film canceled by a raincloud the size of a napkin"
       },
       {
         "id": "odd-word-out-ensemble-r-54",
-        "text": "Revenge spending",
+        "text": "A sex doll's pillow menu offers a second sex doll as the firm option",
         "sourceId": "ensemble-pair-r-54",
-        "alternate": "Impulse shopping"
+        "alternate": "An inflatable sex doll's pillow menu offers a foot pump as the soft option"
       },
       {
         "id": "odd-word-out-ensemble-r-55",
-        "text": "Emotional affair",
+        "text": "A cock ring volunteers as the pool's smallest life preserver",
         "sourceId": "ensemble-pair-r-55",
-        "alternate": "Work crush"
+        "alternate": "A butt plug volunteers as a diving weight and immediately floats"
       },
       {
         "id": "odd-word-out-ensemble-r-57",
-        "text": "Noncompete clause",
+        "text": "A condom gets a garment bag cut like a three-piece suit",
         "sourceId": "ensemble-pair-r-57",
-        "alternate": "Nondisclosure agreement"
+        "alternate": "A bondage hood gets a coat hanger with an enormous empty headrest"
       },
       {
         "id": "odd-word-out-ensemble-r-58",
@@ -17124,9 +17124,9 @@
       },
       {
         "id": "odd-word-out-ensemble-r-62",
-        "text": "In-law suite",
+        "text": "A vibrator's signed publicity photo shows only its huge battery pack",
         "sourceId": "ensemble-pair-r-62",
-        "alternate": "Guest bedroom"
+        "alternate": "A butt plug's signed headshot shows only its enormous flared base"
       },
       {
         "id": "odd-word-out-ensemble-r-63",
@@ -17136,39 +17136,39 @@
       },
       {
         "id": "odd-word-out-ensemble-r-64",
-        "text": "Breakup makeover",
+        "text": "A dirty-talk snow globe shakes out the phrase “Fuck me” and leaves only the flakes",
         "sourceId": "ensemble-pair-r-64",
-        "alternate": "Rebound wardrobe"
+        "alternate": "A consensual adult sext in a magic picture frame shakes out the phrase “Eat me out” but keeps the glowing heart"
       },
       {
         "id": "odd-word-out-ensemble-r-65",
-        "text": "Marriage certificate",
+        "text": "A double-ended dildo visits a salon and comes out with two mullets",
         "sourceId": "ensemble-pair-r-65",
-        "alternate": "Divorce decree"
+        "alternate": "A clit vibrator gets bangs so long nobody can find its power button"
       },
       {
         "id": "odd-word-out-ensemble-r-67",
-        "text": "Secret second phone",
+        "text": "A sex swing arrives with a miniature shoehorn for squeezing its empty seat through a narrow display door",
         "sourceId": "ensemble-pair-r-67",
-        "alternate": "Private phone number"
+        "alternate": "A dildo arrives with four tiny felt feet, so the prop clerk tries to level it like a table"
       },
       {
         "id": "odd-word-out-ensemble-r-69",
-        "text": "Bar tab",
+        "text": "A bondage blindfold printed with a map of the room it hides",
         "sourceId": "ensemble-pair-r-69",
-        "alternate": "Expense account"
+        "alternate": "A phone-sex headset printed with “Listen closely” on the inside of the earcups"
       },
       {
         "id": "odd-word-out-ensemble-r-72",
-        "text": "Last will",
+        "text": "A grown-up's “Fuck me silly” sext goes to a clown audition board",
         "sourceId": "ensemble-pair-r-72",
-        "alternate": "Living trust"
+        "alternate": "A grown-up's “Eat me out and send an invoice” sext goes to a bookkeeping class"
       },
       {
         "id": "odd-word-out-ensemble-r-73",
-        "text": "Side hustle",
+        "text": "A golden-shower farce locks its only dry towel in a glass museum case",
         "sourceId": "ensemble-pair-r-73",
-        "alternate": "Second job"
+        "alternate": "A wet-dream sex farce puts its one spare dry sheet in a bank vault"
       },
       {
         "id": "odd-word-out-ensemble-r-74",
@@ -17178,27 +17178,27 @@
       },
       {
         "id": "odd-word-out-ensemble-r-75",
-        "text": "Credit score",
+        "text": "A consensual pegging farce sends its strap-on fitting instructions through a sock sorter",
         "sourceId": "ensemble-pair-r-75",
-        "alternate": "Debt limit"
+        "alternate": "An adult bondage farce sends its harness buckles through a wedding seating sorter"
       },
       {
         "id": "odd-word-out-ensemble-r-76",
-        "text": "Estate dispute",
+        "text": "An adult's clit toy comes with a tiny windscreen wiper for its status light",
         "sourceId": "ensemble-pair-r-76",
-        "alternate": "Property lawsuit"
+        "alternate": "A penis pump's pressure needle comes with an umbrella for one misleading warning light"
       },
       {
         "id": "odd-word-out-ensemble-r-78",
-        "text": "Anniversary getaway",
+        "text": "A consensual handjob credited with “One mitten, no supporting cast”",
         "sourceId": "ensemble-pair-r-78",
-        "alternate": "Make-up weekend"
+        "alternate": "A consensual blowjob credited with “One straw, no understudies”"
       },
       {
         "id": "odd-word-out-ensemble-r-79",
-        "text": "Ring tan line",
+        "text": "A vibrating dildo gathers the adult shop's price tags into a paper cape",
         "sourceId": "ensemble-pair-r-79",
-        "alternate": "Faded tattoo"
+        "alternate": "A clit toy's static cling collects every page of paperwork except its own user guide"
       },
       {
         "id": "odd-word-out-ensemble-r-80",
@@ -17208,15 +17208,15 @@
       },
       {
         "id": "odd-word-out-ensemble-r-82",
-        "text": "Unpaid overtime",
+        "text": "A thrusting dildo's warranty makes the receipt crawl across the entire desk",
         "sourceId": "ensemble-pair-r-82",
-        "alternate": "On-call shift"
+        "alternate": "A vibrating cock ring's warranty makes the service slip jiggle off the desk"
       },
       {
         "id": "odd-word-out-ensemble-r-83",
-        "text": "Overdraft warning",
+        "text": "A consensual adult orgy's guest book keeps asking everyone to sign on the same line",
         "sourceId": "ensemble-pair-r-83",
-        "alternate": "Late-fee reminder"
+        "alternate": "A consensual adult threesome's sign-in sheet demands three different middle initials"
       },
       {
         "id": "odd-word-out-ensemble-r-85",
@@ -17226,9 +17226,9 @@
       },
       {
         "id": "odd-word-out-ensemble-r-88",
-        "text": "Joint tax return",
+        "text": "A consenting adult’s “Fuck me senseless” sext autocorrects into a checklist for switching off motion sensors",
         "sourceId": "ensemble-pair-r-88",
-        "alternate": "Marriage tax penalty"
+        "alternate": "A consenting adult’s “Suck my dick” sext autocorrects into a guide to replacing a vacuum bag"
       },
       {
         "id": "odd-word-out-ensemble-r-89",
@@ -17262,9 +17262,9 @@
       },
       {
         "id": "odd-word-out-ensemble-r-97",
-        "text": "Quiet firing",
+        "text": "A consensual anal-sex comedy's “rear entrance” arrow points at its own tiny toy loading dock",
         "sourceId": "ensemble-pair-r-97",
-        "alternate": "Layoff"
+        "alternate": "A consensual oral-sex comedy's “front entry” arrow points into its own prop mouth"
       },
       {
         "id": "odd-word-out-ensemble-r-98",
@@ -17274,9 +17274,9 @@
       },
       {
         "id": "odd-word-out-ensemble-r-99",
-        "text": "Courthouse ceremony",
+        "text": "A penis chastity cage gets landmark protection and the museum can't open its gate",
         "sourceId": "ensemble-pair-r-99",
-        "alternate": "Vegas elopement"
+        "alternate": "A strap-on buckle gets museum status and the shop can't replace its stripped screw"
       }
     ],
     "reverse-charades": [
