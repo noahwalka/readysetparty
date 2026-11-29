@@ -6537,6 +6537,222 @@
             "Interview coach"
           ],
           "sourceId": "pd-8-pg-13-2-v1"
+        },
+        {
+          "id": "draft-your-crew-event-pg-13-1",
+          "text": "Produce a pretend record release for two grown-ups whose duet ends with “Take the microphone away and say it that close to my neck again.” The venue prints it as the next cue.",
+          "options": [
+            "Cue sheet editor",
+            "Backstage traffic lead",
+            "Close-up producer"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-13-8",
+          "text": "Invent a moving postcard for two adults who want to make out on their romantic carriage ride. The little paper driver insists on offering conversation every time they lean toward each other.",
+          "options": [
+            "Paper mechanism builder",
+            "Driver dialogue coach",
+            "Quiet moment director"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-13-10",
+          "text": "Write a fake editorial advice column for two consenting grown-ups whose shy note says “I'd like to undo one more button, if you’d like that too,” but the columnist refuses to print anyone's first sentence.",
+          "options": [
+            "Letter column editor",
+            "Consent wording reader",
+            "Imagination page designer"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-13-14",
+          "text": "Film a pretend mystery built around two adults who each recognize a voice note as the other one saying “Your neck is a very convincing distraction.” Neither knows which character should offer the first invitation.",
+          "options": [
+            "Audio clue editor",
+            "Fake alibi researcher",
+            "First-scene intimacy coach"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-13-15",
+          "text": "Host a fake adult radio treasure hunt where a riddle about “something you can only do when the lights are out” gets an elaborate guess about kissing somebody without an audience.",
+          "options": [
+            "Puzzle writer",
+            "Audience sound manager",
+            "Romantic ending editor"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-13-16",
+          "text": "Film a comedy where two consenting grown-ups race to remove the fake obstacle on their bed and one says “Those are the only socks I want you to keep on later.” The socks belong to a toy puppet.",
+          "options": [
+            "Puppet costume lead",
+            "Bedroom prop arranger",
+            "Tone continuity checker"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-13-22",
+          "text": "Plan a short adult period comedy about two grown-ups who can only plan a kiss after the tower clock strikes. Its hands seem to be advancing whenever they think about each other's mouths.",
+          "options": [
+            "Model clock operator",
+            "Period costume planner",
+            "Timing dialogue reader"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-13-23",
+          "text": "Stage a fake grown-up café romance where one date orders “you, very close and a little hotter” while the new waiter only has a menu for drinks.",
+          "options": [
+            "Menu item writer",
+            "Service counter manager",
+            "Character clarification coach"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-13-25",
+          "text": "Run a fictional fashion show where two adult designers insist “I'd prefer to show you the inside of that robe later” just as a wind-up clothesline starts approving the robe out loud.",
+          "options": [
+            "Clothesline mechanism lead",
+            "Costume queue host",
+            "Couple scene writer"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-13-27",
+          "text": "Build a tiny fake balcony romance whose toy curtain manager agrees to give two adults privacy only if they say the sexiest possible name for the handle. One asks if “dessert in bed” counts.",
+          "options": [
+            "Model curtain rig builder",
+            "Invented word liaison",
+            "Private preference reader"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-13-31",
+          "text": "Produce a pretend adult dating game between two people who agree their blushes should get points, then one says “I was imagining you out of that sweater” before the invented judges have put on their imaginary glasses.",
+          "options": [
+            "Blush cue illustrator",
+            "Score timing keeper",
+            "Private feedback coach"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-13-2",
+          "text": "Design a fictional adult date where the only time they both want is described as “whenever you take off that very distracting jacket.” Their shared magic calendar requires a real clock time.",
+          "options": [
+            "Availability plan tester",
+            "Jacket prop watcher",
+            "Deadline comedy coach"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-13-4",
+          "text": "Create a fake adult game-show round where the second mascot's line “That voice of yours should be heard from the next pillow over” is mumbled into its scarf. The two actors want the clue without anyone else hearing it properly.",
+          "options": [
+            "Puppet movement setter",
+            "Audience clue planner",
+            "Offstage pacing lead"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-13-7",
+          "text": "Set up a pretend post office romance for two grown-ups who deliberately say “Would you like to find out what else fits in that bed?” after trying to mail one very long pillow.",
+          "options": [
+            "Package shape designer",
+            "Practice line timekeeper",
+            "Quiet doorway host"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-13-11",
+          "text": "Build a make-believe adult card party where the flirt “I’d be happy to lose to you in much less clothing” gives a talking lamp the idea it should dramatically dim whenever someone shuffles.",
+          "options": [
+            "Card hand guide",
+            "Lamp mood operator",
+            "Visitor comfort steward"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-13-12",
+          "text": "Design a compact adult date comedy where a talking hallway mirror asks to be complimented after one consenting grown-up tells another “I was thinking how good you'd look wearing only that grin.”",
+          "options": [
+            "Mirror character voice",
+            "Small set route designer",
+            "Flirt reaction coach"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-13-13",
+          "text": "Stage a fake adult space tour where a lone astronaut says “I'm more interested in your orbit around my bed” to a willing grown-up, and a passing imaginary little moon demands a more impressive docking sequence.",
+          "options": [
+            "Moon track modeler",
+            "Adult protagonist options coach",
+            "Tour-story continuity checker"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-13-19",
+          "text": "Host a fictional baking comedy where one consenting adult says “I’d share this frosting if I could taste it on your lips later,” in the same kitchen as a jar that complains about not receiving a turn.",
+          "options": [
+            "Frosting jar handler",
+            "Serving-order planner",
+            "Flirty pause director"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-13-20",
+          "text": "Set up a fictional date after a precision-roping act. A grown-up asks their willing partner, “Would you be this good at a knot if it were instead about what happens when we get back to my room?” The stage rope is already packed.",
+          "options": [
+            "Rope model relay planner",
+            "Closing act caller",
+            "Plain invitation editor"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-13-24",
+          "text": "Open a pretended inn for two grown-ups who learn a staircase can creep into their small room. One says “I’d get under the covers with you, if our stairs would quit showing off.”",
+          "options": [
+            "Stairway model builder",
+            "Inn guest guide",
+            "Cozy scene cut designer"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-13-26",
+          "text": "Rescue a pretend double date when two adult couples both choose “I'd like a kiss where the other table can't hear us” and discover the booths share the same paper-thin little wall.",
+          "options": [
+            "Booth layout mapper",
+            "Dining rotation host",
+            "Whisper scene timing coach"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-13-29",
+          "text": "Build a pretend adult puzzle date whose clue “I want to see your shirt on this chair later” is delivered as three paper tokens. Two tokens refer to the chair and the third belongs in the actual game.",
+          "options": [
+            "Token color tester",
+            "Hint ladder writer",
+            "Spare round coordinator"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-13-30",
+          "text": "Stage an adult seaside performance whose shadow puppets can see only one of the two characters who agree “Let's make out where even our shadows can't follow.” The silhouettes begin to form a very wrong suggestion for where to go.",
+          "options": [
+            "Silhouette block designer",
+            "Seaside scene navigator",
+            "Final lights scheduler"
+          ]
+        },
+        {
+          "id": "draft-your-crew-event-pg-13-32",
+          "text": "Plan a fake adult silent auction where “I'll trade you this entire evening for a kiss somewhere much lower than my hand” tempts two willing grown-ups to treat their pretend bid as somebody else's prize.",
+          "options": [
+            "Bid ledger steward",
+            "Paper prize designer",
+            "Adult auction pacing referee"
+          ]
         }
       ]
     }
