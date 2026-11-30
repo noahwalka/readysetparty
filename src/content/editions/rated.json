@@ -20570,6 +20570,372 @@
         "impression-guess-extended-pg-13-74",
         "impression-guess-extended-pg-13-77",
         "impression-guess-extended-pg-13-80"
+      ],
+      "replace": [
+        {
+          "id": "impression-guess-ensemble-pg-13-2",
+          "text": "A market jam maker whose adult date has written “Better with nothing on” across the tasting jar"
+        },
+        {
+          "id": "impression-guess-ensemble-pg-13-3",
+          "text": "A locksmith trying to flirt back after an adult date asks how much it costs to open their bedroom door after midnight"
+        },
+        {
+          "id": "impression-guess-ensemble-pg-13-8",
+          "text": "An adult cabinetmaker demonstrating tongue-and-groove joints while their grown-up crush asks if they always work better with eye contact"
+        },
+        {
+          "id": "impression-guess-ensemble-pg-13-12",
+          "text": "A florist pinning a sample boutonniere and trying to answer their adult date's “I'd like to see you in just that” as a question about lapels"
+        },
+        {
+          "id": "impression-guess-ensemble-pg-13-13",
+          "text": "A chef calmly trussing a roast while their adult date's note says “Tie me up” followed by “I meant after dinner”"
+        },
+        {
+          "id": "impression-guess-ensemble-pg-13-14",
+          "text": "An antiques appraiser deciding whether “I'd like to take you upstairs” from their adult date belongs on the canopy bed's valuation form"
+        },
+        {
+          "id": "impression-guess-ensemble-pg-13-16",
+          "text": "A hotel soundproofing inspector checking a party wall after two adult guests ask whether it can keep “I want to hear you say my name in bed” out of the breakfast room"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-1",
+          "text": "An adult seashell-seller trying to return a shell that whispers “Your room or mine?” in their grown-up crush's voice"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-2",
+          "text": "A grown-up mirror installer figuring out how to answer “I was hoping to see you take that off at two angles” from their adult date"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-3",
+          "text": "A piano accompanist trying to keep a grown-up duet professional after their adult crush changes “If you'd like to stay” to “If you'd like to stay the night”"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-4",
+          "text": "A pottery teacher losing their place at the wheel after their adult date says “We could use one shower when we're done with this”"
+        },
+        {
+          "id": "impression-guess-ensemble-pg-13-1",
+          "text": "A fencing referee told by their adult date “I'd like to see how you handle that without the jacket, at my place later” just as the fencers salute"
+        },
+        {
+          "id": "impression-guess-ensemble-pg-13-4",
+          "text": "A furniture assembler trying to unfold a sofa bed while one adult date asks the other “Room for just us, without the clothes?”"
+        },
+        {
+          "id": "impression-guess-ensemble-pg-13-5",
+          "text": "A poetry contest judge reading a grown-up suitor's sonnet that asks them to undo one more button with every rhyme"
+        },
+        {
+          "id": "impression-guess-ensemble-pg-13-6",
+          "text": "An adult greenhouse technician watching the humidity gauge after their grown-up date asks whether they can make it steamy once the lights go down"
+        },
+        {
+          "id": "impression-guess-ensemble-pg-13-7",
+          "text": "A spreadsheet instructor trying to sort their adult date's “I want you under the covers tonight” out of a practice file without making it the top result"
+        },
+        {
+          "id": "impression-guess-ensemble-pg-13-11",
+          "text": "A chocolate maker repackaging a bonbon after their adult date covers the tag with “Put this in your mouth and think of me”"
+        },
+        {
+          "id": "impression-guess-ensemble-pg-13-18",
+          "text": "An adult sports mascot trying to blow a kiss back after their grown-up date mouths “Take me home tonight” through the costume's fixed plastic grin"
+        },
+        {
+          "id": "impression-guess-ensemble-pg-13-19",
+          "text": "A jewelry engraver figuring out how to fit “Take this off me last” on a tiny clip their adult date normally removes first"
+        },
+        {
+          "id": "impression-guess-ensemble-pg-13-15",
+          "text": "An interpreter at an adult salsa contest trying to politely translate “I want you up against the wall later” after one grown-up dancer calls it a direction for the finish"
+        },
+        {
+          "id": "impression-guess-ensemble-pg-13-17",
+          "text": "A hotel door-hanger printer discovering that a honeymoon couple's “Don't disturb us, we're finally getting out of these clothes” was entered as the sign for laundry pickup"
+        },
+        {
+          "id": "impression-guess-ensemble-pg-13-20",
+          "text": "A candle maker whose adult crush asks to test a candle called “Your Place, No Clothes” without waiting for the wax to set"
+        },
+        {
+          "id": "impression-guess-ensemble-pg-13-9",
+          "text": "A trumpet teacher trying to finish a lesson on double tonguing after their grown-up date whispers “I'd like to find out whether you kiss like you play”"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-5",
+          "text": "A self-storage clerk whose date asks to keep a toothbrush over, so they offer a locker just wide enough for one bristle"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-6",
+          "text": "A lighthouse keeper who blinks a flirty invitation to an adult date and accidentally summons three tugboats"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-8",
+          "text": "A watch repairer trying to fix an adult date’s second hand when the date flirts that they plan to need both hands later"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-11",
+          "text": "A garden center worker who labels the mistletoe “Staff training only” just as their adult crush asks for a demonstration"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-13",
+          "text": "An auctioneer whose adult date calls a suggestive wink “going once” and makes the auctioneer forget how to count to two"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-14",
+          "text": "A film editor reviewing an on-screen kiss with their adult crush when the cursor keeps returning to the same two seconds"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-15",
+          "text": "A moving-company dispatcher who reads their adult date the “overnight handling” fine print in an outrageously flirty voice"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-20",
+          "text": "A dance teacher whose adult crush keeps requesting a turn that brings them face to face one beat early"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-22",
+          "text": "A wine-label designer drawing an adult date's dangerously attractive neckline and passing it off as a vineyard contour"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-23",
+          "text": "A library attendant whose adult date returns a steamy romance with a bookmark at the smallest possible implied detail"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-24",
+          "text": "A barber whose adult date asks for “something I can run my fingers through” and receives a sample lock on a ring"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-25",
+          "text": "An escape-room host whose two adult guests ask for a minute alone and accidentally trigger the announcement “No one has found the keyhole”"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-9",
+          "text": "A parking attendant whose adult date asks for room to neck and is assigned a space with an entire bus on either side"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-12",
+          "text": "A concierge asked for a private shortcut to the honeymoon suite who points two adults through the breakfast cereal display"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-10",
+          "text": "A ferry deckhand whose adult date asks to fool around and is directed to a cupboard of very literal clown shoes"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-18",
+          "text": "A home-security installer whose adult crush asks for pillow talk and gets instructions to whisper the entry code into a cushion"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-26",
+          "text": "A leather-goods apprentice asked to make a jacket that their adult date could peel off and handing over a citrus-scented pull tab"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-27",
+          "text": "A chimney sweep whose adult date asks to join for a filthy weekend and is presented with a second soot brush"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-17",
+          "text": "A piano tuner whose grown-up partner says “play me something indecent” and whose first attempt makes their tuning fork tremble"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-19",
+          "text": "A clock shop worker asked to display the “time of our first very improper kiss” and who labels every clock 11:59 so nobody can ask for tomorrow"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-21",
+          "text": "A bicycle mechanic who hears a grown-up date whisper “ride home with me” and accidentally describes the double meaning in warranty language"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-28",
+          "text": "An aquarium diver whose grown-up partner holds up “Your place after dark?” against the glass and whose tour group writes it down as a species label"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-7",
+          "text": "A ceramics kiln operator whose grown-up partner whispers “try a lower temperature if you want to keep your clothes on” and who calmly reaches for the setting called Underglaze"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-29",
+          "text": "A pool attendant whose adult date suggests a midnight skinny dip, so they quietly start checking the lost-and-found for two matching robes"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-31",
+          "text": "A bakery clerk whose grown-up date comes in after their first night together and asks for a discreet breakfast for two"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-34",
+          "text": "A smart-home demonstrator testing “bedroom mode” with their adult crush when all the floor lamps lean in to watch"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-40",
+          "text": "A furniture assembly coach whose grown-up date murmurs “Put those legs around me” and receives a very literal diagram of a four-legged stool"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-41",
+          "text": "A caricature artist whose adult crush asks for bedroom eyes and gets perfect eyebrows shaped like parted stage curtains"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-45",
+          "text": "A bird guide who mistakes two adult dates' first kiss for a rare mating call and waits very seriously for a repeat"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-46",
+          "text": "A camping-goods salesperson whose adult date asks for a double sleeping bag with more room for “not much sleeping” and who starts taking elbow measurements"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-52",
+          "text": "A ventriloquist whose adult crush asks them to spend the night and whose puppet immediately asks where it'll be sleeping"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-53",
+          "text": "A sushi chef whose grown-up crush asks “Are those hands always that good?” and who absentmindedly rolls the napkin instead of the rice"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-49",
+          "text": "A board-game demonstrator scandalized when their adult crush offers to lose a layer for every bad roll and who starts peeling sleeves off the game boxes"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-42",
+          "text": "A curbside furniture loader whose adult crush asks whether the two-seat chair is wide enough to make out in and who shrinks the gap between the cushions"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-54",
+          "text": "A dog show commentator whose two adult crushes keep winking from the stands and whose microphone starts reporting their own romantic loss of composure like an agility result"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-35",
+          "text": "A racing pit mechanic whose grown-up crush asks how slowly they can take off a racing suit after hours and who accidentally sets the team's slowest-ever stopwatch time"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-37",
+          "text": "A costume inventory clerk whose grown-up date texts “I'm wearing nothing but your favorite tie” and who needs at least six boxes on the form for everything that's missing"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-43",
+          "text": "A sleep-mask designer whose grown-up date says they'd like to peek when the designer changes later and who starts cutting a little flap called “one permitted look”"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-47",
+          "text": "A boxing match round-card attendant whose adult crush promises to take them to bed after one last warm-up and who parades an unofficial sign reading “Round ½”"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-51",
+          "text": "A cinema subtitle operator whose two grown-up leads agree that “Nice outfit” is code for “I'd rather see you out of it” and who fills the screen by printing both meanings"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-36",
+          "text": "A printmaker whose grown-up date orders a two-color portrait in “the shade of the love bite you left me” and who frantically tries to put the blush and the bite on separate plates"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-38",
+          "text": "A souvenir T-shirt press operator whose grown-up crush asks for “I won't be wearing this long tonight” on their shirt and who mistakes the flirt for a worried review of the ink"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-48",
+          "text": "A washing-machine repairer whose adult crush asks if the cycle can take the memory of last night out of the sheets and who adds a setting called “Keep the good parts”"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-50",
+          "text": "A carnival ring-toss operator whose grown-up crush asks to claim a very slow kiss instead of a prize and who keeps making the target smaller to buy a little time to blush"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-44",
+          "text": "A climbing shop clerk whose grown-up crush says the snug harness “might be fun somewhere with a lot less climbing” and who hand-writes “Very private indoor use” on two instruction tags"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-39",
+          "text": "A medal engraver whose grown-up date wants a trophy for “best at kissing with clothes still on” and who discreetly carves “SO FAR” around the rim"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-55",
+          "text": "A ski-lift operator promising their adult date a warmer seat on their lap and accidentally leaving the slope microphone on"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-56",
+          "text": "A wax museum sculptor trying to explain their lipstick mark on the statue of their adult partner beneath the “Please do not touch” sign"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-57",
+          "text": "An off-duty dentist building a formal diagram out of sugar packets after their adult date asks where they'd like to kiss them later"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-58",
+          "text": "A fortune teller quietly replacing an adult date's lonely forecast with a prediction about sharing the fortune teller's spare pillow"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-59",
+          "text": "A movie censor trying to hide two adult leads' invitation to bed with a pause that sounds far dirtier than the words"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-60",
+          "text": "A high-striker attendant moving the bell closer after their adult date offers a kiss if the attendant can ring it"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-61",
+          "text": "A curling skip sneaking “Kiss me slowly after the rink empties” into the hand signals for their adult date’s last stone"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-62",
+          "text": "A kilt pleater who keeps unfolding a theater costume when their adult crush asks “What would I find underneath later?”"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-63",
+          "text": "A bricklayer whose adult date calls a garden wall “kissing height,” so they get flustered and put an extra brick exactly in the way"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-64",
+          "text": "A hula-hoop instructor demonstrating with one elbow after their adult crush asks how their hips move when nobody's watching"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-65",
+          "text": "A square-dance caller adding “except my ride home tonight” to the partner switch after their adult date offers to share a bed"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-66",
+          "text": "A climbing gym route setter marking the last hold “Meet me on top after closing” for their adult crush and inviting a whole class by mistake"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-67",
+          "text": "A stilt walker rehearsing how to reach their adult date for a long goodnight kiss without taking the stilts off"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-68",
+          "text": "A sailmaker measuring two adult customers’ bedroom sheet after they ask for a sail as big as the one they got tangled in last night"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-70",
+          "text": "A runway marshaller rehearsing a baton reply to their adult date's offer to stay over and accidentally practicing an airplane signal"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-73",
+          "text": "A harbor slip manager reading the wind report after two adult dates ask which berth allows “some rocking after midnight”"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-78",
+          "text": "A silent-disco headset checker testing everybody else’s channel after an adult date murmurs “Keep those on and take the jacket off slowly”"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-79",
+          "text": "A mechanical-bull operator setting the test to one second after their adult date says “Save the long ride for when we get home”"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-69",
+          "text": "A revolving-restaurant engineer fumbling the speed control when their adult date says “After we go home, I want you on top of me, not on top of the city”"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-71",
+          "text": "A blacksmith fitting a door knocker on the inside after their adult date says “Come around back tonight. Once we’re in bed, you can make all the noise you like.”"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-76",
+          "text": "A pool-table felt installer pulling the cloth too tight when their adult date asks “Could you bend over my table like that again when we're alone?”"
+        },
+        {
+          "id": "impression-guess-extended-pg-13-75",
+          "text": "A papermaker trying to fan themself with a fresh sheet after their adult date says “I want to kiss you so slowly you forget what you were saying”"
+        }
       ]
     }
   },
