@@ -4,6 +4,8 @@ Gather around one phone, tablet or laptop and choose from **80 in-person games**
 
 **59 games** offer four free audience decks. Choose **G · Everyone**, **PG · Playful**, **PG-13 · Spicy** or **R · After Dark (18+)** on the rules screen, then start the game. R is a deliberate choice for that game. The other **21 games** start with their original experience. All four ratings are available without an account, database or credentials. [Game-by-game inventory](docs/ratings-inventory.md)
 
+The production deck overhaul covers all 17,709 playable entries. The review report lists final counts for every game and rating, editorial examples, expansion gaps and release checks. [Production deck report](docs/deck-overhaul-handoff.md)
+
 ## Run locally
 
 Use Node.js 22.12 or newer and npm. From the repository root, run:

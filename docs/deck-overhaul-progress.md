@@ -1,6 +1,6 @@
 # Production deck overhaul progress
 
-**INCOMPLETE.** The work on `content/deck-overhaul` starts from `origin/main` at `1dda440`. The baseline validator counted 80 games, 59 rated games, 1,811 underlying pack entries and 17,709 playable mappings. The count summary covers all 257 game and audience combinations, including Count to 20, which runs without an authored deck. [Counts and partitions](deck-overhaul-counts.csv)
+**Complete on the review branch.** All 17,709 original playable slots across 257 game/audience combinations have reviewed replacements. The previous checkpoint at `6f37f47` covered 11,977. The final commissions covered 5,732 more in 20 games. The catalog retains all 80 games and all stable slot IDs. Count to 20 remains procedural. [Final game-by-game report](deck-overhaul-handoff.md) · [Counts and partitions](deck-overhaul-counts.csv)
 
 The slot ledger is the authoritative inventory. It names every pending slot and records the batch, SHA-256 of the integrated card, and SHA-256 of the selected review record for each approval. The first 801 approvals were reconstructed from the five saved review packets and matched to the assembled catalog. Later batches were recorded when integrated. The verifier fails if an approved card drifts or if a deck loses or gains a slot. [Slot ledger](deck-overhaul-slots.json)
 
@@ -12,8 +12,6 @@ npx tsx scripts/deck-overhaul-progress.ts
 npm run validate
 ```
 
-Guess the Group Split and all other rated games in the People pack are complete. Charades and Telephone Charades are complete across all four ratings. Guess the Word and Forehead Guess are complete in G, PG and PG-13. Their After Dark decks are next. The count table lists the remaining Acting, Creative and Deduction decks. Check overlap against the served catalog and compare the actual adapters before selecting each linked rewrite. Use the ledger for pending slot IDs. Keep unpublished review records in the private editorial workspace. [Content-writing skill](../.agents/skills/party-game-content/SKILL.md)
-
 A playable mapping is one card in one game and audience. A source ID is the explicit `sourceId` or the card's stable ID when it has no explicit shared source. The baseline has 13,247 distinct active source IDs and 16,071 normalized complete card structures. The catalog snapshots count the same shared source separately in each game where it is played.
 
 | Starting deck audience | Playable mappings | Distinct source IDs within audience |
@@ -24,7 +22,16 @@ A playable mapping is one card in one game and audience. A source ID is the expl
 | R | 4,304 | 3,175 |
 | Unrated | 483 | 483 |
 
-## Production batches
+## Final release verification
+
+- A clean catalog export of `1dda440` and the finished feature branch reconciled every stable slot ID, every game/rating count and every slot's engine group. The normalized playable material changed in all 17,709 slots. The ledger verified 17,709 approvals, zero pending and 257 game/audience combinations. [Full count report](deck-overhaul-handoff.md)
+- The catalog validator regenerated the inventory for 80 games, 59 four-rating games and 17,709 playable mappings with zero issues. The final catalog contains 14,330 distinct source IDs and 17,183 distinct normalized card structures. Checks include within-game functional duplicates across ratings, choice sets, missing fields and truth/dare partitions. [Inventory](ratings-inventory.md)
+- Every final commission passed the editorial batch checker against the live content before integration. Independent editors rehearsed each resumed game in its own mechanic. A second pass checked 164 linked Don't Laugh/Telephone mappings for both donor meaning and a phrase the next player could actually hear and repeat. Fictional scenarios and optional verbal responses formed the basis of rating and participation review.
+- Type checking, lint, all 46 unit tests and the production Webpack build passed. The public-build audit checked 531 browser assets and prerendered responses for fingerprints from all 4,304 After Dark cards.
+- All 184 Playwright tests passed in Chromium against the final production server. Coverage includes starting all 80 games, direct anonymous deck requests, explicit R selection, tier isolation, invalid selections, reveal/handoff flows, layout and mobile navigation. The HTTP tests compare the returned IDs and actual card fields to the selected source deck.
+- An additional browser run on mobile and desktop widths drew all 2,605 cards across the four ratings of nine social games. It matched the rendered text to the selected game/tier, verified the interview bans and follow-ups and trailer genres, exhausted every deck without repeats and used the reshuffle control in all 36 sessions. Human group playtesting is still open.
+
+## Batches through the 11,977-slot checkpoint
 
 | Batch | Commissioned slots | Replaced | Eligible reserves | Rejected |
 | --- | ---: | ---: | ---: | ---: |
@@ -332,7 +339,7 @@ The two question-form corrections reapproved existing Truth or Dare G slots trut
 
 The branch has 179 fully replaced decks, including all 20 original authored banks. Count to 20 remains procedural. All four tiers are complete for Would You Rather, Bad Answers Only, Think Alike, Excuse Me, No “Um” Allowed, Don’t Say Yes or No, Draw and Guess, One-Word Clues, Forbidden Letter, Name Five, Categories and Word Bomb. Most Likely To is complete in all four tiers. Truth or Dare G is complete across 80 Truths and 74 Dares. Truth or Dare PG is complete across 73 Truths and 61 Dares. Truth or Dare PG-13 is complete across 100 Truths and 78 Dares. After Dark is complete across 95 Truths and 84 Dares. Minority Wins is complete at 87 G, 60 PG, 73 PG-13 and 76 R. Never Have I Ever is complete at 89 G, 83 PG, 88 PG-13 and 86 R. Hot Seat is complete at 89 G, 46 PG, 91 PG-13 and 92 R. This or That is complete at 92 G, 57 PG, 92 PG-13 and 81 R. Majority Wins is complete at 94 G, 26 PG, 47 PG-13 and 49 R. Unpopular Opinions is complete at 91 G, 46 PG, 92 PG-13 and 89 R. Overrated or Underrated is complete at 94 G, 72 PG, 97 PG-13 and 96 R. Rank It is complete at 97 G, 66 PG, 96 PG-13 and 96 R. Take the Deal is complete at 86 G, 90 PG, 90 PG-13 and 93 R. One Has to Go is complete at 98 G, 57 PG, 83 PG-13 and 84 R. Defend the Ridiculous is complete at 89 G, 89 PG, 87 PG-13 and 88 R. What Would You Do? is complete at 94 G, 90 PG, 93 PG-13 and 95 R. Who Knows Me Best? is complete at 69 G, 50 PG, 73 PG-13 and 72 R. Group Awards is complete at 82 G, 65 PG, 85 PG-13 and 72 R. Draft Your Crew is complete at 89 G, 77 PG, 71 PG-13 and 85 R. Find Common Ground is complete at 88 G, 70 PG, 82 PG-13 and 70 R. Guess the Group Split is complete at 97 G, 77 PG, 62 PG-13 and 37 R. Predict My Ranking is complete at 95 G, 45 PG, 69 PG-13 and 78 R. Guess the Word G and Forehead Guess G are complete at 97 and 115, with 95 shared source links. Guess the Word PG and Forehead Guess PG are complete at 38 each, with 37 shared source links and two separately authored historical cards. Guess the Word PG-13 and Forehead Guess PG-13 are complete at 76 and 71, with 71 shared sources and five separately written Guess the Word targets. Charades and Telephone Charades G are complete at 90 and 95, with 77 shared source links. Their PG decks are complete at 84 and 82, with 80 shared source links. Their PG-13 decks are complete at 52 and 47, with 46 shared source links. Their After Dark decks are complete at 44 and 38, with 37 shared source links.
 
-No playable slots were added or removed. The 11,977 replacements use their original slot IDs and introduce new premises. The total remains 17,709 entries, including 5,732 original slots still to rewrite. There are 6,824 unfilled slots against the existing editorial targets. The complete bank now contains 14,330 distinct active source IDs and 16,835 normalized structures. Source counts increase where newly written destination cards replace a shared source premise.
+At the `6f37f47` checkpoint no playable slots had been added or removed. The 11,977 replacements use their original slot IDs and introduce new premises. The total remains 17,709 entries, including 5,732 original slots still to rewrite. There are 6,824 unfilled slots against the existing editorial targets. The complete bank now contains 14,330 distinct active source IDs and 16,835 normalized structures. Source counts increase where newly written destination cards replace a shared source premise.
 
 ## Editorial decisions
 
@@ -370,11 +377,7 @@ The 60-card calibration ran through the batch checker as an offline reference. P
 
 - **One Has to Go · G.** Bookmarks, book jackets, chapter titles and footnotes became four everyday finish signals. Players can give up a lid’s final click, a walk signal’s chirp, the chatter of a closed zipper or a message chime, each with a different small reassurance at stake.
 
-## Delivery
-
-The existing feature branch tracks the remote branch of the same name. The cloud proxy currently returns HTTP 403 on CONNECT to `api.github.com`, and the GitHub web form redirects to sign-in. A draft pull request remains pending. [GitHub compare and draft-PR form](https://github.com/noahwalka/readysetparty/compare/main...content/deck-overhaul?expand=1)
-
-## Verification
+## Verification history through the 11,977-slot checkpoint
 
 - The repository's batch checker passed for the calibration and each of the 298 production batches.
 - The catalog validator and inventory generation reported zero issues for the current batch. Reconciliation and the slot-ledger verifier found exactly 11,977 approved changes in the assembled runtime catalog. Game and tier counts, all partitions, and every slot ID reconcile to the baseline.
