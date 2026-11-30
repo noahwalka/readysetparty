@@ -142,5 +142,7 @@ For example, the 185 new Forbidden Letter cards each had two complete replies ch
 
 ## Release verification
 
-<!-- EXPANSION_RELEASE_CHECKS -->
-Final production verification results are pending.
+- The production catalog validator found zero issues across 80 games and 24,533 entries. The slot ledger verified 24,533 approvals and zero pending rows. Comparing the assembled catalog with the 17,709-card checkpoint confirmed the original cards remained intact and all 6,824 new IDs were unique.
+- TypeScript, ESLint, the Next.js production build, all 46 unit tests and all 184 Playwright tests passed. The production build generated all 96 static pages.
+- Anonymous production API requests returned 257 supported decks and matched all 24,533 cards to their expected game, rating and playable fields. All 63 unavailable game/rating pairs and five additional malformed or unknown requests returned errors without cards. The public-build scan checked all 6,000 After Dark fingerprints against 531 browser assets and prerendered responses and found zero matches.
+- Additional Chromium checks started, finished and replayed every one of the 236 rated game/audience combinations at mobile or desktop widths. Each session requested only its selected game and rating. For nine social games, the browser also drew each card to exhaustion and reshuffled all four decks per game, covering 3,600 distinct draws across 36 sessions.
