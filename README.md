@@ -4,7 +4,7 @@ Gather around one phone, tablet or laptop and choose from **80 in-person games**
 
 **59 games** offer four free audience decks. Choose **G · Everyone**, **PG · Playful**, **PG-13 · Spicy** or **R · After Dark (18+)** on the rules screen, then start the game. R is a deliberate choice for that game. The other **21 games** start with their original experience. All four ratings are available without an account, database or credentials. [Game-by-game inventory](docs/ratings-inventory.md)
 
-The production deck overhaul covers all 17,709 playable entries. The review report lists final counts for every game and rating, editorial examples, expansion gaps and release checks. [Production deck report](docs/deck-overhaul-handoff.md)
+The catalog has **24,533 playable entries**. Each rated game offers at least 100 cards per audience. Truth or Dare has 100 truths and 100 dares per audience. The latest expansion added 6,824 entries. [Expansion report and verification](docs/deck-expansion.md)
 
 ## Run locally
 
@@ -45,7 +45,7 @@ For the managed cloud machine, `CHROMIUM_PATH=/usr/bin/chromium npm run test:e2e
 - The Next.js App Router renders the homepage, library, categories, favorites and game rules. The public registry combines six packs under `src/packs/`. It records stable slugs, rules, equipment, recommended ranges, required player minimums, available ratings and engine settings.
 - Starting a game fetches the selected deck from `GET /api/decks/[slug]?rating=…`. The response identifies the game and rating and includes each card’s playable fields. R uses the same public runtime API. The client requests it only after the player chooses R and starts play. [Deck delivery](docs/deck-delivery.md)
 - Pack engines handle face-to-face voting, timed turns, private handoffs, quizzes and memory play. Deadline-based timers account for time spent in the background. Local artwork, fonts and icons ship with the application.
-- The catalog contains **17,709 playable game/card mappings**, including 4,304 After Dark entries. The six underlying pack banks contain 1,811 entries before ratings and game-specific revisions. A prompt adapted for two games counts in each game where it plays. Truth or Dare has separate Truth and Dare banks. Count to 20 is procedural. [Editorial history](docs/content-overhaul.md) · [Current counts and shortfalls](docs/ratings-inventory.md)
+- The live banks contain 6,050 G, 6,000 PG, 6,000 PG-13 and 6,000 After Dark entries, plus 483 across the original experiences. A prompt adapted for two games counts in each game where it plays. Count to 20 uses a group counter. [Game-by-game counts](docs/deck-expansion.md#additions-by-game) · [Game inventory](docs/ratings-inventory.md)
 
 ## Add a game or revise content
 

@@ -1,10 +1,10 @@
 # Production deck overhaul progress
 
-**Complete on the review branch.** All 17,709 original playable slots across 257 game/audience combinations have reviewed replacements. The previous checkpoint at `6f37f47` covered 11,977. The final commissions covered 5,732 more in 20 games. The catalog retains all 80 games and all stable slot IDs. Count to 20 remains procedural. [Final game-by-game report](deck-overhaul-handoff.md) · [Counts and partitions](deck-overhaul-counts.csv)
+This log covers the 17,709-slot replacement release at `65bb9ee`. Its verification results and intermediate checkpoints are preserved below. The next release added 6,824 entries. [Current expansion and verification](deck-expansion.md) · [Replacement handoff](deck-overhaul-handoff.md)
 
-The slot ledger is the authoritative inventory. It names every pending slot and records the batch, SHA-256 of the integrated card, and SHA-256 of the selected review record for each approval. The first 801 approvals were reconstructed from the five saved review packets and matched to the assembled catalog. Later batches were recorded when integrated. The verifier fails if an approved card drifts or if a deck loses or gains a slot. [Slot ledger](deck-overhaul-slots.json)
+The slot ledger is the authoritative inventory. It names every pending slot and records the batch, SHA-256 of the integrated card, and SHA-256 of the selected review record for each approval. The first 801 approvals were reconstructed from the five saved review packets and matched to the assembled catalog. Later batches were recorded when integrated. The verifier flags edits to approved cards and differences between the assembled decks and the recorded slot list. [Slot ledger](deck-overhaul-slots.json)
 
-Run from the repository root after each integration. Run the existing content batch checker before integrating the packet. The approval command takes the reviewed packet from the private editorial workspace.
+From the repository root, review the candidate packet before integrating its selected cards. Record replacements with `--record` and new slots with `--add`. The approval command takes the reviewed packet from the private editorial workspace.
 
 ```sh
 npx tsx scripts/deck-overhaul-progress.ts --record BATCH PATH_TO_REVIEWED_PACKET

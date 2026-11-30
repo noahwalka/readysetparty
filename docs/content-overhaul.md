@@ -2,11 +2,11 @@
 
 ## Current status
 
-The 17,709 approved game/card mappings remain the current catalog, including all 4,304 After Dark entries. The app now serves each selected deck through its public runtime API without account or key setup. Favorites are device-local. The account, archive and access-control details below describe the environment in which the editorial release was verified. [Current deck delivery](deck-delivery.md) · [Live inventory](ratings-inventory.md)
+The current catalog has 24,533 playable entries. This page records the earlier editorial cut to 17,709, including the account and archive setup used for those historical checks. Today the app serves the selected audience deck through its public runtime API, and favorites stay on the device. [Latest expansion](deck-expansion.md) · [Current deck delivery](deck-delivery.md)
 
 ## Catalog changes
 
-The catalog began with **24,818** playable entries and now serves **17,709**. A shared source is counted once per game and rating where the site serves it. The counts come from comparing the production public packs, unrated banks and decrypted private archive against the pre-edit banks at `aa2e310`.
+This editorial pass began with **24,818** playable entries and published **17,709**. A shared source is counted once per game and rating where the site serves it. The counts come from comparing the production public packs, unrated banks and decrypted private archive against the pre-edit banks at `aa2e310`.
 
 A retained card has the same playable fields and stable ID. Replacements change a card in its existing slot. Additions use a new ID. A cut leaves the playlist entirely. Explanations and answers are included in the comparison. The CSV includes both sides of the comparison, editorial outcomes and quota gaps for every game and rating. [Download all game and rating counts](editorial-counts.csv)
 
@@ -119,7 +119,7 @@ Both actions stay available at each rating. The target for each action is 100.
 
 ## Coverage and evidence
 
-Of the 236 rated decks, **5** reach the editorial target and **231** have fewer approved cards. For Truth or Dare each action must independently reach 100. [Shortfalls by game and tier](ratings-inventory.md)
+At this checkpoint, **5** of the 236 rated decks reached the editorial target and **231** had fewer approved cards. For Truth or Dare each action must independently reach 100. [Shortfalls at this checkpoint](editorial-counts.csv)
 
 ### How cards were assessed
 
@@ -153,4 +153,4 @@ The confirmed playable banks have no exact complete-prompt collisions across aud
 - Type checking, lint, all 48 unit tests and the Next.js production build passed. An owner-only recovery test reconstructed the editable private changes from the encrypted archive and the matching base packs.
 - All 173 Chromium gameplay and navigation tests passed against the production build. Coverage includes direct routes, starting and replaying games, private handoffs, rating-specific draws, and layouts at 360, 390, 768 and 1,280 pixels.
 - All 26 authentication and delivery integration tests passed using the local Supabase provider fixture. The suite checks guest access to all public tiers, server-side denial of R for guests and ineligible accounts, access after email confirmation and adult self-attestation, sign-out and direct deck requests. The build scan checked all 4,304 protected cards against the Git-visible sources and production outputs.
-- These were editorial desk rehearsals and automated application tests. There was no live group playtest or measurement of laughs, skip rates or replay. Across the 231 under-target decks there are 6,824 missing slots against the former targets. The smallest current deck is Think Alike at PG with 17 usable rounds. Every under-target count is listed in the CSV and inventory.
+- These were editorial desk rehearsals and automated application tests. There was no live group playtest or measurement of laughs, skip rates or replay. At this checkpoint, the 231 under-target decks had 6,824 open slots. The smallest was Think Alike at PG with 17 usable rounds. The subsequent expansion filled these openings. [Expansion by game](deck-expansion.md#additions-by-game)
