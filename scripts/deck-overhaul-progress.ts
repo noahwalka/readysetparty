@@ -83,7 +83,6 @@ function activeDecks(): Deck[] {
 function checkReview(review: Review, tier: string) {
   const audience = tier === "Unrated" ? "G" : tier;
   if (
-    review.card.id !== review.existingId ||
     !["select", "reserve"].includes(review.qcDecision) ||
     review.scores.length !== 6 ||
     review.scores.some((score) => !Number.isInteger(score) || score < 7 || score > 10) ||
@@ -101,6 +100,7 @@ function record(
   active: Map<string, Map<string, Entry>>,
   batch: string,
   packet: ReviewPacket,
+  operation: "--record" | "--add",
 ) {
   const decks = new Map(ledger.decks.map((deck) => [key(deck), deck]));
   for (const commission of packet.commissions) {
@@ -113,8 +113,14 @@ function record(
       const id = review.card.id;
       const served = active.get(deckKey)?.get(id);
       const previous = Object.hasOwn(deck.approved, id) ? deck.approved[id] : undefined;
-      if ((!pending.has(id) && !previous) || !served ||
-          digest(playable(served)) !== digest(playable(review.card))) {
+      const known = pending.has(id) || Boolean(previous);
+      const validSlot = operation === "--add"
+        ? !known && review.existingId === undefined
+        : known && review.existingId === id;
+      if (!validSlot) {
+        throw Error("Unexpected slot ID for " + operation + " in " + deckKey + ": " + id);
+      }
+      if (!served || digest(playable(served)) !== digest(playable(review.card))) {
         throw Error("Selection does not match a live slot in " + deckKey + ": " + id);
       }
       const content = digest(served);
@@ -169,10 +175,12 @@ const ledger: Ledger = baselineFile
       approved: {},
     })) }
   : read<Ledger>(ledgerPath);
-if (args.length % 3 !== 0) throw Error("Use --record BATCH FILE for each accepted packet");
+const usage = "Use --record BATCH FILE for revisions or --add BATCH FILE for new slots.";
+if (args.length % 3 !== 0) throw Error(usage);
 for (let i = 0; i < args.length; i += 3) {
-  if (args[i] !== "--record" || !args[i + 1]) throw Error("Use --record BATCH FILE");
-  record(ledger, active, args[i + 1], read<ReviewPacket>(args[i + 2]));
+  const operation = args[i];
+  if ((operation !== "--record" && operation !== "--add") || !args[i + 1]) throw Error(usage);
+  record(ledger, active, args[i + 1], read<ReviewPacket>(args[i + 2]), operation);
 }
 checkLedger(ledger, active);
 if (baselineFile || args.length) {

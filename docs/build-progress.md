@@ -2,7 +2,7 @@
 
 ## Current release
 
-The production content overhaul replaced all 17,709 playable entries. Each integrated slot has a review record and a content fingerprint. [Production deck report](deck-overhaul-handoff.md) · [Final verification](deck-overhaul-progress.md#final-release-verification)
+The deck expansion added 6,824 entries to the 17,709-card catalog at `65bb9ee`. Every four-rating game now reaches its audience target. [Expansion report and verification](deck-expansion.md) · [Previous replacement release](deck-overhaul-handoff.md)
 
 The redesigned homepage opens with **Find a Game** and **Surprise Us**, followed by featured games and categories. Every deck is accessible without an account. The game rules page records the player's current selection, and **Start game** fetches only the chosen game and rating. Favorites and preferences live in the shared device's browser. The new release uses no database, identity provider or deployment secrets. [Product specification](product-spec.md#current-shared-device-release) · [Deck delivery](deck-delivery.md)
 
@@ -11,20 +11,20 @@ The redesigned homepage opens with **Find a Game** and **Surprise Us**, followed
 | Games | 80 |
 | Games with four ratings | 59 |
 | Games with an original experience | 21 |
-| G mappings in rated games | 5,075 |
-| PG mappings in rated games | 3,617 |
-| PG-13 mappings in rated games | 4,230 |
-| R mappings in rated games | 4,304 |
+| G mappings in rated games | 6,050 |
+| PG mappings in rated games | 6,000 |
+| PG-13 mappings in rated games | 6,000 |
+| R mappings in rated games | 6,000 |
 | Mappings in original, unrated experiences | 483 |
-| Total playable mappings | 17,709 |
+| Total playable mappings | 24,533 |
 
-Before ratings and game-specific edits, the current six pack banks hold 1,811 entries. The original first-release table below records the 1,808 entries available at that time. The later editorial project began with 24,818 mapped entries and published 17,709. The CSV and current inventory give the per-game figures, including Truth and Dare counts. [Editorial record](content-overhaul.md) · [Current inventory](ratings-inventory.md) · [CSV](editorial-counts.csv)
+The original release had 1,808 pack entries. A later editorial review reduced 24,818 game-and-audience entries to 17,709. The next release replaced the playable content in those 17,709 slots, and the expansion filled 231 audience decks. [Editorial review](content-overhaul.md) · [Replacement release](deck-overhaul-handoff.md) · [Current counts](deck-overhaul-counts.csv)
 
-### Screens and verification
+### Screens and earlier verification
 
 The homepage artwork and two primary actions are visible at the top of the redesigned landing page. The After Dark directory shows available games, while each rated game's rules screen presents the four choices. [Desktop homepage](screenshots/homepage.png) · [Mobile homepage](screenshots/homepage-mobile.png) · [Desktop After Dark directory](screenshots/after-dark-desktop.png) · [Mobile After Dark directory](screenshots/after-dark-mobile.png) · [Desktop rating picker](screenshots/rating-picker-desktop.png) · [Mobile rating picker](screenshots/rating-picker-mobile.png)
 
-The catalog validator checked all 80 games and 17,709 playable entries with zero issues. The production build, TypeScript, lint and 46 unit tests passed. All 184 Playwright tests passed against the production server, including starts and replays for every game and 320 game-and-rating API combinations. A clean checkout built and served all 4,304 After Dark cards without credentials. The production scan found zero After Dark card fingerprints in 531 static assets and prerendered responses. The homepage was also checked at 12 viewport widths from 320 to 1916 pixels. [Verification commands](../README.md#checks)
+At the earlier 17,709-entry checkpoint, the catalog validator checked all 80 games with zero issues. The production build, TypeScript, lint and 46 unit tests passed. All 184 Playwright tests passed against the production server, including starts and replays for every game and 320 game-and-rating API combinations. A clean checkout built and served all 4,304 After Dark cards without credentials. The production scan found zero After Dark card fingerprints in 531 static assets and prerendered responses. The homepage was also checked at 12 viewport widths from 320 to 1916 pixels. [Verification commands](../README.md#checks)
 
 ## Original 80-game release
 

@@ -1,6 +1,8 @@
 # Production deck overhaul · review handoff
 
-All 17,709 playable entries have a reviewed replacement on `content/deck-overhaul`. The release covers the 59 four-rating games and all 20 games with a single authored bank. Count to 20 is the 80th game and runs procedurally. Starting and final counts match in every game, rating and engine partition. The comparison with `main` at `1dda440` found zero unchanged normalized playable entries and no added or removed slot IDs. [Per-tier counts and partitions](deck-overhaul-counts.csv) · [Hashed slot ledger](deck-overhaul-slots.json)
+The expansion following this release brought the catalog to 24,533 entries. The tables below preserve the previous release at `65bb9ee`. [Current expansion and verification](deck-expansion.md)
+
+At this checkpoint, all 17,709 playable entries had a reviewed replacement on `content/deck-overhaul`. The release covers the 59 four-rating games and all 20 games with a single authored bank. Count to 20 is the 80th game and runs procedurally. Starting and final counts match in every game, rating and engine partition. The comparison with `main` at `1dda440` found zero unchanged normalized playable entries and no added or removed slot IDs. [Replacement release counts and partitions](https://github.com/noahwalka/readysetparty/blob/65bb9ee/docs/deck-overhaul-counts.csv) · [Current slot ledger](deck-overhaul-slots.json)
 
 ## Counts
 
@@ -13,7 +15,7 @@ All 17,709 playable entries have a reviewed replacement on `content/deck-overhau
 | Unrated | 483 | 0 | 483 | 0 | 483 | 0 |
 | **Total** | **17,709** | **0** | **17,709** | **0** | **17,709** | **6,824** |
 
-Each number below counts a playable mapping. A common premise can supply different games. The full catalog has 14,330 distinct source IDs. For all 257 game/audience combinations, the CSV records the starting bank, replacements, additions, removals, final counts and target gap. Truth or Dare keeps separate truth and dare banks in every tier. [Count detail](deck-overhaul-counts.csv)
+Each number below counts a playable mapping. A common premise can supply different games. The catalog at this checkpoint had 14,330 distinct source IDs. For all 257 game/audience combinations, the CSV records the starting bank, replacements, additions, removals, final counts and target gap. Truth or Dare keeps separate truth and dare banks in every tier. [Checkpoint count detail](https://github.com/noahwalka/readysetparty/blob/65bb9ee/docs/deck-overhaul-counts.csv)
 
 | Game | G | PG | PG-13 | R | Unrated | Original → final | Replaced since `6f37f47` |
 | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
@@ -114,15 +116,15 @@ After integration, a comparison of wording within each of the 20 resumed games i
 - **Impression Guess, R.** A matchmaker recalling introductions became a therapist counseling an enchanted sex cushion. Players can suggest the role with a reassuring voice and a pretend consultation.
 - **After Dark cuts.** A spicy passport-photo setup failed the intensity check because its joke worked as ordinary portrait comedy. A second erotic tasting lecture about edible underwear had sufficient intensity, but duplicated a lecture already selected. Both drafts stayed out.
 
-## Verification and remaining work
+## Verification at the replacement checkpoint
 
 Release checks and browser results are recorded in the [progress report](deck-overhaul-progress.md#final-release-verification). The game routes, interface and account-free selection flow continue to use the existing implementation. The server delivers R when players explicitly choose that rating.
 
-The count-preserving overhaul is complete. Meeting the separate expansion targets would require another 6,824 accepted mappings in 231 rated decks. For Truth or Dare, the current truth/dare counts are 80/74 in G, 73/61 in PG, 100/78 in PG-13 and 95/84 in R. Editorial rehearsals and automated playthroughs provide no measurement of real group laughter or replay appeal. Human group playtesting remains outstanding.
+The count-preserving overhaul ended with 6,824 open slots across 231 rated decks. At that point the truth/dare counts were 80/74 in G, 73/61 in PG, 100/78 in PG-13 and 95/84 in R. Editorial rehearsals and automated playthroughs provide no measurement of real group laughter or replay appeal. Human group playtesting remains outstanding.
 
 ## Review branch
 
-Review `content/deck-overhaul` against `main`. The repository owners control merging and deployment. To verify this checkout locally, run the following from the repository root.
+The replacement review compared `content/deck-overhaul` with `main`. Commit `65bb9ee` records the completed replacement release. These commands check a local checkout against its tracked ledger.
 
 ```sh
 npm ci
