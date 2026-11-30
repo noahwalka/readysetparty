@@ -3,140 +3,235 @@ import type { Entry } from "@/lib/types";
 import { trivia, trueFalse } from "./facts";
 import { comparison, numeric } from "./numbers";
 const emojiRows = [
-  ["🧊🔨", "Phrase", "Break the ice", "Breaking the ice"],
-  ["🥔🛋️", "Phrase", "Couch potato", "A couch potato"],
-  ["🌧️🐈🐕", "Phrase", "Raining cats and dogs", "It's raining cats and dogs"],
-  ["📚🪱", "Word", "Bookworm", "A book lover"],
-  ["🕰️🪰", "Phrase", "Time flies", "Time is flying"],
-  ["🦋🦋🤢", "Phrase", "Butterflies in your stomach", "Nervous butterflies"],
-  ["☁️9️⃣", "Phrase", "Cloud nine", "On cloud nine"],
-  ["🐘🏠", "Phrase", "Elephant in the room", "The elephant in the room"],
   [
-    "🪡🌾🔎",
-    "Phrase",
-    "A needle in a haystack",
-    "Looking for a needle in a haystack",
+    "🐦✋⚖️🐦🐦🌿",
+    "Saying about choosing",
+    "A bird in the hand is worth two in the bush",
+    "One bird is beside a hand. The scales compare it to two birds by the leaves. Accept the usual wording or the idea that a sure bird is worth more than two possible ones."
   ],
-  ["🥛🍪🥄", "Food", "Cookies and milk", "Dunking cookies"],
-  ["🍞🧀🔥", "Food", "Grilled cheese", "A toasted cheese sandwich"],
-  ["🌽🔥🍿", "Activity", "Making popcorn", "Popping corn"],
-  ["🇫🇷🧅🥣", "Food", "French onion soup", "Onion soup"],
-  ["🏕️🔥🍡", "Activity", "Roasting marshmallows", "Making s'mores"],
-  ["🧗🪨", "Activity", "Rock climbing", "Bouldering"],
-  ["🌊🏄", "Activity", "Surfing", "Riding a wave"],
-  ["🔭🌌", "Activity", "Stargazing", "Observing the night sky"],
-  ["📷🐦🌳", "Activity", "Bird photography", "Birdwatching with a camera"],
-  ["🎙️🎶📺", "Activity", "Karaoke", "Singing karaoke"],
-  ["🍋💧🧊", "Drink", "Lemonade", "Iced lemon water"],
+  [
+    "🛍️➡️🐈",
+    "Saying about a secret",
+    "Let the cat out of the bag",
+    "The shopping bag stands in for a bag and the arrow sends the cat out of it. Accept the cat is out of the bag or letting the secret slip."
+  ],
+  [
+    "🐺🐑🧥",
+    "Saying about a disguise",
+    "A wolf in sheep's clothing",
+    "The wolf is the character underneath. The sheep and coat supply the disguise. Accept a wolf dressed as a sheep."
+  ],
+  [
+    "🥚🥚➡️🧺🚫",
+    "Saying about spreading risk",
+    "Don't put all your eggs in one basket",
+    "The two eggs go toward a single basket and the stop mark says not to do that. Accept the usual wording or the idea of not risking everything on one option."
+  ],
+  [
+    "🐟🚫💧",
+    "Saying about feeling out of place",
+    "A fish out of water",
+    "It is a fish with no water. Accept being like a fish out of water or the literal image of a fish somewhere dry."
+  ],
+  [
+    "🌙🚶🎵",
+    "Dance move",
+    "Moonwalk",
+    "The moon and walking figure give the name. The music note shows this is a dance step, whichever way the walker icon faces. Accept moonwalking or the backward glide."
+  ],
+  [
+    "🧠⛈️💡",
+    "Wordplay about making ideas",
+    "Brainstorm",
+    "The brain and storm build the word. The bulb marks an idea as the result. Accept brainstorming or an idea storm."
+  ],
+  [
+    "🏖️🏰",
+    "Wordplay about something you build",
+    "Sandcastle",
+    "The beach supplies sand and the castle supplies the shape. Accept a sand castle or a sand sculpture in the shape of a castle."
+  ],
+  [
+    "☀️🌼",
+    "Wordplay about a plant",
+    "Sunflower",
+    "The sun gives the first half and the blossom gives the second. This is a word puzzle rather than a botanical picture. Accept a sun flower."
+  ],
+  [
+    "🥚🌱",
+    "Wordplay about produce",
+    "Eggplant",
+    "The egg and seedling give egg plus plant. The icons spell the name without identifying a variety. Accept aubergine or brinjal."
+  ],
+  [
+    "🥛🥚➡️🍞🍳",
+    "Breakfast made by soaking then cooking",
+    "French toast",
+    "The milk and egg are for soaking the bread before it goes into the pan. Accept eggy bread, pain perdu, or a description of frying egg-soaked bread. Bread with an egg on top does not account for the soak cue."
+  ],
+  [
+    "🍫🥛♨️",
+    "Warm drink",
+    "Hot chocolate",
+    "Chocolate and milk identify what goes in the cup. The rising steam shows that it is served warm. Accept hot cocoa or drinking chocolate."
+  ],
+  [
+    "🍓🍌🥛🌀",
+    "Blended drink",
+    "Fruit smoothie",
+    "The berries, banana and milk go together. The swirl is the blender motion. Accept a strawberry-banana shake or a blended fruit-and-milk drink."
+  ],
+  [
+    "🐟🍟",
+    "Takeaway meal",
+    "Fish and chips",
+    "The fish and fries supply both parts of the dish. Accept fish and fries or fried fish with chips."
+  ],
+  [
+    "🧊🕳️🎣",
+    "Winter activity",
+    "Ice fishing",
+    "The ice is the surface, the hole is the opening and the fishing pole supplies the activity. Accept fishing through a hole in ice."
+  ],
+  [
+    "👟🧵🪢",
+    "Getting ready",
+    "Tying shoelaces",
+    "The sneaker is what you are dressing, the thread stands for a lace and the knot gives the action. Accept lacing up a shoe or making a bow in the laces."
+  ],
+  [
+    "🔦✋🐇",
+    "Making a figure with light",
+    "Making a rabbit hand shadow",
+    "Light shines past the hand to create the rabbit figure. Accept doing a bunny shadow puppet or making rabbit ears in a shadow show."
+  ],
+  [
+    "📄🌿🖍️",
+    "Texture print",
+    "Making a leaf rubbing",
+    "Lay paper over a leaf and move the crayon across the paper to pick up the leaf's texture. Accept a crayon print of a leaf or making a leaf rubbing. A freehand leaf drawing does not explain the texture category."
+  ],
+  [
+    "🎈📌💥",
+    "Party moment",
+    "Popping a balloon",
+    "The pin reaches the balloon and the burst is the result. Accept a balloon bursting after it was pricked."
+  ],
+  [
+    "🛶🌊⛺",
+    "Outdoor trip",
+    "Canoe camping",
+    "The canoe and water give the transport. The tent shows the kind of trip. Accept paddling to a campsite or camping by canoe."
+  ]
 ];
-const emoji = emojiRows.map(([text, category, answer, alternative], i) => ({
+const emoji = emojiRows.map(([text, category, answer, explanation], i) => ({
   id: `emoji-${i + 1}`,
   text,
   category,
   answer,
-  explanation: `Also accept: ${alternative}.`,
+  explanation,
 }));
 const riddleRows = [
   [
-    "I'm a pocket-sized winter that travels in a picnic bag. Give me one warm afternoon and I lose my solid opinion.",
-    "An ice pack",
-    "An ice pack travels with chilled food and thaws as it warms.",
+    "Three drawers are marked red, blue and yellow. Red is not in the middle. Yellow sits immediately above red. Which drawer is on top?",
+    "The blue drawer",
+    "Red must be at the bottom because yellow needs to be directly above it. Yellow takes the middle, so blue is on top."
   ],
   [
-    "I sit at a table all evening and get shorter every time the room grows darker. Who keeps blowing at my hat?",
-    "A candle",
-    "The wick burns, the wax shrinks, and a puff puts it out.",
+    "My base stays under your shoe while my handle goes up and down. The air in my hose ends up inside a bicycle tire. What am I?",
+    "A floor pump for a bicycle",
+    "The rider holds the base of a floor pump steady with a foot and works its handle. The air travels through the attached hose into the tire."
   ],
   [
-    "I hold two shores together by letting everyone walk all over me. What am I?",
-    "A bridge",
-    "A bridge connects two sides while people cross its deck.",
+    "A calendar gives me two possible lengths, depending on the year. Even my longer version is shorter than every other month. Who am I?",
+    "February",
+    "February has 28 days in most years and 29 in leap years. All the other months stay at 30 or 31."
   ],
   [
-    "I start my shift full of mistakes and finish it in little pink crumbs. What sits on the end of the pencil?",
-    "An eraser",
-    "An eraser rubs out marks and wears away into crumbs.",
+    "Two rows of teeth follow me up your coat and pair off behind me. Send me the other way and all the pairs come apart. What am I?",
+    "A zipper slider",
+    "The slider brings the two rows of zipper teeth together as it closes and guides them apart as it opens."
   ],
   [
-    "I'm an audience member with exactly one job: copying every move on the other side of the bathroom sink.",
-    "A mirror",
-    "The image mirrors your movement.",
+    "Turn to my garden and three paper trees spring upright. Close my covers and all three flatten at once. They stand back up when you return to that page. What am I?",
+    "A pop-up book",
+    "The folds in a pop-up book lift paper shapes when a page opens and fold them flat when the book shuts."
   ],
   [
-    "I wear a belt of numbers. Pull my belt across a doorway, and I can tell you whether the sofa will fit.",
-    "A retractable tape measure",
-    "It contains a marked strip that winds back up.",
+    "Twist my head one way and my body the other. Little black beads rattle inside me, but the specks I drop on your dinner don't roll at all. What am I?",
+    "A pepper mill",
+    "A pepper mill grinds peppercorns. The whole peppercorns can rattle in the body, and the turning grinder drops much smaller pieces onto the food."
   ],
   [
-    "I have a drawer for crumbs and a spring for breakfast. Feed me two pale slices.",
-    "A toaster",
-    "A pop-up toaster browns bread and collects crumbs underneath.",
+    "Three coins lie heads-up. Flip an individual coin exactly three times, choosing any one coin each time and reusing a coin if you like. Can all three end heads-up again?",
+    "No",
+    "A coin must be flipped an even number of times to end where it started. Three individual flips cannot be split into three even counts."
   ],
   [
-    "I move through every chapter with you, but I never get past the spot where you fell asleep.",
-    "A bookmark",
-    "It marks the page where you stopped reading.",
+    "Hold my stick out in a breeze. My folded paper blades turn around a pin and look like a little fan, but the wind does all the work. What am I?",
+    "A pinwheel",
+    "The angled paper blades of a pinwheel catch moving air and turn freely on their center pin."
   ],
   [
-    "I stay in the corner of a letter even when the letter goes clear across the country.",
-    "A postage stamp",
-    "A stamp rides in the envelope’s corner.",
+    "I wait outside with my top open. After a storm you read how high the water climbed inside me to find out how much rain fell. What am I?",
+    "A rain gauge",
+    "A rain gauge collects a sample of falling rain and lets you read its depth against marked levels."
   ],
   [
-    "Press my back and I bite through a stack; my little metal teeth stay behind.",
-    "A stapler",
-    "Pressing the stapler sends a metal staple through paper.",
+    "I live near the back of a book. Find a topic in my alphabet, and I might send you to three different pages without telling you to start at the earliest one. What am I?",
+    "An index",
+    "An index lists topics or names in alphabetical order and points readers to all the places where the book discusses each one."
   ],
   [
-    "My space is long, my escape is tiny, and my shift fits under one finger. What lets you type all three?",
-    "A keyboard",
-    "Pressing letter keys types a name.",
+    "I deliver on weekdays except Thursday. I delivered yesterday and I am delivering today. Tomorrow is another delivery day. Which weekday is today?",
+    "Tuesday",
+    "Monday, Tuesday and Wednesday are the only three delivery days in a row. Tuesday is the middle one."
   ],
   [
-    "My four feet wear no shoes. I lend my back to someone as soon as they take a seat.",
-    "A chair",
-    "An ordinary chair has four legs and a backrest.",
+    "I stand alone in front. Nine teammates make three growing rows behind me. Something rolls toward us and we all try very hard to stay upright. What am I?",
+    "The front bowling pin",
+    "A standard ten-pin setup has one front pin, then rows of two, three and four. A bowler rolls a ball toward them."
   ],
   [
-    "The more wet footprints arrive at my door, the drier the floor behind me stays.",
-    "A doormat",
-    "It catches moisture from shoes before anyone steps inside.",
+    "Before a storm you borrow something from me by its handle. Afterward it goes back into me point first, dripping all the way. I never leave the door. What am I?",
+    "An umbrella stand",
+    "An umbrella stand stays near a doorway and holds umbrellas tip down, collecting any rain that drips from them."
   ],
   [
-    "I take a spaghetti bath, keep all the noodles and let the bath slip straight through.",
-    "A colander",
-    "Its holes let out the cooking water.",
+    "I go in a cup as a little dry bundle. A paper tag stays out on the rim. Pull its thread after a few minutes and I come out wet. What am I?",
+    "A tea bag",
+    "Hot water steeps the tea leaves in a porous bag. The string and paper tag let you lift it out once the tea is ready."
   ],
   [
-    "Everywhere I roll, a stripe follows. The newly painted wall remembers my trip.",
-    "A paint roller",
-    "A roller leaves a band of paint as it turns.",
+    "I stand at the curb, too small for a car to press. A single thumb can use me to ask the lights to give walking feet a turn. What am I?",
+    "A pedestrian crossing button",
+    "A person waiting to cross can press the button to request a walk phase from the pedestrian signal."
   ],
   [
-    "I keep a spare copy of your shout, but only long enough to send it back from the cliff.",
-    "An echo",
-    "Sound reflects back to its source.",
+    "Words can run across or down my grid, but none can run through me. Fill me with a letter and two separate answers start looking like a single long word. What am I?",
+    "A black square in a crossword",
+    "Black squares divide the entry spaces in a crossword. A word occupies consecutive empty squares until it reaches a block or the edge."
   ],
   [
-    "I can hold an entire chorus under one little triangle. Press me and the room starts singing.",
-    "A music player's play button",
-    "The triangle starts the recording.",
+    "The crowd is looking at a painting, but the seller watches for my number. Lift my handle without a word and you've offered to pay more. What am I?",
+    "An auction paddle",
+    "At an auction a bidder can raise a numbered paddle to bid. The number identifies which bidder raised the offer."
   ],
   [
-    "I sit beside the wrapping paper with one roll in my belly. Pull the sticky end across my little teeth to dress your gift.",
-    "A tape dispenser",
-    "Its toothed edge cuts a strip of tape for the parcel.",
+    "I start as a strip wrapped around the handle of a suitcase. If the bag lands in another city, the airport can scan the stripes on me to identify it. What am I?",
+    "An airline baggage tag",
+    "Airlines attach a numbered baggage tag, often with a barcode, to identify the checked bag and associate it with its journey."
   ],
   [
-    "I spend my life doing laps around a pizza but never order a slice.",
-    "A pizza wheel",
-    "The circular blade turns to cut the pizza.",
+    "One three-letter word can be the name of a long sandwich or a vessel built to travel under the sea. What word is it?",
+    "Sub",
+    "Sub can mean a submarine sandwich, and it is also short for submarine."
   ],
   [
-    "I scatter tiny indoor stars across a page by punching them straight out of it.",
-    "A hole punch",
-    "A punch removes little pieces and leaves holes in the paper.",
-  ],
+    "Two words sound the same. One means seven days. Use the other to describe a rope you wouldn't trust with anything heavy. What are the two spellings?",
+    "Weak and week",
+    "A week is seven days. A weak rope may not hold much weight. Both words are pronounced the same."
+  ]
 ];
 const riddles = riddleRows.map(([text, answer, explanation], i) => ({
   id: `riddle-${i + 1}`,
@@ -144,8 +239,12 @@ const riddles = riddleRows.map(([text, answer, explanation], i) => ({
   answer,
   explanation,
 }));
-const words =
-  "Lantern Marble Apron Compass Velvet Pear Helmet Biscuit Window Feather Mug Anchor Camera Basket Quill Button Locket Teapot Mittens Ribbon Kettle Ladder Clover Violin Magnet Turtle Beacon Pillow Lemon Saddle Acorn Viaduct Parasol Candle Backpack Cabin Pebble Canoe Thimble Ginger Seashell Muffin Spool Satchel Pinecone Chalk Scarf Tunnel Spoon Raft Fern Walnut Toaster Bracelet Giraffe Cherry Pocketwatch Easel Drum Quilt".split(
+const flashWords =
+  "Stapler Hippo Stump Olive Towel Cello Faucet Moth Daisy Bagel Napkin Kazoo Lockbox Puppy Storm Taco Carpet Banjo Funnel Pelican Island Radish Sofa Chime Goggles Horse Sunset Custard Drawer Skates Wrench Snail Boulder Celery Slipper Piano Ladle Raccoon Lily Pickle Coaster Ferry Duster Llama Meadow Jam Tassel Pedal Hinge Fox Oasis Butter Doormat Unicycle Grater Yak Dune Cracker Blanket Taxi".split(
+    " ",
+  );
+const missingWords =
+  "Rain Otter Fig Fork Gate Book Mud Lion Soup Needle Fence Card Frost Rabbit Peach Rope Step Clay Pond Dove Onion Dish Alley Ink Cliff Crab Toast Brush Ramp Pen Hill Bear Flour Buckle Pier Tile Wheat Owl Oats Rake Track Kite Ocean Duck Melon Bell Arch Ring Root Mule Rice Latch Shed Tape Twig Skunk Beet Lever Path Crayon".split(
     " ",
   );
 const targets = [
@@ -183,8 +282,8 @@ const originalBanks: Record<string, Entry[]> = {
   "higher-or-lower": comparison,
   "emoji-puzzles": emoji,
   "riddle-race": riddles,
-  "memory-flash": seeds("flash", words),
-  "whats-missing": seeds("missing", words),
+  "memory-flash": seeds("flash", flashWords),
+  "whats-missing": seeds("missing", missingWords),
   "20-questions": seeds("target", targets),
 };
 

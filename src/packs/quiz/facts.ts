@@ -1,254 +1,249 @@
-// Reviewed against Natural Earth's populated places and the named OpenStax Astronomy 2e sections.
-const places =
-  "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_populated_places_simple.geojson";
-const astronomy = (id: string) =>
-  `https://raw.githubusercontent.com/openstax/osbooks-astronomy/main/modules/${id}/index.cnxml`;
-export const reviewed = "2026-11-27";
+export const reviewed = "2026-11-28";
 type Fact = [string, string, string, string];
 
 const questions: Fact[] = [
   [
-    "Sydney gets the postcards. Which city gets to be Australia's capital?",
-    "Canberra",
-    "Canberra is the national capital, inland from the southeast coast.",
-    places,
+    "Which kingdom is entirely surrounded by South Africa: Lesotho or Eswatini?",
+    "Lesotho",
+    "Lesotho's whole land boundary is with South Africa. Eswatini also borders Mozambique.",
+    "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_admin_0_countries.geojson"
   ],
   [
-    "What giant planet wears a storm known as the Great Red Spot?",
-    "Jupiter",
-    "That spot is an enormous storm in Jupiter’s atmosphere.",
-    astronomy("m59859"),
+    "What takes longer on Venus: spinning once relative to the stars, or making one orbit around the Sun?",
+    "Spinning once",
+    "Venus takes about 243 Earth days to spin once and about 225 Earth days to circle the Sun.",
+    "https://raw.githubusercontent.com/openstax/osbooks-astronomy/main/modules/m59845/index.cnxml"
   ],
   [
-    "If you wake up in Lima, which country's capital are you exploring?",
-    "Peru",
-    "Lima is the capital of Peru, on the Pacific side of South America.",
-    places,
+    "A straight pencil seems to bend where it enters a glass of water. Which effect causes that bend: reflection or refraction?",
+    "Refraction",
+    "Light changes direction when it leaves the water, so the part of the pencil under the surface looks displaced.",
+    "https://raw.githubusercontent.com/openstax/osbooks-college-physics-bundle/main/modules/m42459/index.cnxml"
   ],
   [
-    "What lies between the orbits of Mars and Jupiter: the main asteroid belt or Saturn's rings?",
-    "The main asteroid belt",
-    "This region of the solar system holds most of its asteroids.",
-    astronomy("m59866"),
+    "Which of these swimming mammals lays eggs: a platypus or an otter?",
+    "A platypus",
+    "The platypus belongs to the egg-laying mammals called monotremes. Otters give birth to live young.",
+    "https://raw.githubusercontent.com/openstax/osbooks-biology-bundle/main/modules/m66593/index.cnxml"
   ],
   [
-    "Hanoi and Bangkok are both capitals. Which one belongs to Vietnam?",
-    "Hanoi",
-    "Bangkok is in Thailand; Hanoi is in Vietnam.",
-    places,
+    "Which has the larger difference between high and low water: a spring tide or a neap tide?",
+    "A spring tide",
+    "Near a new or full Moon, the Moon and Sun reinforce each other's tidal effects. At neap tides their effects partly cancel.",
+    "https://raw.githubusercontent.com/openstax/osbooks-astronomy/main/modules/m59789/index.cnxml"
   ],
   [
-    "Which moon orbits Saturn: Titan, Triton or our Moon?",
-    "Titan",
-    "Titan orbits Saturn, while Triton belongs to Neptune.",
-    astronomy("m59863"),
+    "Equal-sized copper and wooden spoons rest with their bowls in the same hot soup. Which handle carries heat more readily?",
+    "The copper handle",
+    "Copper conducts heat much more readily than wood, so the heat moves along the copper handle faster.",
+    "https://raw.githubusercontent.com/openstax/osbooks-college-physics-bundle/main/modules/m42228/index.cnxml"
   ],
   [
-    "Heading south from Ottawa, which line would you meet first: the equator or the Arctic Circle?",
-    "The equator",
-    "Ottawa sits at about 45° north, south of the Arctic Circle and north of the equator.",
-    places,
+    "A skater already spinning on ice pulls both arms in close. Does the spin speed up or slow down?",
+    "It speeds up",
+    "Pulling the arms in makes it easier to rotate. With little outside twisting force, the same angular momentum produces a quicker spin.",
+    "https://raw.githubusercontent.com/openstax/osbooks-college-physics-bundle/main/modules/m42182/index.cnxml"
   ],
   [
-    "When the illuminated part of the Moon grows from night to night, is it waxing or waning?",
-    "Waxing",
-    "Waxing means the lit portion we see from Earth is getting bigger.",
-    astronomy("m59788"),
+    "Which animal has a hard structural skeleton on the outside: a crab or a trout?",
+    "A crab",
+    "A crab is an arthropod with a tough exoskeleton. A trout's scales cover its skin, but its skeleton is inside.",
+    "https://raw.githubusercontent.com/openstax/osbooks-biology-bundle/main/modules/m66399/index.cnxml"
   ],
   [
-    "Which capital is farther north: Helsinki, Oslo or Stockholm?",
-    "Helsinki",
-    "Helsinki is near 60.2° N, just north of Oslo at 59.9° N and Stockholm at 59.4° N.",
-    places,
+    "At ordinary room pressure, dry ice goes straight from solid to gas. What is that change called: evaporation or sublimation?",
+    "Sublimation",
+    "Sublimation skips the liquid phase. Evaporation begins with a liquid.",
+    "https://raw.githubusercontent.com/openstax/osbooks-chemistry-bundle/main/modules/m68768/index.cnxml"
   ],
   [
-    "All four giant planets have something wrapped around them. What is it?",
-    "Rings",
-    "Jupiter, Saturn, Uranus and Neptune each have a ring system.",
-    astronomy("m59861"),
+    "Which country has a land border with both France and Italy: Switzerland or Portugal?",
+    "Switzerland",
+    "Switzerland borders France to the west and Italy to the south. Portugal touches neither country by land.",
+    "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_admin_0_countries.geojson"
   ],
   [
-    "Which of these capitals is almost on the equator: Cairo, Quito or Athens?",
-    "Quito",
-    "Ecuador’s capital is only about 0.2 degrees south of the equator.",
-    places,
+    "If you leave New York's Hudson River through the Erie Canal, are you heading toward the Great Lakes or directly out to sea?",
+    "Toward the Great Lakes",
+    "The Erie Canal connects the Hudson River side of New York State with Lake Erie, one of the Great Lakes.",
+    "https://raw.githubusercontent.com/openstax/osbooks-us-history/main/modules/m50047/index.cnxml"
   ],
   [
-    "Which gas fills most of Titan's atmosphere and most of Earth's?",
-    "Nitrogen",
-    "Titan has a dense, nitrogen-rich atmosphere despite its cold surface.",
-    astronomy("m59863"),
+    "On which side of the body does a typical human lung have three lobes: the left or the right?",
+    "The right",
+    "The right lung has three lobes. The left lung has two and makes room for the heart.",
+    "https://raw.githubusercontent.com/openstax/osbooks-anatomy-physiology/main/modules/m46551/index.cnxml"
   ],
   [
-    "Seoul or Tokyo: which capital lies farther east?",
-    "Tokyo",
-    "Tokyo sits near 140° E, while Seoul is near 127° E.",
-    places,
+    "During a lunar eclipse, which body casts the shadow that falls across the Moon?",
+    "Earth",
+    "Earth passes between the Sun and Moon, and the Moon enters Earth's shadow.",
+    "https://raw.githubusercontent.com/openstax/osbooks-astronomy/main/modules/m59790/index.cnxml"
   ],
   [
-    "A comet's ion tail is a celestial windsock. Does it point toward or away from the Sun?",
-    "Away from the Sun",
-    "Charged particles in the solar wind sweep the ion tail outward.",
-    astronomy("m59868"),
+    "Which is made of the same element as graphite in a pencil: a diamond or quartz?",
+    "A diamond",
+    "Diamond and graphite are different arrangements of carbon atoms. Quartz is silicon dioxide.",
+    "https://raw.githubusercontent.com/openstax/osbooks-chemistry-bundle/main/modules/m68770/index.cnxml"
   ],
   [
-    "Brasília, Rio de Janeiro or São Paulo: which is Brazil's capital today?",
-    "Brasília",
-    "The federal capital is Brasília, in the country's interior.",
-    places,
+    "Two bar magnets face north pole to north pole. Do they attract or push apart?",
+    "They push apart",
+    "Like magnetic poles repel. A north pole and a south pole attract.",
+    "https://raw.githubusercontent.com/openstax/osbooks-college-physics-bundle/main/modules/m42366/index.cnxml"
   ],
   [
-    "Name either of the two light elements that make up most of Jupiter and Saturn.",
-    "Hydrogen or helium",
-    "Hydrogen and helium account for most of the mass of these giant planets.",
-    astronomy("m59819"),
+    "During World War II, did the U.S. figure Rosie the Riveter help encourage women to work in defense factories or in movie theaters?",
+    "Defense factories",
+    "Rosie the Riveter became a symbol of women working in the U.S. defense industry.",
+    "https://raw.githubusercontent.com/openstax/osbooks-us-history/main/modules/m50173/index.cnxml"
   ],
   [
-    "Which capital would put you farther south: Wellington or Canberra?",
-    "Wellington",
-    "New Zealand's capital is around 41° S, Australia's around 35° S.",
-    places,
+    "Where do a pine tree's seeds develop: on the scales of a cone or inside a fleshy fruit?",
+    "On the cone scales",
+    "Pine seeds develop on the scales of ovulate cones. They are not enclosed in a fruit.",
+    "https://raw.githubusercontent.com/openstax/osbooks-biology-bundle/main/modules/m66573/index.cnxml"
   ],
   [
-    "Which planet has a lower average density than liquid water: Earth or Saturn?",
-    "Saturn",
-    "Saturn averages roughly 0.7 grams per cubic centimeter. Liquid water is about 1.",
-    astronomy("m59858"),
+    "Astronomers split starlight into colors and see narrow dark lines. What can those lines identify: chemicals in the star's atmosphere or moons around it?",
+    "Chemicals in the atmosphere",
+    "Different atoms absorb different sets of light wavelengths. Those missing colors make a pattern astronomers can identify.",
+    "https://raw.githubusercontent.com/openstax/osbooks-astronomy/main/modules/m59793/index.cnxml"
   ],
   [
-    "You land in Reykjavík. Which island country are you visiting?",
-    "Iceland",
-    "Reykjavík is Iceland’s capital, at about 64° north.",
-    places,
+    "In December 1773, Boston protesters emptied crates of what cargo into the harbor?",
+    "Tea",
+    "The protest against British tax and trade policy became known as the Boston Tea Party.",
+    "https://raw.githubusercontent.com/openstax/osbooks-us-history/main/modules/m50026/index.cnxml"
   ],
   [
-    "What word names the visible layer of the Sun we usually think of as its surface?",
-    "Photosphere",
-    "The photosphere is where most of the Sun's visible light escapes.",
-    astronomy("m59877"),
-  ],
+    "Inside a nautilus shell, what fills part of the chambers to help it float: gas or extra shell material?",
+    "Gas",
+    "The nautilus adjusts the amounts of gas and water in its shell chambers to control buoyancy.",
+    "https://raw.githubusercontent.com/openstax/osbooks-biology-bundle/main/modules/m66397/index.cnxml"
+  ]
 ];
 const statements: Fact[] = [
   [
-    "South Korea's capital is Seoul.",
+    "Part of your sense of balance comes from structures in the inner ear.",
     "True",
-    "Seoul is the national capital of South Korea.",
-    places,
+    "Structures in the inner ear signal how your head moves and tilts. Your brain combines those signals with other information to help you balance.",
+    "https://raw.githubusercontent.com/openstax/osbooks-anatomy-physiology/main/modules/m46577/index.cnxml"
   ],
   [
-    "Only Saturn has rings.",
+    "A sound wave can cross a perfect vacuum.",
     "False",
-    "All four of our solar system’s giant planets have rings.",
-    astronomy("m59861"),
+    "Sound is a vibration carried through matter, such as air, water or a solid. A perfect vacuum has no matter to carry the vibration.",
+    "https://raw.githubusercontent.com/openstax/osbooks-college-physics-bundle/main/modules/m42255/index.cnxml"
   ],
   [
-    "The capital of Ecuador is south of the equator.",
+    "Mongolia has two countries on its land border.",
     "True",
-    "Quito sits very slightly south, at about 0.2° S.",
-    places,
+    "Mongolia's land neighbors are China and Russia. Its western tip approaches Kazakhstan without touching it.",
+    "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_admin_0_countries.geojson"
   ],
   [
-    "The visible part of the Moon shrinks while it is waxing.",
+    "The joint you use to bend your elbow works like the ball-and-socket joint in your shoulder.",
     "False",
-    "Waxing describes a growing lit portion; waning describes a shrinking one.",
-    astronomy("m59788"),
+    "The joint that bends and straightens the elbow works like a hinge. A shoulder can swing in more directions because it uses a ball-and-socket joint.",
+    "https://raw.githubusercontent.com/openstax/osbooks-anatomy-physiology/main/modules/m46394/index.cnxml"
   ],
   [
-    "Santiago, Chile, and Cairo, Egypt, are in the same hemisphere relative to the equator.",
-    "False",
-    "Santiago is south of the equator and Cairo is north.",
-    places,
-  ],
-  [
-    "The giant planet Neptune orbits farther from the Sun than Uranus.",
+    "Ostriches descend from birds that could fly.",
     "True",
-    "Their average orbital distances are about 30 and 19 astronomical units, respectively.",
-    astronomy("m59858"),
+    "Ostriches are secondarily flightless. That means the ancestors had flight and the descendant group lost it.",
+    "https://raw.githubusercontent.com/openstax/osbooks-biology-bundle/main/modules/m66592/index.cnxml"
   ],
   [
-    "Lisbon is west of the zero-degree longitude line.",
-    "True",
-    "Portugal’s capital sits near 9° west longitude.",
-    places,
-  ],
-  [
-    "The Great Red Spot is a solid feature on Jupiter's surface.",
+    "A triangle with three sides of equal length can have a right angle.",
     "False",
-    "The spot is a long-lived storm in the planet’s atmosphere.",
-    astronomy("m59859"),
+    "An equilateral triangle has three equal angles. They add up to 180 degrees, so each is 60 degrees rather than 90.",
+    "https://raw.githubusercontent.com/openstax/osbooks-contemporary-mathematics/main/modules/m00127/index.cnxml"
   ],
   [
-    "Oslo is the capital of Sweden.",
+    "After a fair coin lands heads four times, its next independent flip is more likely to be tails than heads.",
     "False",
-    "Oslo is Norway's capital. Sweden's capital is Stockholm.",
-    places,
+    "The next flip still has a one-in-two chance of tails. A fair independent flip does not compensate for previous results.",
+    "https://raw.githubusercontent.com/openstax/osbooks-contemporary-mathematics/main/modules/m00089/index.cnxml"
   ],
   [
-    "The main asteroid belt is farther from the Sun than Earth is.",
+    "A lichen includes a fungus living with a partner that makes food using light.",
     "True",
-    "The main belt runs between Mars and Jupiter, beyond Earth's orbit.",
-    astronomy("m59866"),
+    "The fungus lives with photosynthetic partners such as algae. They work together as lichen.",
+    "https://raw.githubusercontent.com/openstax/osbooks-biology-bundle/main/modules/m66560/index.cnxml"
   ],
   [
-    "Bangkok is closer to the equator than Beijing is.",
+    "Two railroad companies built the main lines of the first U.S. transcontinental railroad toward each other.",
     "True",
-    "Bangkok sits about 14° north; Beijing is about 40° north.",
-    places,
+    "The Union Pacific built westward and the Central Pacific built eastward. Their lines met in Utah in 1869.",
+    "https://raw.githubusercontent.com/openstax/osbooks-us-history/main/modules/m50098/index.cnxml"
   ],
   [
-    "Triton and Titan both orbit Saturn.",
+    "Steam engines supplied the main power to the earliest textile mills in Lowell, Massachusetts.",
     "False",
-    "Titan orbits Saturn and Triton orbits Neptune.",
-    astronomy("m59863"),
+    "The early mills in Lowell relied on water power from the Merrimack River. Steam spread later.",
+    "https://raw.githubusercontent.com/openstax/osbooks-us-history/main/modules/m50044/index.cnxml"
   ],
   [
-    "The capital of Canada is Toronto.",
+    "Two atoms with the same number of protons belong to different elements if their neutron counts differ.",
     "False",
-    "Ottawa is the national capital.",
-    places,
+    "The number of protons determines the element. Different neutron counts give isotopes of the same element.",
+    "https://raw.githubusercontent.com/openstax/osbooks-astronomy/main/modules/m59794/index.cnxml"
   ],
   [
-    "A full turn of Jupiter takes less than half an Earth day.",
+    "A metal bridge can get slightly longer on a hot day.",
     "True",
-    "Its rotation period is just under ten hours.",
-    astronomy("m59858"),
+    "Heating makes the metal expand. Expansion joints give the bridge room to change length without buckling.",
+    "https://raw.githubusercontent.com/openstax/osbooks-college-physics-bundle/main/modules/m42215/index.cnxml"
   ],
   [
-    "Kenya’s capital lies north of the equator.",
+    "Modern Bolivia has a coastline on the Pacific Ocean.",
     "False",
-    "Nairobi is roughly 1.3° south.",
-    places,
+    "Bolivia is landlocked. The neighboring countries of Peru and Chile lie along the Pacific coast.",
+    "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_admin_0_countries.geojson"
   ],
   [
-    "We usually see the same side of the Moon because it rotates as it orbits Earth.",
+    "A green leaf can use carbon dioxide from the air to make sugars.",
     "True",
-    "Its rotation and orbit take the same amount of time.",
-    astronomy("m59788"),
+    "Photosynthesis uses carbon dioxide and water to build carbohydrates. Light supplies the energy for that process.",
+    "https://raw.githubusercontent.com/openstax/osbooks-biology-bundle/main/modules/m66473/index.cnxml"
   ],
   [
-    "The capital of Hungary is Budapest.",
+    "Mercury's surface can get colder than water's freezing point during the planet's night.",
     "True",
-    "Budapest is the national capital of Hungary.",
-    places,
+    "Mercury has almost no atmosphere to hold heat. Its surface can fall to roughly -170 °C just before dawn.",
+    "https://raw.githubusercontent.com/openstax/osbooks-astronomy/main/modules/m59835/index.cnxml"
   ],
   [
-    "A comet’s ion tail always trails directly behind it along its orbit.",
+    "In an open pot, pure water boils at a higher temperature on a tall mountain than at sea level.",
     "False",
-    "The solar wind pushes the ion tail away from the Sun.",
-    astronomy("m59868"),
+    "Air pressure is lower at high altitude, so water boils at a lower temperature there.",
+    "https://raw.githubusercontent.com/openstax/osbooks-chemistry-bundle/main/modules/m68768/index.cnxml"
   ],
   [
-    "Greece's capital is farther north than Iceland's.",
-    "False",
-    "Athens is near 38° N and Reykjavík is near 64° N.",
-    places,
-  ],
-  [
-    "Helium is present in Jupiter's atmosphere.",
+    "A rider moving around a circle at a steady speed is accelerating.",
     "True",
-    "Hydrogen and helium dominate the outer layers of Jupiter.",
-    astronomy("m59858"),
+    "The rider's velocity keeps changing direction. Acceleration can change direction without changing speed.",
+    "https://raw.githubusercontent.com/openstax/osbooks-college-physics-bundle/main/modules/m42084/index.cnxml"
   ],
+  [
+    "The U.S. telephone patent issued in 1876 went to Thomas Edison.",
+    "False",
+    "Alexander Graham Bell received that 1876 patent. Edison was later commissioned to design an improved telephone.",
+    "https://raw.githubusercontent.com/openstax/osbooks-us-history/main/modules/m50104/index.cnxml"
+  ],
+  [
+    "If a bar magnet is cut into two shorter bars, each piece has a north and a south pole.",
+    "True",
+    "Splitting the bar makes two smaller magnets. It does not isolate the original north and south poles.",
+    "https://raw.githubusercontent.com/openstax/osbooks-college-physics-bundle/main/modules/m42366/index.cnxml"
+  ],
+  [
+    "Doubling the side length of a square doubles its area.",
+    "False",
+    "A square twice as wide and twice as long has four times the area.",
+    "https://raw.githubusercontent.com/openstax/osbooks-contemporary-mathematics/main/modules/m00130/index.cnxml"
+  ]
 ];
 const factBank = (rows: Fact[], slug: string) =>
   rows.map(([text, answer, explanation, source], i) => ({
@@ -261,4 +256,3 @@ const factBank = (rows: Fact[], slug: string) =>
   }));
 export const trivia = factBank(questions, "trivia");
 export const trueFalse = factBank(statements, "tf");
-export const sources = { places, astronomy };

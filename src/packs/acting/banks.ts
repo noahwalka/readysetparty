@@ -119,28 +119,28 @@ Hikers helping each other across stepping stones`),
     "Midnight|Snowball|Jungle|Festival|Puddle|Crown|Honeycomb|Whistle|Ladder|Statue|Castle|Passport|Fossil|Velvet|Snowboarding|Ribbon|Kettle|Pocket|Tunnel|Mirror",
   ),
   "sound-effects-only": prompts(`
-A zipper getting stuck
-An old door swinging open
-Toast popping out of a toaster
-A helicopter coming closer
-Raindrops on a tin roof
-A kettle coming to a boil
-A bowling ball striking pins
-A camera shutter on burst mode
-A vacuum picking up a coin
-Boots squelching in mud
-A train leaving the station
-A paper bag crumpling
-A basketball bouncing away
-A mosquito circling your ear
-A clock striking twelve
-A summer thunderstorm
-A frying pan full of sizzling onions
-A plastic bottle filling with water
-A squeaky swing in a playground
-A stream flowing over pebbles`),
+A can of soda cracking open and fizzing
+A roller coaster clicking to the summit and rushing down the other side
+Popcorn starting to pop in a microwave, then popping all at once
+A bicycle bell ringing twice and then fading down the street
+A piece of chalk squeaking down a board and snapping
+Someone slurping the last sip through a straw
+A balloon flying around the room as the air escapes
+A tape measure rattling back into its case and clicking shut
+A dog lapping water and shaking itself dry
+Scissors snipping short cuts through stiff wrapping paper
+Two sheep bleating back and forth across a field
+A horse trotting up the road and snorting to a stop
+A frog plopping into a pond and starting to croak
+Two pool balls clicking together before one drops into a pocket
+A toy cash register ringing as the drawer springs open
+A rubber squeaky toy being squeezed twice and slowly filling with air again
+A faucet spitting out air before the water runs smoothly
+A shower curtain sliding on its rings just before the shower starts
+A duck giving three quick quacks and one last long quack
+An elephant making two trumpets, the second a little longer`),
   "hum-the-tune": words(
-    "Twinkle, Twinkle, Little Star|Jingle Bells|Happy Birthday to You|Row, Row, Row Your Boat|Frère Jacques|Greensleeves|Ode to Joy|Mary Had a Little Lamb|Old MacDonald Had a Farm|Auld Lang Syne|The Entertainer|The Blue Danube|Amazing Grace|Yankee Doodle|Silent Night|London Bridge Is Falling Down|Bingo|Deck the Halls|Three Blind Mice|The Muffin Man",
+    "Beethoven’s Fifth Symphony (first movement)|Lavender’s Blue|Take Me Out to the Ball Game|In the Hall of the Mountain King|Oh My Darling, Clementine|Brahms’s Lullaby|Daisy Bell (A Bicycle Built for Two)|Pop Goes the Weasel|Eine kleine Nachtmusik (first movement)|Rondo alla turca (Mozart’s Turkish March)|Wedding March (Mendelssohn)|Joy to the World (Christmas carol)|Ave Maria (Schubert)|La Marseillaise (French national anthem)|The First Noel|Toccata in D Minor (Bach, opening)|Aloha ʻOe|Für Elise|Home on the Range|The Stars and Stripes Forever (Sousa)",
   ),
   "impression-guess": prompts(`
 A tour guide fascinated by a parking lot
@@ -256,167 +256,185 @@ One orange canoe drifted under the sleepy drawbridge.`),
 // Coordinates and sizes are relative to a 100 × 100 drawing surface.
 const diagrams: [string, Design][] = [
   [
-    "A dot inside a ring, with a triangle above it",
+    "An outlined square has a smaller filled square centered on its right edge and a dot near the inside lower-left corner.",
     [
-      ["ring", 50, 60, 24],
-      ["dot", 50, 60, 4],
-      ["triangle", 50, 20, 10],
+      ["box", 50, 52, 26],
+      ["square", 76, 52, 8],
+      ["dot", 37, 66, 4],
     ],
   ],
   [
-    "Two squares under a long bar",
+    "An upright triangle rests on a horizontal line. Two dots sit below the line, one under each bottom corner, and a third dot floats above the tip.",
     [
-      ["square", 30, 60, 11],
-      ["box", 70, 60, 11],
-      ["bar", 50, 32, 32],
+      ["triangle", 50, 48, 20],
+      ["bar", 50, 68, 32],
+      ["dot", 30, 81, 4],
+      ["dot", 70, 81, 4],
+      ["dot", 50, 17, 4],
     ],
   ],
   [
-    "A diamond between two upright lines",
+    "Four evenly spaced upright lines start at the same height and hang down. The middle two are longer. A dot sits below the gap between the long lines.",
     [
-      ["diamond", 50, 50, 18],
-      ["line", 24, 50, 29],
-      ["line", 76, 50, 29],
+      ["line", 23, 40, 10],
+      ["line", 41, 55, 25],
+      ["line", 59, 55, 25],
+      ["line", 77, 40, 10],
+      ["dot", 50, 89, 3],
     ],
   ],
   [
-    "A triangle balancing on a square",
+    "Three equal outlined squares step down diagonally from upper left to lower right. A dot sits to the right of the middle square, level with its center.",
     [
-      ["triangle", 50, 34, 16],
-      ["box", 50, 64, 14],
+      ["box", 27, 27, 9],
+      ["box", 50, 50, 9],
+      ["box", 73, 73, 9],
+      ["dot", 76, 50, 4],
     ],
   ],
   [
-    "Three rings in a rising diagonal",
+    "A large outlined diamond holds a row of three filled circles. The middle circle is larger, and the two small ones are equally far from it.",
     [
-      ["ring", 24, 70, 9],
-      ["ring", 50, 50, 11],
-      ["ring", 76, 26, 13],
+      ["diamond", 50, 50, 32],
+      ["circle", 32, 50, 4],
+      ["circle", 50, 50, 8],
+      ["circle", 68, 50, 4],
     ],
   ],
   [
-    "A stack of three shrinking bars above a dot",
+    "Three filled squares grow larger from left to right while their centers stay level. A long horizontal line runs below the whole row.",
     [
-      ["bar", 50, 34, 12],
-      ["bar", 50, 50, 22],
-      ["bar", 50, 66, 32],
-      ["dot", 50, 80, 4],
+      ["square", 23, 47, 5],
+      ["square", 47, 47, 9],
+      ["square", 75, 47, 14],
+      ["bar", 50, 73, 40],
     ],
   ],
   [
-    "A small square inside the left of two rings",
+    "An upright line touches the rightmost point of a ring and extends above and below it. A short horizontal line sits to the left, separated from the ring.",
     [
-      ["ring", 28, 50, 17],
-      ["square", 28, 50, 6],
-      ["ring", 73, 50, 17],
+      ["ring", 46, 50, 19],
+      ["line", 65, 50, 30],
+      ["bar", 15, 50, 7],
     ],
   ],
   [
-    "Four dots marking the corners around a diamond",
+    "Three filled circles go down the page in a left-right-left zigzag. An outlined square sits between the left circles, level with the right circle.",
     [
-      ["dot", 25, 25, 4],
-      ["dot", 75, 25, 4],
-      ["dot", 25, 75, 4],
-      ["dot", 75, 75, 4],
-      ["diamond", 50, 50, 14],
+      ["circle", 34, 21, 8],
+      ["circle", 66, 50, 8],
+      ["circle", 34, 79, 8],
+      ["box", 34, 50, 8],
     ],
   ],
   [
-    "A line with a circle on each end",
+    "Two equal upright triangles sit side by side. A tall upright line stands between them, and a dot floats directly above each tip.",
     [
-      ["line", 50, 50, 22],
-      ["circle", 50, 24, 6],
-      ["ring", 50, 78, 8],
+      ["triangle", 25, 56, 13],
+      ["triangle", 75, 56, 13],
+      ["line", 50, 50, 30],
+      ["dot", 25, 29, 4],
+      ["dot", 75, 29, 4],
     ],
   ],
   [
-    "A little triangle inside a large square",
+    "One long upright line crosses two horizontal lines. The upper crossbar is longer, and the shorter lower one has a dot on its right tip.",
     [
-      ["box", 50, 50, 28],
-      ["triangle", 50, 54, 11],
+      ["line", 50, 53, 34],
+      ["bar", 50, 34, 30],
+      ["bar", 50, 67, 18],
+      ["dot", 68, 67, 4],
     ],
   ],
   [
-    "A bridge of one bar on two triangles",
+    "A small outlined square sits inside a large one and shares part of its top edge. A dot is centered in the small square.",
     [
-      ["triangle", 30, 62, 12],
-      ["triangle", 70, 62, 12],
-      ["bar", 50, 50, 30],
+      ["box", 50, 54, 27],
+      ["box", 50, 39, 12],
+      ["dot", 50, 39, 4],
     ],
   ],
   [
-    "Two diamonds touching point to point",
+    "A filled circle is on the left. To its right, two outlined diamonds stack with a short horizontal line centered in the gap between them.",
     [
-      ["diamond", 35, 50, 15],
-      ["diamond", 65, 50, 15],
+      ["circle", 28, 50, 13],
+      ["diamond", 70, 28, 10],
+      ["diamond", 70, 72, 10],
+      ["bar", 70, 50, 10],
     ],
   ],
   [
-    "A tall line to the left of three stacked dots",
+    "Three equal outlined diamonds form a vertical column. A long dash on the left and a shorter dash on the right line up with the middle diamond.",
     [
-      ["line", 35, 50, 26],
-      ["dot", 63, 27, 5],
-      ["dot", 63, 50, 5],
-      ["dot", 63, 73, 5],
+      ["diamond", 50, 22, 8],
+      ["diamond", 50, 50, 8],
+      ["diamond", 50, 78, 8],
+      ["bar", 20, 50, 12],
+      ["bar", 78, 50, 8],
     ],
   ],
   [
-    "A small box above a ring inside a bigger box",
+    "Two upright lines end at the same bottom level. A horizontal line links the middle of the tall left line to the top of the short right line. A ring floats above the short line.",
     [
-      ["box", 50, 57, 27],
-      ["ring", 50, 64, 12],
-      ["box", 50, 40, 5],
+      ["line", 26, 52, 32],
+      ["line", 74, 68, 16],
+      ["bar", 50, 52, 24],
+      ["ring", 74, 25, 11],
     ],
   ],
   [
-    "A triangle with a circle on each side",
+    "A filled circle on the left connects by a short horizontal line to the middle of an outlined square's left edge. A short upright line stands inside that square, near the same edge.",
     [
-      ["triangle", 50, 51, 15],
-      ["circle", 23, 51, 7],
-      ["circle", 77, 51, 7],
+      ["circle", 28, 51, 14],
+      ["bar", 50, 51, 8],
+      ["box", 75, 51, 17],
+      ["line", 66, 51, 10],
     ],
   ],
   [
-    "A T made of two lines with a ring underneath",
+    "One large ring surrounds two matching outlined triangles, one above the other, both pointing up.",
     [
-      ["bar", 50, 25, 27],
-      ["line", 50, 43, 18],
-      ["ring", 50, 76, 9],
+      ["ring", 50, 50, 33],
+      ["triangle", 50, 39, 8],
+      ["triangle", 50, 62, 8],
     ],
   ],
   [
-    "Three boxes in an L with a dot in the corner box",
+    "A horizontal line supports two filled squares. The right square is larger. A small outlined diamond floats above the space between them, slightly left of center.",
     [
-      ["box", 34, 34, 12],
-      ["box", 34, 65, 12],
-      ["box", 65, 65, 12],
-      ["dot", 34, 65, 4],
+      ["bar", 50, 70, 38],
+      ["square", 27, 63, 7],
+      ["square", 72, 58, 12],
+      ["diamond", 46, 36, 10],
     ],
   ],
   [
-    "Two short parallel bars inside a large ring",
+    "Three equal rings form a triangle with one above two. A short dash is inside the lower-left ring, and a short upright line is inside the lower-right ring. The top ring is empty.",
     [
-      ["ring", 50, 50, 30],
-      ["bar", 50, 42, 14],
-      ["bar", 50, 58, 14],
+      ["ring", 50, 23, 12],
+      ["ring", 25, 66, 12],
+      ["ring", 75, 66, 12],
+      ["bar", 25, 66, 6],
+      ["line", 75, 66, 6],
     ],
   ],
   [
-    "A square and a diamond hanging below a bar",
+    "A short horizontal line crosses an upright triangle halfway down, touching both sloping sides. A dot sits below the triangle on its centerline.",
     [
-      ["bar", 50, 27, 30],
-      ["line", 32, 40, 13],
-      ["line", 67, 40, 13],
-      ["box", 32, 62, 9],
-      ["diamond", 67, 62, 9],
+      ["triangle", 50, 42, 25],
+      ["bar", 50, 42, 12.5],
+      ["dot", 50, 78, 5],
     ],
   ],
   [
-    "A triangle above a dot above an open box",
+    "Three equal outlined squares line up horizontally. An upright line rises from the center of the middle square's top edge. The left square has a dot in its upper-right area, and the right square has a dot in its lower-left area.",
     [
-      ["triangle", 50, 23, 10],
-      ["dot", 50, 46, 4],
-      ["box", 50, 72, 13],
+      ["box", 22, 56, 11],
+      ["box", 50, 56, 11],
+      ["box", 78, 56, 11],
+      ["line", 50, 34, 11],
+      ["dot", 26, 51, 3],
+      ["dot", 74, 61, 3],
     ],
   ],
 ];

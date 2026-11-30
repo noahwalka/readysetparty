@@ -2,6 +2,8 @@
 
 ## Current release
 
+The production content overhaul replaced all 17,709 playable entries. Each integrated slot has a review record and a content fingerprint. [Production deck report](deck-overhaul-handoff.md) · [Final verification](deck-overhaul-progress.md#final-release-verification)
+
 The redesigned homepage opens with **Find a Game** and **Surprise Us**, followed by featured games and categories. Every deck is accessible without an account. The game rules page records the player's current selection, and **Start game** fetches only the chosen game and rating. Favorites and preferences live in the shared device's browser. The new release uses no database, identity provider or deployment secrets. [Product specification](product-spec.md#current-shared-device-release) · [Deck delivery](deck-delivery.md)
 
 | Catalog measure | Current count |
@@ -22,7 +24,7 @@ Before ratings and game-specific edits, the current six pack banks hold 1,811 en
 
 The homepage artwork and two primary actions are visible at the top of the redesigned landing page. The After Dark directory shows available games, while each rated game's rules screen presents the four choices. [Desktop homepage](screenshots/homepage.png) · [Mobile homepage](screenshots/homepage-mobile.png) · [Desktop After Dark directory](screenshots/after-dark-desktop.png) · [Mobile After Dark directory](screenshots/after-dark-mobile.png) · [Desktop rating picker](screenshots/rating-picker-desktop.png) · [Mobile rating picker](screenshots/rating-picker-mobile.png)
 
-The catalog validator checked all 80 games and 17,709 playable entries with zero issues. The production build, TypeScript, lint and 45 unit tests passed. All 184 Playwright tests passed against the production server, including starts and replays for every game and 320 game-and-rating API combinations. A clean checkout built and served all 4,304 After Dark cards without credentials. The production scan found zero After Dark card fingerprints in 531 static assets and prerendered responses. The homepage was also checked at 12 viewport widths from 320 to 1916 pixels. [Verification commands](../README.md#checks)
+The catalog validator checked all 80 games and 17,709 playable entries with zero issues. The production build, TypeScript, lint and 46 unit tests passed. All 184 Playwright tests passed against the production server, including starts and replays for every game and 320 game-and-rating API combinations. A clean checkout built and served all 4,304 After Dark cards without credentials. The production scan found zero After Dark card fingerprints in 531 static assets and prerendered responses. The homepage was also checked at 12 viewport widths from 320 to 1916 pixels. [Verification commands](../README.md#checks)
 
 ## Original 80-game release
 
