@@ -1,8 +1,9 @@
 "use client";
 import Link from "next/link";
 import Image from "next/image";
+import type { ReactNode } from "react";
 import {
-  Bookmark,
+  Heart,
   Users,
   Smartphone,
   ArrowUpRight,
@@ -24,7 +25,7 @@ import {
   featuredNumbers,
   availableRatingsFor,
 } from "@/lib/registry";
-import { favorite, usePrefs } from "@/lib/local";
+import { useSavedGames } from "./saved-games";
 export const icons = {
   Conversation: MessagesSquare,
   People: UsersRound,
@@ -35,16 +36,25 @@ export const icons = {
   Puzzles: Puzzle,
   "Group games": Shapes,
 };
-export function FavButton({ game }: { game: Game }) {
-  const on = usePrefs().favorites.includes(game.slug);
+export function FavButton({
+  game,
+  className,
+}: {
+  game: Game;
+  className?: string;
+}) {
+  const { favorites, loading, toggleFavorite } = useSavedGames();
+  const on = favorites.includes(game.slug);
   return (
     <button
-      className={"favorite " + (on ? "on" : "")}
-      aria-label={`${on ? "Remove" : "Save"} ${game.name} ${on ? "from" : "to"} favorites`}
+      type="button"
+      className={["favorite", on && "on", className].filter(Boolean).join(" ")}
+      aria-label={`${on ? "Remove" : "Add"} ${game.name} ${on ? "from" : "to"} favorites`}
       aria-pressed={on}
-      onClick={() => favorite(game.slug)}
+      disabled={loading}
+      onClick={() => toggleFavorite(game.slug)}
     >
-      <Bookmark size={18} fill={on ? "currentColor" : "none"} />
+      <Heart size={18} fill={on ? "currentColor" : "none"} aria-hidden="true" />
     </button>
   );
 }
@@ -68,7 +78,15 @@ export function GameArt({ game }: { game: Game }) {
     </div>
   );
 }
-export default function GameCard({ game }: { game: Game }) {
+export default function GameCard({
+  game,
+  details,
+  actionLabel,
+}: {
+  game: Game;
+  details?: ReactNode;
+  actionLabel?: string;
+}) {
   const Icon = icons[game.category];
   return (
     <article className={"game-card " + categorySlug(game.category)}>
@@ -94,6 +112,7 @@ export default function GameCard({ game }: { game: Game }) {
             <ArrowUpRight size={16} />
           </h3>
           <p>{game.description}</p>
+          {details}
           <div className="card-meta">
             <span title="Recommended group size">
               <Users size={14} />
@@ -112,6 +131,7 @@ export default function GameCard({ game }: { game: Game }) {
             )}{" "}
             {game.equipment === "None" ? "No equipment" : game.equipment}
           </small>
+          {actionLabel && <span className="more-link">{actionLabel}</span>}
         </div>
       </Link>
       <FavButton game={game} />

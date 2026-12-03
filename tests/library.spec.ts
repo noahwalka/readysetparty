@@ -82,7 +82,7 @@ test("corrupt local data recovers and disabled storage keeps favorite actions us
     });
   });
   const save = page.getByRole("button", {
-    name: "Save Most Likely To to favorites",
+    name: "Add Most Likely To to favorites",
     exact: true,
   });
   await save.click();
@@ -108,7 +108,7 @@ test("search, category, recommended players, and favorites intersect; random use
   await expect(cards).toHaveCount(1);
   await expect(cards.getByRole("heading")).toHaveText("Think Alike");
   await page
-    .getByRole("button", { name: "Save Think Alike to favorites" })
+    .getByRole("button", { name: "Add Think Alike to favorites" })
     .click();
   await page.getByRole("button", { name: "Favorites", exact: true }).click();
   await page.getByRole("searchbox", { name: "Search games" }).fill("think");
@@ -140,7 +140,7 @@ test("saved favorites and recent games survive refresh, and a confirmed reset cl
 }) => {
   await page.goto("/games/most-likely-to");
   await page
-    .getByRole("button", { name: "Save Most Likely To to favorites" })
+    .getByRole("button", { name: "Add Most Likely To to favorites" })
     .click();
   await page.getByRole("button", { name: "Start game" }).click();
   await expect(
@@ -161,7 +161,7 @@ test("saved favorites and recent games survive refresh, and a confirmed reset cl
   await page.getByRole("button", { name: "Reset saved data" }).click();
   await page.getByRole("button", { name: "Confirm reset" }).click();
   await expect(
-    page.getByRole("heading", { name: "Your favorites start here" }),
+    page.getByRole("heading", { name: "Your favorites live here" }),
   ).toBeVisible();
   await expect(saved).toHaveCount(0);
   await page.reload();

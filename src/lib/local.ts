@@ -1,31 +1,51 @@
 "use client";
 import { useSyncExternalStore } from "react";
+import {
+  cleanGameSlugs,
+  cleanPlayHistory,
+  cleanSavedLibrary,
+  type SavedLibrary,
+} from "./play-history";
 import type { PublicRating } from "./ratings";
 
-interface Preferences {
-  favorites: string[];
+interface GuestMerge {
+  owner: string;
+  id: string;
+  library: SavedLibrary;
+}
+
+interface Preferences extends SavedLibrary {
   recent: string[];
   players: number;
   rating: PublicRating;
+  guestMerge?: GuestMerge;
 }
 
-const empty: Preferences = { favorites: [], recent: [], players: 0, rating: "G" };
+const empty: Preferences = {
+  favorites: [],
+  history: [],
+  recent: [],
+  players: 0,
+  rating: "G",
+};
 const storageKey = "ready-set-party:v1";
 const subscribers = new Set<() => void>();
 let lastStored: string | null | undefined;
 let current = empty;
 
-function cleanSlugs(input: unknown) {
-  return Array.isArray(input)
-    ? [
-        ...new Set(
-          input.filter(
-            (s): s is string =>
-              typeof s === "string" && /^[a-z0-9-]{1,80}$/.test(s),
-          ),
-        ),
-      ].slice(0, 80)
-    : [];
+function cleanGuestMerge(value: unknown): GuestMerge | undefined {
+  if (!value || typeof value !== "object") return;
+  const { owner, id, library } = value as Partial<GuestMerge>;
+  if (
+    typeof owner !== "string" ||
+    owner.length === 0 ||
+    owner.length > 128 ||
+    typeof id !== "string" ||
+    !/^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(id)
+  ) {
+    return;
+  }
+  return { owner, id, library: cleanSavedLibrary(library) };
 }
 
 function cleanPreferences(
@@ -33,8 +53,8 @@ function cleanPreferences(
 ): Preferences {
   const players = input?.players;
   return {
-    favorites: cleanSlugs(input?.favorites),
-    recent: cleanSlugs(input?.recent).slice(0, 8),
+    ...cleanSavedLibrary(input),
+    recent: cleanGameSlugs(input?.recent).slice(0, 8),
     players:
       typeof players === "number" &&
       Number.isInteger(players) &&
@@ -44,6 +64,7 @@ function cleanPreferences(
         : 0,
     rating:
       input?.rating === "PG" || input?.rating === "PG-13" ? input.rating : "G",
+    guestMerge: cleanGuestMerge(input?.guestMerge),
   };
 }
 
@@ -85,32 +106,112 @@ export function usePrefs() {
   return useSyncExternalStore(subscribe, readPreferences, () => empty);
 }
 
-function update(change: (prefs: Preferences) => Preferences) {
-  current = change(readPreferences());
+function store(prefs: Preferences) {
   try {
-    const stored = JSON.stringify(current);
+    const stored = JSON.stringify(prefs);
     localStorage.setItem(storageKey, stored);
     lastStored = stored;
+    return true;
   } catch {
-    // Same-tab changes are still observable when the write fails.
+    return false;
   }
+}
+
+function update(change: (prefs: Preferences) => Preferences) {
+  current = change(readPreferences());
+  const saved = store(current);
+  // Same-tab changes are still observable when the write fails.
   notify();
+  return saved;
 }
 
-export function favorite(slug: string) {
-  update((prefs) => ({
+function updateDurably(prefs: Preferences) {
+  if (!store(prefs)) return false;
+  current = prefs;
+  notify();
+  return true;
+}
+
+export function saveGuestFavorite(slug: string, saved: boolean) {
+  return update((prefs) => ({
     ...prefs,
-    favorites: prefs.favorites.includes(slug)
-      ? prefs.favorites.filter((saved) => saved !== slug)
-      : [...prefs.favorites, slug],
+    favorites: saved
+      ? cleanGameSlugs([...prefs.favorites, slug])
+      : prefs.favorites.filter((existing) => existing !== slug),
   }));
 }
 
-export function recordRecent(slug: string) {
-  update((prefs) => ({
+export function recordGuestPlay(slug: string, lastPlayedAt: string) {
+  return update((prefs) => {
+    const history = cleanPlayHistory([...prefs.history, { slug, lastPlayedAt }]);
+    return {
+      ...prefs,
+      history,
+      recent: cleanGameSlugs([
+        ...history.map((play) => play.slug),
+        ...prefs.recent,
+      ]).slice(0, 8),
+    };
+  });
+}
+
+export function clearGuestHistory() {
+  return update((prefs) => ({ ...prefs, history: [], recent: [] }));
+}
+
+type GuestMergeClaim =
+  | { status: "empty" | "unavailable" | "claimed" }
+  | { status: "ready"; mergeId: string; library: SavedLibrary };
+
+export function claimGuestLibrary(owner: string): GuestMergeClaim {
+  const prefs = readPreferences();
+  if (prefs.guestMerge) {
+    return prefs.guestMerge.owner === owner
+      ? {
+          status: "ready",
+          mergeId: prefs.guestMerge.id,
+          library: cleanSavedLibrary(prefs.guestMerge.library),
+        }
+      : { status: "claimed" };
+  }
+
+  const library = cleanSavedLibrary(prefs);
+  if (library.favorites.length === 0 && library.history.length === 0) {
+    return { status: "empty" };
+  }
+  if (!owner || owner.length > 128 || !globalThis.crypto?.randomUUID) {
+    return { status: "unavailable" };
+  }
+  // Write the owner and exact import before uploading. A retry after a failed
+  // response or cleanup reuses the same receipt, even after new guest activity.
+  const id = crypto.randomUUID();
+  if (!updateDurably({ ...prefs, guestMerge: { owner, id, library } })) {
+    return { status: "unavailable" };
+  }
+  return { status: "ready", mergeId: id, library: cleanSavedLibrary(library) };
+}
+
+export function finishGuestMerge(owner: string, mergeId: string) {
+  const prefs = readPreferences();
+  const merge = prefs.guestMerge;
+  if (!merge || merge.owner !== owner || merge.id !== mergeId) return false;
+  const { library } = merge;
+  const mergedFavorites = new Set(library.favorites);
+  const mergedTimes = new Map(
+    library.history.map(({ slug, lastPlayedAt }) => [slug, lastPlayedAt]),
+  );
+  const mergedPlays = new Set(
+    prefs.history
+      .filter(({ slug, lastPlayedAt }) => mergedTimes.get(slug) === lastPlayedAt)
+      .map(({ slug }) => slug),
+  );
+  return updateDurably({
     ...prefs,
-    recent: [slug, ...prefs.recent.filter((saved) => saved !== slug)].slice(0, 8),
-  }));
+    guestMerge: undefined,
+    favorites: prefs.favorites.filter((slug) => !mergedFavorites.has(slug)),
+    history: prefs.history.filter(({ slug }) => !mergedPlays.has(slug)),
+    recent: prefs.recent.filter((slug) => !mergedPlays.has(slug)),
+  });
 }
 
 export function preferPlayers(players: number) {

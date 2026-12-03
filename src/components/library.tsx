@@ -1,16 +1,17 @@
 "use client";
 import { useState } from "react";
 import Link from "next/link";
-import { Bookmark, Trash2 } from "lucide-react";
+import { Heart, Trash2 } from "lucide-react";
 import { searchGames } from "@/lib/game-search";
 import { categories, categorySlug, games } from "@/lib/registry";
 import type { Category } from "@/lib/types";
-import { usePrefs, resetPrefs } from "@/lib/local";
+import { resetPrefs } from "@/lib/local";
 import {
   GameSearchControls,
   GameSearchResults,
   useGameSearch,
 } from "./game-search";
+import { useSavedGames } from "./saved-games";
 import Surprise from "./surprise";
 export default function Library({
   initialCategory = "",
@@ -23,7 +24,7 @@ export default function Library({
 }) {
   const [savedOnly, setSavedOnly] = useState(onlySaved);
   const [confirmation, confirm] = useState(false);
-  const { favorites } = usePrefs();
+  const { account, accountEnabled, favorites, loading } = useSavedGames();
   const search = useGameSearch(initialCategory);
   const { filters } = search;
   const hasFilters = Boolean(
@@ -33,11 +34,13 @@ export default function Library({
       filters.rating ||
       (!onlySaved && savedOnly),
   );
-  const filtered = searchGames(games, filters).filter(
+  const availableGames = games.filter(
     (game) =>
       (!afterDark || game.availableRatings.includes("R")) &&
       (!savedOnly || favorites.includes(game.slug)),
   );
+  const loadingFavorites = savedOnly && loading;
+  const filtered = loadingFavorites ? [] : searchGames(availableGames, filters);
   function clear() {
     search.clearAll();
     setSavedOnly(onlySaved);
@@ -66,13 +69,24 @@ export default function Library({
                 : initialCategory || "Game library"}
             <span className="heading-dot">.</span>
           </h1>
-          <p>
-            {onlySaved
-              ? "Games you’ve saved on this device."
-              : afterDark
+          {onlySaved ? (
+            <p>
+              {account
+                ? "These favorites are saved to your account."
+                : "Guest favorites stay in this browser."}{" "}
+              {!account && accountEnabled && (
+                <Link href="/sign-in" className="more-link">
+                  Log in to save across devices
+                </Link>
+              )}
+            </p>
+          ) : (
+            <p>
+              {afterDark
                 ? "Pick a game, then choose R to play its After Dark deck."
                 : "Find a game that fits your group."}
-          </p>
+            </p>
+          )}
         </div>
         <Surprise slugs={filtered.map((g) => g.slug)} />
       </div>
@@ -84,7 +98,7 @@ export default function Library({
             className={"filter-fav" + (savedOnly ? " selected" : "")}
             onClick={() => setSavedOnly(!savedOnly)}
           >
-            <Bookmark size={16} aria-hidden="true" />
+            <Heart size={16} aria-hidden="true" />
             Favorites
           </button>
         )}
@@ -92,14 +106,15 @@ export default function Library({
       <GameSearchResults
         results={filtered}
         clearFilters={hasFilters ? clear : undefined}
-        emptyFavorites={onlySaved && favorites.length === 0}
+        emptyFavorites={onlySaved && availableGames.length === 0}
+        loading={loadingFavorites}
         unsupportedCategory={search.unsupportedCategory}
       />
       <div className="device-settings">
         <h2>Device preferences</h2>
         <p>
-          This device remembers your favorites, recently played games, group size,
-          and last G, PG, or PG-13 selection.
+          This browser remembers guest favorites and history, your group size,
+          and your last G, PG, or PG-13 selection.
         </p>
         {confirmation ? (
           <div className="actions">

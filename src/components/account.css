@@ -1,0 +1,97 @@
+.account-page {
+  width: min(620px, calc(100% - 9vw));
+  min-height: 65vh;
+  padding-block: 1.5rem 4rem;
+}
+
+.account-page h1 {
+  margin-block: 1rem 1.25rem;
+}
+
+.account-box,
+.account-form,
+.account-form label {
+  display: grid;
+  gap: 1rem;
+}
+
+.account-box {
+  padding: clamp(16px, 3.5vw, 28px);
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  background: var(--surface);
+}
+
+.account-box h2 {
+  font-size: 1.5rem;
+}
+
+.account-box p,
+.account-form small {
+  color: var(--muted);
+}
+
+.account-form label {
+  gap: 0.35rem;
+  font-weight: 650;
+}
+
+.account-form input {
+  width: 100%;
+}
+
+.account-profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  overflow-wrap: anywhere;
+}
+
+.account-symbol {
+  display: inline-grid;
+  flex: 0 0 44px;
+  height: 44px;
+  place-items: center;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--raised);
+  color: var(--accent);
+}
+
+.account-page p.account-notice,
+.account-page p.account-warning {
+  padding: 0.65rem 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: var(--mint);
+  background: #182929;
+}
+
+.account-page p.account-warning {
+  color: #ffbcb9;
+  background: #311f25;
+}
+
+.account-page > .account-notice,
+.account-page > .account-warning {
+  margin-bottom: 1rem;
+}
+
+.account-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+}
+
+.account-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.account-box > a.primary {
+  justify-self: start;
+}

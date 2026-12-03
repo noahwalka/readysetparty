@@ -1,0 +1,22 @@
+.saved-games-notice {
+  position: fixed;
+  z-index: 10;
+  inset-inline-end: max(12px, env(safe-area-inset-right));
+  inset-block-end: max(12px, env(safe-area-inset-bottom));
+  width: min(370px, calc(100% - 24px));
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 10px 10px 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--raised);
+  color: var(--text);
+  box-shadow: 0 12px 30px #080610a0;
+  font-size: 14px;
+}
+.saved-games-notice button {
+  flex: 0 0 44px;
+  margin-inline-start: auto;
+  padding: 0;
+}

@@ -267,6 +267,9 @@ a svg {
 .favorite:hover:not(:disabled) {
   background: #232034;
 }
+.favorite.game-detail-favorite {
+  position: static;
+}
 .card-copy {
   padding: 16px 16px 12px;
   display: flex;

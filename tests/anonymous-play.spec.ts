@@ -78,7 +78,7 @@ test("all four ratings work anonymously, R replays, and only the safe preference
 
 test("saved games belong to the current browser even without cookies", async ({ page, browser }) => {
   await page.goto("/games/would-you-rather");
-  await page.getByRole("button", { name: "Save Would You Rather to favorites" }).click();
+  await page.getByRole("button", { name: "Add Would You Rather to favorites" }).click();
   await page.context().clearCookies();
   await page.goto("/favorites");
   await expect(page.locator('a.card-link[href="/games/would-you-rather"]')).toBeVisible();
@@ -114,22 +114,25 @@ test("After Dark discovery shows exactly eligible games before an audience is se
   expect(rRequests).toEqual([]);
 });
 
-test("legacy entry points cannot expose or recreate an account flow", async ({ page, request }) => {
-  const pagePaths = ["/account", "/account/reset", "/sign-in", "/sign-up", "/forgot-password", "/auth/confirm", "/auth/callback"];
+test("unconfigured account routes explain guest storage without reviving the old access gate", async ({ page, request }) => {
+  const pagePaths = ["/account", "/account/reset", "/sign-in", "/sign-up", "/forgot-password"];
   for (const path of pagePaths) {
     const response = await page.goto(path);
-    const redirected = new URL(page.url()).pathname;
-    expect([404, 410].includes(response?.status() || 0) || ["/", "/games", "/favorites"].includes(redirected), path).toBe(true);
+    expect(response?.status(), path).toBe(200);
+    await expect(page.getByRole("heading", { name: "Account sign-in is unavailable here" })).toBeVisible();
+    await expect(page.getByText("Your favorites and play history stay in this browser.")).toBeVisible();
     await expect(page.locator('input[type="password"], input[autocomplete="email"]')).toHaveCount(0);
-    await expect(page.getByRole("link", { name: /^(sign in|sign up|create account)$/i })).toHaveCount(0);
   }
+  const session = await request.get("/api/account/session");
+  expect(session.ok()).toBe(true);
+  expect(await session.json()).toMatchObject({ account: null, authConfigured: false });
+  expect((await request.get("/api/account/library")).status()).toBe(503);
+  expect((await request.post("/api/account/login", { data: {} })).status()).toBe(503);
   for (const [action, method] of [
-    ["session", "GET"], ["preferences", "PUT"], ["signup", "POST"],
-    ["login", "POST"], ["forgot", "POST"], ["resend", "POST"], ["google", "POST"],
-    ["reset", "POST"], ["logout", "POST"], ["adult", "POST"], ["delete", "POST"],
+    ["preferences", "PUT"], ["adult", "POST"], ["delete", "POST"],
   ]) {
     const result = await request.fetch("/api/account/" + action, { method, maxRedirects: 0 });
-    expect([404, 410], action).toContain(result.status());
+    expect([404, 405, 410], action).toContain(result.status());
   }
 });
 

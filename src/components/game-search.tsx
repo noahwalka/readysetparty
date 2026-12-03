@@ -227,12 +227,18 @@ export function GameSearchResults({
   clearFilters,
   emptyFavorites = false,
   unsupportedCategory = false,
+  loading = false,
 }: {
   results: readonly RegisteredGame[];
   clearFilters?: () => void;
   emptyFavorites?: boolean;
   unsupportedCategory?: boolean;
+  loading?: boolean;
 }) {
+  if (loading) {
+    return <p className="result-count" role="status">Loading saved games…</p>;
+  }
+
   return (
     <>
       <div className="result-count">
@@ -259,11 +265,11 @@ export function GameSearchResults({
         <div className="empty">
           <Search size={30} aria-hidden="true" />
           <h2>
-            {emptyFavorites ? "Your favorites start here" : "No matching games"}
+            {emptyFavorites ? "Your favorites live here" : "No matching games"}
           </h2>
           <p>
             {emptyFavorites
-              ? "Use the bookmark on any game to save it here."
+              ? "Tap the heart on any game to save it for next time."
               : unsupportedCategory
                 ? "The catalog has no category called ‘Card games’. Try a category listed above."
                 : "No games match those filters. Try changing the player count or removing a filter."}

@@ -171,6 +171,6 @@ test("home R discovery filters metadata and leaves game access and rating select
   await expect(page).toHaveURL(/\/games\/charades$/);
   await expect(page.locator('button[data-rating="G"]')).toHaveAttribute("aria-pressed", "true");
   await expect(page.locator('button[data-rating="R"]')).toHaveAttribute("aria-pressed", "false");
-  await expect(page.getByRole("link", { name: /^(sign in|sign up|create account)$/i })).toHaveCount(0);
+  await expect(page.getByRole("dialog")).toHaveCount(0);
   expect(requests).toEqual([]);
 });

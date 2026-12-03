@@ -1,6 +1,6 @@
 # Ready, Set, Party Games
 
-Gather around one phone, tablet or laptop and choose from **80 in-person games**. The homepage offers **Find a Game** and **Surprise Us**. The library filters by name, category and recommended group size. Every game has a shareable rules page, and anyone can save favorites on their device.
+Gather around one phone, tablet or laptop and choose from **80 in-person games**. The homepage offers **Find a Game** and **Surprise Us**. The homepage and library share search filters for category, rating, and group size. The sidebar opens Home, Game Library, Favorites, History, and Account. Every game has a shareable rules page.
 
 **59 games** offer four free audience decks. Choose **G · Everyone**, **PG · Playful**, **PG-13 · Spicy** or **R · After Dark (18+)** on the rules screen, then start the game. R is a deliberate choice for that game. The other **21 games** start with their original experience. All four ratings are available without an account, database or credentials. [Game-by-game inventory](docs/ratings-inventory.md)
 
@@ -15,7 +15,7 @@ npm ci
 npm run dev
 ```
 
-Open `http://localhost:3000`. Try `/games` for the library, `/games/charades` for a game, `/favorites` for your saved games or `/after-dark` to browse games with adult decks. In Codespaces, open the forwarded port 3000 in the **Ports** tab.
+Open `http://localhost:3000`. Try `/games` for the library, `/games/charades` for a game, `/favorites` for your saved games, `/history` for the games you’ve started, or `/after-dark` to browse games with adult decks. In Codespaces, open the forwarded port 3000 in the **Ports** tab.
 
 ## Checks
 
@@ -56,13 +56,15 @@ For the managed cloud machine, `CHROMIUM_PATH=/usr/bin/chromium npm run test:e2e
 
 ## Device data and shared-device play
 
-Favorites, up to eight recently started games, the preferred group size and the last G, PG or PG-13 selection use the browser’s `ready-set-party:v1` storage key. R is excluded from the saved rating preference. **Reset saved data** in the library or favorites clears these settings after confirmation. If the browser blocks storage, settings can still work in the current tab.
+Guest favorites, game history, the preferred group size, and the last G, PG or PG-13 selection use the browser’s `ready-set-party:v1` storage key. History records the last successful gameplay start for each game. **Clear history** clears past games while keeping favorites. If the browser blocks storage, settings can still work in the current tab.
+
+When optional Supabase accounts are configured, signed-in favorites and history are saved privately to the account. The first successful sign-in imports available guest saves. Group size and the safe rating preference stay on the device. [Account setup and migrations](docs/auth-setup.md)
 
 Player names, votes, private answers, roles, shuffled assignments and scores live in the active round. Leaving or refreshing the game discards them. Handoffs conceal information until the intended player reveals it. Someone inspecting the running browser can see local memory. A shared link opens the rules, and each group makes its own deck choice. [Product specification](docs/product-spec.md)
 
 ## Production hosting
 
-Use a Node.js host that can serve Next.js pages, assets and runtime API routes. The only documented optional environment setting is `SITE_URL`, the public origin used for sitemap links. When unset, the sitemap takes its origin from the incoming request.
+Use a Node.js host that can serve Next.js pages, assets and runtime API routes. `SITE_URL` sets the public origin used for sitemap links and is required when enabling optional accounts. The sitemap uses the incoming request’s origin if `SITE_URL` is unset. [Optional account configuration](docs/auth-setup.md)
 
 ```sh
 npm ci

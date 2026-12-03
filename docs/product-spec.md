@@ -12,8 +12,8 @@ The homepage uses the game-night lounge composition, existing brand logo, “Les
 
 - Fifty-nine games offer G (Everyone), PG (Playful), PG-13 (Spicy) and R (After Dark, 18+). The other 21 keep the original experience. These are the site's editorial classifications.
 - The rules screen defaults to G on a new device. A previously saved G, PG or PG-13 choice can become the initial selection. R requires a deliberate choice within the current game and is never saved as a default. The After Dark directory opens a game's rules.
-- Selecting a rating and starting a game fetches that game's deck from its public runtime endpoint. A fresh checkout can serve all four ratings. Adult labels communicate the intended audience; account creation, age verification and content encryption are outside the current product. [Deck contract](deck-delivery.md)
-- Favorites, recent game slugs, group size and the last G, PG or PG-13 choice are device-local. Resetting saved data clears them. Active play keeps names, secret roles, votes, answers and scores in memory. Players control reveal and conceal during a private handoff.
+- Selecting a rating and starting a game fetches that game's deck from its public runtime endpoint. A fresh checkout can serve all four ratings. Adult labels communicate the intended audience. Optional accounts are for saving favorites and history. [Deck contract](deck-delivery.md) · [Account setup](auth-setup.md)
+- Guests save favorites and timestamped play history on the device. Signed-in users can save them privately across devices when the Supabase provider is configured. Group size and the last G, PG or PG-13 choice stay device-local. Active play keeps names, secret roles, votes, answers and scores in memory. Players control reveal and conceal during a private handoff.
 - The live catalog has 24,533 playable entries. Each rated game supplies at least 100 entries per audience. Truth or Dare supplies 100 truths and 100 dares per audience. Original experiences account for 483 entries. [Expansion report](deck-expansion.md) · [Classification rules](ratings-plan.md) · [Earlier editorial history](content-overhaul.md)
 
 ## Original brief

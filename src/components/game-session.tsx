@@ -15,10 +15,11 @@ import {
 import type { RegisteredGame } from "@/lib/registry";
 import type { Entry } from "@/lib/types";
 import { type Rating, ratingInfo } from "@/lib/ratings";
-import { recordRecent, preferRating, usePrefs } from "@/lib/local";
+import { preferRating, usePrefs } from "@/lib/local";
 import { FavButton, GameArt } from "./game-card";
 import { RatingPicker } from "./rating-picker";
 import { RoundContent } from "./round-content";
+import { useSavedGames } from "./saved-games";
 
 const packs = {
   social: dynamic(() => import("@/packs/social/Play")),
@@ -31,6 +32,7 @@ const packs = {
 type Round = { cards: Entry[]; rating: Rating };
 export default function GameSession({ game }: { game: RegisteredGame }) {
   const prefs = usePrefs();
+  const { recordPlay } = useSavedGames();
   const [phase, setPhase] = useState<"rules" | "play" | "finish">("rules");
   const [choice, setChoice] = useState<Rating | null>(null);
   const [round, setRound] = useState<Round | null>(null);
@@ -83,7 +85,7 @@ export default function GameSession({ game }: { game: RegisteredGame }) {
       )
         throw Error("This deck could not be loaded.");
       if (ctrl.signal.aborted) return;
-      recordRecent(game.slug);
+      recordPlay(game.slug);
       setRound({ rating, cards: data.cards });
       setPhase("play");
     } catch (e) {
@@ -173,16 +175,18 @@ export default function GameSession({ game }: { game: RegisteredGame }) {
                 onChoose={choose}
               />
             )}
-            <button className="primary" disabled={busy} onClick={start}>
-              <Play size={17} fill="currentColor" />
-              {busy ? "Opening deck…" : "Start game"}
-              <ArrowRight size={16} />
-            </button>
+            <div className="actions">
+              <button className="primary" disabled={busy} onClick={start}>
+                <Play size={17} fill="currentColor" />
+                {busy ? "Opening deck…" : "Start game"}
+                <ArrowRight size={16} />
+              </button>
+              <FavButton game={game} className="game-detail-favorite" />
+            </div>
           </div>
           <aside>
             <div className="intro-art">
               <GameArt game={game} />
-              <FavButton game={game} />
             </div>
             <div className="facts">
               <span>

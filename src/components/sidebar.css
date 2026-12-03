@@ -1,0 +1,228 @@
+.sidebar-desktop {
+  display: none;
+}
+
+.sidebar-menu-button {
+  margin-left: auto;
+  padding-inline: 14px;
+}
+
+.site-content {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+}
+
+.site-content > main {
+  flex: 1 0 auto;
+}
+
+.sidebar-navigation {
+  display: flex;
+  flex: 1 0 auto;
+  flex-direction: column;
+  gap: 26px;
+}
+
+.sidebar-links {
+  display: grid;
+  gap: 5px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sidebar-links > li {
+  min-width: 0;
+}
+
+.sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 46px;
+  padding: 8px 11px;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.sidebar-link:hover {
+  border-color: var(--line);
+  background: var(--raised);
+  color: var(--text);
+}
+
+.sidebar-link[aria-current] {
+  border-color: #7e54b075;
+  background: linear-gradient(135deg, #382353, #251730);
+  color: #f8e9ff;
+  box-shadow: inset 0 1px 0 #ebc5ff0f;
+}
+
+.sidebar-label {
+  display: block;
+  min-width: 0;
+}
+
+.sidebar-account {
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+
+.sidebar-profile {
+  display: block;
+  max-width: 100%;
+  overflow: hidden;
+  font-size: 12px;
+  font-weight: 500;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.sidebar-avatar {
+  display: grid;
+  flex: 0 0 27px;
+  width: 27px;
+  height: 27px;
+  place-items: center;
+  border: 1px solid #7e54b075;
+  border-radius: 50%;
+  background: #382353;
+  color: #f8e9ff;
+  font-size: 11px;
+  font-weight: 750;
+}
+
+.sidebar-icon-button {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0;
+}
+
+.sidebar-drawer {
+  position: fixed;
+  inset: 0 auto 0 0;
+  width: min(320px, calc(100% - 40px));
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 0;
+  border-right: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: 12px 0 32px #08060db3;
+}
+
+.sidebar-drawer[open] {
+  animation: sidebar-slide-in 180ms ease-out;
+}
+
+.sidebar-drawer::backdrop {
+  background: #08060dbf;
+}
+
+.sidebar-drawer-content {
+  display: flex;
+  min-height: 100%;
+  flex-direction: column;
+  padding: 16px;
+}
+
+.sidebar-drawer-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.sidebar-drawer-header h2 {
+  font-size: 23px;
+}
+
+html:has(.sidebar-drawer[open]),
+body:has(.sidebar-drawer[open]) {
+  overflow: hidden;
+}
+
+@keyframes sidebar-slide-in {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sidebar-drawer[open] {
+    animation: none;
+  }
+}
+
+@media (min-width: 900px) {
+  .sidebar-menu-button {
+    display: none;
+  }
+
+  .site-frame {
+    display: grid;
+    grid-template-columns: clamp(195px, 17vw, 232px) minmax(0, 1fr);
+  }
+
+  .site-frame[data-sidebar-collapsed="true"] {
+    grid-template-columns: 72px minmax(0, 1fr);
+  }
+
+  .sidebar-desktop {
+    position: sticky;
+    top: 0;
+    display: flex;
+    height: calc(100dvh - clamp(76px, 6.4vw, 128px) - 2px);
+    min-height: 0;
+    flex-direction: column;
+    gap: 14px;
+    padding: 12px;
+    overflow: auto;
+    overscroll-behavior: contain;
+    border-right: 1px solid var(--line);
+    background: var(--surface);
+  }
+
+  .sidebar-collapse {
+    align-self: flex-end;
+  }
+
+  .site-frame[data-sidebar-collapsed="true"] .sidebar-label {
+    display: none;
+  }
+
+  .site-frame[data-sidebar-collapsed="true"] .sidebar-link {
+    justify-content: center;
+    padding-inline: 0;
+  }
+
+  .site-frame[data-sidebar-collapsed="true"] .sidebar-collapse {
+    align-self: center;
+  }
+
+  .site-shell:has(.live-game) .site-frame {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .site-shell:has(.live-game) .sidebar-desktop {
+    display: none;
+  }
+
+  .site-shell:has(.live-game) .sidebar-menu-button {
+    display: inline-flex;
+  }
+}
