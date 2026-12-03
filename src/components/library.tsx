@@ -1,19 +1,16 @@
 "use client";
 import { useState } from "react";
 import Link from "next/link";
-import { useRouter } from "next/navigation";
-import {
-  Bookmark,
-  Search,
-  Trash2,
-  UsersRound,
-  ArrowRight,
-  SlidersHorizontal,
-} from "lucide-react";
-import { categories, categorySlug, filterGames, games } from "@/lib/registry";
+import { Bookmark, Trash2 } from "lucide-react";
+import { searchGames } from "@/lib/game-search";
+import { categories, categorySlug, games } from "@/lib/registry";
 import type { Category } from "@/lib/types";
-import { usePrefs, preferPlayers, resetPrefs } from "@/lib/local";
-import GameCard from "./game-card";
+import { usePrefs, resetPrefs } from "@/lib/local";
+import {
+  GameSearchControls,
+  GameSearchResults,
+  useGameSearch,
+} from "./game-search";
 import Surprise from "./surprise";
 export default function Library({
   initialCategory = "",
@@ -24,37 +21,25 @@ export default function Library({
   onlySaved?: boolean;
   afterDark?: boolean;
 }) {
-  const [query, setQuery] = useState(""),
-    [cat, setCat] = useState<string>(initialCategory),
-    [savedOnly, setSavedOnly] = useState(onlySaved),
-    [confirmation, confirm] = useState(false);
-  const prefs = usePrefs();
-  const router = useRouter();
+  const [savedOnly, setSavedOnly] = useState(onlySaved);
+  const [confirmation, confirm] = useState(false);
+  const { favorites } = usePrefs();
+  const search = useGameSearch(initialCategory);
+  const { filters } = search;
   const hasFilters = Boolean(
-    query ||
-    cat !== initialCategory ||
-    prefs.players > 0 ||
-    (!onlySaved && savedOnly),
+    filters.text ||
+      filters.category !== initialCategory ||
+      filters.players ||
+      filters.rating ||
+      (!onlySaved && savedOnly),
   );
-  function chooseCategory(category: string) {
-    if (initialCategory) {
-      router.push(
-        category ? "/categories/" + categorySlug(category) : "/games",
-      );
-    } else {
-      setCat(category);
-    }
-  }
-  const filtered = filterGames(
-    afterDark ? games.filter((g) => g.availableRatings.includes("R")) : games,
-    query,
-    cat,
-    prefs.players,
-  ).filter((g) => !savedOnly || prefs.favorites.includes(g.slug));
+  const filtered = searchGames(games, filters).filter(
+    (game) =>
+      (!afterDark || game.availableRatings.includes("R")) &&
+      (!savedOnly || favorites.includes(game.slug)),
+  );
   function clear() {
-    setQuery("");
-    setCat(initialCategory);
-    preferPlayers(0);
+    search.clearAll();
     setSavedOnly(onlySaved);
   }
   return (
@@ -91,92 +76,25 @@ export default function Library({
         </div>
         <Surprise slugs={filtered.map((g) => g.slug)} />
       </div>
-      <div className="filter-panel">
-        <div className="filter-top">
-          <label className="search-box">
-            <Search size={18} />
-            <input
-              aria-label="Search games"
-              type="search"
-              placeholder="Search games…"
-              value={query}
-              onChange={(e) => setQuery(e.target.value)}
-            />
-          </label>
-          <label className="player-filter">
-            <UsersRound size={17} />
-            <select
-              aria-label="Recommended player count"
-              value={prefs.players}
-              onChange={(e) => preferPlayers(Number(e.target.value))}
-            >
-              <option value={0}>Any group size</option>
-              {Array.from({ length: 40 }, (_, i) => (
-                <option key={i} value={i + 1}>
-                  {i + 1} {i === 0 ? "player" : "players"}
-                </option>
-              ))}
-            </select>
-          </label>
-          {!onlySaved && (
-            <button
-              aria-pressed={savedOnly}
-              className={"filter-fav " + (savedOnly ? "selected" : "")}
-              onClick={() => setSavedOnly(!savedOnly)}
-            >
-              <Bookmark size={16} />
-              Favorites
-            </button>
-          )}
-        </div>
-        <div className="filters" aria-label="Filter by category">
-          {["", ...categories].map((c) => (
-            <button
-              key={c}
-              aria-pressed={c === cat}
-              onClick={() => chooseCategory(c)}
-            >
-              {c || "All categories"}
-            </button>
-          ))}
-        </div>
-      </div>
-      <div className="result-count" role="status">
-        <SlidersHorizontal size={14} />
-        {filtered.length} {filtered.length === 1 ? "game" : "games"}
-        {hasFilters && <button onClick={clear}>Clear filters</button>}
-      </div>
-      {filtered.length ? (
-        <>
-          <h2 className="sr-only">Matching games</h2>
-          <div className="card-grid">
-            {filtered.map((g) => (
-              <GameCard game={g} key={g.slug} />
-            ))}
-          </div>
-        </>
-      ) : (
-        <div className="empty">
-          <Search size={30} />
-          <h2>
-            {onlySaved && !prefs.favorites.length
-              ? "Your favorites start here"
-              : "No matching games"}
-          </h2>
-          <p>
-            {onlySaved && !prefs.favorites.length
-              ? "Use the bookmark on any game to save it here."
-              : "Try another search or clear your filters."}
-          </p>
-          {onlySaved && !prefs.favorites.length ? (
-            <Link className="primary" href="/games">
-              Browse games <ArrowRight size={16} />
-            </Link>
-          ) : (
-            <button onClick={clear}>Clear filters</button>
-          )}
-        </div>
-      )}
+      <GameSearchControls search={search}>
+        {!onlySaved && (
+          <button
+            type="button"
+            aria-pressed={savedOnly}
+            className={"filter-fav" + (savedOnly ? " selected" : "")}
+            onClick={() => setSavedOnly(!savedOnly)}
+          >
+            <Bookmark size={16} aria-hidden="true" />
+            Favorites
+          </button>
+        )}
+      </GameSearchControls>
+      <GameSearchResults
+        results={filtered}
+        clearFilters={hasFilters ? clear : undefined}
+        emptyFavorites={onlySaved && favorites.length === 0}
+        unsupportedCategory={search.unsupportedCategory}
+      />
       <div className="device-settings">
         <h2>Device preferences</h2>
         <p>

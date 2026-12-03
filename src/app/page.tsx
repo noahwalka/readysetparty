@@ -12,6 +12,7 @@ import {
 } from "lucide-react";
 import { categories, categorySlug, featured, games } from "@/lib/registry";
 import GameCard from "@/components/game-card";
+import { HomeGameSearch } from "@/components/game-search";
 import Surprise from "@/components/surprise";
 import Recent from "@/components/recent";
 export default function Home() {
@@ -79,23 +80,25 @@ export default function Home() {
         </div>
       </section>
       <div className="wrap home-library">
-        <section className="section-block">
-          <div className="section-heading">
-            <div>
-              <h2>
-                Featured games<span className="heading-dot">.</span>
-              </h2>
+        <HomeGameSearch>
+          <section className="section-block">
+            <div className="section-heading">
+              <div>
+                <h2>
+                  Featured games<span className="heading-dot">.</span>
+                </h2>
+              </div>
+              <Link className="more-link" href="/games">
+                View all games <ArrowRight size={16} />
+              </Link>
             </div>
-            <Link className="more-link" href="/games">
-              View all games <ArrowRight size={16} />
-            </Link>
-          </div>
-          <div className="card-grid">
-            {featured.map((g) => (
-              <GameCard game={g} key={g.slug} />
-            ))}
-          </div>
-        </section>
+            <div className="card-grid">
+              {featured.map((g) => (
+                <GameCard game={g} key={g.slug} />
+              ))}
+            </div>
+          </section>
+        </HomeGameSearch>
         <section className="section-block">
           <div className="section-heading">
             <h2>Browse by category</h2>

@@ -443,12 +443,52 @@ a svg {
 .search-box {
   flex: 1;
 }
+.game-search-form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 8px;
+}
+.game-search-form .search-box {
+  min-width: 0;
+}
+.game-search-form .search-box > svg {
+  flex-shrink: 0;
+}
+.game-search-hint {
+  margin-top: 7px;
+  color: var(--muted);
+  font-size: 13px;
+}
+.game-search-panel .filter-top {
+  margin-top: 12px;
+}
+.search-applied {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
+}
 .search-box input,
 .player-filter select {
   border: 0;
   background: transparent;
   width: 100%;
   min-width: 0;
+}
+.search-box input::-webkit-search-cancel-button {
+  display: none;
+}
+.search-box .search-clear {
+  flex: 0 0 44px;
+  background: transparent;
+  border-color: transparent;
+  color: var(--muted);
+  padding: 0;
+}
+.search-rating {
+  padding-left: 0;
 }
 .player-filter select option {
   background: #171721;
@@ -473,6 +513,7 @@ button.selected,
 .result-count {
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
   gap: 8px;
   color: var(--muted);
   font-size: 14px;
