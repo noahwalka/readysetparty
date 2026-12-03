@@ -27,6 +27,9 @@ for (const width of [360, 390, 768, 1280]) {
     const surprise = hero.getByRole("button", { name: /^surprise us$/i });
     await expect(surprise).toBeVisible();
     await hero.getByRole("link", { name: /^find a game$/i }).click();
+    await expect(
+      page.getByRole("heading", { level: 1, name: /game library/i }),
+    ).toBeVisible();
     await expect(page.getByRole("searchbox")).toBeVisible();
     await checkWidth();
     await page.getByRole("searchbox").fill("Name Five");

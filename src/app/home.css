@@ -316,6 +316,12 @@
 .home-library {
   padding-block: 1px;
 }
+.home-library > .game-search-panel {
+  margin-top: 24px;
+}
+.home-search-results {
+  margin-bottom: 55px;
+}
 
 .footer-brand {
   margin-right: auto;

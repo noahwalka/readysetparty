@@ -4,7 +4,8 @@ import { games as words } from "@/packs/words/registry";
 import { games as acting } from "@/packs/acting/registry";
 import { games as privateGames } from "@/packs/private/registry";
 import { games as quiz } from "@/packs/quiz/registry";
-import type { Category, Game } from "./types";
+import type { Game } from "./types";
+import { categories, searchGames } from "./game-search";
 import { ratings, type Rating } from "./ratings";
 import { ratedSlugs as ratedSocial } from "@/packs/social/rating-support";
 import { ratedSlugs as ratedPeople } from "@/packs/people/rating-support";
@@ -68,16 +69,7 @@ export const featuredNumbers = [1, 13, 2, 3, 35, 23, 24, 47];
 export const featured = featuredNumbers.map((n) =>
   games.find((g) => g.number === n)!,
 );
-export const categories: Category[] = [
-  "Conversation",
-  "People",
-  "Word games",
-  "Acting",
-  "Creative",
-  "Bluffing",
-  "Puzzles",
-  "Group games",
-];
+export { categories };
 export const categorySlug = (s: string) => s.toLowerCase().replaceAll(" ", "-");
 export function filterGames(
   list: Game[],
@@ -85,15 +77,12 @@ export function filterGames(
   category: string,
   count: number,
 ) {
-  const term = query.trim().toLowerCase();
-  return list.filter(
-    (g) =>
-      (!category || g.category === category) &&
-      (!count ||
-        (count >= g.min && count >= g.players[0] && count <= g.players[1])) &&
-      (!term ||
-        [g.name, g.description, g.category, g.slug].some((x) =>
-          x.toLowerCase().includes(term),
-        )),
-  );
+  const selected = categories.find((candidate) => candidate === category);
+  if (category && !selected) return [];
+  return searchGames(list, {
+    text: query,
+    category: selected ?? "",
+    players: count,
+    rating: "",
+  });
 }
